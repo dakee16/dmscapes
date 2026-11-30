@@ -167,6 +167,32 @@
       }
     ]
   },
+  "ave-maria": {
+    "halls": 6,
+    "places": [
+      {
+        "placeId": "thomas-and-selby-prince-building",
+        "days": 21
+      }
+    ],
+    "top": [
+      {
+        "dormId": "saint-sebastian-hall",
+        "name": "Saint Sebastian Hall",
+        "weekly": 39
+      },
+      {
+        "dormId": "saint-joseph-hall",
+        "name": "Saint Joseph Hall",
+        "weekly": 43.8
+      },
+      {
+        "dormId": "mother-teresa-hall",
+        "name": "Mother Teresa Hall",
+        "weekly": 46.2
+      }
+    ]
+  },
   "boston-college": {
     "halls": 30,
     "places": [

@@ -1,0 +1,75 @@
+{
+  "names": {
+    "way/397888711": "Bob Thomas Student Union",
+    "way/1444291387": "Thomas and Selby Prince Building",
+    "way/397888713": "Tom Golisano Field House"
+  },
+  "halls": {
+    "saint-joseph-hall": {
+      "pin": [
+        -81.44042,
+        26.33393
+      ]
+    },
+    "mother-teresa-hall": {
+      "pin": [
+        -81.44101,
+        26.334
+      ]
+    },
+    "saint-john-paul-ii-hall": {
+      "pin": [
+        -81.44101,
+        26.33317
+      ]
+    }
+  },
+  "places": {
+    "bob-thomas-student-union": {
+      "kind": "dining",
+      "short": "Student Union",
+      "aliases": [
+        "Student Union",
+        "St. Francis of Assisi Dining Hall"
+      ]
+    },
+    "thomas-and-selby-prince-building": {
+      "short": "Prince Building",
+      "aliases": [
+        "Prince Building",
+        "O'Bryan Performance Hall",
+        "Donahue Family Blackbox Theater"
+      ]
+    },
+    "paul-m-henkels-academic-building": {
+      "short": "Henkels Academic Building",
+      "aliases": [
+        "Henkels Academic Building",
+        "Henkels",
+        "Demetree Auditorium"
+      ]
+    },
+    "ave-maria-university-library": {
+      "short": "Canizaro Library",
+      "aliases": [
+        "Canizaro Library"
+      ]
+    },
+    "tom-golisano-field-house": {
+      "short": "Golisano Field House",
+      "aliases": [
+        "Golisano Field House",
+        "Field House"
+      ]
+    }
+  },
+  "notes": {
+    "names": "OSM has footprints but no names for AMU's Student Union (way/397888711) and Prince Building (way/1444291387), and maps Tom Golisano Field House (way/397888713) as a leisure=sports_centre area without a building tag. Named from AMU's campus map (avemaria.edu/pdfs/campus-map.pdf): #1 Bob Thomas Student Union (St. Francis of Assisi Dining Hall, Ark Chapel, Tepe's Tepee Cafe) on the west side of the central quad, #2 Thomas and Selby Prince Building (Mother Teresa Museum, Donahue Family Blackbox Theater, O'Bryan Performance Hall) east of it, both north of Henkels (#3), and #21 the Field House by the athletic fields; positions checked against Esri World Imagery (2026-11-30). The other unnamed footprint, way/397892118, is #7 the Joe and Mary Beagle Central Utility Plant and stays out. Judi's Gym (#17) isn't in OSM.",
+    "saint-joseph-hall": "OSM spells it \"Saint Joeseph Hall\" (way/397895514), so no name rule finds it; pinned on that footprint's centroid, #10 on AMU's campus map between the John Paul II/Mother Teresa building and the pool.",
+    "mother-teresa-hall": "Mother Teresa Hall (St. Teresa of Calcutta Hall, #11 on AMU's campus map) is the north wing of the long building on the campus's west edge, joined to Saint John Paul II Hall (#12, the south wing) by the breezeway that holds their shared lobby and chapel. OSM maps the building as an unnamed multipolygon (relation/11372168), which the named-building fetch doesn't include; pinned on the north wing's roof centre in Esri World Imagery (2026-11-30), inside OSM's north wing (way/833049396).",
+    "saint-john-paul-ii-hall": "The south wing of the building Saint John Paul II Hall shares with Mother Teresa Hall (#12 on AMU's campus map), west of the Xavier and Goretti row; OSM's unnamed relation/11372168. Pinned on the south wing's roof centre in Esri World Imagery (2026-11-30), inside OSM's south wing (way/397895791).",
+    "bob-thomas-student-union": "Holds St. Francis of Assisi Dining Hall (AMU campus map #1), so it is the dining place.",
+    "ave-maria-university-library": "AMU's Canizaro Library (campus map #4).",
+    "tom-golisano-field-house": "AMU's Field House (#21 on the campus map); OSM tags it leisure=sports_centre, so it is the gym place."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "collegeId": "ave-maria",
+  "area": {
+    "osm": "way/903978252",
+    "bbox": [
+      26.33022,
+      -81.44444,
+      26.34224,
+      -81.43809
+    ]
+  },
+  "areaNote": "OSM's only Ave Maria University outline, way/903978252 (amenity=university; about 26.3302-26.3422, -81.4444 to -81.4381), holds the whole campus west of Ave Maria Boulevard: the athletic fields north of Kelleher Street, the Student Union, Prince Building, Henkels Academic Building and Canizaro Library around the central quad, and the six residence halls south of Donahue Street (AMU's campus map, avemaria.edu/pdfs/campus-map.pdf). Ave Maria Catholic Parish across Annunciation Circle and the Middlebrooke Townhomes in the town are outside it.",
+  "walkMarginM": 400,
+  "walkingSpeed": 1.35,
+  "codes": null,
+  "noCodes": "Ave Maria University publishes no building-code list: the campus map (https://www.avemaria.edu/pdfs/campus-map.pdf) numbers 29 locations by full name with no codes, and the Registrar page (https://www.avemaria.edu/academics/registration-records) and its 2026-27 final exam schedule give times only, with no building or room codes (checked 2026-11-30)."
+}

@@ -1,0 +1,243 @@
+{
+ "collegeId": "ave-maria",
+ "generatedAt": "2026-11-30T06:28:03.639Z",
+ "sources": [
+  {
+   "name": "© OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "license": "ODbL-1.0",
+   "use": "building names, footprints and entrances; the walking network",
+   "fetched": "2026-11-30"
+  },
+  {
+   "name": "Manual fixes from the dev review page",
+   "url": "data/campus/overrides/ave-maria.json",
+   "use": "manual pins, year tags, place codes and aliases"
+  }
+ ],
+ "bounds": [
+  -81.44105,
+  26.33317,
+  -81.43883,
+  26.33968
+ ],
+ "halls": [
+  {
+   "dormId": "saint-maria-goretti-hall",
+   "name": "Saint Maria Goretti Hall",
+   "lng": -81.439423,
+   "lat": 26.333243,
+   "pin": "name",
+   "osm": "way/397895910",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "dining": {
+     "placeId": "bob-thomas-student-union",
+     "minutes": 7
+    },
+    "library": {
+     "placeId": "ave-maria-university-library",
+     "minutes": 6.9
+    },
+    "gym": {
+     "placeId": "tom-golisano-field-house",
+     "minutes": 10.5
+    }
+   }
+  },
+  {
+   "dormId": "saint-sebastian-hall",
+   "name": "Saint Sebastian Hall",
+   "lng": -81.439466,
+   "lat": 26.334007,
+   "pin": "name",
+   "osm": "way/397895911",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "dining": {
+     "placeId": "bob-thomas-student-union",
+     "minutes": 6.4
+    },
+    "library": {
+     "placeId": "ave-maria-university-library",
+     "minutes": 5.5
+    },
+    "gym": {
+     "placeId": "tom-golisano-field-house",
+     "minutes": 9.8
+    }
+   }
+  },
+  {
+   "dormId": "saint-francis-xavier-hall",
+   "name": "Saint Francis Xavier Hall",
+   "lng": -81.439944,
+   "lat": 26.333256,
+   "pin": "name",
+   "osm": "way/397895792",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "dining": {
+     "placeId": "bob-thomas-student-union",
+     "minutes": 6.9
+    },
+    "library": {
+     "placeId": "ave-maria-university-library",
+     "minutes": 6.7
+    },
+    "gym": {
+     "placeId": "tom-golisano-field-house",
+     "minutes": 10.3
+    }
+   }
+  },
+  {
+   "dormId": "saint-joseph-hall",
+   "name": "Saint Joseph Hall",
+   "lng": -81.44042,
+   "lat": 26.33393,
+   "pin": "manual",
+   "osm": "way/397895514",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "dining": {
+     "placeId": "bob-thomas-student-union",
+     "minutes": 6.6
+    },
+    "library": {
+     "placeId": "ave-maria-university-library",
+     "minutes": 6.3
+    },
+    "gym": {
+     "placeId": "tom-golisano-field-house",
+     "minutes": 10
+    }
+   }
+  },
+  {
+   "dormId": "mother-teresa-hall",
+   "name": "Mother Teresa Hall",
+   "lng": -81.44101,
+   "lat": 26.334,
+   "pin": "manual",
+   "osm": null,
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "dining": {
+     "placeId": "bob-thomas-student-union",
+     "minutes": 5
+    },
+    "library": {
+     "placeId": "ave-maria-university-library",
+     "minutes": 7.1
+    },
+    "gym": {
+     "placeId": "tom-golisano-field-house",
+     "minutes": 9.5
+    }
+   }
+  },
+  {
+   "dormId": "saint-john-paul-ii-hall",
+   "name": "Saint John Paul II Hall",
+   "lng": -81.44101,
+   "lat": 26.33317,
+   "pin": "manual",
+   "osm": null,
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "dining": {
+     "placeId": "bob-thomas-student-union",
+     "minutes": 8.5
+    },
+    "library": {
+     "placeId": "ave-maria-university-library",
+     "minutes": 9.5
+    },
+    "gym": {
+     "placeId": "tom-golisano-field-house",
+     "minutes": 12.4
+    }
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "bob-thomas-student-union",
+   "name": "Bob Thomas Student Union",
+   "short": "Student Union",
+   "kind": "dining",
+   "codes": [],
+   "aliases": [
+    "Student Union",
+    "St. Francis of Assisi Dining Hall"
+   ],
+   "lng": -81.441023,
+   "lat": 26.337079,
+   "osm": "way/397888711"
+  },
+  {
+   "id": "ave-maria-university-library",
+   "name": "Ave Maria University Library",
+   "short": "Canizaro Library",
+   "kind": "library",
+   "codes": [],
+   "aliases": [
+    "Canizaro Library"
+   ],
+   "lng": -81.438834,
+   "lat": 26.335933,
+   "osm": "way/397887921"
+  },
+  {
+   "id": "tom-golisano-field-house",
+   "name": "Tom Golisano Field House",
+   "short": "Golisano Field House",
+   "kind": "gym",
+   "codes": [],
+   "aliases": [
+    "Golisano Field House",
+    "Field House"
+   ],
+   "lng": -81.441047,
+   "lat": 26.339682,
+   "osm": "way/397888713"
+  },
+  {
+   "id": "thomas-and-selby-prince-building",
+   "name": "Thomas and Selby Prince Building",
+   "short": "Prince Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [
+    "Prince Building",
+    "O'Bryan Performance Hall",
+    "Donahue Family Blackbox Theater"
+   ],
+   "lng": -81.439911,
+   "lat": 26.337139,
+   "osm": "way/1444291387"
+  },
+  {
+   "id": "paul-m-henkels-academic-building",
+   "name": "Paul M Henkels Academic Building",
+   "short": "Henkels Academic Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [
+    "Henkels Academic Building",
+    "Henkels",
+    "Demetree Auditorium"
+   ],
+   "lng": -81.439846,
+   "lat": 26.336029,
+   "osm": "way/397887919"
+  }
+ ]
+}
