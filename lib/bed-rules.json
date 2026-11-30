@@ -100,6 +100,27 @@
     }
    ]
   },
+  "ave-maria": {
+   "loft": "unknown",
+   "bunk": "some",
+   "how": "Some rooms have beds that can be bunked, and residents may arrange their rooms as they like as long as nothing damages the furniture, is a safety risk or breaks fire or safety code; all furniture goes back to its original setup by spring check-out. Personal lofts or elevated structures are prohibited, and every bed must stand on its own, never stacked on other furniture.",
+   "own_loft_kits": "no",
+   "risers": "unknown",
+   "riser_max_in": null,
+   "bed_height_in": null,
+   "deadline": null,
+   "notes": "Three-person rooms in Goretti, Sebastian and Xavier come with bunk beds plus one elevated single bed, with the third desk and dresser under it. No rule on raising the university's beds or on bed risers, and no bed size or height, is published.",
+   "sources": [
+    {
+     "url": "https://d230ufrtqqx7qv.cloudfront.net/residence-life/4bf720d8-2723-4b94-b6e6-04b4cc15d0b9-Residence%20Life%20Handbook%2026-27.pdf",
+     "title": "Residence Life Handbook 2026-2027 - Ave Maria University"
+    },
+    {
+     "url": "https://www.avemaria.edu/dorms/saint-sebastian-hall",
+     "title": "Saint Sebastian Hall | Ave Maria University"
+    }
+   ]
+  },
   "boston-college": {
    "loft": "some",
    "bunk": "some",

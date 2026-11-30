@@ -23,6 +23,7 @@ const SHORT: Record<string, string> = {
   // Long official names, shortened to what students search ("ucsb dorms").
   "academy-of-art": "Academy of Art",
   "arizona-state": "Arizona State",
+  "ave-maria": "Ave Maria",
   "bridgewater-state": "Bridgewater State",
   caltech: "Caltech",
   "carnegie-mellon": "Carnegie Mellon",

@@ -9,6 +9,7 @@ export const SCHOOL_COLORS: Record<string, [string, string]> = {
   "arizona-state": ["#8C1D40", "#FFC627"],
   arizona: ["#AB0520", "#0C234B"],
   auburn: ["#0C2340", "#E87722"],
+  "ave-maria": ["#0A2240", "#00833E"],
   "boston-college": ["#98002E", "#BC9B6A"],
   "boston-university": ["#CC0000", "#FFFFFF"],
   "bridgewater-state": ["#89191F", "#FFFFFF"],

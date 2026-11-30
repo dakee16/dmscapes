@@ -1,0 +1,536 @@
+{
+ "college_id": "ave-maria",
+ "college_name": "Ave Maria University",
+ "city": "Ave Maria",
+ "state": "FL",
+ "aliases": [
+  "ave maria",
+  "ave maria university",
+  "amu",
+  "ave maria fl",
+  "ave maria florida",
+  "ave maria gyrenes",
+  "gyrenes"
+ ],
+ "housing_url": "https://www.avemaria.edu/campus-life/residence-halls",
+ "data_collected": "2026-11-30",
+ "campus_notes": "Compiled 2026-11-30 from Ave Maria University Residence Life (avemaria.edu): the Residence Halls page, the six hall pages, the 2026-2027 Residence Life Handbook and the campus map (avemaria.edu/pdfs/campus-map.pdf). AMU runs six undergraduate residence halls on its campus in Ave Maria, Florida, and each is single-sex: Saint Maria Goretti, Saint Francis Xavier and Saint John Paul II for women; Saint Sebastian, Saint Joseph and Mother Teresa (St. Teresa of Calcutta) for men. Mother Teresa and John Paul II share one building and lobby. Every room has its own or a shared in-suite bathroom, and every hall is air-conditioned. Goretti, Sebastian and Xavier offer three-person rooms (bunk beds plus one elevated single bed) and suites for up to eight; Joseph has doubles joined in pairs by a bathroom; Mother Teresa and John Paul II have rooms for up to four. AMU publishes overhead floor-plan renderings for these room types but no room sizes, so every room uses the site's estimate fallback and is labelled 'Estimated based on similar rooms. Official size not published.' Mattress size isn't published either, so the planner uses its twin XL default. The Middlebrooke Townhomes (39 AMU-owned units in the town, leased to graduate students, faculty and staff, and to undergraduates only case by case) are left out.",
+ "dorms": [
+  {
+   "dorm_id": "saint-maria-goretti-hall",
+   "dorm_name": "Saint Maria Goretti Hall",
+   "hall_url": "https://www.avemaria.edu/dorms/saint-maria-goretti",
+   "air_conditioning": true,
+   "building_type": "Triples and suites",
+   "population": null,
+   "gender": "Women",
+   "notes": "Women's residence hall (#14 on AMU's campus map), one of three. Three-person rooms with private bathrooms, and suites for up to eight with two bathrooms and a common space. Air-conditioned throughout, with room temperatures controlled remotely. Lobby kitchen, computer lab, free laundry, and the St. Maria Goretti chapel.",
+   "rooms": [
+    {
+     "room_type": "triple_private_bath",
+     "room_type_official": "Three-Person Room (private bathroom)",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "movable": true,
+       "notes": "Bunk beds plus one elevated single bed. AMU doesn't publish its mattress size."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://d230ufrtqqx7qv.cloudfront.net/dorm-triple.png",
+     "data_source": "https://www.avemaria.edu/dorms/saint-maria-goretti",
+     "data_confidence": "low",
+     "notes": "3 people per room with its own bathroom and shower: bunk beds plus one elevated single bed, with the third desk and dresser under the elevated bed; every resident also gets closet space. AMU's floor plan for this room is an overhead rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "double_suite",
+     "room_type_official": "Suite Bedroom for Two (eight-person suite)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "AMU doesn't publish its mattress size."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://d230ufrtqqx7qv.cloudfront.net/4+bed+room+dorm+layout.png",
+     "data_source": "https://www.avemaria.edu/dorms/saint-maria-goretti",
+     "data_confidence": "low",
+     "notes": "Suite-style rooms house up to eight residents with two bathrooms and a common space; in this layout the suite has four bedrooms with two residents each. AMU's suite floor plan is an overhead rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "quad_suite",
+     "room_type_official": "Suite Bedroom for Four (eight-person suite)",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "movable": true,
+       "notes": "AMU doesn't publish its mattress size."
+      },
+      {
+       "type": "desk",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://d230ufrtqqx7qv.cloudfront.net/4+bed+room+dorm+layout.png",
+     "data_source": "https://www.avemaria.edu/dorms/saint-maria-goretti",
+     "data_confidence": "low",
+     "notes": "Suite-style rooms house up to eight residents with two bathrooms and a common space; in this layout the suite has two bedrooms with four residents each. AMU publishes no drawing or size for this bedroom. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "saint-sebastian-hall",
+   "dorm_name": "Saint Sebastian Hall",
+   "hall_url": "https://www.avemaria.edu/dorms/saint-sebastian-hall",
+   "air_conditioning": true,
+   "building_type": "Triples and suites",
+   "population": null,
+   "gender": "Men",
+   "notes": "Men's residence hall (#15 on AMU's campus map), one of three. Three-person rooms with private bathrooms, and suites for up to eight with two bathrooms and a common space. Air-conditioned throughout, with room temperatures controlled remotely. Lobby kitchen, computer lab, free laundry, and the St. Sebastian chapel.",
+   "rooms": [
+    {
+     "room_type": "triple_private_bath",
+     "room_type_official": "Three-Person Room (private bathroom)",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "movable": true,
+       "notes": "Bunk beds plus one elevated single bed. AMU doesn't publish its mattress size."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://d230ufrtqqx7qv.cloudfront.net/dorm-triple.png",
+     "data_source": "https://www.avemaria.edu/dorms/saint-sebastian-hall",
+     "data_confidence": "low",
+     "notes": "3 people per room with its own bathroom and shower: bunk beds plus one elevated single bed, with the third desk and dresser under the elevated bed; every resident also gets closet space. AMU's floor plan for this room is an overhead rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "double_suite",
+     "room_type_official": "Suite Bedroom for Two (eight-person suite)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "AMU doesn't publish its mattress size."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://d230ufrtqqx7qv.cloudfront.net/4+bed+room+dorm+layout.png",
+     "data_source": "https://www.avemaria.edu/dorms/saint-sebastian-hall",
+     "data_confidence": "low",
+     "notes": "Suite-style rooms house up to eight residents with two bathrooms and a common space; in this layout the suite has four bedrooms with two residents each. AMU's suite floor plan is an overhead rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "quad_suite",
+     "room_type_official": "Suite Bedroom for Four (eight-person suite)",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "movable": true,
+       "notes": "AMU doesn't publish its mattress size."
+      },
+      {
+       "type": "desk",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://d230ufrtqqx7qv.cloudfront.net/4+bed+room+dorm+layout.png",
+     "data_source": "https://www.avemaria.edu/dorms/saint-sebastian-hall",
+     "data_confidence": "low",
+     "notes": "Suite-style rooms house up to eight residents with two bathrooms and a common space; in this layout the suite has two bedrooms with four residents each. AMU publishes no drawing or size for this bedroom. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "saint-francis-xavier-hall",
+   "dorm_name": "Saint Francis Xavier Hall",
+   "hall_url": "https://www.avemaria.edu/dorms/saint-francis-xavier-hall",
+   "air_conditioning": true,
+   "building_type": "Triples and suites",
+   "population": null,
+   "gender": "Women",
+   "notes": "Women's residence hall (#13 on AMU's campus map), one of three. Three-person rooms with private bathrooms, and suites for up to eight with two bathrooms and a common space. Air-conditioned throughout, with room temperatures controlled remotely. Full kitchen, free laundry, and the Our Lady of Guadalupe Chapel off the main lobby, with Mass daily.",
+   "rooms": [
+    {
+     "room_type": "triple_private_bath",
+     "room_type_official": "Three-Person Room (private bathroom)",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "movable": true,
+       "notes": "Bunk beds plus one elevated single bed. AMU doesn't publish its mattress size."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://d230ufrtqqx7qv.cloudfront.net/dorm-triple.png",
+     "data_source": "https://www.avemaria.edu/dorms/saint-francis-xavier-hall",
+     "data_confidence": "low",
+     "notes": "3 people per room with its own bathroom and shower: bunk beds plus one elevated single bed, with the third desk and dresser under the elevated bed; every resident also gets closet space. AMU's floor plan for this room is an overhead rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "double_suite",
+     "room_type_official": "Suite Bedroom for Two (eight-person suite)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "AMU doesn't publish its mattress size."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://d230ufrtqqx7qv.cloudfront.net/4+bed+room+dorm+layout.png",
+     "data_source": "https://www.avemaria.edu/dorms/saint-francis-xavier-hall",
+     "data_confidence": "low",
+     "notes": "Suite-style rooms house up to eight residents with two bathrooms and a common space; in this layout the suite has four bedrooms with two residents each. AMU's suite floor plan is an overhead rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "quad_suite",
+     "room_type_official": "Suite Bedroom for Four (eight-person suite)",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "movable": true,
+       "notes": "AMU doesn't publish its mattress size."
+      },
+      {
+       "type": "desk",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://d230ufrtqqx7qv.cloudfront.net/4+bed+room+dorm+layout.png",
+     "data_source": "https://www.avemaria.edu/dorms/saint-francis-xavier-hall",
+     "data_confidence": "low",
+     "notes": "Suite-style rooms house up to eight residents with two bathrooms and a common space; in this layout the suite has two bedrooms with four residents each. AMU publishes no drawing or size for this bedroom. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "saint-joseph-hall",
+   "dorm_name": "Saint Joseph Hall",
+   "hall_url": "https://www.avemaria.edu/dorms/saint-joseph-hall",
+   "air_conditioning": true,
+   "building_type": "Connected doubles",
+   "population": null,
+   "gender": "Men",
+   "notes": "Men's residence hall (#10 on AMU's campus map), one of three. Double rooms joined in pairs by a shared bathroom to form a quad. Air-conditioned throughout, with room temperatures controlled remotely. Kitchenette, two computer labs, free laundry, a piano lounge, and the St. Joseph chapel on the third floor.",
+   "rooms": [
+    {
+     "room_type": "double_shared_bath",
+     "room_type_official": "Double Room (two doubles share a bathroom)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "AMU doesn't publish its mattress size."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://d230ufrtqqx7qv.cloudfront.net/st.+joseph+dorm+layout.png",
+     "data_source": "https://www.avemaria.edu/dorms/saint-joseph-hall",
+     "data_confidence": "low",
+     "notes": "2 people per room; two doubles are joined by a shared bathroom (toilet room, double vanity and shower) to form a full quad. AMU's floor plan is an overhead rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "mother-teresa-hall",
+   "dorm_name": "Mother Teresa Hall",
+   "hall_url": "https://www.avemaria.edu/dorms/mother-teresa-hall",
+   "air_conditioning": true,
+   "building_type": "Four-person rooms",
+   "population": 274,
+   "gender": "Men",
+   "notes": "Men's residence hall for up to 274 residents (St. Teresa of Calcutta Hall, #11 on AMU's campus map), one of three. It shares one building and a renovated main lobby with Saint John Paul II Hall, with the chapel on the fourth floor of the breezeway between them. Air-conditioned throughout, with room temperatures controlled remotely. Computer labs and free laundry.",
+   "rooms": [
+    {
+     "room_type": "quad",
+     "room_type_official": "Four-Person Room (private bathroom)",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "movable": true,
+       "notes": "AMU doesn't publish its mattress size."
+      },
+      {
+       "type": "desk",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://d230ufrtqqx7qv.cloudfront.net/JPII+Dorm+layout.png",
+     "data_source": "https://www.avemaria.edu/dorms/mother-teresa-hall",
+     "data_confidence": "low",
+     "notes": "Rooms for up to four with a private bathroom. AMU's floor plan (an overhead rendering without dimensions) shows four beds in two bays either side of a centre partition, a shared vanity, and separate toilet and shower rooms. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "saint-john-paul-ii-hall",
+   "dorm_name": "Saint John Paul II Hall",
+   "hall_url": "https://www.avemaria.edu/dorms/saint-john-paul-ii-hall",
+   "air_conditioning": true,
+   "building_type": "Four-person rooms",
+   "population": 274,
+   "gender": "Women",
+   "notes": "Women's residence hall for up to 274 residents (#12 on AMU's campus map), one of three. It shares one building and the main lobby with Mother Teresa Hall, with the chapel on the fourth floor of the breezeway between them. Air-conditioned throughout, with room temperatures controlled remotely. Kitchenettes on every floor and free laundry.",
+   "rooms": [
+    {
+     "room_type": "quad",
+     "room_type_official": "Four-Person Room (private bathroom)",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "movable": true,
+       "notes": "AMU doesn't publish its mattress size."
+      },
+      {
+       "type": "desk",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://d230ufrtqqx7qv.cloudfront.net/JPII+Dorm+layout.png",
+     "data_source": "https://www.avemaria.edu/dorms/saint-john-paul-ii-hall",
+     "data_confidence": "low",
+     "notes": "Rooms for up to four with a private bathroom. AMU's floor plan (an overhead rendering without dimensions) shows four beds in two bays either side of a centre partition, a shared vanity, and separate toilet and shower rooms. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  }
+ ]
+}
