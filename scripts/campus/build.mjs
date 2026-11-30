@@ -176,6 +176,13 @@ function toBuildings(elements) {
   })
   .filter((b) => b.center);
 }
+// overrides.names: "way/123": "Name" is a campus building on the school's own map that OSM leaves
+// unnamed (Ave Maria's Student Union) or maps without a building tag (its Field House, a
+// leisure=sports_centre area). It counts as a building; OSM's own name wins. fetch.mjs fetches it by id.
+for (const e of osm.elements) {
+  const name = overrides.names?.[`${e.type}/${e.id}`];
+  if (name && e.tags) e.tags = { building: "yes", ...e.tags, name: e.tags.name ?? name };
+}
 const buildings = toBuildings(osm.elements);
 // Unnamed buildings inside the outline (fetched only when the official list has locations).
 const unnamed = toBuildings(cache("unnamed")?.elements ?? []);

@@ -58,6 +58,13 @@ const outline = [config.area.osm, ...(config.area.also ?? [])]
   .map((o) => `${o.split("/")[0]}(${o.split("/")[1]});\nout geom;`)
   .join("\n");
 
+// overrides.names: campus buildings OSM leaves unnamed or untagged as buildings, named from the
+// school's own map (build.mjs applies it). Fetched by id, since the buildings query misses them.
+const OVERRIDES = path.join("data/campus/overrides", `${id}.json`);
+const named = Object.keys((fs.existsSync(OVERRIDES) ? JSON.parse(fs.readFileSync(OVERRIDES, "utf8")) : {}).names ?? {})
+  .map((o) => `  ${o.split("/")[0]}(${o.split("/")[1]});`)
+  .join("\n");
+
 const HIGHWAYS = "footway|path|pedestrian|steps|living_street|residential|service|unclassified|tertiary|secondary|primary";
 const listHasPoints = () =>
   Boolean(config.codes?.file && JSON.parse(fs.readFileSync(config.codes.file, "utf8")).buildings.some((b) => Number.isFinite(b.lng)));
@@ -69,6 +76,7 @@ const datasets = {
   way["building"]["name"];
   relation["building"]["name"];
   way["building"]["addr:housenumber"];
+${named}
 )->.b;
 .b out body geom;
 way(r.b)->.m;
