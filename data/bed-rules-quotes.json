@@ -86,6 +86,28 @@
     "quote": "Each triple room is furnished for three residents. You will find bunk beds, one elevated single bed, and a private bathroom. Every student receives a mattress, desk, dresser, and closet space."
    }
   ],
+  "ball-state": [
+   {
+    "url": "https://www.bsu.edu/campuslife/housing/policies-and-information/move-in",
+    "title": "Move In - Housing and Residence Life | Ball State University",
+    "quote": "Students living in the residence halls have furniture in the room that is loftable or stackable. No purchase or renting from an external source is permitted nor necessary. To loft or stack furniture, a rubber mallet is recommended to help with the process. Students can borrow this tool from the front desk of their residence hall. When lofting or stacking furniture in a student room, one window must remain completely free and clear of obstruction. Fire safety codes require at least three feet of space between the window and any items that could obstruct the window for use as an emergency entrance/exit. [...] Loft disassembly must take place before the start of quiet hours at the end of each semester."
+   },
+   {
+    "url": "https://www.bsu.edu/campuslife/housing/policies-and-information/move-in",
+    "title": "Move In - Housing and Residence Life | Ball State University",
+    "quote": "Loft Type 1 Kinghorn, Park, Studebaker East, DeHority, Beyerl (North), North West, Botsford/Swinford, and Schmidt/Wilson [...] Loft Type 2 Woodworth and Baker/Klipple [...] Loft Type 3 Palmer/Davidson and Painter/Whitcraft"
+   },
+   {
+    "url": "https://www.bsu.edu/campuslife/housing/policies-and-information/information",
+    "title": "Housing Information | Ball State University",
+    "quote": "Bed Bunks and Rails Students living in the residence halls have furniture in the room that is loftable or stackable. No purchase or renting from an external source is permitted or necessary. [...] Students can request a bed rail for their lofted beds upon arrival on-campus. Requests can be made at their residence hall's front desk or through the \"Fix My Home\" portal. Please be aware that these are available on a first come, first served basis."
+   },
+   {
+    "url": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/2026-room-dimensions/park_dimensions.pdf",
+    "title": "Park Hall: Room and Furniture Dimensions - Ball State University",
+    "quote": "Bed (Twin XL) [...] Bedframe height 60” Bedframe width 36” Bedframe length 84” Bedframe height from under frame to floor 54” Note: Bed is adjustable."
+   }
+  ],
   "boston-college": [
    {
     "url": "https://www.bc.edu/bc-web/offices/studentaffairs/sites/residential-life/living-in-bc-housing/bc-residence-halls/facilities-furnishings.html",
@@ -528,6 +550,33 @@
     "url": "https://studentaffairs.jhu.edu/community-living/wp-content/uploads/sites/20/2024/07/What-Not-to-Pack.pdf",
     "title": "What Not to Pack | JHU Student Affairs",
     "quote": "Do not bring bed lofting materials, as residents are not permitted to loft their beds themselves. Students can request to have their beds lofted through the On-Campus Living Office."
+   }
+  ],
+  "lsu": [
+   {
+    "url": "https://www.lsu.edu/housing/move-in/index.php",
+    "title": "Move-in | LSU Residential Life",
+    "quote": "Bed Lofting & Bed Rails Rooms with loftable style beds can request a high loft or low loft position during appointment scheduling. Not choosing a loft option keeps the bed at its default mid-height position. A limited number of bed rails are available. Request one at your community’s service desk after moving in."
+   },
+   {
+    "url": "https://www.lsu.edu/housing/files/loc_handbook/loc_handbook.pdf",
+    "title": "Living on Campus Handbook 2026-27 - LSU Residential Life",
+    "quote": "Bed Risers Bed risers and lofts not provided by the Department of Residential Life are prohibited. Lofting and Bunking of Beds Residents wishing to loft and/or bunk their beds can submit a request prior to Move-in Day or submit a work order at the community’s service desk after Move-in Day. Residents are prohibited from lofting and/or bunking beds without assistance and approval from Residential Life. Damage to a bed caused by attempting to loft and/or bunk beds on your own will result in damage charges."
+   },
+   {
+    "url": "https://www.lsu.edu/housing/images/bed_loft_2025.jpg",
+    "title": "Bed loft heights (graphic linked from the Move-in page) - LSU Residential Life",
+    "quote": "HIGH LOFT 55-60 inches under bed Desk fits beneath bed. MIDDLE LOFT 33-36 inches under bed Chest of drawers and nightstand can fit beneath bed. LOW LOFT 25-30 inches under bed Will not fit any of the provided furniture underneath. By default, loftable beds are placed at middle-loft height."
+   },
+   {
+    "url": "https://www.lsu.edu/housing/options/apartments/eca.php",
+    "title": "East Campus Apartments | LSU Residential Life",
+    "quote": "Bed Style: Beds that can be lofted up to approximately 56\" from the floor."
+   },
+   {
+    "url": "https://www.lsu.edu/housing/options/apartments/wca.php",
+    "title": "West Campus Apartments | LSU Residential Life",
+    "quote": "Bed Style: Twin XL beds that can be lofted up to approximately 36\" from the floor."
    }
   ],
   "marquette": [
@@ -1766,6 +1815,23 @@
     "url": "https://housing.vt.edu/experience/movein.html",
     "title": "Move-In - Virginia Tech Housing",
     "quote": "All resident rooms have university-provided, loftable furniture. Students will use a \"loft kit\" to raise their bed to the higher setting. Most rooms already have 2 loft kits in the room. If an additional loft kit is needed, students should submit a work order to have the kit delivered. Loft kits are limited so turn in your request promptly. Bed configurations in the Corps of Cadets residential areas must follow the directions of the Corps regulations and staff."
+   }
+  ],
+  "western-connecticut-state": [
+   {
+    "url": "https://www.wcsu.edu/housing/faq/",
+    "title": "Frequently Asked Questions | Housing & Residence Life",
+    "quote": "[What size are the mattresses?] Mattresses are regular twin sized mattresses. [Can I bring my own bed and/or mattress?] Fire code laws do not allow for students to supply their own mattresses or beds. [Can I remove furniture from my room?] Furniture that is provided in your room must stay in your room. [What if I need my bed bunked or de-bunked?] University staff will not debunk or bunk beds in student rooms. (* If medical need requires a change, the staff will attempt to make necessary changes as time permits)."
+   },
+   {
+    "url": "https://www.wcsu.edu/housing/policies/",
+    "title": "HRL Guide, Policies, and Procedures | Housing & Residence Life",
+    "quote": "Here are some policies relating specifically to Pinney, Grasso, and Centennial Halls. [Furniture] The only non-university furniture permitted in Centennial, Grasso or Pinney is one small entertainment center unit. Small plastic/metal shelves and drawers are allowed in Westside residence halls to help with storage."
+   },
+   {
+    "url": "https://www.wcsu.edu/housing/whattopack/",
+    "title": "What to Pack | Housing & Residence Life",
+    "quote": "[Bed & Bath:] Twin Sheets (we have regular twins) [Please Do Not Bring:] Beds from home/waterbeds"
    }
   ],
   "western-oregon": [

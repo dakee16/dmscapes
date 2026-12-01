@@ -1,0 +1,2648 @@
+{
+ "college_id": "lsu",
+ "college_name": "Louisiana State University",
+ "city": "Baton Rouge",
+ "state": "LA",
+ "aliases": [
+  "lsu",
+  "louisiana state",
+  "louisiana state university",
+  "lsu baton rouge",
+  "lsu tigers",
+  "louisiana state university baton rouge",
+  "louisiana state university and agricultural and mechanical college"
+ ],
+ "housing_url": "https://www.lsu.edu/housing/options/index.php",
+ "data_collected": "2026-12-01",
+ "campus_notes": "Compiled 2026-12-01 from LSU Residential Life (lsu.edu/housing): the Housing Options page, the Compare All Housing Options (at-a-glance) page, the 2026-27 rates page, each hall and apartment page, the Move-in page and its bed-loft graphic, and the 2026-27 Living on Campus Handbook. For 2026-27 LSU runs 23 undergraduate residence halls on its Baton Rouge campus: first-year traditional halls Acadian, Azalea, Blake, Broussard, Herget, McVoy, Miller (all-female) and Spruce, and the four Pentagon Community halls (Beauregard, Jackson, LeJeune and Taylor; also the ROTC community); first-year residential colleges in Camellia (Agriculture), Cypress (Human Sciences & Education), Evangeline and Highland (Science; Highland also Coast & Environment), East and West Laville (Laville Honors House), North (Visual & Performing Arts), South (Mass Communication) and West; and the upperclassman halls Annie Boyd and Cedar. LSU's own apartments East Campus Apartments, West Campus Apartments and Nicholson Gateway Apartments (sophomores and above) are included. Left out: Pelican Hall (Business Residential College) and Crane Hall (Engineering Residential College), new 600-bed halls on South Quad Drive that open Fall 2027 with room furniture still 'coming soon'; Louise Garig Hall, which LSU says 'is not an option for students during room selection'; Kirby Smith Hall, demolished in 2022; and graduate, family and private off-campus housing. LSU's current hall pages show 3D room renderings and undimensioned floor plans only. Sizes are recorded as published only where LSU Residential Life's own room-measurement sheets survive in the Internet Archive: Miller Hall (2018; 2-, 3- and 4-student rooms) and Cypress Hall (2017; 2-student suite room), which LSU's 2017 Spruce Hall page said Spruce's rooms would match; these are medium confidence because the sheets are no longer posted. Every other room uses the site's estimate fallback and is labelled 'Estimated based on similar rooms. Official size not published.' Acadian, Herget, Laville and Miller beds are standard twin; the other halls and East and West Campus Apartments use twin XL; Nicholson Gateway uses full XL (queen in Riverbend Hall).",
+ "dorms": [
+  {
+   "dorm_id": "acadian-hall",
+   "dorm_name": "Acadian Hall",
+   "hall_url": "https://www.lsu.edu/housing/options/halls/acadian.php",
+   "address": "Highland Road at South Stadium Drive, Baton Rouge, LA 70803",
+   "campus_area": "East campus",
+   "air_conditioning": null,
+   "building_type": "Traditional (hall bathrooms)",
+   "population": 200,
+   "gender": "Co-ed",
+   "notes": "First-year traditional hall, 5 floors, capacity 200, co-ed by floor, near the 459 Commons dining hall and Campus Lake. Hall bathrooms; sink in room and large walk-in closets (except rooms 200-218 in 'Old Acadian' above the courtyard). Service desk in Blake Hall. Two-student rooms only.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Two-Student Room, Hall Bathrooms",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Standard twin mattress (LSU lists 'Twin, Bunkable')."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "closet",
+       "count": 2,
+       "movable": false,
+       "notes": "Built-in closets and built-in shelves."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a141386/production/master/d2f2bc41-85ba-42cf-b818-ce621debb403.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/halls/acadian.php",
+     "data_confidence": "low",
+     "notes": "2 students per room with in-room sink, sharing hall bathrooms. LSU shows two layouts: the main building ('New Acadian') and rooms 200-218 in 'Old Acadian' above the courtyard, which lack the large walk-in closets. LSU's room layout for this type is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "annie-boyd-hall",
+   "dorm_name": "Annie Boyd Hall",
+   "hall_url": "https://www.lsu.edu/housing/options/halls/annie-boyd.php",
+   "address": "Highland Road at Campus Drive, Baton Rouge, LA 70803",
+   "campus_area": "East campus",
+   "air_conditioning": null,
+   "building_type": "Suite-style (connecting bathroom)",
+   "population": 111,
+   "gender": "Co-ed",
+   "notes": "Upperclassman residence hall (meal plan required), 4 floors, capacity 111, co-ed by suite, near the LSU Student Union and Barnes & Noble at LSU. Renovated older building; two-student rooms in four-person suites with a connecting bathroom.",
+   "rooms": [
+    {
+     "room_type": "double_suite",
+     "room_type_official": "Two-Student Room, Connecting-Suite Bathroom",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL mattress (LSU lists 'Twin XL, Loftable'); loftable bed set at middle height by default."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "nightstand",
+       "count": 2,
+       "movable": true,
+       "notes": "Side cabinet."
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 2,
+       "movable": false,
+       "notes": "Closet."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142354/production/master/2293689b-8732-4813-8251-0e56f6383dd5.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/halls/annie-boyd.php",
+     "data_confidence": "low",
+     "notes": "2 students per room; two rooms share a connecting bathroom (four-person suite). LSU's room layout for this type is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "azalea-hall",
+   "dorm_name": "Azalea Hall",
+   "hall_url": "https://www.lsu.edu/housing/options/halls/azalea.php",
+   "address": "South Campus Drive, Baton Rouge, LA 70803",
+   "campus_area": "East campus",
+   "air_conditioning": true,
+   "building_type": "Suite-style (foyer bathroom)",
+   "population": 400,
+   "gender": "Co-ed",
+   "notes": "First-year traditional hall, 5 floors, capacity 400, co-ed by suite, near the Student Recreation Center and Campus Lake. Central A/C with individual room controls, ceiling fans, study rooms on each floor, on-site classrooms.",
+   "rooms": [
+    {
+     "room_type": "double_suite",
+     "room_type_official": "Two-Student Room, Foyer-Suite Bathroom",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL mattress (LSU lists 'Twin XL, Loftable'); loftable bed set at middle height by default."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "nightstand",
+       "count": 2,
+       "movable": true,
+       "notes": "Side cabinet."
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 2,
+       "movable": false,
+       "notes": "Closet."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a278553/production/master/92f65d89-22d1-4448-a3fa-3daf814579d7.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/halls/azalea.php",
+     "data_confidence": "low",
+     "notes": "2 students per room with an in-room sink; two rooms share a foyer with the bathroom. LSU's room layout for this type is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "blake-hall",
+   "dorm_name": "Blake Hall",
+   "hall_url": "https://www.lsu.edu/housing/options/halls/blake.php",
+   "address": "Highland Road at South Stadium Drive, Baton Rouge, LA 70803",
+   "campus_area": "East campus",
+   "air_conditioning": null,
+   "building_type": "Traditional and suite-style",
+   "population": 260,
+   "gender": "Co-ed",
+   "notes": "First-year traditional hall, 4 floors, capacity 260, on Campus Lake next to the 459 Commons dining hall. Half the hall has hall bathrooms (co-ed by floor) and half connecting-suite bathrooms (co-ed by suite); sink in room. Service desk for Blake, Acadian and McVoy.",
+   "rooms": [
+    {
+     "room_type": "double_suite",
+     "room_type_official": "Two-Student Room, Connecting-Suite Bathroom",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL mattress (LSU lists 'Twin XL, Loftable'); loftable bed set at middle height by default."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "nightstand",
+       "count": 2,
+       "movable": true,
+       "notes": "Side cabinet."
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 2,
+       "movable": false,
+       "notes": "Closet."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142352/production/master/a5eae32f-b5fa-4312-9ece-c1eb1434dc14.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/halls/blake.php",
+     "data_confidence": "low",
+     "notes": "2 students per room with an in-room sink; two rooms share a connecting bathroom. LSU's room layout for this type is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "double",
+     "room_type_official": "Two-Student Room, Hall Bathrooms",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL mattress (LSU lists 'Twin XL, Loftable'); loftable bed set at middle height by default."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "nightstand",
+       "count": 2,
+       "movable": true,
+       "notes": "Side cabinet."
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 2,
+       "movable": false,
+       "notes": "Closet."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142352/production/master/af10a88f-1010-45a1-a442-b8c4040deb8c.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/halls/blake.php",
+     "data_confidence": "low",
+     "notes": "2 students per room with an in-room sink, sharing hall bathrooms. LSU's room layout for this type is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "broussard-hall",
+   "dorm_name": "Broussard Hall",
+   "hall_url": "https://www.lsu.edu/housing/options/halls/broussard.php",
+   "address": "Donahue Drive at Dalrymple Drive, Baton Rouge, LA 70803",
+   "campus_area": "West campus",
+   "air_conditioning": null,
+   "building_type": "Traditional (hall bathrooms)",
+   "population": 160,
+   "gender": "Co-ed",
+   "notes": "First-year traditional hall, 2 floors, capacity 160, co-ed by floor, near The 5 dining hall and the LSU Library. Large carpeted rooms with sinks; courtyard with fountain, on-site classrooms.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Two-Student Room, Hall Bathrooms",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL mattress (LSU lists 'Twin XL, Bunkable')."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "closet",
+       "count": 2,
+       "movable": false,
+       "notes": "Built-in closets and drawers."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142363/production/master/d098f77c-2e68-4952-adc8-90a938ae7726.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/halls/broussard.php",
+     "data_confidence": "low",
+     "notes": "2 students per room, carpeted, with an in-room sink, sharing hall bathrooms. LSU's room layout for this type is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "triple",
+     "room_type_official": "Three-Student Room, Hall Bathrooms",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "movable": true,
+       "notes": "Twin XL mattress (LSU lists 'Twin XL, Bunkable')."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "closet",
+       "count": 3,
+       "movable": false,
+       "notes": "Built-in closets and drawers."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142363/production/master/729e52c1-ae18-4f8e-a3f4-cb02123cffb2.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/halls/broussard.php",
+     "data_confidence": "low",
+     "notes": "3 students per room, carpeted, with an in-room sink, sharing hall bathrooms. LSU's room layout for this type is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "camellia-hall",
+   "dorm_name": "Camellia Hall",
+   "hall_url": "https://www.lsu.edu/housing/options/halls/camellia.php",
+   "address": "Campus Lake Lane, Baton Rouge, LA 70803",
+   "campus_area": "East campus",
+   "air_conditioning": true,
+   "building_type": "Suite-style (foyer bathroom)",
+   "population": 400,
+   "gender": "Co-ed",
+   "notes": "Home of the Agriculture Residential College (first-year), 5 floors, capacity 400, co-ed by suite, near the UREC and the 459 Commons. Central A/C with individual room controls, ceiling fans, lockable bedroom doors in the foyer suites.",
+   "rooms": [
+    {
+     "room_type": "double_suite",
+     "room_type_official": "Two-Student Room, Foyer-Suite Bathroom",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL mattress (LSU lists 'Twin XL, Loftable'); loftable bed set at middle height by default."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "nightstand",
+       "count": 2,
+       "movable": true,
+       "notes": "Side cabinet."
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 2,
+       "movable": false,
+       "notes": "Closet."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a278554/production/master/a7393977-e70c-4f6f-a475-65b2462671f2.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/halls/camellia.php",
+     "data_confidence": "low",
+     "notes": "2 students per room with an in-room sink; two rooms share a foyer with the bathroom. LSU's room layout for this type is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "cedar-hall",
+   "dorm_name": "Cedar Hall",
+   "hall_url": "https://www.lsu.edu/housing/options/halls/cedar.php",
+   "address": "Aster Street at Spruce Lane, Baton Rouge, LA 70803",
+   "campus_area": "West campus",
+   "air_conditioning": true,
+   "building_type": "Suite-style (foyer bathroom)",
+   "population": 400,
+   "gender": "Co-ed",
+   "notes": "Upperclassman residence hall (meal plan required), 5 floors, capacity 400, co-ed by suite, steps from The 5 dining hall. Central A/C with individual room controls, ceiling fans, group gaming room, lockable bedroom doors.",
+   "rooms": [
+    {
+     "room_type": "double_suite",
+     "room_type_official": "Two-Student Room, Foyer-Suite Bathroom",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL mattress (LSU lists 'Twin XL, Loftable'); loftable bed set at middle height by default."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "nightstand",
+       "count": 2,
+       "movable": true,
+       "notes": "Side cabinet."
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 2,
+       "movable": false,
+       "notes": "Closet."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a204547/production/master/5a0a8508-8e69-4049-b0a4-686340d722b5.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/halls/cedar.php",
+     "data_confidence": "low",
+     "notes": "2 students per room with an in-room sink; two rooms share a foyer with the bathroom (four-person suite). LSU's room layout for this type is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "cypress-hall",
+   "dorm_name": "Cypress Hall",
+   "hall_url": "https://www.lsu.edu/housing/options/halls/cypress.php",
+   "address": "Aster Street at Spruce Drive, Baton Rouge, LA 70803",
+   "campus_area": "West campus",
+   "air_conditioning": true,
+   "building_type": "Suite-style (connecting bathroom)",
+   "population": 330,
+   "gender": "Co-ed",
+   "notes": "Home of the Human Sciences & Education Residential College (first-year), 4 floors, capacity 330, co-ed by suite, near the Greek Amphitheater and The 5 dining hall. LEED-certified; central A/C, kinesiology studio, interior bike storage, front porch.",
+   "rooms": [
+    {
+     "room_type": "double_suite",
+     "room_type_official": "Two-Student Room, Connecting-Suite Bathroom",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 13.33,
+      "width_ft": 11.5,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 3,
+      "height_ft": null
+     },
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 4.5,
+      "height_ft": null
+     },
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL mattress (LSU lists 'Twin XL, Loftable'); loftable bed set at middle height by default."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "nightstand",
+       "count": 2,
+       "movable": true,
+       "notes": "Side cabinet."
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 2,
+       "movable": false,
+       "notes": "Closet."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142359/production/master/6b3e71f0-5d6b-40fa-b8de-a5439412f677.jpg",
+     "data_source": "https://web.archive.org/web/20180205101733/http://www.lsu.edu/reslife/files/ResLifeMeasurementsCypress.pdf",
+     "data_confidence": "medium",
+     "notes": "Published on LSU Residential Life's Cypress Hall room-measurement sheet (July 2017, archived; LSU no longer posts it): the 2-student suite-bath room is 11'6\" wide, with 13'4\" from the window wall to the vanity and bathroom block by the door and 22'4\" overall to the door wall; window 4'6\", door 3'. The plan uses the 13'4\" x 11'6\" bedroom area; the in-room sink, the connecting bathroom and the entry with the closets fill the rest of the 22'4\". Each resident gets a twin XL loftable bed, desk and chair, side table, dresser and moveable closet."
+    }
+   ]
+  },
+  {
+   "dorm_id": "evangeline-hall",
+   "dorm_name": "Evangeline Hall",
+   "hall_url": "https://www.lsu.edu/housing/options/halls/evangeline.php",
+   "address": "Highland Road between S. Campus Drive and Veterans Drive, Baton Rouge, LA 70803",
+   "campus_area": "East campus",
+   "air_conditioning": null,
+   "building_type": "Suite-style (connecting bathroom)",
+   "population": 200,
+   "gender": "Co-ed",
+   "notes": "Home of the Science Residential College (first-year), 5 floors, capacity 200, co-ed by suite, next to Barnes & Noble at LSU and the Student Union. Renovated older building with a large first-floor lounge and a classroom in the basement.",
+   "rooms": [
+    {
+     "room_type": "double_suite",
+     "room_type_official": "Two-Student Room, Connecting-Suite Bathroom",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL mattress (LSU lists 'Twin XL, Loftable'); loftable bed set at middle height by default."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "nightstand",
+       "count": 2,
+       "movable": true,
+       "notes": "Side cabinet."
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 2,
+       "movable": false,
+       "notes": "Closet."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a245380/production/master/b78eb464-cf49-4895-a8f7-f524b4394f9b.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/halls/evangeline.php",
+     "data_confidence": "low",
+     "notes": "2 students per room; two rooms share a connecting bathroom. LSU's room layout for this type is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "herget-hall",
+   "dorm_name": "Herget Hall",
+   "hall_url": "https://www.lsu.edu/housing/options/halls/herget.php",
+   "address": "South Campus Drive at South Stadium Drive, Baton Rouge, LA 70803",
+   "campus_area": "East campus",
+   "air_conditioning": null,
+   "building_type": "Traditional (hall bathrooms)",
+   "population": 440,
+   "gender": "Co-ed",
+   "notes": "First-year traditional hall, 6 floors, capacity 440, co-ed by floor, near the UREC, Greek Row and the 459 Commons. Large walk-in closets plus an extra closet in each room; patio overlooking the lake.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Two-Student Room, Hall Bathrooms",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Standard twin mattress (LSU lists 'Twin, Loftable'); loftable bed set at middle height by default."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "nightstand",
+       "count": 2,
+       "movable": true,
+       "notes": "Side cabinet."
+      },
+      {
+       "type": "closet",
+       "count": 2,
+       "movable": false,
+       "notes": "Built-in walk-in closets, plus an extra closet in each room."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142350/production/master/23248e1b-3986-4f53-93ec-b43fd1830c2d.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/halls/herget.php",
+     "data_confidence": "low",
+     "notes": "2 students per room, sharing hall bathrooms. LSU's room layout for this type is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "quad",
+     "room_type_official": "Four-Student Room, Hall Bathrooms",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "movable": true,
+       "notes": "Standard twin mattress (LSU lists 'Twin, Loftable'); loftable bed set at middle height by default."
+      },
+      {
+       "type": "desk",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "nightstand",
+       "count": 4,
+       "movable": true,
+       "notes": "Side cabinet."
+      },
+      {
+       "type": "closet",
+       "count": 4,
+       "movable": false,
+       "notes": "Built-in walk-in closets, plus an extra closet in each room."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142350/production/master/20d1b559-bb14-48dd-84ef-d2012ef0ef81.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/halls/herget.php",
+     "data_confidence": "low",
+     "notes": "4 students per room, sharing hall bathrooms. LSU's room layout for this type is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "highland-hall",
+   "dorm_name": "Highland Hall",
+   "hall_url": "https://www.lsu.edu/housing/options/halls/highland.php",
+   "address": "Highland Road at South Campus Drive, Baton Rouge, LA 70803",
+   "campus_area": "East campus",
+   "air_conditioning": null,
+   "building_type": "Suite-style",
+   "population": 150,
+   "gender": "Co-ed",
+   "notes": "Home of the Coast & Environment and Science Residential Colleges (first-year), 4 floors, capacity 150, co-ed by suite, next to Barnes & Noble at LSU and the Union Square Parking Garage. Renovated older building around a horseshoe green.",
+   "rooms": [
+    {
+     "room_type": "double_suite",
+     "room_type_official": "Two-Student Room, Connecting-Suite Bathroom",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL mattress (LSU lists 'Twin XL, Loftable'); loftable bed set at middle height by default."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "nightstand",
+       "count": 2,
+       "movable": true,
+       "notes": "Side cabinet."
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 2,
+       "movable": false,
+       "notes": "Closet."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142355/production/master/91508d6e-bb8a-44f7-b4d5-e7b5dabb489e.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/halls/highland.php",
+     "data_confidence": "low",
+     "notes": "2 students per room; two rooms share a connecting bathroom. LSU's room layout for this type is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "triple_suite",
+     "room_type_official": "Three-Student Room, Foyer-Suite Bathroom",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "movable": true,
+       "notes": "Twin XL mattress (LSU lists 'Twin XL, Loftable'); loftable bed set at middle height by default."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "nightstand",
+       "count": 3,
+       "movable": true,
+       "notes": "Side cabinet."
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 3,
+       "movable": false,
+       "notes": "Closet."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.lsu.edu/housing/options/halls/highland.php",
+     "data_confidence": "low",
+     "notes": "3 students per room with a foyer-suite bathroom. LSU shows no layout for this room type. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "east-laville-hall",
+   "dorm_name": "East Laville Hall",
+   "hall_url": "https://www.lsu.edu/housing/options/halls/lavilles.php",
+   "address": "Highland Road at South Campus Drive, Baton Rouge, LA 70803",
+   "campus_area": "East campus",
+   "air_conditioning": true,
+   "building_type": "Traditional (hall bathrooms)",
+   "population": null,
+   "gender": "Co-ed",
+   "notes": "One of the two Laville Honors House halls (Ogden Honors College, first-year), next to the 459 Commons, the French House and the Student Union; East and West Laville have 3 floors and 600 residents together, co-ed by floor. Central A/C with individual room thermostats, sink in room, large courtyard, seminar room.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Two-Student Room, Hall Bathrooms",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Standard twin mattress (LSU lists 'Twin, Loftable'); loftable bed set at middle height by default."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "nightstand",
+       "count": 2,
+       "movable": true,
+       "notes": "Side cabinet."
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 2,
+       "movable": false,
+       "notes": "Closet."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142353/production/master/7b781206-238c-4847-93f7-e8a62ad8f563.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/halls/lavilles.php",
+     "data_confidence": "low",
+     "notes": "2 students per room with an in-room sink, sharing hall bathrooms. LSU's room layout for this type is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "quad",
+     "room_type_official": "Four-Student Room, Hall Bathrooms",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "movable": true,
+       "notes": "Standard twin mattress (LSU lists 'Twin, Loftable'); loftable bed set at middle height by default."
+      },
+      {
+       "type": "desk",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "nightstand",
+       "count": 4,
+       "movable": true,
+       "notes": "Side cabinet."
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 4,
+       "movable": false,
+       "notes": "Closet."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142353/production/master/dfed1933-4218-4f14-9178-fa8d3ea2b6a6.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/halls/lavilles.php",
+     "data_confidence": "low",
+     "notes": "4 students per room with an in-room sink, sharing hall bathrooms. LSU's room layout for this type is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "west-laville-hall",
+   "dorm_name": "West Laville Hall",
+   "hall_url": "https://www.lsu.edu/housing/options/halls/lavilles.php",
+   "address": "Highland Road at South Campus Drive, Baton Rouge, LA 70803",
+   "campus_area": "East campus",
+   "air_conditioning": true,
+   "building_type": "Traditional (hall bathrooms)",
+   "population": null,
+   "gender": "Co-ed",
+   "notes": "One of the two Laville Honors House halls (Ogden Honors College, first-year), next to the 459 Commons, the French House and the Student Union; East and West Laville have 3 floors and 600 residents together, co-ed by floor. Central A/C with individual room thermostats, sink in room, large courtyard, seminar room.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Two-Student Room, Hall Bathrooms",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Standard twin mattress (LSU lists 'Twin, Loftable'); loftable bed set at middle height by default."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "nightstand",
+       "count": 2,
+       "movable": true,
+       "notes": "Side cabinet."
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 2,
+       "movable": false,
+       "notes": "Closet."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142353/production/master/7b781206-238c-4847-93f7-e8a62ad8f563.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/halls/lavilles.php",
+     "data_confidence": "low",
+     "notes": "2 students per room with an in-room sink, sharing hall bathrooms. LSU's room layout for this type is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "quad",
+     "room_type_official": "Four-Student Room, Hall Bathrooms",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "movable": true,
+       "notes": "Standard twin mattress (LSU lists 'Twin, Loftable'); loftable bed set at middle height by default."
+      },
+      {
+       "type": "desk",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "nightstand",
+       "count": 4,
+       "movable": true,
+       "notes": "Side cabinet."
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 4,
+       "movable": false,
+       "notes": "Closet."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142353/production/master/dfed1933-4218-4f14-9178-fa8d3ea2b6a6.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/halls/lavilles.php",
+     "data_confidence": "low",
+     "notes": "4 students per room with an in-room sink, sharing hall bathrooms. LSU's room layout for this type is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "mcvoy-hall",
+   "dorm_name": "McVoy Hall",
+   "hall_url": "https://www.lsu.edu/housing/options/halls/mcvoy.php",
+   "address": "Campus Lake Road, Baton Rouge, LA 70803",
+   "campus_area": "East campus",
+   "air_conditioning": null,
+   "building_type": "Traditional (hall bathrooms)",
+   "population": 200,
+   "gender": "Co-ed",
+   "notes": "First-year traditional hall, 4 floors, capacity 200, co-ed by floor, on Campus Lake near the 459 Commons. Separate sleep and study areas in each room, lots of built-in storage. Service desk in Blake Hall.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Two-Student Room, Hall Bathrooms",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL mattress (LSU lists 'Twin XL, Loftable'); loftable bed set at middle height by default."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "closet",
+       "count": 2,
+       "movable": false,
+       "notes": "Built-in closets and built-in shelves."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142351/production/master/e44ff521-c9dd-4a36-8734-04f075952e19.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/halls/mcvoy.php",
+     "data_confidence": "low",
+     "notes": "2 students per room with separate sleep and study areas, sharing hall bathrooms. LSU's room layout for this type is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "miller-hall",
+   "dorm_name": "Miller Hall",
+   "hall_url": "https://www.lsu.edu/housing/options/halls/miller.php",
+   "address": "West Lakeshore Drive at South Campus Drive, Baton Rouge, LA 70803",
+   "campus_area": "East campus",
+   "air_conditioning": null,
+   "building_type": "Traditional (hall bathrooms)",
+   "population": 540,
+   "gender": "Women",
+   "notes": "LSU's only all-female residence hall, open to all first-year women; 7 floors, capacity 540, on Campus Lake near sorority row and the Student Recreation Center. Hall bathrooms, walk-in closets, sun deck on the lake. Rooms are on floors 2-7.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Two-Student Room, Hall Bathrooms",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 11.5,
+      "width_ft": 10.25,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 2.58,
+      "height_ft": null
+     },
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 3.58,
+      "height_ft": 7
+     },
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Standard twin mattress, 75\" x 33.5\" x 6\"; loftable frame (inside 77.5\" x 37.5\"), 25.5\" to 57.5\" from the ground (LSU's 2018 Miller sheet)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "closet",
+       "count": 2,
+       "movable": false,
+       "notes": "Built-in closets with built-in shelves and drawers."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142314/production/master/ec2be8d0-a4b1-47dd-82b1-67619d2d8d3a.jpg",
+     "data_source": "https://web.archive.org/web/20201103085402/https://www.lsu.edu/reslife/files/ResLife_MeasurementsMiller2018.pdf",
+     "data_confidence": "medium",
+     "notes": "Published on LSU Residential Life's Miller Hall room-measurement sheet (June 2018, archived; LSU no longer posts it; 'All measurements are approximate'): the 2-student room is 11'6\" x 10'3\", plus two walk-in closets (about 4'4\" x 4'8\" each) either side of a 3' x 4'11\" entry; window 3'7\" wide (43\" x 84\"), door 2'7\". The plan uses the 11'6\" x 10'3\" room; the closets and entry are extra."
+    },
+    {
+     "room_type": "triple",
+     "room_type_official": "Three-Student Room, Hall Bathrooms",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": 19.58,
+      "width_ft": 9.5,
+      "ceiling_height_ft": 9.25
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 3.67,
+      "height_ft": 7
+     },
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "movable": true,
+       "notes": "Standard twin mattress, 75\" x 33.5\" x 6\"; loftable frame (inside 77.5\" x 37.5\"), 25.5\" to 57.5\" from the ground (LSU's 2018 Miller sheet)."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "closet",
+       "count": 3,
+       "movable": false,
+       "notes": "Built-in closets with built-in shelves and drawers."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142314/production/master/2bf22ae9-f461-47da-a12b-efa7fcdd11f2.jpg",
+     "data_source": "https://web.archive.org/web/20201103085402/https://www.lsu.edu/reslife/files/ResLife_MeasurementsMiller2018.pdf",
+     "data_confidence": "medium",
+     "notes": "Published on LSU Residential Life's Miller Hall room-measurement sheet (June 2018, archived; LSU no longer posts it; 'All measurements are approximate'): the 3-student room is 19'7\" x 9'6\" of open floor, with built-in wardrobes and a vanity along the 16'2\" door wall (11'7\" deep there); ceiling 9'3\", window 44\" x 84\". Built-in wardrobes are 50.5\" wide, 25\" deep and 81\" high."
+    },
+    {
+     "room_type": "quad",
+     "room_type_official": "Four-Student Room, Hall Bathrooms",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": 23.5,
+      "width_ft": 12.5,
+      "ceiling_height_ft": 9.25
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 3.67,
+      "height_ft": 7
+     },
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "movable": true,
+       "notes": "Standard twin mattress, 75\" x 33.5\" x 6\"; loftable frame (inside 77.5\" x 37.5\"), 25.5\" to 57.5\" from the ground (LSU's 2018 Miller sheet)."
+      },
+      {
+       "type": "desk",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "closet",
+       "count": 4,
+       "movable": false,
+       "notes": "Built-in closets with built-in shelves and drawers."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142314/production/master/453b7084-f0fc-44ee-a12f-d759df3c5a7b.jpg",
+     "data_source": "https://web.archive.org/web/20201103085402/https://www.lsu.edu/reslife/files/ResLife_MeasurementsMiller2018.pdf",
+     "data_confidence": "medium",
+     "notes": "Published on LSU Residential Life's Miller Hall room-measurement sheet (June 2018, archived; LSU no longer posts it; 'All measurements are approximate'): the 4-student room is 23'6\" x 12'6\", with built-in wardrobes and a vanity along a 16'2\" run of the door wall and a 4'5\" entry; ceiling 9'3\", two windows 44\" x 84\". Built-in wardrobes are 50.5\" wide, 25\" deep and 81\" high."
+    }
+   ]
+  },
+  {
+   "dorm_id": "north-hall",
+   "dorm_name": "North Hall",
+   "hall_url": "https://www.lsu.edu/housing/options/halls/north.php",
+   "address": "Cypress Drive at Mike Donahue Drive, Baton Rouge, LA 70803",
+   "campus_area": "West campus",
+   "air_conditioning": true,
+   "building_type": "Suite-style (connecting bathroom)",
+   "population": 350,
+   "gender": "Co-ed",
+   "notes": "Home of the Visual & Performing Arts Residential College (first-year), 4 floors, capacity 350, co-ed by suite, overlooking the LSU Beach Volleyball Stadium near The 5 dining hall. Central A/C with individual room controls, sink in room, study rooms on each floor, large library/study room on the second floor, courtyards, balconies and patios, soundproof music room.",
+   "rooms": [
+    {
+     "room_type": "double_suite",
+     "room_type_official": "Two-Student Room, Connecting-Suite Bathroom",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL mattress (LSU lists 'Twin XL, Loftable'); loftable bed set at middle height by default."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "nightstand",
+       "count": 2,
+       "movable": true,
+       "notes": "Side cabinet."
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 2,
+       "movable": false,
+       "notes": "Closet."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142362/production/master/b320f4d8-f14f-479c-9fa8-eea40e2e8645.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/halls/north.php",
+     "data_confidence": "low",
+     "notes": "2 students per room with an in-room sink; two rooms share a connecting bathroom. LSU's room layout for this type is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "quad_private_bath",
+     "room_type_official": "Four-Student Room, Private Bathroom",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "movable": true,
+       "notes": "Twin XL mattress (LSU lists 'Twin XL, Loftable'); loftable bed set at middle height by default."
+      },
+      {
+       "type": "desk",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "nightstand",
+       "count": 4,
+       "movable": true,
+       "notes": "Side cabinet."
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 4,
+       "movable": false,
+       "notes": "Closet."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.lsu.edu/housing/options/halls/north.php",
+     "data_confidence": "low",
+     "notes": "4 students per room with its own bathroom (LSU's 2026-27 rates list it for North Hall). LSU shows no layout for this room type. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "beauregard-hall",
+   "dorm_name": "Beauregard Hall (Pentagon)",
+   "hall_url": "https://www.lsu.edu/housing/options/halls/pentagon.php",
+   "address": "Donahue Drive at Dalrymple Drive, Baton Rouge, LA 70803",
+   "campus_area": "West campus",
+   "air_conditioning": true,
+   "building_type": "Traditional (hall bathrooms)",
+   "population": 100,
+   "gender": "Co-ed",
+   "notes": "One of the four Pentagon Community halls (Beauregard, Jackson, LeJeune and Taylor; home of the ROTC community and a first-year traditional option), 3 floors and about 100 residents per building, co-ed by vertical stack, near the LSU Library and the Campus Mounds. Window A/C unit in each room; kitchen and laundry in the Pentagon Activity Center; courtyard with an outdoor basketball court.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Two-Student Room, Hall Bathrooms",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL mattress (LSU lists 'Twin XL, Loftable'); loftable bed set at middle height by default."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142361/production/master/b91e95fd-6f17-4b51-8675-049e076b50a4.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/halls/pentagon.php",
+     "data_confidence": "low",
+     "notes": "2 students per room on a vertical stack sharing hall bathrooms. LSU's room layout for this type is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "jackson-hall",
+   "dorm_name": "Jackson Hall (Pentagon)",
+   "hall_url": "https://www.lsu.edu/housing/options/halls/pentagon.php",
+   "address": "Donahue Drive at Dalrymple Drive, Baton Rouge, LA 70803",
+   "campus_area": "West campus",
+   "air_conditioning": true,
+   "building_type": "Traditional (hall bathrooms)",
+   "population": 100,
+   "gender": "Co-ed",
+   "notes": "One of the four Pentagon Community halls (Beauregard, Jackson, LeJeune and Taylor; home of the ROTC community and a first-year traditional option), 3 floors and about 100 residents per building, co-ed by vertical stack, near the LSU Library and the Campus Mounds. Window A/C unit in each room; kitchen and laundry in the Pentagon Activity Center; courtyard with an outdoor basketball court.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Two-Student Room, Hall Bathrooms",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL mattress (LSU lists 'Twin XL, Loftable'); loftable bed set at middle height by default."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142361/production/master/b91e95fd-6f17-4b51-8675-049e076b50a4.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/halls/pentagon.php",
+     "data_confidence": "low",
+     "notes": "2 students per room on a vertical stack sharing hall bathrooms. LSU's room layout for this type is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "lejeune-hall",
+   "dorm_name": "LeJeune Hall (Pentagon)",
+   "hall_url": "https://www.lsu.edu/housing/options/halls/pentagon.php",
+   "address": "Donahue Drive at Dalrymple Drive, Baton Rouge, LA 70803",
+   "campus_area": "West campus",
+   "air_conditioning": true,
+   "building_type": "Traditional (hall bathrooms)",
+   "population": 100,
+   "gender": "Co-ed",
+   "notes": "One of the four Pentagon Community halls (Beauregard, Jackson, LeJeune and Taylor; home of the ROTC community and a first-year traditional option), 3 floors and about 100 residents per building, co-ed by vertical stack, near the LSU Library and the Campus Mounds. Window A/C unit in each room; kitchen and laundry in the Pentagon Activity Center; courtyard with an outdoor basketball court.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Two-Student Room, Hall Bathrooms",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL mattress (LSU lists 'Twin XL, Loftable'); loftable bed set at middle height by default."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142361/production/master/b91e95fd-6f17-4b51-8675-049e076b50a4.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/halls/pentagon.php",
+     "data_confidence": "low",
+     "notes": "2 students per room on a vertical stack sharing hall bathrooms. LSU's room layout for this type is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "taylor-hall",
+   "dorm_name": "Taylor Hall (Pentagon)",
+   "hall_url": "https://www.lsu.edu/housing/options/halls/pentagon.php",
+   "address": "Donahue Drive at Dalrymple Drive, Baton Rouge, LA 70803",
+   "campus_area": "West campus",
+   "air_conditioning": true,
+   "building_type": "Traditional (hall bathrooms)",
+   "population": 100,
+   "gender": "Co-ed",
+   "notes": "One of the four Pentagon Community halls (Beauregard, Jackson, LeJeune and Taylor; home of the ROTC community and a first-year traditional option), 3 floors and about 100 residents per building, co-ed by vertical stack, near the LSU Library and the Campus Mounds. Window A/C unit in each room; kitchen and laundry in the Pentagon Activity Center; courtyard with an outdoor basketball court.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Two-Student Room, Hall Bathrooms",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL mattress (LSU lists 'Twin XL, Loftable'); loftable bed set at middle height by default."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142361/production/master/b91e95fd-6f17-4b51-8675-049e076b50a4.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/halls/pentagon.php",
+     "data_confidence": "low",
+     "notes": "2 students per room on a vertical stack sharing hall bathrooms. LSU's room layout for this type is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "south-hall",
+   "dorm_name": "South Hall",
+   "hall_url": "https://www.lsu.edu/housing/options/halls/south.php",
+   "address": "Cypress Drive at Mike Donahue Drive, Baton Rouge, LA 70803",
+   "campus_area": "West campus",
+   "air_conditioning": true,
+   "building_type": "Suite-style (connecting bathroom)",
+   "population": 200,
+   "gender": "Co-ed",
+   "notes": "Home of the Mass Communication Residential College (first-year), 4 floors, capacity 200, co-ed by suite, steps from the Journalism Building and the athletics venues. Central A/C with individual room controls, sink in room, study rooms on each floor, large library/study room on the second floor, courtyards, balconies and patios, soundproof music room.",
+   "rooms": [
+    {
+     "room_type": "double_suite",
+     "room_type_official": "Two-Student Room, Connecting-Suite Bathroom",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL mattress (LSU lists 'Twin XL, Loftable'); loftable bed set at middle height by default."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "nightstand",
+       "count": 2,
+       "movable": true,
+       "notes": "Side cabinet."
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 2,
+       "movable": false,
+       "notes": "Closet."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142362/production/master/b320f4d8-f14f-479c-9fa8-eea40e2e8645.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/halls/south.php",
+     "data_confidence": "low",
+     "notes": "2 students per room with an in-room sink; two rooms share a connecting bathroom. LSU's room layout for this type is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "spruce-hall",
+   "dorm_name": "Spruce Hall",
+   "hall_url": "https://www.lsu.edu/housing/options/halls/spruce.php",
+   "address": "Aster Street at Spruce Lane, Baton Rouge, LA 70803",
+   "campus_area": "West campus",
+   "air_conditioning": true,
+   "building_type": "Suite-style (connecting bathroom)",
+   "population": 400,
+   "gender": "Co-ed",
+   "notes": "First-year traditional hall, 4 floors, capacity 400, co-ed by suite, beyond the Enchanted Forest near The 5 dining hall. Central A/C with individual room controls, lounges on each floor, study nooks, courtyards and patios, gaming room.",
+   "rooms": [
+    {
+     "room_type": "double_suite",
+     "room_type_official": "Two-Student Room, Connecting-Suite Bathroom",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 13.33,
+      "width_ft": 11.5,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 3,
+      "height_ft": null
+     },
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 4.5,
+      "height_ft": null
+     },
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL mattress (LSU lists 'Twin XL, Loftable'); loftable bed set at middle height by default."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "nightstand",
+       "count": 2,
+       "movable": true,
+       "notes": "Side cabinet."
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 2,
+       "movable": false,
+       "notes": "Closet."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a245374/production/master/54416cbd-a61d-4007-bc1d-fa4fe49adb6b.jpg",
+     "data_source": "https://web.archive.org/web/20171025152149/http://www.lsu.edu/reslife/housing/traditional/spruce.php",
+     "data_confidence": "medium",
+     "notes": "LSU's 2017 Spruce Hall page (archived) linked the Cypress Hall room-measurement sheet as Spruce's room measurements, noting 'The student rooms will be identical to Cypress Hall'. That sheet gives the 2-student suite-bath room as 11'6\" wide, 13'4\" from the window wall to the vanity and bathroom block, 22'4\" overall; window 4'6\", door 3'. The plan uses the 13'4\" x 11'6\" bedroom area."
+    }
+   ]
+  },
+  {
+   "dorm_id": "west-hall",
+   "dorm_name": "West Hall",
+   "hall_url": "https://www.lsu.edu/housing/options/halls/west.php",
+   "address": "Cypress Drive at Mike Donahue Drive, Baton Rouge, LA 70803",
+   "campus_area": "West campus",
+   "air_conditioning": true,
+   "building_type": "Suite-style (connecting bathroom)",
+   "population": 220,
+   "gender": "Co-ed",
+   "notes": "Home of the Humanities & Social Sciences Residential College (first-year), 4 floors, capacity 220, co-ed by suite, beyond the Campus Mounds near the athletics venues and The 5 dining hall. Central A/C with individual room controls, sink in room, study rooms on each floor, large library/study room on the second floor, courtyards, balconies and patios, soundproof music room.",
+   "rooms": [
+    {
+     "room_type": "double_suite",
+     "room_type_official": "Two-Student Room, Connecting-Suite Bathroom",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL mattress (LSU lists 'Twin XL, Loftable'); loftable bed set at middle height by default."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "nightstand",
+       "count": 2,
+       "movable": true,
+       "notes": "Side cabinet."
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 2,
+       "movable": false,
+       "notes": "Closet."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142362/production/master/b320f4d8-f14f-479c-9fa8-eea40e2e8645.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/halls/west.php",
+     "data_confidence": "low",
+     "notes": "2 students per room with an in-room sink; two rooms share a connecting bathroom. LSU's room layout for this type is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "east-campus-apartments",
+   "dorm_name": "East Campus Apartments",
+   "hall_url": "https://www.lsu.edu/housing/options/apartments/eca.php",
+   "address": "South Campus Drive at Campus Lake Road and Veterans Drive, Baton Rouge, LA 70803",
+   "campus_area": "East campus",
+   "air_conditioning": null,
+   "building_type": "Apartments",
+   "population": 670,
+   "gender": "Co-ed",
+   "notes": "Apartments for sophomores and above (upperclassmen only from 2027-28), 14 three-storey buildings plus a Community Activity Center, near Barnes & Noble at LSU and the Student Recreation Center; about 670 students in 8 two-bedroom/two-bathroom apartments, 168 four-bedroom/two-bathroom apartments and 8 studios. Home of the upperclass Ogden Honors College community. Single-gender apartments, individually locking bedrooms, washer/dryer and full kitchen in each apartment; academic-year agreement.",
+   "rooms": [
+    {
+     "room_type": "studio",
+     "room_type_official": "One-Student Studio (Efficiency) Apartment",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Twin XL mattress; bed lofts up to about 56\" from the floor (LSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 1,
+       "movable": false,
+       "notes": "Built-in closet with shelves."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142357/production/master/13515bf3-a82e-4d68-bedd-da65d885d8ba.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/apartments/eca.php",
+     "data_confidence": "low",
+     "notes": "Efficiency apartment for one student with its own kitchen and bathroom. LSU's layout is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "apartment_bedroom",
+     "room_type_official": "Bedroom in a Two-Bedroom, Two-Bathroom Apartment",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Twin XL mattress; bed lofts up to about 56\" from the floor (LSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 1,
+       "movable": false,
+       "notes": "Built-in closet with shelves."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142357/production/master/bf3e404f-06e8-4359-804e-040d4e4c2e8a.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/apartments/eca.php",
+     "data_confidence": "low",
+     "notes": "Private bedroom in the apartment; LSU's layout is a 3D rendering without dimensions. Each bedroom has its own bathroom. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "apartment_bedroom",
+     "room_type_official": "Bedroom in a Four-Bedroom, Two-Bathroom Apartment",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Twin XL mattress; bed lofts up to about 56\" from the floor (LSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 1,
+       "movable": false,
+       "notes": "Built-in closet with shelves."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142357/production/master/8c4f7da9-f25b-43b7-9e40-f613a10d5924.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/apartments/eca.php",
+     "data_confidence": "low",
+     "notes": "Private bedroom in the apartment; LSU's layout is a 3D rendering without dimensions. Two bedrooms share each bathroom; also the Honors Learning Community unit. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "west-campus-apartments",
+   "dorm_name": "West Campus Apartments",
+   "hall_url": "https://www.lsu.edu/housing/options/apartments/wca.php",
+   "address": "Aster Street at Alaska Street, Baton Rouge, LA 70803",
+   "campus_area": "West campus",
+   "air_conditioning": null,
+   "building_type": "Apartments",
+   "population": null,
+   "gender": "Co-ed",
+   "notes": "Apartments for sophomores and above (upperclassmen only from 2027-28), 12 three-storey buildings plus a Community Activity Center, near The 5 dining hall, the Quad and the athletics venues: 41 two-bedroom/one-bathroom, 56 three-bedroom/two-bathroom and 60 four-bedroom/two-bathroom apartments. Home of the upperclass HSS community. Single-gender apartments, individually locking bedrooms, washer/dryer and full kitchen in each apartment; academic-year agreement.",
+   "rooms": [
+    {
+     "room_type": "apartment_bedroom",
+     "room_type_official": "Bedroom in a Two-Bedroom, One-Bathroom Apartment",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Twin XL mattress; bed lofts up to about 36\" from the floor (LSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 1,
+       "movable": false,
+       "notes": "Built-in closet with shelves."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142358/production/master/e82666cf-cdbd-44da-86d1-d9bbce8efb42.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/apartments/wca.php",
+     "data_confidence": "low",
+     "notes": "Private bedroom in the apartment; LSU's layout is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "apartment_bedroom",
+     "room_type_official": "Bedroom in a Three-Bedroom, Two-Bathroom Apartment",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Twin XL mattress; bed lofts up to about 36\" from the floor (LSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 1,
+       "movable": false,
+       "notes": "Built-in closet with shelves."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142358/production/master/76fcb23e-1ad0-4dde-822f-be6e8bd62f64.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/apartments/wca.php",
+     "data_confidence": "low",
+     "notes": "Private bedroom in the apartment; LSU's layout is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "apartment_bedroom",
+     "room_type_official": "Bedroom in a Four-Bedroom, Two-Bathroom Apartment",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Twin XL mattress; bed lofts up to about 36\" from the floor (LSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 1,
+       "movable": false,
+       "notes": "Built-in closet with shelves."
+      }
+     ],
+     "floor_plan_url": "https://www.lsu.edu/_resources/ldp/images/.private_ldp/a142358/production/master/fb649db0-ebf8-45c5-b913-0d273465abfc.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/apartments/wca.php",
+     "data_confidence": "low",
+     "notes": "Private bedroom in the apartment; LSU's layout is a 3D rendering without dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "nicholson-gateway-apartments",
+   "dorm_name": "Nicholson Gateway Apartments",
+   "hall_url": "https://www.lsu.edu/housing/options/apartments/nicholson-gateway.php",
+   "address": "Nicholson Drive at Skip Bertman Drive, Baton Rouge, LA 70803",
+   "campus_area": "West campus",
+   "air_conditioning": null,
+   "building_type": "Apartments",
+   "population": null,
+   "gender": "Co-ed",
+   "notes": "Upperclassman apartments on Nicholson Drive between Skip Bertman Drive and W. Chimes Street, steps from Tiger Stadium; the complex's halls include Bayou, Canal, Delta, Gulf, Marsh, Oxbow and Riverbend. Single-gender apartments, individually locking bedrooms, washer/dryer and full kitchen in each apartment, top-floor social lounges, on-site University Recreation Center, Matherne's Market grocery, retail and a parking garage; academic-year or 12-month agreement.",
+   "rooms": [
+    {
+     "room_type": "studio",
+     "room_type_official": "Studio Apartment",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full XL mattress (54\" x 80\"); Riverbend Hall has queen (60\" x 80\") beds (LSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 1,
+       "movable": false,
+       "notes": "Built-in closet with shelves."
+      }
+     ],
+     "floor_plan_url": "http://www.lsu.edu/_resources/ldp/images/.private_ldp/a142688/production/master/5d06149a-7120-43fc-bd7d-fab6901349e6.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/apartments/nicholson-gateway.php",
+     "data_confidence": "low",
+     "notes": "Studio for one student with its own kitchen and bathroom. LSU's layout is a 3D rendering without dimensions. Riverbend Hall's bedrooms have queen beds instead. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "One-Bedroom, One-Bathroom Apartment",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full XL mattress (54\" x 80\"); Riverbend Hall has queen (60\" x 80\") beds (LSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 1,
+       "movable": false,
+       "notes": "Built-in closet with shelves."
+      }
+     ],
+     "floor_plan_url": "http://www.lsu.edu/_resources/ldp/images/.private_ldp/a142688/production/master/93692f07-a850-4914-a8c6-1f48e1360275.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/apartments/nicholson-gateway.php",
+     "data_confidence": "low",
+     "notes": "One-bedroom apartment for one student. LSU's layout is a 3D rendering without dimensions. Riverbend Hall's bedrooms have queen beds instead. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "apartment_bedroom",
+     "room_type_official": "Bedroom in a Two-Bedroom, One-Bathroom Apartment",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full XL mattress (54\" x 80\"); Riverbend Hall has queen (60\" x 80\") beds (LSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 1,
+       "movable": false,
+       "notes": "Built-in closet with shelves."
+      }
+     ],
+     "floor_plan_url": "http://www.lsu.edu/_resources/ldp/images/.private_ldp/a142688/production/master/f0fd21f9-1a1e-4651-9978-a8cae5fad522.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/apartments/nicholson-gateway.php",
+     "data_confidence": "low",
+     "notes": "Private bedroom in the apartment; LSU's layout is a 3D rendering without dimensions. Riverbend Hall's bedrooms have queen beds instead. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "apartment_bedroom",
+     "room_type_official": "Bedroom in a Two-Bedroom, Two-Bathroom Apartment",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full XL mattress (54\" x 80\"); Riverbend Hall has queen (60\" x 80\") beds (LSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 1,
+       "movable": false,
+       "notes": "Built-in closet with shelves."
+      }
+     ],
+     "floor_plan_url": "http://www.lsu.edu/_resources/ldp/images/.private_ldp/a142688/production/master/e2bbffa1-1570-4534-9768-29cad8c922a1.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/apartments/nicholson-gateway.php",
+     "data_confidence": "low",
+     "notes": "Private bedroom in the apartment; LSU's layout is a 3D rendering without dimensions. Each bedroom has its own bathroom. Riverbend Hall's bedrooms have queen beds instead. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "apartment_bedroom",
+     "room_type_official": "Bedroom in a Three-Bedroom, Three-Bathroom Apartment",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full XL mattress (54\" x 80\"); Riverbend Hall has queen (60\" x 80\") beds (LSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 1,
+       "movable": false,
+       "notes": "Built-in closet with shelves."
+      }
+     ],
+     "floor_plan_url": "http://www.lsu.edu/_resources/ldp/images/.private_ldp/a142688/production/master/28d784db-72ce-4512-baaf-c3024f846d6b.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/apartments/nicholson-gateway.php",
+     "data_confidence": "low",
+     "notes": "Private bedroom in the apartment; LSU's layout is a 3D rendering without dimensions. Each bedroom has its own bathroom. Riverbend Hall's bedrooms have queen beds instead. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "apartment_bedroom",
+     "room_type_official": "Bedroom in a Four-Bedroom, Four-Bathroom Apartment",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full XL mattress (54\" x 80\"); Riverbend Hall has queen (60\" x 80\") beds (LSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "Chest of drawers."
+      },
+      {
+       "type": "closet",
+       "count": 1,
+       "movable": false,
+       "notes": "Built-in closet with shelves."
+      }
+     ],
+     "floor_plan_url": "http://www.lsu.edu/_resources/ldp/images/.private_ldp/a142688/production/master/5abb57b5-12d8-4a37-a983-07231478c560.jpg",
+     "data_source": "https://www.lsu.edu/housing/options/apartments/nicholson-gateway.php",
+     "data_confidence": "low",
+     "notes": "Private bedroom in the apartment; LSU's layout is a 3D rendering without dimensions. Each bedroom has its own bathroom. Riverbend Hall's bedrooms have queen beds instead. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  }
+ ]
+}

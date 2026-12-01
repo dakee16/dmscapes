@@ -24,6 +24,7 @@ const SHORT: Record<string, string> = {
   "academy-of-art": "Academy of Art",
   "arizona-state": "Arizona State",
   "ave-maria": "Ave Maria",
+  "ball-state": "Ball State",
   "bridgewater-state": "Bridgewater State",
   caltech: "Caltech",
   "carnegie-mellon": "Carnegie Mellon",
@@ -32,6 +33,7 @@ const SHORT: Record<string, string> = {
   "cu-boulder": "CU Boulder",
   fsu: "Florida State",
   indiana: "Indiana University",
+  lsu: "LSU",
   "michigan-tech": "Michigan Tech",
   mit: "MIT",
   molloy: "Molloy",
@@ -62,6 +64,7 @@ const SHORT: Record<string, string> = {
   "ut-chattanooga": "UT Chattanooga",
   "uw-madison": "UW-Madison",
   vcu: "VCU",
+  "western-connecticut-state": "WCSU",
   wustl: "WashU",
 };
 

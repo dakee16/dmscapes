@@ -1,0 +1,1482 @@
+{
+ "college_id": "ball-state",
+ "college_name": "Ball State University",
+ "city": "Muncie",
+ "state": "IN",
+ "aliases": [
+  "ball state",
+  "ball state university",
+  "bsu",
+  "ball state muncie",
+  "ball state cardinals",
+  "bsu muncie"
+ ],
+ "housing_url": "https://www.bsu.edu/campuslife/housing/residence-halls",
+ "data_collected": "2026-12-01",
+ "campus_notes": "Compiled 2026-12-01 from Ball State University Housing and Residence Life (bsu.edu/campuslife/housing): the Residence Halls page and the eleven hall pages, each hall's 2026 Room and Furniture Dimensions sheet, the 2026-27 Housing Rates page, the room layouts for singles, studios, suites and triples on the Returner Sign-Up page, and the Move In and Housing Information pages. For 2026-27 BSU runs eleven residence halls on its Muncie campus, all coed: Beyerl (North), Botsford/Swinford, DeHority, Kinghorn, North West, Noyer (Baker/Klipple), Park, Schmidt/Wilson, Studebaker East, Studebaker West and Woodworth. Each hall's sheet measures its standard double in inches (length, width and ceiling height) and also gives a one-line feet-and-inches summary; the plan uses the measured inches, since the summary line is derived from them (North West's '14'25\"' is 171\" written as 14.25 ft) and Kinghorn's summary repeats Park's. Where the two disagree by more than 3\" (Beyerl, DeHority, Kinghorn, Noyer, Woodworth) the room is kept at medium confidence and its note gives both. Every other room type (singles, Kinghorn's large doubles and suite singles, Park's studios, Studebaker West's triples) has no published size, so it uses the site's estimate fallback and is labelled 'Estimated based on similar rooms. Official size not published.' 'Single use of a double room', which BSU sells when space permits, is the double room and isn't listed separately. Every room has a twin XL bed, desk, chair, dresser and a closet or wardrobe; Woodworth is the only hall without air conditioning. University Apartments (Anthony and Scheidler), for upper-level and graduate students, students with families and faculty, are left out, as is all private off-campus housing.",
+ "dorms": [
+  {
+   "dorm_id": "beyerl-hall",
+   "dorm_name": "Beyerl Hall",
+   "hall_url": "https://www.bsu.edu/campuslife/housing/residence-halls/beyerl-residence-hall",
+   "address": "1635 N. McKinley Ave., Muncie, IN 47306",
+   "air_conditioning": true,
+   "building_type": "Semi-private bathrooms",
+   "population": null,
+   "gender": "Co-ed",
+   "notes": "Jack Beyerl Residence Hall (BSU's 'Beyerl (North Hall)'), opened August 2020 in the north residential neighborhood and named in 2023 for Dr. Merrill C. \"Jack\" Beyerl. Coed, air-conditioned, semi-private bathrooms; home of the STEM Living-Learning Community, with 3D printers, Glowforges and VR headsets. Fitness room, laundry, kitchenettes and study lounges. Nearest dining: North Dining Hall.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double Room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 17.58,
+      "width_ft": 10.83,
+      "ceiling_height_ft": 7.58
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7,
+       "width_ft": 3,
+       "movable": true,
+       "notes": "Twin XL. BSU's sheet: bedframe 84\" x 36\", 60\" high, 54\" from under the frame to the floor; adjustable."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.79,
+       "width_ft": 1.96,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.33,
+       "width_ft": 1.96,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/2026-room-dimensions/beyerl_dimensions-1.pdf",
+     "data_confidence": "medium",
+     "notes": "Published: BSU's Beyerl Hall room and furniture dimensions sheet (2026) measures the standard double at 211\" x 130\" (17' 7\" x 10' 10\") with a 91\" ceiling. Its summary line reads 17'7\" x 10'5\": the length matches, the width is 5\" narrower than the measured 130\". BSU notes that room dimensions may vary depending on location within the building. The sheet lists the closet at 48\" wide and 28\" deep."
+    },
+    {
+     "room_type": "single",
+     "room_type_official": "Single Room",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 7,
+       "width_ft": 3,
+       "movable": true,
+       "notes": "Twin XL. BSU's sheet: bedframe 84\" x 36\", 60\" high, 54\" from under the frame to the floor; adjustable."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.79,
+       "width_ft": 1.96,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.33,
+       "width_ft": 1.96,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/single-room-layout.pdf",
+     "data_source": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/single-room-layout.pdf",
+     "data_confidence": "low",
+     "notes": "1 person per room. BSU's single room layout (not drawn to scale) lists singles in all residence halls; availability is extremely limited. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "botsford-swinford-hall",
+   "dorm_name": "Botsford/Swinford Hall",
+   "hall_url": "https://www.bsu.edu/campuslife/housing/residence-halls/botsford-swinford",
+   "address": "1601 N. McKinley Ave., Muncie, IN 47306",
+   "air_conditioning": true,
+   "building_type": "Semi-private bathrooms",
+   "population": null,
+   "gender": "Co-ed",
+   "notes": "'BotSwin' (Johnson Halls East on BSU's campus map) in the north residential neighborhood. Coed, air-conditioned, semi-private bathrooms; home of the CCIM Living-Learning Community, with a green screen room and a camera and equipment room. Game room, music room, fitness room, lounges, test kitchen and media labs. Nearest dining: North Dining Hall.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double Room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 16.75,
+      "width_ft": 10.92,
+      "ceiling_height_ft": 7.67
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7,
+       "width_ft": 3,
+       "movable": true,
+       "notes": "Twin XL. BSU's sheet: bedframe 84\" x 36\", 60\" high, 54\" from under the frame to the floor; adjustable."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.75,
+       "width_ft": 1.96,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.46,
+       "width_ft": 1.96,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/2026-room-dimensions/botsford-swinford_dimensions.pdf",
+     "data_confidence": "high",
+     "notes": "Published: BSU's Botsford/Swinford Hall room and furniture dimensions sheet (2026) measures the standard double at 201\" x 131\" (16' 9\" x 10' 11\") with a 92\" ceiling. Its summary line reads 16'9\" x 10'11\", the same size. BSU notes that room dimensions may vary depending on location within the building. The sheet lists the closet at 47\" wide and 23.5\" deep."
+    },
+    {
+     "room_type": "single",
+     "room_type_official": "Single Room",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 7,
+       "width_ft": 3,
+       "movable": true,
+       "notes": "Twin XL. BSU's sheet: bedframe 84\" x 36\", 60\" high, 54\" from under the frame to the floor; adjustable."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.75,
+       "width_ft": 1.96,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.46,
+       "width_ft": 1.96,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/single-room-layout.pdf",
+     "data_source": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/single-room-layout.pdf",
+     "data_confidence": "low",
+     "notes": "1 person per room. BSU's single room layout (not drawn to scale) lists singles in all residence halls; availability is extremely limited. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "dehority-complex",
+   "dorm_name": "DeHority Complex",
+   "hall_url": "https://www.bsu.edu/campuslife/housing/residence-halls/dehority",
+   "address": "1500 W. Riverside Ave., Muncie, IN 47306",
+   "air_conditioning": true,
+   "building_type": "Semi-private bathrooms",
+   "population": null,
+   "gender": "Co-ed",
+   "notes": "'DeHo', on the south end of campus, home of the Honors Living-Learning Community, BSU's largest (about 550 residents). From Fall 2026 it houses first-year students only; returning Honors students move to the Honors Second-Year Experience in Klipple Hall (Noyer Complex). Coed, air-conditioned, semi-private bathrooms (the rates page says private or semi-private). Fitness room, laundry, kitchenettes, media room and study lounges; wardrobes rather than closets. Near the Ball Honors House and Bracken Library; nearest dining: Woodworth Commons and Noyer Market.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double Room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 14.46,
+      "width_ft": 11.33,
+      "ceiling_height_ft": 7.58
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7,
+       "width_ft": 3,
+       "movable": true,
+       "notes": "Twin XL. BSU's sheet: bedframe 84\" x 36\", 60\" high, 54\" from under the frame to the floor; adjustable."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.92,
+       "width_ft": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.5,
+       "width_ft": 1.92,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "length_ft": 2.88,
+       "width_ft": 1.88,
+       "height_ft": 6.21,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/2026-room-dimensions/dehority_dimensions.pdf",
+     "data_confidence": "medium",
+     "notes": "Published: BSU's DeHority Complex room and furniture dimensions sheet (2026) measures the standard double at 173.5\" x 136\" (14' 5.5\" x 11' 4\") with a 91\" ceiling. Its summary line reads 11'8\" x 16', larger than the measured 173.5\" x 136\" (14' 5.5\" x 11' 4\"). BSU notes that room dimensions may vary depending on location within the building. The sheet lists the wardrobe at 34.5\" wide, 22.5\" deep and 74.5\" high."
+    },
+    {
+     "room_type": "single",
+     "room_type_official": "Single Room",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 7,
+       "width_ft": 3,
+       "movable": true,
+       "notes": "Twin XL. BSU's sheet: bedframe 84\" x 36\", 60\" high, 54\" from under the frame to the floor; adjustable."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.92,
+       "width_ft": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.5,
+       "width_ft": 1.92,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 1,
+       "length_ft": 2.88,
+       "width_ft": 1.88,
+       "height_ft": 6.21,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/single-room-layout.pdf",
+     "data_source": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/single-room-layout.pdf",
+     "data_confidence": "low",
+     "notes": "1 person per room. BSU's single room layout (not drawn to scale) lists singles in all residence halls; availability is extremely limited. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "kinghorn-hall",
+   "dorm_name": "Kinghorn Hall",
+   "hall_url": "https://www.bsu.edu/campuslife/housing/residence-halls/kinghorn",
+   "address": "1400 W. Neely Ave., Muncie, IN 47306",
+   "air_conditioning": true,
+   "building_type": "Semi-private bathrooms and suites",
+   "population": null,
+   "gender": "Co-ed",
+   "notes": "Thomas J. Kinghorn Hall, built 2010, home of the Business Living-Learning Community and popular with upper-class students. Coed, air-conditioned, semi-private bathrooms and stackable furniture; BSU describes room types including suites and setups for three roommates. Enclosed courtyard, multipurpose and seminar rooms, fitness room, kitchen and lounges, and a music practice room with recording; the Tom John Food Shop is in the hall. Near the Student Recreation and Wellness Center, the Student Health Center and Worthen Arena.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double Room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 16.04,
+      "width_ft": 14.06,
+      "ceiling_height_ft": 9
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7,
+       "width_ft": 3,
+       "movable": true,
+       "notes": "Twin XL. BSU's sheet: bedframe 84\" x 36\", 60\" high, 54\" from under the frame to the floor; adjustable."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 2.46,
+       "width_ft": 1.96,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.46,
+       "width_ft": 1.96,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/2026-room-dimensions/kinghorn_dimensions.pdf",
+     "data_confidence": "medium",
+     "notes": "Published: BSU's Kinghorn Hall room and furniture dimensions sheet (2026) measures the standard double at 192.5\" x 168.75\" (16' 0.5\" x 14' 0.75\") with a 108\" ceiling. Its summary line reads 19'8\" x 11'2\", the same figure as Park Hall's sheet and far from the measured inches, so the plan uses the measured inches. BSU notes that room dimensions may vary depending on location within the building. The sheet lists the closet at 60\" wide and 60\" deep."
+    },
+    {
+     "room_type": "single",
+     "room_type_official": "Single Room",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 7,
+       "width_ft": 3,
+       "movable": true,
+       "notes": "Twin XL. BSU's sheet: bedframe 84\" x 36\", 60\" high, 54\" from under the frame to the floor; adjustable."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 2.46,
+       "width_ft": 1.96,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.46,
+       "width_ft": 1.96,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/single-room-layout.pdf",
+     "data_source": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/single-room-layout.pdf",
+     "data_confidence": "low",
+     "notes": "1 person per room. BSU's single room layout (not drawn to scale) lists singles in all residence halls; availability is extremely limited. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "double",
+     "room_type_official": "Large Double Room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7,
+       "width_ft": 3,
+       "movable": true,
+       "notes": "Twin XL. BSU's sheet: bedframe 84\" x 36\", 60\" high, 54\" from under the frame to the floor; adjustable."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 2.46,
+       "width_ft": 1.96,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.46,
+       "width_ft": 1.96,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.bsu.edu/campuslife/housing/housing-rates",
+     "data_confidence": "low",
+     "notes": "Listed in BSU's 2026-27 Tier 1 rates (Baker/Klipple, Kinghorn and Park) without naming the hall; Kinghorn was the only Tier 1 hall whose 2022-23 rate list included it. No size or drawing is published. The estimate is a typical double, so it comes out smaller than Kinghorn's published standard double (192.5\" x 168.75\"): measure before buying. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "single_suite",
+     "room_type_official": "Single Room in a Suite",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 7,
+       "width_ft": 3,
+       "movable": true,
+       "notes": "Twin XL. BSU's sheet: bedframe 84\" x 36\", 60\" high, 54\" from under the frame to the floor; adjustable."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 2.46,
+       "width_ft": 1.96,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.46,
+       "width_ft": 1.96,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/suite-room-layout.pdf",
+     "data_source": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/suite-room-layout.pdf",
+     "data_confidence": "low",
+     "notes": "Private bedroom in a suite. BSU's suite layout (not drawn to scale, Kinghorn only) shows four bedrooms, each with a bed, desk and chair, dresser, nightstand and end table, around a shared living room, with a semi-private bathroom. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "north-west-hall",
+   "dorm_name": "North West Hall",
+   "hall_url": "https://www.bsu.edu/campuslife/housing/residence-halls/north-west-hall",
+   "address": "1701 N. McKinley Ave., Muncie, IN 47306",
+   "air_conditioning": true,
+   "building_type": "Semi-private bathrooms",
+   "population": null,
+   "gender": "Co-ed",
+   "notes": "Opened in 2021-22, BSU's newest hall: two towers over five floors with around 500 residents, in the north residential neighborhood; home of the Design and Education Living-Learning Communities. Coed, air-conditioned, semi-private bathrooms and loftable furniture. Kitchens and lounges with TVs on every floor, music rooms, a game room and a fitness area. Nearest dining: North Dining Hall.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double Room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 14.25,
+      "width_ft": 10.5,
+      "ceiling_height_ft": 9.58
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7,
+       "width_ft": 3,
+       "movable": true,
+       "notes": "Twin XL. BSU's sheet: bedframe 84\" x 36\", 60\" high, 54\" from under the frame to the floor; adjustable."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.79,
+       "width_ft": 1.96,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.46,
+       "width_ft": 1.96,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/2026-room-dimensions/north-west_dimensions.pdf",
+     "data_confidence": "high",
+     "notes": "Published: BSU's North West Hall room and furniture dimensions sheet (2026) measures the standard double at 171\" x 126\" (14' 3\" x 10' 6\") with a 115\" ceiling. Its summary line reads 14'25\" x 10'5\", which is 14.25 ft (171\") written as feet and inches. BSU notes that room dimensions may vary depending on location within the building. The sheet lists the closet at 49\" wide and 25\" deep."
+    },
+    {
+     "room_type": "single",
+     "room_type_official": "Single Room",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 7,
+       "width_ft": 3,
+       "movable": true,
+       "notes": "Twin XL. BSU's sheet: bedframe 84\" x 36\", 60\" high, 54\" from under the frame to the floor; adjustable."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.79,
+       "width_ft": 1.96,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.46,
+       "width_ft": 1.96,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/single-room-layout.pdf",
+     "data_source": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/single-room-layout.pdf",
+     "data_confidence": "low",
+     "notes": "1 person per room. BSU's single room layout (not drawn to scale) lists singles in all residence halls; availability is extremely limited. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "noyer-complex",
+   "dorm_name": "Noyer Complex",
+   "hall_url": "https://www.bsu.edu/campuslife/housing/residence-halls/noyer",
+   "address": "1603 W. Neely Ave., Muncie, IN 47306",
+   "air_conditioning": true,
+   "building_type": "Semi-private and community-style bathrooms",
+   "population": null,
+   "gender": "Co-ed",
+   "notes": "Near the centre of campus; houses close to 800 students in Baker/Klipple Hall (Baker 1603 and Klipple 1607 W. Neely), a mix of first-year and upper-class students. Klipple Hall is home to the Honors Second-Year Experience. Built with accessibility in mind, with options for students with mobility needs. Coed and air-conditioned; the hall page lists both semi-private and community-style bathrooms (the rates page says private or semi-private). Stackable furniture and wardrobes; game room, music room, computer lab, fitness room and lounges. Nearest dining: Woodworth Commons and Noyer Market.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double Room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 19.5,
+      "width_ft": 12.42,
+      "ceiling_height_ft": 8.17
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7.17,
+       "width_ft": 3.08,
+       "movable": true,
+       "notes": "Twin XL. BSU's sheet: bedframe 86\" x 37\", 35\" high, 30.5\" from under the frame to the floor; adjustable."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.5,
+       "width_ft": 2,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "length_ft": 3.25,
+       "width_ft": 2,
+       "height_ft": 7,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/2026-room-dimensions/noyer_dimensions.pdf",
+     "data_confidence": "medium",
+     "notes": "Published: BSU's Noyer Complex room and furniture dimensions sheet (2026) measures the standard double at 234\" x 149\" (19' 6\" x 12' 5\") with a 98\" ceiling. Its summary line reads 19'2\" x 16'4\", much wider than the measured 149\" (12' 5\"). BSU notes that room dimensions may vary depending on location within the building. The sheet lists the wardrobe at 39\" wide, 24\" deep and 84\" high."
+    },
+    {
+     "room_type": "single",
+     "room_type_official": "Single Room",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 7.17,
+       "width_ft": 3.08,
+       "movable": true,
+       "notes": "Twin XL. BSU's sheet: bedframe 86\" x 37\", 35\" high, 30.5\" from under the frame to the floor; adjustable."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.5,
+       "width_ft": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.5,
+       "width_ft": 2,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 1,
+       "length_ft": 3.25,
+       "width_ft": 2,
+       "height_ft": 7,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/single-room-layout.pdf",
+     "data_source": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/single-room-layout.pdf",
+     "data_confidence": "low",
+     "notes": "1 person per room. BSU's single room layout (not drawn to scale) lists singles in all residence halls; availability is extremely limited. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "park-hall",
+   "dorm_name": "Park Hall",
+   "hall_url": "https://www.bsu.edu/campuslife/housing/residence-halls/park",
+   "address": "1550 W. Riverside Ave., Muncie, IN 47306",
+   "air_conditioning": true,
+   "building_type": "Semi-private bathrooms",
+   "population": null,
+   "gender": "Co-ed",
+   "notes": "Opened 2007, centrally located and a favorite of returning students: rich woodwork, fireplaces, two-story lounges with open staircases, study areas, a recreation room, a fitness center and the Hargrave Multipurpose Room. Coed, air-conditioned, semi-private bathrooms shared by a small number of students; doubles, singles and studios (the only hall with studios). Named for Dr. Don Park, former Vice President for University Advancement. Nearest dining: Woodworth Commons and the Atrium.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double Room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 19.42,
+      "width_ft": 11.33,
+      "ceiling_height_ft": 8
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7,
+       "width_ft": 3,
+       "movable": true,
+       "notes": "Twin XL. BSU's sheet: bedframe 84\" x 36\", 60\" high, 54\" from under the frame to the floor; adjustable."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 2.5,
+       "width_ft": 1.96,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.46,
+       "width_ft": 1.96,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/2026-room-dimensions/park_dimensions.pdf",
+     "data_confidence": "high",
+     "notes": "Published: BSU's Park Hall room and furniture dimensions sheet (2026) measures the standard double at 233\" x 136\" (19' 5\" x 11' 4\") with a 96\" ceiling. Its summary line reads 19'8\" x 11'2\", within 3\" of the measured inches. BSU notes that room dimensions may vary depending on location within the building. The sheet lists the closet at 56.5\" wide."
+    },
+    {
+     "room_type": "single",
+     "room_type_official": "Single Room",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 7,
+       "width_ft": 3,
+       "movable": true,
+       "notes": "Twin XL. BSU's sheet: bedframe 84\" x 36\", 60\" high, 54\" from under the frame to the floor; adjustable."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 2.5,
+       "width_ft": 1.96,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.46,
+       "width_ft": 1.96,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/single-room-layout.pdf",
+     "data_source": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/single-room-layout.pdf",
+     "data_confidence": "low",
+     "notes": "1 person per room. BSU's single room layout (not drawn to scale) lists singles in all residence halls; availability is extremely limited. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "studio",
+     "room_type_official": "Studio",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 7,
+       "width_ft": 3,
+       "movable": true,
+       "notes": "Twin XL. BSU's sheet: bedframe 84\" x 36\", 60\" high, 54\" from under the frame to the floor; adjustable."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 2.5,
+       "width_ft": 1.96,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.46,
+       "width_ft": 1.96,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/studio-room-layout.pdf",
+     "data_source": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/studio-room-layout.pdf",
+     "data_confidence": "low",
+     "notes": "1 person with a private kitchenette (sink and counter, stove, fridge, pantry) and a private bathroom with toilet, sink and shower, per BSU's studio layout (not drawn to scale; Park Hall only). Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "schmidt-wilson-hall",
+   "dorm_name": "Schmidt/Wilson Hall",
+   "hall_url": "https://www.bsu.edu/campuslife/housing/residence-halls/schmidt-wilson",
+   "address": "1621 N. McKinley Ave., Muncie, IN 47306",
+   "air_conditioning": true,
+   "building_type": "Semi-private bathrooms",
+   "population": null,
+   "gender": "Co-ed",
+   "notes": "'Schmilson' (Johnson Halls West on BSU's campus map), renovated 2017, in the north residential neighborhood; home of the College of Fine Arts Living-Learning Community, with a design studio, black box theatre, music practice rooms and a dance studio. Coed, air-conditioned, semi-private bathrooms shared by a small number of students, loftable furniture. Nearest dining: North Dining Hall.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double Room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 16.75,
+      "width_ft": 10.92,
+      "ceiling_height_ft": 7.67
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7,
+       "width_ft": 3,
+       "movable": true,
+       "notes": "Twin XL. BSU's sheet: bedframe 84\" x 36\", 60\" high, 54\" from under the frame to the floor; adjustable."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.79,
+       "width_ft": 1.96,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.46,
+       "width_ft": 1.96,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/2026-room-dimensions/schmidt-wilson_dimensions.pdf",
+     "data_confidence": "high",
+     "notes": "Published: BSU's Schmidt/Wilson Hall room and furniture dimensions sheet (2026) measures the standard double at 201\" x 131\" (16' 9\" x 10' 11\") with a 92\" ceiling. Its summary line reads 16'9\" x 10'11\", the same size. BSU notes that room dimensions may vary depending on location within the building. The sheet lists the closet at 48\" wide and 30\" deep."
+    },
+    {
+     "room_type": "single",
+     "room_type_official": "Single Room",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 7,
+       "width_ft": 3,
+       "movable": true,
+       "notes": "Twin XL. BSU's sheet: bedframe 84\" x 36\", 60\" high, 54\" from under the frame to the floor; adjustable."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.79,
+       "width_ft": 1.96,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.46,
+       "width_ft": 1.96,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/single-room-layout.pdf",
+     "data_source": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/single-room-layout.pdf",
+     "data_confidence": "low",
+     "notes": "1 person per room. BSU's single room layout (not drawn to scale) lists singles in all residence halls; availability is extremely limited. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "studebaker-east-hall",
+   "dorm_name": "Studebaker East Hall",
+   "hall_url": "https://www.bsu.edu/campuslife/housing/residence-halls/studebaker-east",
+   "address": "1301 W. Neely Ave., Muncie, IN 47306",
+   "air_conditioning": true,
+   "building_type": "Semi-private bathrooms",
+   "population": null,
+   "gender": "Co-ed",
+   "notes": "'Stu East', eight stories and about 430 students on the east side of campus; renovated 2012; home of the Kinesiology Living-Learning Community. Coed, central air, semi-private bathrooms and stackable furniture; two-story lounges, study bubbles, fitness, craft and multipurpose rooms. Open year-round as BSU's break-housing hall, with many international residents and varsity athletes. Nearest dining: Woodworth Commons, Tom John Food Shop and the Micro Cafe.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double Room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 15.08,
+      "width_ft": 10.67,
+      "ceiling_height_ft": 7.25
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7,
+       "width_ft": 3,
+       "movable": true,
+       "notes": "Twin XL. BSU's sheet: bedframe 84\" x 36\", 60\" high, 54\" from under the frame to the floor; adjustable."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.75,
+       "width_ft": 1.92,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.42,
+       "width_ft": 1.83,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/2026-room-dimensions/studebakereast_dimensions.pdf",
+     "data_confidence": "high",
+     "notes": "Published: BSU's Studebaker East Hall room and furniture dimensions sheet (2026) measures the standard double at 181\" x 128\" (15' 1\" x 10' 8\") with a 87\" ceiling. Its summary line reads 15'1\" x 10'8\", the same size. BSU notes that room dimensions may vary depending on location within the building. The sheet lists the closet at 41\" wide and 21\" deep."
+    },
+    {
+     "room_type": "single",
+     "room_type_official": "Single Room",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 7,
+       "width_ft": 3,
+       "movable": true,
+       "notes": "Twin XL. BSU's sheet: bedframe 84\" x 36\", 60\" high, 54\" from under the frame to the floor; adjustable."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.75,
+       "width_ft": 1.92,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.42,
+       "width_ft": 1.83,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/single-room-layout.pdf",
+     "data_source": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/single-room-layout.pdf",
+     "data_confidence": "low",
+     "notes": "1 person per room. BSU's single room layout (not drawn to scale) lists singles in all residence halls; availability is extremely limited. Studebaker East's own 2022-23 rate list had no singles, so they may be rare here. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "studebaker-west-complex",
+   "dorm_name": "Studebaker West Complex",
+   "hall_url": "https://www.bsu.edu/campuslife/housing/residence-halls/studebaker-west",
+   "address": "1401 W. Neely Ave., Muncie, IN 47306",
+   "air_conditioning": true,
+   "building_type": "Community-style bathrooms",
+   "population": null,
+   "gender": "Co-ed",
+   "notes": "'Stu West': Painter/Whitcraft and Palmer/Davidson halls on the east side of campus, home of the Social Sciences and Humanities Living-Learning Communities. Coed, central air, community-style bathrooms, stackable furniture and wardrobes; recreation area in the basement, lounges on each floor, a multipurpose room, and the Micro Café on the first floor. The only hall with triples. Nearest dining: Woodworth Commons, Tom John Food Shop and the Micro Cafe.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double Room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 15.58,
+      "width_ft": 11.67,
+      "ceiling_height_ft": 7.92
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7,
+       "width_ft": 3.21,
+       "movable": true,
+       "notes": "Twin XL. BSU's sheet: bedframe 84\" x 38.5\", 36\" high, 28\" from under the frame to the floor; adjustable."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 4,
+       "width_ft": 2.25,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.92,
+       "width_ft": 2,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "length_ft": 3.75,
+       "width_ft": 1.96,
+       "height_ft": 6.17,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/2026-room-dimensions/studebakerwest_dimensions.pdf",
+     "data_confidence": "high",
+     "notes": "Published: BSU's Studebaker West Complex room and furniture dimensions sheet (2026) measures the standard double at 187\" x 140\" (15' 7\" x 11' 8\") with a 95\" ceiling. Its summary line reads 15'7\" x 11'8\", the same size. BSU notes that room dimensions may vary depending on location within the building. The sheet lists the wardrobe at 45\" wide, 23.5\" deep and 74\" high."
+    },
+    {
+     "room_type": "single",
+     "room_type_official": "Single Room",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 7,
+       "width_ft": 3.21,
+       "movable": true,
+       "notes": "Twin XL. BSU's sheet: bedframe 84\" x 38.5\", 36\" high, 28\" from under the frame to the floor; adjustable."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 4,
+       "width_ft": 2.25,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.92,
+       "width_ft": 2,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 1,
+       "length_ft": 3.75,
+       "width_ft": 1.96,
+       "height_ft": 6.17,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/single-room-layout.pdf",
+     "data_source": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/single-room-layout.pdf",
+     "data_confidence": "low",
+     "notes": "1 person per room. BSU's single room layout (not drawn to scale) lists singles in all residence halls; availability is extremely limited. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "triple",
+     "room_type_official": "Triple Room",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "length_ft": 7,
+       "width_ft": 3.21,
+       "movable": true,
+       "notes": "Twin XL. BSU's sheet: bedframe 84\" x 38.5\", 36\" high, 28\" from under the frame to the floor; adjustable."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "length_ft": 4,
+       "width_ft": 2.25,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "length_ft": 2.92,
+       "width_ft": 2,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 3,
+       "length_ft": 3.75,
+       "width_ft": 1.96,
+       "height_ft": 6.17,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/triple-room-layout.pdf",
+     "data_source": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/triple-room-layout.pdf",
+     "data_confidence": "low",
+     "notes": "3 people per room. BSU's triple layout (not drawn to scale; Studebaker West only) shows three beds with nightstands that fit under them, three desks and chairs, and three wardrobes. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "woodworth-complex",
+   "dorm_name": "Woodworth Complex",
+   "hall_url": "https://www.bsu.edu/campuslife/housing/residence-halls/woodworth",
+   "address": "1600 W. Riverside Ave., Muncie, IN 47306",
+   "air_conditioning": false,
+   "building_type": "Community-style bathrooms",
+   "population": null,
+   "gender": "Co-ed",
+   "notes": "Four stories, around 600 students in Brady, Wood, Crosley and Rogers halls, with Woodworth Dining inside the complex; home of the Nursing and Health Professions Living-Learning Communities. Coed, community-style bathrooms, stackable furniture and wardrobes; laundry, kitchenettes, TV lounges, fitness rooms and a reservable movie room. Not air-conditioned: BSU's only hall without central A/C (A/C as a disability accommodation through the Office of Disability Services).",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double Room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 14.75,
+      "width_ft": 9.92,
+      "ceiling_height_ft": 7.25
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.58,
+       "width_ft": 3.08,
+       "movable": true,
+       "notes": "Twin XL. BSU's sheet: bedframe 79\" x 37\", 35\" high, 26\" from under the frame to the floor; adjustable."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.5,
+       "width_ft": 2,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "length_ft": 3.25,
+       "width_ft": 2,
+       "height_ft": 7,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/2026-room-dimensions/woodworth_dimensions.pdf",
+     "data_confidence": "medium",
+     "notes": "Published: BSU's Woodworth Complex room and furniture dimensions sheet (2026) measures the standard double at 177\" x 119\" (14' 9\" x 9' 11\") with a 87\" ceiling. Its summary line reads 15'5\" x 11'8\", larger than the measured 177\" x 119\" (14' 9\" x 9' 11\"). BSU notes that room dimensions may vary depending on location within the building. The sheet lists the wardrobe at 39\" wide, 24\" deep and 84\" high."
+    },
+    {
+     "room_type": "single",
+     "room_type_official": "Single Room",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.58,
+       "width_ft": 3.08,
+       "movable": true,
+       "notes": "Twin XL. BSU's sheet: bedframe 79\" x 37\", 35\" high, 26\" from under the frame to the floor; adjustable."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.5,
+       "width_ft": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.5,
+       "width_ft": 2,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 1,
+       "length_ft": 3.25,
+       "width_ft": 2,
+       "height_ft": 7,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/single-room-layout.pdf",
+     "data_source": "https://www.bsu.edu/-/media/www/departmentalcontent/housing/pdfs/single-room-layout.pdf",
+     "data_confidence": "low",
+     "notes": "1 person per room. BSU's single room layout (not drawn to scale) lists singles in all residence halls; availability is extremely limited. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  }
+ ]
+}

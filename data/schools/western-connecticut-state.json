@@ -1,0 +1,852 @@
+{
+ "college_id": "western-connecticut-state",
+ "college_name": "Western Connecticut State University",
+ "city": "Danbury",
+ "state": "CT",
+ "aliases": [
+  "wcsu",
+  "western connecticut state",
+  "western connecticut state university",
+  "western connecticut",
+  "westconn"
+ ],
+ "housing_url": "https://www.wcsu.edu/housing/residencehalls/",
+ "data_collected": "2026-12-01",
+ "campus_notes": "Compiled 2026-12-01 from WCSU Housing & Residence Life (wcsu.edu/housing). WCSU lists six residence halls on its two Danbury campuses, about 4 km (2.5 miles) apart and linked by a WCSU shuttle that runs about every 15 minutes on weekdays: Fairfield, Litchfield and Newbury on the Midtown campus (181 White Street), for first-year students, and Centennial (suites), Grasso and Pinney (apartments) on the Westside campus (43 Lake Avenue Extension), for students who meet an age or credit minimum. All six have 2026-2027 rates on the Housing Costs page. WCSU publishes no room sizes: each hall page shows a floor plan of its typical room or unit drawn without dimensions (four are marked not to scale), so every room here uses the estimate fallback. Every room comes with a bed, desk, desk chair, dresser, and wardrobe or closet (Housing FAQ), and the mattresses are regular twin, not twin XL. Single rooms and one-bedroom units are mostly kept for ADA and other special accommodations; Pinney's 5-person apartments hold the only singles in general assignment.",
+ "dorms": [
+  {
+   "dorm_id": "fairfield-hall",
+   "dorm_name": "Fairfield Hall",
+   "campus": "Midtown",
+   "hall_url": "https://www.wcsu.edu/housing/residencehalls/fairfield/",
+   "building_type": "Traditional",
+   "air_conditioning": null,
+   "population": 106,
+   "year_built": 1927,
+   "gender": "Co-ed",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double Room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Regular twin mattress (WCSU Housing FAQ: \"Mattresses are regular twin sized mattresses\"); a standard twin is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "movable": true,
+       "notes": "Wardrobe in Main-section rooms, closets in Wing-section rooms (hall page photo captions)."
+      }
+     ],
+     "floor_plan_url": "https://www.wcsu.edu/housing/wp-content/uploads/sites/55/2022/06/Fairfield-Hall-Room-plot.png",
+     "data_source": "https://www.wcsu.edu/housing/residencehalls/fairfield/",
+     "data_confidence": "low",
+     "notes": "First-year. Bathrooms are down the hall near the lounges. Wing-section doubles have closets and Main-section doubles have wardrobes; WCSU's Wing and Main section room plots give no dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ],
+   "notes": "Midtown campus. WCSU's original residence hall (1927, once women-only), reopened coed in 2008 after a full renovation (the hall page lists the renovation as 2007). Houses 106 students, coed by section, in double rooms with shared bathrooms near the lounges; basement laundry, a first-floor kitchenette, a gas fireplace and a patio with a firepit. Open to first-year students (and returning students as needed); Ultimate or Platinum meal plan required."
+  },
+  {
+   "dorm_id": "litchfield-hall",
+   "dorm_name": "Litchfield Hall",
+   "campus": "Midtown",
+   "hall_url": "https://www.wcsu.edu/housing/residencehalls/litchfield/",
+   "building_type": "Traditional",
+   "air_conditioning": false,
+   "population": 229,
+   "year_built": 1968,
+   "gender": "Co-ed",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double Room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Regular twin mattress (WCSU Housing FAQ: \"Mattresses are regular twin sized mattresses\"); a standard twin is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "movable": true,
+       "notes": "Wardrobe (hall page: 2 beds, 2 desks, 2 wardrobes, 2 chairs per double)."
+      }
+     ],
+     "floor_plan_url": "https://www.wcsu.edu/housing/wp-content/uploads/sites/55/2020/06/LH-double.jpg",
+     "data_source": "https://www.wcsu.edu/housing/residencehalls/litchfield/",
+     "data_confidence": "low",
+     "notes": "First-year. Bathrooms are down the hall near the lounges. WCSU's typical double floor plan is marked not to scale and gives no dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "single",
+     "room_type_official": "Single Room",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Regular twin mattress (WCSU Housing FAQ: \"Mattresses are regular twin sized mattresses\"); a standard twin is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 1,
+       "movable": true,
+       "notes": "Wardrobe or closet (WCSU Housing FAQ)."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.wcsu.edu/housing/costs/",
+     "data_confidence": "low",
+     "notes": "Special accommodations only (hall page); some singles have a private bathroom. Listed on WCSU's 2026-2027 Housing Costs page as typically reserved for ADA purposes, pending availability. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ],
+   "notes": "Midtown campus. Built 1968 and renovated 2017; an open square around an interior courtyard. Houses 229 first-year students, coed by section, in double rooms on part of the first floor and four sections on each of the second and third floors, with shared bathrooms and two floor lounges with light cooking areas per floor. Public spaces are air-conditioned; student rooms are not. Ultimate or Platinum meal plan required."
+  },
+  {
+   "dorm_id": "newbury-hall",
+   "dorm_name": "Newbury Hall",
+   "campus": "Midtown",
+   "hall_url": "https://www.wcsu.edu/housing/residencehalls/newbury/",
+   "building_type": "Traditional",
+   "air_conditioning": null,
+   "population": 210,
+   "year_built": 1968,
+   "gender": "Co-ed",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double Room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Regular twin mattress (WCSU Housing FAQ: \"Mattresses are regular twin sized mattresses\"); a standard twin is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "movable": true,
+       "notes": "Wardrobe (hall page: 2 beds, 2 desks, 2 wardrobes, 2 chairs per double)."
+      }
+     ],
+     "floor_plan_url": "https://www.wcsu.edu/housing/wp-content/uploads/sites/55/2020/06/Newbury-double.jpg",
+     "data_source": "https://www.wcsu.edu/housing/residencehalls/newbury/",
+     "data_confidence": "low",
+     "notes": "First-year. Bathrooms are down the hall. WCSU's typical double floor plan is marked not to scale and gives no dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "triple",
+     "room_type_official": "Triple Room",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Regular twin mattress (WCSU Housing FAQ: \"Mattresses are regular twin sized mattresses\"); a standard twin is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 3,
+       "movable": true,
+       "notes": "Wardrobe or closet (WCSU Housing FAQ)."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.wcsu.edu/housing/residencehalls/newbury/",
+     "data_confidence": "low",
+     "notes": "Special accommodations only (hall page); some triples have a private bathroom. WCSU's FAQ describes a handful of over-sized rooms designed for three students, not converted doubles. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "single",
+     "room_type_official": "Single Room",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Regular twin mattress (WCSU Housing FAQ: \"Mattresses are regular twin sized mattresses\"); a standard twin is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 1,
+       "movable": true,
+       "notes": "Wardrobe or closet (WCSU Housing FAQ)."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.wcsu.edu/housing/costs/",
+     "data_confidence": "low",
+     "notes": "Listed on WCSU's 2026-2027 Housing Costs page as typically reserved for ADA purposes, pending availability. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ],
+   "notes": "Midtown campus. Built 1968; at five stories the tallest Midtown hall. Houses 210 mainly first-year students, coed by floor, in traditional double rooms; bathrooms, laundry and lounges with kitchenettes are in the centre of floors 2-5. The first floor holds the Information Desk, a lounge and WCSU's Wellness Center (Health and Counseling Services). Ultimate or Platinum meal plan required."
+  },
+  {
+   "dorm_id": "centennial-hall",
+   "dorm_name": "Centennial Hall",
+   "campus": "Westside",
+   "hall_url": "https://www.wcsu.edu/housing/residencehalls/centennial/",
+   "building_type": "Suite-style",
+   "air_conditioning": null,
+   "population": 351,
+   "year_built": 2004,
+   "gender": "Co-ed",
+   "rooms": [
+    {
+     "room_type": "double_suite",
+     "room_type_official": "Double Bedroom in 4-Person Suite",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Regular twin mattress (WCSU Housing FAQ: \"Mattresses are regular twin sized mattresses\"); a standard twin is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "movable": true,
+       "notes": "Wardrobe or closet (WCSU Housing FAQ)."
+      }
+     ],
+     "floor_plan_url": "https://www.wcsu.edu/housing/wp-content/uploads/sites/55/2020/06/Centennial-Quad.jpg",
+     "data_source": "https://www.wcsu.edu/housing/residencehalls/centennial/",
+     "data_confidence": "low",
+     "notes": "Bedroom A or B of a quad suite: two double bedrooms sharing a living room, a toilet room, a shower room and a hallway kitchenette with the bathroom sinks (microwave provided). WCSU's typical quad suite floor plan gives no dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "single_suite",
+     "room_type_official": "Single Suite (1 Bedroom, 1 Bed)",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Regular twin mattress (WCSU Housing FAQ: \"Mattresses are regular twin sized mattresses\"); a standard twin is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 1,
+       "movable": true,
+       "notes": "Wardrobe or closet (WCSU Housing FAQ)."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.wcsu.edu/housing/costs/",
+     "data_confidence": "low",
+     "notes": "One bedroom with its own bathroom and a hallway kitchenette. Listed on WCSU's 2026-2027 Housing Costs page as typically reserved for ADA purposes, pending availability. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "double_suite",
+     "room_type_official": "One-Bedroom Suite (2 Beds)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Regular twin mattress (WCSU Housing FAQ: \"Mattresses are regular twin sized mattresses\"); a standard twin is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "movable": true,
+       "notes": "Wardrobe or closet (WCSU Housing FAQ)."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.wcsu.edu/housing/costs/",
+     "data_confidence": "low",
+     "notes": "One bedroom for two with its own bathroom and a hallway kitchenette. Listed on WCSU's 2026-2027 Housing Costs page as typically reserved for ADA purposes, pending availability. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ],
+   "notes": "Westside campus. WCSU's newest hall (2004), named by its first residents after the university's centennial. Suite-style: most suites house 4 students in 2 double bedrooms with a kitchenette, bathroom and living room. 351 students, coed by suite (some gender-neutral by request), with a study lounge on each floor, a multi-purpose room, laundry and a basement kitchen. Students must be 19 or have earned at least 9 credits (first-year students may be placed here depending on occupancy); Platinum or Ultimate meal plan required."
+  },
+  {
+   "dorm_id": "grasso-hall",
+   "dorm_name": "Grasso Hall",
+   "campus": "Westside",
+   "hall_url": "https://www.wcsu.edu/housing/residencehalls/grasso/",
+   "building_type": "Apartments",
+   "air_conditioning": null,
+   "population": 269,
+   "year_built": 1983,
+   "gender": "Co-ed",
+   "rooms": [
+    {
+     "room_type": "apartment_double",
+     "room_type_official": "Double Bedroom in 4-Person Apartment",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Regular twin mattress (WCSU Housing FAQ: \"Mattresses are regular twin sized mattresses\"); a standard twin is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "movable": true,
+       "notes": "Wardrobe or closet (WCSU Housing FAQ)."
+      }
+     ],
+     "floor_plan_url": "https://www.wcsu.edu/housing/wp-content/uploads/sites/55/2022/06/Grasso-2bedroom-apt-plan.png",
+     "data_source": "https://www.wcsu.edu/housing/residencehalls/grasso/",
+     "data_confidence": "low",
+     "notes": "Bedroom A or B of a quad apartment: two double bedrooms, a bathroom, a living/dining room and a full kitchen. WCSU's typical quad apartment floor plan is marked not to scale and gives no dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "apartment_double",
+     "room_type_official": "One-Bedroom Apartment (2 Beds)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Regular twin mattress (WCSU Housing FAQ: \"Mattresses are regular twin sized mattresses\"); a standard twin is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "movable": true,
+       "notes": "Wardrobe or closet (WCSU Housing FAQ)."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.wcsu.edu/housing/costs/",
+     "data_confidence": "low",
+     "notes": "A double apartment (special assignment only, hall page): one double bedroom, a living/dining room with kitchen and a bathroom. Listed on WCSU's 2026-2027 Housing Costs page as typically reserved for ADA purposes, pending availability. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "studio",
+     "room_type_official": "Studio Apartment (1 Bed)",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Regular twin mattress (WCSU Housing FAQ: \"Mattresses are regular twin sized mattresses\"); a standard twin is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 1,
+       "movable": true,
+       "notes": "Wardrobe or closet (WCSU Housing FAQ)."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.wcsu.edu/housing/costs/",
+     "data_confidence": "low",
+     "notes": "A studio (special accommodations only, hall page): bedroom and living space with a kitchen, and a bathroom. Listed on WCSU's 2026-2027 Housing Costs page as typically reserved for ADA purposes, pending availability. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ],
+   "notes": "Westside campus. Built 1983, the original Westside residence hall; mainly quad apartments with complete kitchens and bathrooms. 269 students, coed by apartment (some gender-neutral by request); laundry on the first and third floors and a lounge with small-group study rooms. Open to students who are at least 20 at the start of the semester or have earned at least 24 credits; Blue meal plan (upgrades allowed)."
+  },
+  {
+   "dorm_id": "pinney-hall",
+   "dorm_name": "Pinney Hall",
+   "campus": "Westside",
+   "hall_url": "https://www.wcsu.edu/housing/residencehalls/pinney/",
+   "building_type": "Apartments",
+   "air_conditioning": null,
+   "population": 430,
+   "year_built": 1999,
+   "gender": "Co-ed",
+   "rooms": [
+    {
+     "room_type": "apartment_double",
+     "room_type_official": "Double Bedroom in 5-Person Apartment",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Regular twin mattress (WCSU Housing FAQ: \"Mattresses are regular twin sized mattresses\"); a standard twin is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "movable": true,
+       "notes": "Wardrobe or closet (WCSU Housing FAQ)."
+      }
+     ],
+     "floor_plan_url": "https://www.wcsu.edu/housing/wp-content/uploads/sites/55/2020/06/Pinney-5person.jpg",
+     "data_source": "https://www.wcsu.edu/housing/residencehalls/pinney/",
+     "data_confidence": "low",
+     "notes": "Bedroom A or C of a 5-person apartment: two double bedrooms and one single, two bathrooms, a living/dining room and a kitchen. WCSU's typical 5-person apartment floor plan is marked not to scale and gives no dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "Single Bedroom in 5-Person Apartment",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Regular twin mattress (WCSU Housing FAQ: \"Mattresses are regular twin sized mattresses\"); a standard twin is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 1,
+       "movable": true,
+       "notes": "Wardrobe or closet (WCSU Housing FAQ)."
+      }
+     ],
+     "floor_plan_url": "https://www.wcsu.edu/housing/wp-content/uploads/sites/55/2020/06/Pinney-5person.jpg",
+     "data_source": "https://www.wcsu.edu/housing/residencehalls/pinney/",
+     "data_confidence": "low",
+     "notes": "Bedroom B, the middle bedroom of a 5-person apartment. Unlike most WCSU singles, these are not limited to special accommodations (Housing FAQ). WCSU's typical 5-person apartment floor plan is marked not to scale and gives no dimensions. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "apartment_double",
+     "room_type_official": "One-Bedroom Apartment (2 Beds)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Regular twin mattress (WCSU Housing FAQ: \"Mattresses are regular twin sized mattresses\"); a standard twin is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "movable": true,
+       "notes": "Wardrobe or closet (WCSU Housing FAQ)."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.wcsu.edu/housing/costs/",
+     "data_confidence": "low",
+     "notes": "A single or double apartment (special accommodations only, hall page): one bedroom, a bathroom and a kitchen. Listed on WCSU's 2026-2027 Housing Costs page as typically reserved for ADA purposes, pending availability. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ],
+   "notes": "Westside campus. Built 1999 and named for A. Searle Pinney, former chair of the CSU Board of Trustees. 430 students in 5-person apartments, coed by apartment (some gender-neutral by request), six floors in four sections (A-D), with two-story lounges, laundry on every floor and the Westside Colonial Fitness Center. Each apartment's balcony was replaced with a large picture window in 2025-2026. Open to students who will be 21 by the start of the semester or have earned at least 57 credits; Blue meal plan (upgrades allowed). The 2026-2027 Housing Costs page still carries a note that Pinney was partially offline for renovations in 2025-2026."
+  }
+ ]
+}
