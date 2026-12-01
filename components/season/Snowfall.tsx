@@ -47,6 +47,10 @@ type Surface = {
   base: Float32Array; // per column: the support's top, px below the element's top (NaN: nothing to hold snow)
   cap: Float32Array; // per column: the deepest the snow gets
   d: Float32Array; // per column: snow depth
+  // Text: each line's first letter where it was measured (relative px). Lines move on their own
+  // (Headline's masked rise, the H2 scrub), so a letter that moved means the snow must be re-measured.
+  probe: { n: Text; i: number; x: number; y: number }[];
+  stable: boolean; // the probes held still between two looks, so the snow can show
   need: boolean; ok: boolean; shown: boolean; alpha: number;
   path: Path2D[] | null; // the cap and two bands of its shaded underside, document px; rebuilt when the snow or the box moves
 };
@@ -151,6 +155,8 @@ function measureText(s: Surface, r: DOMRect) {
   // Each line holds its own snow: the letters are ledges, so the line above shelters little.
   const lines: { by: number; size: number; x: number[]; y: number[]; m: number[] }[] = [];
   const range = document.createRange(), walk = document.createTreeWalker(s.el, NodeFilter.SHOW_TEXT);
+  const probe: Surface["probe"] = [];
+  s.probe = probe;
   let parent: Element | null = null, font = "", stretch = "", size = 0, asc = 0;
   for (let node = walk.nextNode() as Text | null; node; node = walk.nextNode() as Text | null) {
     if (node.parentElement !== parent) {
@@ -172,7 +178,10 @@ function measureText(s: Surface, r: DOMRect) {
       if (!b?.width) continue;
       const g = glyph(font, stretch, t[i], size), ox = b.left - r.left - g.pad, by = b.top + asc - r.top;
       let line = lines.find((l) => Math.abs(l.by - by) < Math.min(l.size, size) / 2);
-      if (!line) lines.push((line = { by, size, x: [], y: [], m: [] }));
+      if (!line) {
+        lines.push((line = { by, size, x: [], y: [], m: [] }));
+        probe.push({ n: node, i, x: b.left - r.left, y: b.top - r.top });
+      }
       for (let x = 0; x < g.top.length; x++)
         if (!Number.isNaN(g.top[x])) {
           line.x.push(ox + x);
@@ -274,6 +283,7 @@ function run(canvas: HTMLCanvasElement, still: RefObject<boolean>, onStill: RefO
   let vw = 0, vh = 0, dpr = 1, sx = scrollX, sy = scrollY, lastSy = sy, last = 0, raf = 0, scanTimer = 0, force = false;
   let list: Surface[] = [], job: Generator<void, void, void> | null = null, dead = false;
   const flakes: Flake[] = [], active: Surface[] = [];
+  const probeRange = document.createRange();
 
   const size = () => {
     vw = canvas.clientWidth;
@@ -299,18 +309,32 @@ function run(canvas: HTMLCanvasElement, still: RefObject<boolean>, onStill: RefO
   const refresh = (s: Surface) => {
     const r = s.el.getBoundingClientRect();
     if (!r.width || !r.height) return void (s.shown = false);
-    const settled = s.rv.every((e) => { const p = getComputedStyle(e).getPropertyValue("--p"); return !p || +p > 0.995; });
+    // Settled: every scroll reveal ([data-rv] --p) is done, and for text no Headline waits to rise
+    // (data-headline="armed" holds its lines 108% down) and no line is still animating.
+    const settled = s.rv.every((e) => { const p = getComputedStyle(e).getPropertyValue("--p"); return !p || +p > 0.995; })
+      && (!s.text || (!s.el.closest('[data-headline="armed"]') && !s.el.getAnimations({ subtree: true }).some((a) => a.playState === "running" && a.effect?.getTiming().iterations !== Infinity)));
     const left = r.left + sx, top = r.top + sy;
     if (left !== s.left || top !== s.top) Object.assign(s, { left, top, path: null });
     if (Math.abs(r.width - s.w) > 0.5 || Math.abs(r.height - s.h) > 0.5) Object.assign(s, { w: r.width, h: r.height, need: true });
-    // Text is measured once its reveal has settled, so the lines are where they rest.
+    // A line that moved inside the heading (measured mid-reveal, or reflowed): measure it again.
+    if (s.text && s.ok && !s.need && s.probe.some((p) => {
+      if (!p.n.isConnected || p.i >= p.n.length) return true;
+      probeRange.setStart(p.n, p.i);
+      probeRange.setEnd(p.n, p.i + 1);
+      const b = probeRange.getClientRects()[0];
+      return !b || Math.abs(b.left - r.left - p.x) > 1 || Math.abs(b.top - r.top - p.y) > 1;
+    })) s.need = true;
+    // Text is measured once its reveal has settled, so the lines are where they rest, and shows
+    // only after a second look finds the letters still there.
     if (s.need && (settled || !s.text)) {
       if (s.text) measureText(s, r);
       else shapeBox(s);
       s.need = false;
       s.ok = true;
-    }
-    const shown = settled && s.ok;
+      s.stable = !s.text;
+      s.path = null;
+    } else if (s.ok && !s.need) s.stable = true;
+    const shown = settled && s.ok && s.stable;
     if (shown && !s.shown) s.alpha = still.current ? 1 : 0;
     s.shown = shown;
   };
@@ -339,7 +363,7 @@ function run(canvas: HTMLCanvasElement, still: RefObject<boolean>, onStill: RefO
       let s = SURFACES.get(el);
       if (!s) {
         const e = new Float32Array(0);
-        s = { el, text, rv: [], left: 0, top: 0, w: 0, h: 0, rl: 0, rr: 0, room: Infinity, hide: [], segs: [], xs: e, base: e, cap: e, d: e, need: true, ok: false, shown: false, alpha: 0, path: null };
+        s = { el, text, rv: [], left: 0, top: 0, w: 0, h: 0, rl: 0, rr: 0, room: Infinity, hide: [], segs: [], xs: e, base: e, cap: e, d: e, probe: [], stable: false, need: true, ok: false, shown: false, alpha: 0, path: null };
         SURFACES.set(el, s);
       }
       s.rv = [];
