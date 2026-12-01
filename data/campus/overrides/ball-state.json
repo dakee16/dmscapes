@@ -1,0 +1,90 @@
+{
+  "halls": {
+    "beyerl-hall": {
+      "pin": [
+        -85.408649,
+        40.208735
+      ]
+    },
+    "schmidt-wilson-hall": {
+      "pin": [
+        -85.41084,
+        40.20792
+      ]
+    },
+    "north-west-hall": {
+      "pin": [
+        -85.41095,
+        40.20851
+      ]
+    },
+    "studebaker-west-complex": {
+      "pin": [
+        -85.40257,
+        40.20346
+      ]
+    }
+  },
+  "places": {
+    "dining-services": {
+      "kind": "dining",
+      "short": "North Dining Hall",
+      "aliases": [
+        "North Dining Hall"
+      ]
+    },
+    "field-sports": {
+      "hide": true
+    },
+    "heat-plant": {
+      "hide": true
+    },
+    "district-north": {
+      "hide": true
+    },
+    "wagoner-dining": {
+      "hide": true
+    },
+    "multicultural-center-400198825": {
+      "hide": true
+    }
+  },
+  "codes": {
+    "ND": "way/666001422",
+    "MB": "way/291964591",
+    "AR": "way/30821636"
+  },
+  "notes": {
+    "beyerl-hall": "Beyerl Hall (Jack Beyerl Residence Hall, code BE) is OSM's 'North Residence Hall' (way/666002483, building=university), so no name rule finds it; pinned at BSU's campus-map point for BE (40.208735, -85.408649), which falls inside that building.",
+    "schmidt-wilson-hall": "Schmidt/Wilson (Johnson Halls West, code JW) is OSM's 'Johnson B' (way/30824114); pinned on that building, beside BSU's map point for JW (40.207867, -85.410919).",
+    "north-west-hall": "North West Hall is OSM's 'Northwest Residential Hall', mapped as three ways (way/952292085-952292087); pinned on the middle one, way/952292087.",
+    "studebaker-west-complex": "Studebaker West is OSM's 'Studebaker West' (way/665752580), which the name rules miss against 'Studebaker West Complex' because the word match runs only when every word of our name is in OSM's; pinned on that building, beside BSU's map point for SW (40.203274, -85.402695).",
+    "dining-services": "OSM's 'Dining Services' (way/666001422) is North Dining Hall: BSU's map puts ND at 40.20746, -85.408289, beside Beyerl Hall, and without the override the word rule handed ND to Beyerl's 'North Residence Hall'.",
+    "field-sports": "OSM's 'Field Sports' (way/666003354) is the Field Sports Building, an athletics building that shares code RC with the Jo Ann Gora Student Recreation and Wellness Center (way/666003356), the student gym.",
+    "heat-plant": "Heat Plant (code BH, way/666013830): a utility building, not somewhere a schedule sends you.",
+    "district-north": "OSM's 'District North' (way/609977174) is BSU's District Energy Station North (code EN), a geothermal energy station.",
+    "wagoner-dining": "OSM's 'Wagoner Dining' (way/30822089) is part of the Wagoner Complex, which BSU no longer lists as a residence hall or dining location; its current use is unverified, so it isn't offered as a dining hall.",
+    "multicultural-center-400198825": "The Multicultural Center is mapped twice in OSM (way/1047188564 and way/400198825); the first, which takes code MC from BSU's map point, is kept.",
+    "ND": "BSU's 'North Dining Hall' (ND) is OSM's 'Dining Services' (way/666001422).",
+    "MB": "BSU's 'Maria Bingham Hall Medical Education Building' (MB, no map point) is OSM's 'Marina Bingham Hall' (way/291964591), which no name rule matches.",
+    "AR": "BSU's 'Fine Arts Building and David Owsley Museum of Art' (AR) is OSM's 'Fine Arts Building' (way/30821636); the museum shares the building."
+  },
+  "detours": [
+    {
+      "pairs": [
+        "woodworth-complex -> health-professions",
+        "woodworth-complex -> hargreaves",
+        "woodworth-complex -> arts-and-communcations"
+      ],
+      "maxRatio": 3.2,
+      "why": "OSM maps no door on Woodworth Complex, Health Professions, Hargreaves or Arts & Communications, so each walk runs between the points where their centroids snap. Woodworth's snaps to the footway on its north side, by the circle drive, so walks south and west start by heading north. Health Professions' snaps into the parking lot on its east side, Hargreaves' to the sidewalk on its west side and Arts & Communications' to the footway on its east side, so the walks go round the parking lot and University Theatre rather than straight across (map rendered over Esri imagery, 2026-12-01)."
+    },
+    {
+      "pairs": [
+        "kinghorn-hall -> wood-health-center"
+      ],
+      "maxRatio": 3,
+      "why": "OSM maps no door on Kinghorn Hall or Wood Health Center. Wood Health Center's centroid snaps to the footway at its west end, and the mapped paths reach that point from Kinghorn only round the service drive to the north, so a 119 m hop is walked as 332 m (map rendered over Esri imagery, 2026-12-01)."
+    }
+  ]
+}

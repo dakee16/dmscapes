@@ -1,0 +1,31 @@
+{
+  "places": {
+    "alumni-hall": {
+      "codes": [
+        "KH"
+      ],
+      "short": "Kathwari Honors House",
+      "aliases": [
+        "Kathwari Honors House",
+        "Honors House"
+      ]
+    },
+    "berkshire-hall": {
+      "kind": "dining"
+    }
+  },
+  "notes": {
+    "alumni-hall": "OSM still calls it Alumni Hall (way/361071687); WCSU renamed Alumni Hall the Irfan Kathwari Honors House in 2015 (wcsu.edu/honors), and the registrar lists it as KH. It sits north of the Student Center, where WCSU’s Midtown map (campustour campusdirectionsheet.pdf) places the Kathwari Honors House.",
+    "berkshire-hall": "Berkshire Hall’s first floor is the Student Restaurant, Midtown’s dining hall (Housing FAQ, wcsu.edu/housing/faq: \"Student Restaurant [Berkshire Hall Dining (1st Floor)]\"); it also holds classes (registrar code BR)."
+  },
+  "detours": [
+    {
+      "pairs": [
+        "fairfield-hall -> alumni-hall",
+        "litchfield-hall -> alumni-hall"
+      ],
+      "maxRatio": 3.5,
+      "why": "OSM maps no door on Alumni Hall (the Kathwari Honors House), and its centroid snaps to the sidewalk along the drive north of the Student Center, which OSM joins to the rest of the network only at its east end by Newbury Hall; so walks from Fairfield and Litchfield reach it by going east along the drive and back (map rendered over Esri World Imagery, 2026-12-01)."
+    }
+  ]
+}

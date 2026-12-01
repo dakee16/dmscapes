@@ -1,0 +1,127 @@
+{
+  "collegeId": "lsu",
+  "area": {
+    "osm": "way/38501878",
+    "bbox": [
+      30.4045,
+      -91.191,
+      30.421,
+      -91.168
+    ]
+  },
+  "areaNote": "OSM's Louisiana State University outline, way/38501878 (amenity=university, short_name LSU; about 30.3903-30.4217, -91.2059 to -91.1663), is a single way that takes in the Baton Rouge campus and the university land south to Burbank Drive. The bbox is the main campus north of the South Quad: from just south of South Quad Drive and the Business Education Complex (30.4045) to Aster Street and Cedar and Spruce halls (30.421), and from Nicholson Gateway Apartments west of Nicholson Drive (-91.191) to the Student Recreation Center and Miller Hall by the University Lakes (-91.168). Every 2026-27 hall stands inside it (Herget and Miller at about 30.4096 in the south-east, Spruce, Cedar and West Campus Apartments at about 30.419 in the north-west). The farms, research stations and Burbank Drive land south of 30.4045, and Pelican and Crane halls (South Quad Drive, opening Fall 2027), are outside this walking map.",
+  "walkMarginM": 400,
+  "walkingSpeed": 1.35,
+  "codes": null,
+  "noCodes": "LSU publishes no full building-code list; the Registrar's Rooms Controlled page (lsu.edu/registrar/student-services/our-controlled-rooms.php) lists only 20 general-purpose classroom buildings (checked 2026-12-01)",
+  "housing": {
+    "title": "LSU Residential Life: Housing Options (first-year traditional halls, first-year residential colleges, upperclassman apartments and residence halls)",
+    "url": "https://www.lsu.edu/housing/options/index.php"
+  },
+  "years": {
+    "acadian-hall": {
+      "year": "first",
+      "source": "https://www.lsu.edu/housing/options/index.php"
+    },
+    "azalea-hall": {
+      "year": "first",
+      "source": "https://www.lsu.edu/housing/options/index.php"
+    },
+    "blake-hall": {
+      "year": "first",
+      "source": "https://www.lsu.edu/housing/options/index.php"
+    },
+    "broussard-hall": {
+      "year": "first",
+      "source": "https://www.lsu.edu/housing/options/index.php"
+    },
+    "camellia-hall": {
+      "year": "first",
+      "source": "https://www.lsu.edu/housing/options/index.php"
+    },
+    "cypress-hall": {
+      "year": "first",
+      "source": "https://www.lsu.edu/housing/options/index.php"
+    },
+    "evangeline-hall": {
+      "year": "first",
+      "source": "https://www.lsu.edu/housing/options/index.php"
+    },
+    "herget-hall": {
+      "year": "first",
+      "source": "https://www.lsu.edu/housing/options/index.php"
+    },
+    "highland-hall": {
+      "year": "first",
+      "source": "https://www.lsu.edu/housing/options/index.php"
+    },
+    "east-laville-hall": {
+      "year": "first",
+      "source": "https://www.lsu.edu/housing/options/index.php"
+    },
+    "west-laville-hall": {
+      "year": "first",
+      "source": "https://www.lsu.edu/housing/options/index.php"
+    },
+    "mcvoy-hall": {
+      "year": "first",
+      "source": "https://www.lsu.edu/housing/options/index.php"
+    },
+    "miller-hall": {
+      "year": "first",
+      "source": "https://www.lsu.edu/housing/options/index.php"
+    },
+    "north-hall": {
+      "year": "first",
+      "source": "https://www.lsu.edu/housing/options/index.php"
+    },
+    "beauregard-hall": {
+      "year": "first",
+      "source": "https://www.lsu.edu/housing/options/index.php"
+    },
+    "jackson-hall": {
+      "year": "first",
+      "source": "https://www.lsu.edu/housing/options/index.php"
+    },
+    "lejeune-hall": {
+      "year": "first",
+      "source": "https://www.lsu.edu/housing/options/index.php"
+    },
+    "taylor-hall": {
+      "year": "first",
+      "source": "https://www.lsu.edu/housing/options/index.php"
+    },
+    "south-hall": {
+      "year": "first",
+      "source": "https://www.lsu.edu/housing/options/index.php"
+    },
+    "spruce-hall": {
+      "year": "first",
+      "source": "https://www.lsu.edu/housing/options/index.php"
+    },
+    "west-hall": {
+      "year": "first",
+      "source": "https://www.lsu.edu/housing/options/index.php"
+    },
+    "annie-boyd-hall": {
+      "year": "upper",
+      "source": "https://www.lsu.edu/housing/options/index.php"
+    },
+    "cedar-hall": {
+      "year": "upper",
+      "source": "https://www.lsu.edu/housing/options/index.php"
+    },
+    "east-campus-apartments": {
+      "year": "upper",
+      "source": "https://www.lsu.edu/housing/options/index.php"
+    },
+    "west-campus-apartments": {
+      "year": "upper",
+      "source": "https://www.lsu.edu/housing/options/index.php"
+    },
+    "nicholson-gateway-apartments": {
+      "year": "upper",
+      "source": "https://www.lsu.edu/housing/options/index.php"
+    }
+  }
+}

@@ -1,0 +1,966 @@
+{
+ "collegeId": "ball-state",
+ "generatedAt": "2026-12-01T21:51:29.790Z",
+ "sources": [
+  {
+   "name": "© OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "license": "ODbL-1.0",
+   "use": "building names, footprints and entrances; the walking network",
+   "fetched": "2026-12-01"
+  },
+  {
+   "name": "Ball State University Campus Map, Campus Buildings list (bsu.edu/map/building-list), building codes in parentheses; points from each building's campus-map page",
+   "url": "https://www.bsu.edu/map/building-list",
+   "use": "building codes",
+   "read": "2026-12-01"
+  },
+  {
+   "name": "Ball State Housing and Residence Life: DeHority Complex and Noyer Complex hall pages",
+   "url": "https://www.bsu.edu/campuslife/housing/residence-halls",
+   "use": "first-year and upper-year tags (each hall's yearSource)"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.bsu.edu/campuslife/housing/residence-halls/dehority",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.bsu.edu/campuslife/housing/residence-halls/noyer",
+   "use": "year tag"
+  },
+  {
+   "name": "Manual fixes from the dev review page",
+   "url": "data/campus/overrides/ball-state.json",
+   "use": "manual pins, year tags, place codes and aliases"
+  }
+ ],
+ "bounds": [
+  -85.41836,
+  40.19601,
+  -85.40156,
+  40.21471
+ ],
+ "halls": [
+  {
+   "dormId": "beyerl-hall",
+   "name": "Beyerl Hall",
+   "lng": -85.408649,
+   "lat": 40.208735,
+   "pin": "manual",
+   "osm": "way/666002483",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "gym": {
+     "placeId": "lewellen-aquatic-center",
+     "minutes": 5.3
+    },
+    "library": {
+     "placeId": "bracken-library",
+     "minutes": 11.9
+    },
+    "dining": {
+     "placeId": "dining-services",
+     "minutes": 2.7
+    }
+   }
+  },
+  {
+   "dormId": "botsford-swinford-hall",
+   "name": "Botsford/Swinford Hall",
+   "lng": -85.409652,
+   "lat": 40.208116,
+   "pin": "name",
+   "osm": "way/665738127",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "gym": {
+     "placeId": "lewellen-aquatic-center",
+     "minutes": 5.7
+    },
+    "library": {
+     "placeId": "bracken-library",
+     "minutes": 12.3
+    },
+    "dining": {
+     "placeId": "dining-services",
+     "minutes": 3.1
+    }
+   }
+  },
+  {
+   "dormId": "dehority-complex",
+   "name": "DeHority Complex",
+   "lng": -85.403491,
+   "lat": 40.201186,
+   "pin": "name",
+   "osm": "way/30823175",
+   "year": "first",
+   "yearSource": "https://www.bsu.edu/campuslife/housing/residence-halls/dehority",
+   "near": {
+    "gym": {
+     "placeId": "jo-ann-gora-student-recreation-and-wellness-center",
+     "minutes": 8.6
+    },
+    "library": {
+     "placeId": "bracken-library",
+     "minutes": 6.2
+    },
+    "dining": {
+     "placeId": "dining-services",
+     "minutes": 14.3
+    }
+   }
+  },
+  {
+   "dormId": "kinghorn-hall",
+   "name": "Kinghorn Hall",
+   "lng": -85.402334,
+   "lat": 40.204623,
+   "pin": "name",
+   "osm": "way/124765139",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "gym": {
+     "placeId": "jo-ann-gora-student-recreation-and-wellness-center",
+     "minutes": 6.2
+    },
+    "library": {
+     "placeId": "bracken-library",
+     "minutes": 10
+    },
+    "dining": {
+     "placeId": "dining-services",
+     "minutes": 12.2
+    }
+   }
+  },
+  {
+   "dormId": "north-west-hall",
+   "name": "North West Hall",
+   "lng": -85.41095,
+   "lat": 40.20851,
+   "pin": "manual",
+   "osm": "way/952292087",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "gym": {
+     "placeId": "lewellen-aquatic-center",
+     "minutes": 8.2
+    },
+    "library": {
+     "placeId": "bracken-library",
+     "minutes": 14.7
+    },
+    "dining": {
+     "placeId": "dining-services",
+     "minutes": 4.7
+    }
+   }
+  },
+  {
+   "dormId": "noyer-complex",
+   "name": "Noyer Complex",
+   "lng": -85.405124,
+   "lat": 40.203447,
+   "pin": "name",
+   "osm": "way/30822679",
+   "year": "any",
+   "yearSource": "https://www.bsu.edu/campuslife/housing/residence-halls/noyer",
+   "near": {
+    "gym": {
+     "placeId": "jo-ann-gora-student-recreation-and-wellness-center",
+     "minutes": 3.6
+    },
+    "library": {
+     "placeId": "bracken-library",
+     "minutes": 3.5
+    },
+    "dining": {
+     "placeId": "dining-services",
+     "minutes": 9
+    }
+   }
+  },
+  {
+   "dormId": "park-hall",
+   "name": "Park Hall",
+   "lng": -85.403863,
+   "lat": 40.202102,
+   "pin": "name",
+   "osm": "way/30823108",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "gym": {
+     "placeId": "jo-ann-gora-student-recreation-and-wellness-center",
+     "minutes": 6.2
+    },
+    "library": {
+     "placeId": "bracken-library",
+     "minutes": 5.3
+    },
+    "dining": {
+     "placeId": "dining-services",
+     "minutes": 11.9
+    }
+   }
+  },
+  {
+   "dormId": "schmidt-wilson-hall",
+   "name": "Schmidt/Wilson Hall",
+   "lng": -85.41084,
+   "lat": 40.20792,
+   "pin": "manual",
+   "osm": "way/30824114",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "gym": {
+     "placeId": "lewellen-aquatic-center",
+     "minutes": 6.7
+    },
+    "library": {
+     "placeId": "bracken-library",
+     "minutes": 13
+    },
+    "dining": {
+     "placeId": "dining-services",
+     "minutes": 3
+    }
+   }
+  },
+  {
+   "dormId": "studebaker-east-hall",
+   "name": "Studebaker East Hall",
+   "lng": -85.40156,
+   "lat": 40.20347,
+   "pin": "name",
+   "osm": "way/30823349",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "gym": {
+     "placeId": "jo-ann-gora-student-recreation-and-wellness-center",
+     "minutes": 7
+    },
+    "library": {
+     "placeId": "bracken-library",
+     "minutes": 7.4
+    },
+    "dining": {
+     "placeId": "dining-services",
+     "minutes": 12.7
+    }
+   }
+  },
+  {
+   "dormId": "studebaker-west-complex",
+   "name": "Studebaker West Complex",
+   "lng": -85.40257,
+   "lat": 40.20346,
+   "pin": "manual",
+   "osm": "way/665752580",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "gym": {
+     "placeId": "jo-ann-gora-student-recreation-and-wellness-center",
+     "minutes": 6.1
+    },
+    "library": {
+     "placeId": "bracken-library",
+     "minutes": 6.5
+    },
+    "dining": {
+     "placeId": "dining-services",
+     "minutes": 11.9
+    }
+   }
+  },
+  {
+   "dormId": "woodworth-complex",
+   "name": "Woodworth Complex",
+   "lng": -85.405083,
+   "lat": 40.201277,
+   "pin": "name",
+   "osm": "way/30823147",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "gym": {
+     "placeId": "jo-ann-gora-student-recreation-and-wellness-center",
+     "minutes": 7.5
+    },
+    "library": {
+     "placeId": "bracken-library",
+     "minutes": 4.9
+    },
+    "dining": {
+     "placeId": "dining-services",
+     "minutes": 13.2
+    }
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "jo-ann-gora-student-recreation-and-wellness-center",
+   "name": "Jo Ann Gora Student Recreation and Wellness Center",
+   "short": "Jo Ann Gora Student Recreation and Wellness Center",
+   "kind": "gym",
+   "codes": [
+    "RC"
+   ],
+   "aliases": [],
+   "lng": -85.406063,
+   "lat": 40.205547,
+   "osm": "way/666003356"
+  },
+  {
+   "id": "art-and-journalism",
+   "name": "Art and Journalism",
+   "short": "Art and Journalism",
+   "kind": "academic",
+   "codes": [
+    "AJ"
+   ],
+   "aliases": [
+    "Art and Journalism Building",
+    "The Atrium"
+   ],
+   "lng": -85.40888,
+   "lat": 40.202375,
+   "osm": "way/30822287"
+  },
+  {
+   "id": "health-and-physical-activities",
+   "name": "Health and Physical Activities",
+   "short": "Health and Physical Activities",
+   "kind": "academic",
+   "codes": [
+    "HP"
+   ],
+   "aliases": [
+    "Health and Physical Activity Building"
+   ],
+   "lng": -85.406843,
+   "lat": 40.205754,
+   "osm": "way/666003355"
+  },
+  {
+   "id": "bracken-library",
+   "name": "Bracken Library",
+   "short": "Bracken Library",
+   "kind": "library",
+   "codes": [
+    "BL"
+   ],
+   "aliases": [
+    "Bookmark Café"
+   ],
+   "lng": -85.407113,
+   "lat": 40.202484,
+   "osm": "way/149464009"
+  },
+  {
+   "id": "cooper-science",
+   "name": "Cooper Science",
+   "short": "Cooper Science",
+   "kind": "academic",
+   "codes": [
+    "CS"
+   ],
+   "aliases": [
+    "Cooper Science Building"
+   ],
+   "lng": -85.411727,
+   "lat": 40.199896,
+   "osm": "way/30821619"
+  },
+  {
+   "id": "applied-technology",
+   "name": "Applied Technology",
+   "short": "Applied Technology",
+   "kind": "academic",
+   "codes": [
+    "AT"
+   ],
+   "aliases": [
+    "Applied Technology Building"
+   ],
+   "lng": -85.409152,
+   "lat": 40.200975,
+   "osm": "way/30822251"
+  },
+  {
+   "id": "burris-school",
+   "name": "Burris School",
+   "short": "Burris School",
+   "kind": "academic",
+   "codes": [
+    "BU"
+   ],
+   "aliases": [
+    "Burris Laboratory School"
+   ],
+   "lng": -85.412375,
+   "lat": 40.196733,
+   "osm": "way/30822017"
+  },
+  {
+   "id": "pittenger-student-center",
+   "name": "Pittenger Student Center",
+   "short": "Pittenger Student Center",
+   "kind": "academic",
+   "codes": [
+    "SC"
+   ],
+   "aliases": [
+    "L. A. Pittenger Student Center"
+   ],
+   "lng": -85.408945,
+   "lat": 40.197106,
+   "osm": "way/30821977"
+  },
+  {
+   "id": "ball-communication",
+   "name": "Ball Communication",
+   "short": "Ball Communication",
+   "kind": "academic",
+   "codes": [
+    "BC"
+   ],
+   "aliases": [
+    "Ball Communication Building"
+   ],
+   "lng": -85.408976,
+   "lat": 40.203252,
+   "osm": "way/30822735"
+  },
+  {
+   "id": "dining-services",
+   "name": "Dining Services",
+   "short": "North Dining Hall",
+   "kind": "dining",
+   "codes": [
+    "ND"
+   ],
+   "aliases": [
+    "North Dining Hall"
+   ],
+   "lng": -85.408956,
+   "lat": 40.207424,
+   "osm": "way/666001422"
+  },
+  {
+   "id": "robert-bell",
+   "name": "Robert Bell",
+   "short": "Robert Bell",
+   "kind": "academic",
+   "codes": [
+    "RB"
+   ],
+   "aliases": [
+    "Robert Bell Building"
+   ],
+   "lng": -85.408831,
+   "lat": 40.204345,
+   "osm": "way/30822186"
+  },
+  {
+   "id": "foundational-sciences",
+   "name": "Foundational Sciences",
+   "short": "Foundational Sciences",
+   "kind": "academic",
+   "codes": [
+    "FB"
+   ],
+   "aliases": [
+    "Foundational Sciences Building"
+   ],
+   "lng": -85.404841,
+   "lat": 40.198979,
+   "osm": "way/1010353184"
+  },
+  {
+   "id": "oakwood-building",
+   "name": "Oakwood Building",
+   "short": "Oakwood Building",
+   "kind": "academic",
+   "codes": [
+    "OW"
+   ],
+   "aliases": [],
+   "lng": -85.410616,
+   "lat": 40.214123,
+   "osm": "way/291965102"
+  },
+  {
+   "id": "whitinger-business",
+   "name": "Whitinger Business",
+   "short": "Whitinger Business",
+   "kind": "academic",
+   "codes": [
+    "WB"
+   ],
+   "aliases": [
+    "Whitinger Business Building"
+   ],
+   "lng": -85.406474,
+   "lat": 40.203482,
+   "osm": "way/30822768"
+  },
+  {
+   "id": "david-letterman-communications",
+   "name": "David Letterman Communications",
+   "short": "David Letterman Communications",
+   "kind": "academic",
+   "codes": [
+    "LB"
+   ],
+   "aliases": [
+    "David Letterman Communication and Media Building"
+   ],
+   "lng": -85.408997,
+   "lat": 40.203809,
+   "osm": "way/30822750"
+  },
+  {
+   "id": "health-professions",
+   "name": "Health Professions",
+   "short": "Health Professions",
+   "kind": "academic",
+   "codes": [
+    "HB"
+   ],
+   "aliases": [
+    "Health Professions Building"
+   ],
+   "lng": -85.40491,
+   "lat": 40.199943,
+   "osm": "way/779373355"
+  },
+  {
+   "id": "college-of-architecture-and-planning",
+   "name": "College of Architecture and Planning",
+   "short": "College of Architecture and Planning",
+   "kind": "academic",
+   "codes": [
+    "AB"
+   ],
+   "aliases": [
+    "Architecture Building"
+   ],
+   "lng": -85.406994,
+   "lat": 40.204492,
+   "osm": "way/770748768"
+  },
+  {
+   "id": "ball-gymnasium",
+   "name": "Ball Gymnasium",
+   "short": "Ball Gymnasium",
+   "kind": "gym",
+   "codes": [
+    "BG"
+   ],
+   "aliases": [],
+   "lng": -85.412328,
+   "lat": 40.199332,
+   "osm": "way/30821693"
+  },
+  {
+   "id": "alumni-center",
+   "name": "Alumni Center",
+   "short": "Alumni Center",
+   "kind": "academic",
+   "codes": [
+    "AL"
+   ],
+   "aliases": [],
+   "lng": -85.418363,
+   "lat": 40.214707,
+   "osm": "way/291963863"
+  },
+  {
+   "id": "emens-auditorium",
+   "name": "Emens Auditorium",
+   "short": "Emens Auditorium",
+   "kind": "academic",
+   "codes": [
+    "AU"
+   ],
+   "aliases": [],
+   "lng": -85.406942,
+   "lat": 40.201166,
+   "osm": "way/30822916"
+  },
+  {
+   "id": "north-quad",
+   "name": "North Quad",
+   "short": "North Quad",
+   "kind": "academic",
+   "codes": [
+    "NQ"
+   ],
+   "aliases": [
+    "North Quadrangle Building"
+   ],
+   "lng": -85.408699,
+   "lat": 40.199924,
+   "osm": "way/30821670"
+  },
+  {
+   "id": "hargreaves",
+   "name": "Hargreaves",
+   "short": "Hargreaves",
+   "kind": "academic",
+   "codes": [
+    "MU"
+   ],
+   "aliases": [
+    "Hargreaves Music Building"
+   ],
+   "lng": -85.407348,
+   "lat": 40.201239,
+   "osm": "way/30822878"
+  },
+  {
+   "id": "lewellen-aquatic-center",
+   "name": "Lewellen Aquatic Center",
+   "short": "Lewellen Aquatic Center",
+   "kind": "gym",
+   "codes": [
+    "LP"
+   ],
+   "aliases": [
+    "Lewellen Pool and Aquatic Center"
+   ],
+   "lng": -85.407447,
+   "lat": 40.205966,
+   "osm": "way/30823491"
+  },
+  {
+   "id": "fine-arts-building",
+   "name": "Fine Arts Building",
+   "short": "Fine Arts Building",
+   "kind": "academic",
+   "codes": [
+    "AR"
+   ],
+   "aliases": [
+    "Fine Arts Building and David Owsley Museum of Art"
+   ],
+   "lng": -85.410293,
+   "lat": 40.199861,
+   "osm": "way/30821636"
+  },
+  {
+   "id": "teachers-college",
+   "name": "Teachers College",
+   "short": "Teachers College",
+   "kind": "academic",
+   "codes": [
+    "TC"
+   ],
+   "aliases": [
+    "Teachers College Building"
+   ],
+   "lng": -85.408353,
+   "lat": 40.200898,
+   "osm": "way/30822168"
+  },
+  {
+   "id": "music-instruction",
+   "name": "Music Instruction",
+   "short": "Music Instruction",
+   "kind": "academic",
+   "codes": [
+    "MI"
+   ],
+   "aliases": [
+    "Music Instruction Building"
+   ],
+   "lng": -85.406846,
+   "lat": 40.199707,
+   "osm": "way/30821949"
+  },
+  {
+   "id": "arts-and-communcations",
+   "name": "Arts & Communcations",
+   "short": "Arts & Communcations",
+   "kind": "academic",
+   "codes": [
+    "AC"
+   ],
+   "aliases": [
+    "Arts and Communications Building"
+   ],
+   "lng": -85.406541,
+   "lat": 40.201227,
+   "osm": "way/30822938"
+  },
+  {
+   "id": "lucina-hall",
+   "name": "Lucina Hall",
+   "short": "Lucina Hall",
+   "kind": "academic",
+   "codes": [
+    "LU"
+   ],
+   "aliases": [],
+   "lng": -85.411364,
+   "lat": 40.198168,
+   "osm": "way/30821871"
+  },
+  {
+   "id": "university-theatre",
+   "name": "University Theatre",
+   "short": "University Theatre",
+   "kind": "academic",
+   "codes": [
+    "TH"
+   ],
+   "aliases": [],
+   "lng": -85.406952,
+   "lat": 40.201609,
+   "osm": "way/30822928"
+  },
+  {
+   "id": "administration",
+   "name": "Administration",
+   "short": "Administration",
+   "kind": "academic",
+   "codes": [
+    "AD"
+   ],
+   "aliases": [
+    "Administration Building"
+   ],
+   "lng": -85.40904,
+   "lat": 40.198303,
+   "osm": "way/30821717"
+  },
+  {
+   "id": "burkhardt-building",
+   "name": "Burkhardt Building",
+   "short": "Burkhardt Building",
+   "kind": "academic",
+   "codes": [
+    "BB"
+   ],
+   "aliases": [],
+   "lng": -85.408188,
+   "lat": 40.198861,
+   "osm": "way/30821924"
+  },
+  {
+   "id": "marina-bingham-hall",
+   "name": "Marina Bingham Hall",
+   "short": "Marina Bingham Hall",
+   "kind": "academic",
+   "codes": [
+    "MB"
+   ],
+   "aliases": [
+    "Maria Bingham Hall Medical Education Building"
+   ],
+   "lng": -85.413402,
+   "lat": 40.196014,
+   "osm": "way/291964591"
+  },
+  {
+   "id": "pruis-hall",
+   "name": "Pruis Hall",
+   "short": "Pruis Hall",
+   "kind": "academic",
+   "codes": [
+    "PH"
+   ],
+   "aliases": [],
+   "lng": -85.406313,
+   "lat": 40.201991,
+   "osm": "way/30823000"
+  },
+  {
+   "id": "marilyn-k-glick-center-for-glass",
+   "name": "Marilyn K. Glick Center for Glass",
+   "short": "Marilyn K. Glick Center for Glass",
+   "kind": "academic",
+   "codes": [
+    "GL"
+   ],
+   "aliases": [],
+   "lng": -85.416665,
+   "lat": 40.198675,
+   "osm": "way/255494558"
+  },
+  {
+   "id": "west-quad",
+   "name": "West Quad",
+   "short": "West Quad",
+   "kind": "academic",
+   "codes": [
+    "WQ"
+   ],
+   "aliases": [
+    "West Quad Building"
+   ],
+   "lng": -85.412831,
+   "lat": 40.198807,
+   "osm": "way/30821700"
+  },
+  {
+   "id": "elliott-hall",
+   "name": "Elliott Hall",
+   "short": "Elliott Hall",
+   "kind": "academic",
+   "codes": [
+    "EL"
+   ],
+   "aliases": [],
+   "lng": -85.410865,
+   "lat": 40.197003,
+   "osm": "way/30822154"
+  },
+  {
+   "id": "wood-health-center",
+   "name": "Wood Health Center",
+   "short": "Wood Health Center",
+   "kind": "academic",
+   "codes": [
+    "HC"
+   ],
+   "aliases": [
+    "Health Center, Amelia T. Wood"
+   ],
+   "lng": -85.403734,
+   "lat": 40.204608,
+   "osm": "way/30823205"
+  },
+  {
+   "id": "multicultural-center",
+   "name": "Multicultural Center",
+   "short": "Multicultural Center",
+   "kind": "academic",
+   "codes": [
+    "MC"
+   ],
+   "aliases": [
+    "Ice Cream Shop"
+   ],
+   "lng": -85.406173,
+   "lat": 40.202763,
+   "osm": "way/1047188564"
+  },
+  {
+   "id": "honors-building",
+   "name": "Honors Building",
+   "short": "Honors Building",
+   "kind": "academic",
+   "codes": [
+    "BA"
+   ],
+   "aliases": [
+    "Ball House",
+    "Edmund F. and Virginia B. Ball Honors House"
+   ],
+   "lng": -85.406024,
+   "lat": 40.199906,
+   "osm": "relation/20371611"
+  },
+  {
+   "id": "south-service-building-christy-woods-classroom",
+   "name": "South Service Building/Christy Woods Classroom",
+   "short": "South Service Building/Christy Woods Classroom",
+   "kind": "academic",
+   "codes": [
+    "SS"
+   ],
+   "aliases": [
+    "South Service/Christy Woods Office"
+   ],
+   "lng": -85.414323,
+   "lat": 40.198748,
+   "osm": "way/666013832"
+  },
+  {
+   "id": "sponsored-projects-administration",
+   "name": "Sponsored Projects Administration",
+   "short": "Sponsored Projects Administration",
+   "kind": "academic",
+   "codes": [
+    "RH"
+   ],
+   "aliases": [],
+   "lng": -85.410708,
+   "lat": 40.200567,
+   "osm": "way/30822848"
+  },
+  {
+   "id": "academy-house",
+   "name": "Academy House",
+   "short": "Academy House",
+   "kind": "academic",
+   "codes": [
+    "AY"
+   ],
+   "aliases": [
+    "Indiana Academy House"
+   ],
+   "lng": -85.411601,
+   "lat": 40.197342,
+   "osm": "way/30822010"
+  },
+  {
+   "id": "center-for-peace-and-conflict",
+   "name": "Center for Peace and Conflict",
+   "short": "Center for Peace and Conflict",
+   "kind": "academic",
+   "codes": [
+    "PE"
+   ],
+   "aliases": [
+    "Center for Peace and Conflict Studies"
+   ],
+   "lng": -85.407523,
+   "lat": 40.196133,
+   "osm": "way/666002098"
+  },
+  {
+   "id": "transfer-indiana",
+   "name": "Transfer Indiana",
+   "short": "Transfer Indiana",
+   "kind": "academic",
+   "codes": [
+    "AS"
+   ],
+   "aliases": [
+    "Transfer Indiana Group"
+   ],
+   "lng": -85.407531,
+   "lat": 40.196828,
+   "osm": "way/666002482"
+  },
+  {
+   "id": "shafer-tower",
+   "name": "Shafer Tower",
+   "short": "Shafer Tower",
+   "kind": "academic",
+   "codes": [
+    "SH"
+   ],
+   "aliases": [
+    "Shafer Bell Tower"
+   ],
+   "lng": -85.408005,
+   "lat": 40.2038,
+   "osm": "way/291964115"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+  "collegeId": "ball-state",
+  "area": {
+    "osm": "way/30811866",
+    "bbox": [
+      40.19482,
+      -85.4175,
+      40.2115,
+      -85.40105
+    ]
+  },
+  "areaNote": "OSM's main Ball State University outline, way/30811866 (amenity=university; about 40.1948-40.2258, -85.4247 to -85.4010), holds the Muncie campus: the academic core around the Quad and McKinley Avenue, all eleven residence halls, and the athletics fields and Anthony Apartments further north. Two small separate outlines (way/30822791 at Bracken House and way/779325257 by the Kitselman Center) hold no halls. The bbox is the outline's south part, from its southern edge to just north of North West Hall and Beyerl Hall (40.2115), and west to the Glick Center for Glass (-85.4175); centre about 40.2029, -85.4093. The halls stand between 40.2011 and 40.2090 (BSU campus-map points: Woodworth 40.20133, -85.40519; North West 40.20880, -85.41096). The stadium, golf, softball and baseball fields north of 40.2115 are outside this walking map.",
+  "walkMarginM": 400,
+  "walkingSpeed": 1.35,
+  "codes": {
+    "file": "scripts/campus/config/ball-state.codes.json"
+  },
+  "housing": {
+    "title": "Ball State Housing and Residence Life: DeHority Complex and Noyer Complex hall pages",
+    "url": "https://www.bsu.edu/campuslife/housing/residence-halls"
+  },
+  "years": {
+    "dehority-complex": {
+      "year": "first",
+      "source": "https://www.bsu.edu/campuslife/housing/residence-halls/dehority"
+    },
+    "noyer-complex": {
+      "year": "any",
+      "source": "https://www.bsu.edu/campuslife/housing/residence-halls/noyer"
+    }
+  }
+}

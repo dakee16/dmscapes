@@ -1,0 +1,1707 @@
+{
+ "collegeId": "lsu",
+ "generatedAt": "2026-12-01T21:55:42.281Z",
+ "sources": [
+  {
+   "name": "© OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "license": "ODbL-1.0",
+   "use": "building names, footprints and entrances; the walking network",
+   "fetched": "2026-12-01"
+  },
+  {
+   "name": "LSU Residential Life: Housing Options (first-year traditional halls, first-year residential colleges, upperclassman apartments and residence halls)",
+   "url": "https://www.lsu.edu/housing/options/index.php",
+   "use": "first-year and upper-year tags (each hall's yearSource)"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.lsu.edu/housing/options/index.php",
+   "use": "year tag"
+  },
+  {
+   "name": "Manual fixes from the dev review page",
+   "url": "data/campus/overrides/lsu.json",
+   "use": "manual pins, year tags, place codes and aliases"
+  }
+ ],
+ "bounds": [
+  -91.19332,
+  30.40377,
+  -91.16903,
+  30.42018
+ ],
+ "halls": [
+  {
+   "dormId": "acadian-hall",
+   "name": "Acadian Hall",
+   "lng": -91.175387,
+   "lat": 30.410179,
+   "pin": "name",
+   "osm": "way/155037481",
+   "year": "first",
+   "yearSource": "https://www.lsu.edu/housing/options/index.php",
+   "near": {
+    "gym": {
+     "placeId": "lsu-student-recreation-center",
+     "minutes": 15.7
+    },
+    "library": {
+     "placeId": "middleton-library",
+     "minutes": 11.2
+    },
+    "dining": {
+     "placeId": "459-commons-dining-hall",
+     "minutes": 4.1
+    }
+   }
+  },
+  {
+   "dormId": "annie-boyd-hall",
+   "name": "Annie Boyd Hall",
+   "lng": -91.175024,
+   "lat": 30.411811,
+   "pin": "manual",
+   "osm": "way/182059678",
+   "year": "upper",
+   "yearSource": "https://www.lsu.edu/housing/options/index.php",
+   "near": {
+    "gym": {
+     "placeId": "lsu-student-recreation-center",
+     "minutes": 11.3
+    },
+    "library": {
+     "placeId": "middleton-library",
+     "minutes": 9.6
+    },
+    "dining": {
+     "placeId": "459-commons-dining-hall",
+     "minutes": 5.9
+    }
+   }
+  },
+  {
+   "dormId": "azalea-hall",
+   "name": "Azalea Hall",
+   "lng": -91.171942,
+   "lat": 30.41134,
+   "pin": "name",
+   "osm": "way/864495032",
+   "year": "first",
+   "yearSource": "https://www.lsu.edu/housing/options/index.php",
+   "near": {
+    "gym": {
+     "placeId": "lsu-student-recreation-center",
+     "minutes": 8.7
+    },
+    "library": {
+     "placeId": "middleton-library",
+     "minutes": 13.6
+    },
+    "dining": {
+     "placeId": "459-commons-dining-hall",
+     "minutes": 6.2
+    }
+   }
+  },
+  {
+   "dormId": "blake-hall",
+   "name": "Blake Hall",
+   "lng": -91.174414,
+   "lat": 30.409797,
+   "pin": "name",
+   "osm": "way/155037488",
+   "year": "first",
+   "yearSource": "https://www.lsu.edu/housing/options/index.php",
+   "near": {
+    "gym": {
+     "placeId": "lsu-student-recreation-center",
+     "minutes": 13.3
+    },
+    "library": {
+     "placeId": "middleton-library",
+     "minutes": 12.2
+    },
+    "dining": {
+     "placeId": "459-commons-dining-hall",
+     "minutes": 4.1
+    }
+   }
+  },
+  {
+   "dormId": "broussard-hall",
+   "name": "Broussard Hall",
+   "lng": -91.182779,
+   "lat": 30.416959,
+   "pin": "manual",
+   "osm": "relation/14671564",
+   "year": "first",
+   "yearSource": "https://www.lsu.edu/housing/options/index.php",
+   "near": {
+    "gym": {
+     "placeId": "lsu-student-recreation-center",
+     "minutes": 25.3
+    },
+    "library": {
+     "placeId": "hill-memorial-library",
+     "minutes": 4.8
+    },
+    "dining": {
+     "placeId": "the-five",
+     "minutes": 6.3
+    }
+   }
+  },
+  {
+   "dormId": "camellia-hall",
+   "name": "Camellia Hall",
+   "lng": -91.172912,
+   "lat": 30.41058,
+   "pin": "name",
+   "osm": "way/864495031",
+   "year": "first",
+   "yearSource": "https://www.lsu.edu/housing/options/index.php",
+   "near": {
+    "gym": {
+     "placeId": "lsu-student-recreation-center",
+     "minutes": 9.8
+    },
+    "library": {
+     "placeId": "middleton-library",
+     "minutes": 13.5
+    },
+    "dining": {
+     "placeId": "459-commons-dining-hall",
+     "minutes": 5.1
+    }
+   }
+  },
+  {
+   "dormId": "cedar-hall",
+   "name": "Cedar Hall",
+   "lng": -91.18166,
+   "lat": 30.41898,
+   "pin": "manual",
+   "osm": null,
+   "year": "upper",
+   "yearSource": "https://www.lsu.edu/housing/options/index.php",
+   "near": {
+    "gym": {
+     "placeId": "lsu-student-recreation-center",
+     "minutes": 29.8
+    },
+    "library": {
+     "placeId": "hill-memorial-library",
+     "minutes": 9.7
+    },
+    "dining": {
+     "placeId": "the-five",
+     "minutes": 5.8
+    }
+   }
+  },
+  {
+   "dormId": "cypress-hall",
+   "name": "Cypress Hall",
+   "lng": -91.180614,
+   "lat": 30.418014,
+   "pin": "name",
+   "osm": "way/729447127",
+   "year": "first",
+   "yearSource": "https://www.lsu.edu/housing/options/index.php",
+   "near": {
+    "gym": {
+     "placeId": "lsu-student-recreation-center",
+     "minutes": 27.3
+    },
+    "library": {
+     "placeId": "hill-memorial-library",
+     "minutes": 7.2
+    },
+    "dining": {
+     "placeId": "the-five",
+     "minutes": 3.2
+    }
+   }
+  },
+  {
+   "dormId": "evangeline-hall",
+   "name": "Evangeline Hall",
+   "lng": -91.174426,
+   "lat": 30.412149,
+   "pin": "name",
+   "osm": "way/182058842",
+   "year": "first",
+   "yearSource": "https://www.lsu.edu/housing/options/index.php",
+   "near": {
+    "gym": {
+     "placeId": "lsu-student-recreation-center",
+     "minutes": 11.8
+    },
+    "library": {
+     "placeId": "middleton-library",
+     "minutes": 9.2
+    },
+    "dining": {
+     "placeId": "459-commons-dining-hall",
+     "minutes": 6.6
+    }
+   }
+  },
+  {
+   "dormId": "herget-hall",
+   "name": "Herget Hall",
+   "lng": -91.17232,
+   "lat": 30.409606,
+   "pin": "manual",
+   "osm": "way/155037414",
+   "year": "first",
+   "yearSource": "https://www.lsu.edu/housing/options/index.php",
+   "near": {
+    "gym": {
+     "placeId": "lsu-student-recreation-center",
+     "minutes": 11.1
+    },
+    "library": {
+     "placeId": "middleton-library",
+     "minutes": 14.7
+    },
+    "dining": {
+     "placeId": "459-commons-dining-hall",
+     "minutes": 4.5
+    }
+   }
+  },
+  {
+   "dormId": "highland-hall",
+   "name": "Highland Hall",
+   "lng": -91.175059,
+   "lat": 30.412453,
+   "pin": "name",
+   "osm": "way/182059680",
+   "year": "first",
+   "yearSource": "https://www.lsu.edu/housing/options/index.php",
+   "near": {
+    "gym": {
+     "placeId": "lsu-student-recreation-center",
+     "minutes": 12.7
+    },
+    "library": {
+     "placeId": "middleton-library",
+     "minutes": 8.2
+    },
+    "dining": {
+     "placeId": "459-commons-dining-hall",
+     "minutes": 7.9
+    }
+   }
+  },
+  {
+   "dormId": "east-laville-hall",
+   "name": "East Laville Hall",
+   "lng": -91.173801,
+   "lat": 30.411,
+   "pin": "name",
+   "osm": "way/155037356",
+   "year": "first",
+   "yearSource": "https://www.lsu.edu/housing/options/index.php",
+   "near": {
+    "gym": {
+     "placeId": "lsu-student-recreation-center",
+     "minutes": 10.5
+    },
+    "library": {
+     "placeId": "middleton-library",
+     "minutes": 11.1
+    },
+    "dining": {
+     "placeId": "459-commons-dining-hall",
+     "minutes": 6
+    }
+   }
+  },
+  {
+   "dormId": "west-laville-hall",
+   "name": "West Laville Hall",
+   "lng": -91.174811,
+   "lat": 30.410992,
+   "pin": "name",
+   "osm": "way/155037360",
+   "year": "first",
+   "yearSource": "https://www.lsu.edu/housing/options/index.php",
+   "near": {
+    "gym": {
+     "placeId": "lsu-student-recreation-center",
+     "minutes": 12.5
+    },
+    "library": {
+     "placeId": "middleton-library",
+     "minutes": 10.3
+    },
+    "dining": {
+     "placeId": "459-commons-dining-hall",
+     "minutes": 4.4
+    }
+   }
+  },
+  {
+   "dormId": "mcvoy-hall",
+   "name": "McVoy Hall",
+   "lng": -91.173493,
+   "lat": 30.41005,
+   "pin": "name",
+   "osm": "way/155037400",
+   "year": "first",
+   "yearSource": "https://www.lsu.edu/housing/options/index.php",
+   "near": {
+    "gym": {
+     "placeId": "lsu-student-recreation-center",
+     "minutes": 12.4
+    },
+    "library": {
+     "placeId": "middleton-library",
+     "minutes": 13.4
+    },
+    "dining": {
+     "placeId": "459-commons-dining-hall",
+     "minutes": 3.2
+    }
+   }
+  },
+  {
+   "dormId": "miller-hall",
+   "name": "Miller Hall",
+   "lng": -91.171291,
+   "lat": 30.409565,
+   "pin": "name",
+   "osm": "way/155037354",
+   "year": "first",
+   "yearSource": "https://www.lsu.edu/housing/options/index.php",
+   "near": {
+    "gym": {
+     "placeId": "lsu-student-recreation-center",
+     "minutes": 10.1
+    },
+    "library": {
+     "placeId": "middleton-library",
+     "minutes": 16
+    },
+    "dining": {
+     "placeId": "459-commons-dining-hall",
+     "minutes": 5.7
+    }
+   }
+  },
+  {
+   "dormId": "north-hall",
+   "name": "North Hall",
+   "lng": -91.183742,
+   "lat": 30.416729,
+   "pin": "name",
+   "osm": "way/425651121",
+   "year": "first",
+   "yearSource": "https://www.lsu.edu/housing/options/index.php",
+   "near": {
+    "gym": {
+     "placeId": "lsu-student-recreation-center",
+     "minutes": 26.2
+    },
+    "library": {
+     "placeId": "hill-memorial-library",
+     "minutes": 5.7
+    },
+    "dining": {
+     "placeId": "the-five",
+     "minutes": 7.2
+    }
+   }
+  },
+  {
+   "dormId": "beauregard-hall",
+   "name": "Beauregard Hall (Pentagon)",
+   "lng": -91.181405,
+   "lat": 30.416224,
+   "pin": "name",
+   "osm": "way/155037402",
+   "year": "first",
+   "yearSource": "https://www.lsu.edu/housing/options/index.php",
+   "near": {
+    "gym": {
+     "placeId": "lsu-student-recreation-center",
+     "minutes": 23.9
+    },
+    "library": {
+     "placeId": "hill-memorial-library",
+     "minutes": 3.5
+    },
+    "dining": {
+     "placeId": "the-five",
+     "minutes": 2.5
+    }
+   }
+  },
+  {
+   "dormId": "jackson-hall",
+   "name": "Jackson Hall (Pentagon)",
+   "lng": -91.18156,
+   "lat": 30.41673,
+   "pin": "name",
+   "osm": "way/155037409",
+   "year": "first",
+   "yearSource": "https://www.lsu.edu/housing/options/index.php",
+   "near": {
+    "gym": {
+     "placeId": "lsu-student-recreation-center",
+     "minutes": 24.3
+    },
+    "library": {
+     "placeId": "hill-memorial-library",
+     "minutes": 4.1
+    },
+    "dining": {
+     "placeId": "the-five",
+     "minutes": 2.4
+    }
+   }
+  },
+  {
+   "dormId": "lejeune-hall",
+   "name": "LeJeune Hall (Pentagon)",
+   "lng": -91.182168,
+   "lat": 30.416707,
+   "pin": "name",
+   "osm": "way/155037465",
+   "year": "first",
+   "yearSource": "https://www.lsu.edu/housing/options/index.php",
+   "near": {
+    "gym": {
+     "placeId": "lsu-student-recreation-center",
+     "minutes": 24.9
+    },
+    "library": {
+     "placeId": "hill-memorial-library",
+     "minutes": 4.4
+    },
+    "dining": {
+     "placeId": "the-five",
+     "minutes": 3.2
+    }
+   }
+  },
+  {
+   "dormId": "taylor-hall",
+   "name": "Taylor Hall (Pentagon)",
+   "lng": -91.182283,
+   "lat": 30.416188,
+   "pin": "manual",
+   "osm": "way/155037418",
+   "year": "first",
+   "yearSource": "https://www.lsu.edu/housing/options/index.php",
+   "near": {
+    "gym": {
+     "placeId": "lsu-student-recreation-center",
+     "minutes": 24.6
+    },
+    "library": {
+     "placeId": "hill-memorial-library",
+     "minutes": 4.2
+    },
+    "dining": {
+     "placeId": "the-five",
+     "minutes": 3.4
+    }
+   }
+  },
+  {
+   "dormId": "south-hall",
+   "name": "South Hall",
+   "lng": -91.183043,
+   "lat": 30.415758,
+   "pin": "name",
+   "osm": "way/155037355",
+   "year": "first",
+   "yearSource": "https://www.lsu.edu/housing/options/index.php",
+   "near": {
+    "gym": {
+     "placeId": "lsu-student-recreation-center",
+     "minutes": 24.4
+    },
+    "library": {
+     "placeId": "hill-memorial-library",
+     "minutes": 3.8
+    },
+    "dining": {
+     "placeId": "the-five",
+     "minutes": 5.3
+    }
+   }
+  },
+  {
+   "dormId": "spruce-hall",
+   "name": "Spruce Hall",
+   "lng": -91.180748,
+   "lat": 30.41903,
+   "pin": "name",
+   "osm": "way/729447128",
+   "year": "first",
+   "yearSource": "https://www.lsu.edu/housing/options/index.php",
+   "near": {
+    "gym": {
+     "placeId": "lsu-student-recreation-center",
+     "minutes": 30
+    },
+    "library": {
+     "placeId": "hill-memorial-library",
+     "minutes": 9.9
+    },
+    "dining": {
+     "placeId": "the-five",
+     "minutes": 6
+    }
+   }
+  },
+  {
+   "dormId": "west-hall",
+   "name": "West Hall",
+   "lng": -91.183712,
+   "lat": 30.416013,
+   "pin": "name",
+   "osm": "way/155037343",
+   "year": "first",
+   "yearSource": "https://www.lsu.edu/housing/options/index.php",
+   "near": {
+    "gym": {
+     "placeId": "lsu-student-recreation-center",
+     "minutes": 25.2
+    },
+    "library": {
+     "placeId": "hill-memorial-library",
+     "minutes": 4.6
+    },
+    "dining": {
+     "placeId": "the-five",
+     "minutes": 6.1
+    }
+   }
+  },
+  {
+   "dormId": "east-campus-apartments",
+   "name": "East Campus Apartments",
+   "lng": -91.173096,
+   "lat": 30.412565,
+   "pin": "manual",
+   "osm": "way/155026660",
+   "year": "upper",
+   "yearSource": "https://www.lsu.edu/housing/options/index.php",
+   "near": {
+    "gym": {
+     "placeId": "lsu-student-recreation-center",
+     "minutes": 10.7
+    },
+    "library": {
+     "placeId": "middleton-library",
+     "minutes": 13.2
+    },
+    "dining": {
+     "placeId": "459-commons-dining-hall",
+     "minutes": 6.9
+    }
+   }
+  },
+  {
+   "dormId": "west-campus-apartments",
+   "name": "West Campus Apartments",
+   "lng": -91.182517,
+   "lat": 30.418402,
+   "pin": "manual",
+   "osm": "way/155037353",
+   "year": "upper",
+   "yearSource": "https://www.lsu.edu/housing/options/index.php",
+   "near": {
+    "gym": {
+     "placeId": "lsu-student-recreation-center",
+     "minutes": 27.2
+    },
+    "library": {
+     "placeId": "hill-memorial-library",
+     "minutes": 7.1
+    },
+    "dining": {
+     "placeId": "the-five",
+     "minutes": 2.6
+    }
+   }
+  },
+  {
+   "dormId": "nicholson-gateway-apartments",
+   "name": "Nicholson Gateway Apartments",
+   "lng": -91.18807,
+   "lat": 30.41596,
+   "pin": "manual",
+   "osm": null,
+   "year": "upper",
+   "yearSource": "https://www.lsu.edu/housing/options/index.php",
+   "near": {
+    "gym": {
+     "placeId": "lsu-student-recreation-center",
+     "minutes": 34.4
+    },
+    "library": {
+     "placeId": "hill-memorial-library",
+     "minutes": 14.4
+    },
+    "dining": {
+     "placeId": "the-five",
+     "minutes": 18.4
+    }
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "veterinary-medicine",
+   "name": "Veterinary Medicine",
+   "short": "Veterinary Medicine",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.193325,
+   "lat": 30.413693,
+   "osm": "relation/6229155"
+  },
+  {
+   "id": "patrick-f-taylor-hall",
+   "name": "Patrick F. Taylor Hall",
+   "short": "Patrick F. Taylor Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.179873,
+   "lat": 30.407722,
+   "osm": "way/155026599"
+  },
+  {
+   "id": "lsu-student-recreation-center",
+   "name": "LSU Student Recreation Center",
+   "short": "LSU Student Recreation Center",
+   "kind": "gym",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.169074,
+   "lat": 30.410721,
+   "osm": "way/155037363"
+  },
+  {
+   "id": "lsu-student-union",
+   "name": "LSU Student Union",
+   "short": "LSU Student Union",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.177089,
+   "lat": 30.412649,
+   "osm": "way/155037367"
+  },
+  {
+   "id": "livestock-exhibit-building-show-facility-2",
+   "name": "Livestock Exhibit Building - Show Facility 2",
+   "short": "Livestock Exhibit Building - Show Facility 2",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.173236,
+   "lat": 30.407486,
+   "osm": "way/155026628"
+  },
+  {
+   "id": "university-lab-school",
+   "name": "University Lab School",
+   "short": "University Lab School",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.172735,
+   "lat": 30.414732,
+   "osm": "way/155026789"
+  },
+  {
+   "id": "paul-m-hebert-law-center",
+   "name": "Paul M. Hebert Law Center",
+   "short": "Paul M. Hebert Law Center",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.175183,
+   "lat": 30.414472,
+   "osm": "way/155026740"
+  },
+  {
+   "id": "energy-coast-and-environment-building",
+   "name": "Energy, Coast and Environment Building",
+   "short": "Energy, Coast and Environment Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.183932,
+   "lat": 30.408758,
+   "osm": "way/155037362"
+  },
+  {
+   "id": "john-m-parker-agriculture-center",
+   "name": "John M. Parker Agriculture Center",
+   "short": "John M. Parker Agriculture Center",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.174473,
+   "lat": 30.407395,
+   "osm": "way/155026586"
+  },
+  {
+   "id": "middleton-library",
+   "name": "Middleton Library",
+   "short": "Middleton Library",
+   "kind": "library",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.180095,
+   "lat": 30.414431,
+   "osm": "way/155026562"
+  },
+  {
+   "id": "e-j-ourso-college-of-business",
+   "name": "E. J. Ourso College of Business",
+   "short": "Business Education Complex",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [
+    "Business Education Complex",
+    "BEC"
+   ],
+   "lng": -91.178573,
+   "lat": 30.407295,
+   "osm": "relation/6323752"
+  },
+  {
+   "id": "engineering-laboratory-annex-building",
+   "name": "Engineering Laboratory Annex Building",
+   "short": "Engineering Laboratory Annex Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.181639,
+   "lat": 30.407832,
+   "osm": "way/425641647"
+  },
+  {
+   "id": "life-sciences-building",
+   "name": "Life Sciences Building",
+   "short": "Life Sciences Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.177166,
+   "lat": 30.411024,
+   "osm": "way/155026736"
+  },
+  {
+   "id": "nicholson-hall",
+   "name": "Nicholson Hall",
+   "short": "Nicholson Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.178939,
+   "lat": 30.412501,
+   "osm": "way/727209494"
+  },
+  {
+   "id": "music-and-dramatic-arts",
+   "name": "Music and Dramatic Arts",
+   "short": "Music and Dramatic Arts",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.179523,
+   "lat": 30.416373,
+   "osm": "way/155026739"
+  },
+  {
+   "id": "coates-hall",
+   "name": "Coates Hall",
+   "short": "Coates Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.179043,
+   "lat": 30.413178,
+   "osm": "way/155026552"
+  },
+  {
+   "id": "engineering-shops",
+   "name": "Engineering Shops",
+   "short": "Engineering Shops",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.179942,
+   "lat": 30.4113,
+   "osm": "way/155026553"
+  },
+  {
+   "id": "howe-russell-kniffen-geoscience-complex",
+   "name": "Howe-Russell-Kniffen Geoscience Complex",
+   "short": "Howe-Russell-Kniffen Geoscience Complex",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.178593,
+   "lat": 30.41178,
+   "osm": "way/155026540"
+  },
+  {
+   "id": "ruffin-g-pleasant-hall",
+   "name": "Ruffin G. Pleasant Hall",
+   "short": "Ruffin G. Pleasant Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.177632,
+   "lat": 30.416836,
+   "osm": "way/155026791"
+  },
+  {
+   "id": "digital-media-center",
+   "name": "Digital Media Center",
+   "short": "Digital Media Center",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.172404,
+   "lat": 30.407427,
+   "osm": "way/339601546"
+  },
+  {
+   "id": "university-administration",
+   "name": "University Administration",
+   "short": "University Administration",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.169365,
+   "lat": 30.414718,
+   "osm": "relation/2082939"
+  },
+  {
+   "id": "renewable-natural-resources-building",
+   "name": "Renewable Natural Resources Building",
+   "short": "Renewable Natural Resources Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.176142,
+   "lat": 30.406495,
+   "osm": "way/155026638"
+  },
+  {
+   "id": "the-five",
+   "name": "The Five",
+   "short": "The 5",
+   "kind": "dining",
+   "codes": [],
+   "aliases": [
+    "The 5 Dining Hall",
+    "The 5"
+   ],
+   "lng": -91.181821,
+   "lat": 30.417386,
+   "osm": "way/155026673"
+  },
+  {
+   "id": "fred-c-frey-computing-services-center",
+   "name": "Fred C. Frey Computing Services Center",
+   "short": "Fred C. Frey Computing Services Center",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.177389,
+   "lat": 30.409799,
+   "osm": "way/155026774"
+  },
+  {
+   "id": "agricultural-chemistry-lab",
+   "name": "Agricultural Chemistry Lab",
+   "short": "Agricultural Chemistry Lab",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.174912,
+   "lat": 30.406555,
+   "osm": "way/155026735"
+  },
+  {
+   "id": "military-science-aerospace-studies",
+   "name": "Military Science Aerospace Studies",
+   "short": "Military Science Aerospace Studies",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.182074,
+   "lat": 30.409679,
+   "osm": "way/155037366"
+  },
+  {
+   "id": "our-lady-of-the-lake-health-interdisciplinary-science-building",
+   "name": "Our Lady of the Lake Health Interdisciplinary Science Building",
+   "short": "Our Lady of the Lake Health Interdisciplinary Science Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.178387,
+   "lat": 30.409909,
+   "osm": "way/1550857012"
+  },
+  {
+   "id": "madison-b-sturgis-hall",
+   "name": "Madison B. Sturgis Hall",
+   "short": "Madison B. Sturgis Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.176962,
+   "lat": 30.407312,
+   "osm": "way/155026906"
+  },
+  {
+   "id": "allen-hall",
+   "name": "Allen Hall",
+   "short": "Allen Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.180845,
+   "lat": 30.413859,
+   "osm": "way/425641654"
+  },
+  {
+   "id": "animal-and-food-science-laboratory",
+   "name": "Animal And Food Science Laboratory",
+   "short": "Animal And Food Science Laboratory",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.179009,
+   "lat": 30.41034,
+   "osm": "way/657019382"
+  },
+  {
+   "id": "howe-russell-geosciences-complex",
+   "name": "Howe Russell Geosciences Complex",
+   "short": "Howe Russell Geosciences Complex",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.17922,
+   "lat": 30.411814,
+   "osm": "way/155026554"
+  },
+  {
+   "id": "school-of-music",
+   "name": "School of Music",
+   "short": "School of Music",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.17841,
+   "lat": 30.41679,
+   "osm": "way/425641658"
+  },
+  {
+   "id": "s-knapp-hall",
+   "name": "S. Knapp Hall",
+   "short": "S. Knapp Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.176663,
+   "lat": 30.40979,
+   "osm": "way/155026914"
+  },
+  {
+   "id": "huey-p-long-fieldhouse",
+   "name": "Huey P. Long Fieldhouse",
+   "short": "Huey P. Long Fieldhouse",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.183063,
+   "lat": 30.414872,
+   "osm": "way/155026565"
+  },
+  {
+   "id": "art-and-design",
+   "name": "Art and Design",
+   "short": "Julian T. White Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [
+    "Julian T. White Hall",
+    "Design Building"
+   ],
+   "lng": -91.18093,
+   "lat": 30.411785,
+   "osm": "way/155026546"
+  },
+  {
+   "id": "julian-c-miller-hall-horticulture",
+   "name": "Julian C. Miller Hall (Horticulture)",
+   "short": "Julian C. Miller Hall (Horticulture)",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.176493,
+   "lat": 30.408336,
+   "osm": "way/155026680"
+  },
+  {
+   "id": "peabody-hall",
+   "name": "Peabody Hall",
+   "short": "Peabody Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.180841,
+   "lat": 30.414948,
+   "osm": "way/155037336"
+  },
+  {
+   "id": "louisiana-emerging-technology-center",
+   "name": "Louisiana Emerging Technology Center",
+   "short": "Louisiana Emerging Technology Center",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.171765,
+   "lat": 30.407344,
+   "osm": "way/155026737"
+  },
+  {
+   "id": "foster-hall",
+   "name": "Foster Hall",
+   "short": "Foster Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.180126,
+   "lat": 30.415369,
+   "osm": "way/155026539"
+  },
+  {
+   "id": "tureaud-hall",
+   "name": "Tureaud Hall",
+   "short": "Tureaud Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.179094,
+   "lat": 30.40973,
+   "osm": "way/155026724"
+  },
+  {
+   "id": "efferson-hall-lsu-agricultural-center",
+   "name": "Efferson Hall (LSU Agricultural Center)",
+   "short": "Efferson Hall (LSU Agricultural Center)",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.17365,
+   "lat": 30.405259,
+   "osm": "way/155026569"
+  },
+  {
+   "id": "union-theater",
+   "name": "Union Theater",
+   "short": "Union Theater",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.177818,
+   "lat": 30.412814,
+   "osm": "way/863392085"
+  },
+  {
+   "id": "human-ecology",
+   "name": "Human Ecology",
+   "short": "Human Ecology",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.178284,
+   "lat": 30.410778,
+   "osm": "way/155026754"
+  },
+  {
+   "id": "himes-hall",
+   "name": "Himes Hall",
+   "short": "Himes Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.179353,
+   "lat": 30.413897,
+   "osm": "way/155026535"
+  },
+  {
+   "id": "building-306-gourrier",
+   "name": "Building 306 - Gourrier",
+   "short": "Building 306 - Gourrier",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.177664,
+   "lat": 30.404081,
+   "osm": "way/425641665"
+  },
+  {
+   "id": "louisiana-transportation-research-center",
+   "name": "Louisiana Transportation Research Center",
+   "short": "Louisiana Transportation Research Center",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.178446,
+   "lat": 30.404255,
+   "osm": "way/155037339"
+  },
+  {
+   "id": "459-commons-dining-hall",
+   "name": "459 Commons Dining Hall",
+   "short": "459 Commons Dining Hall",
+   "kind": "dining",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.174271,
+   "lat": 30.410493,
+   "osm": "way/155037351"
+  },
+  {
+   "id": "hatcher-hall",
+   "name": "Hatcher Hall",
+   "short": "Hatcher Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.182212,
+   "lat": 30.412296,
+   "osm": "way/155037359"
+  },
+  {
+   "id": "chemistry-and-materials-building",
+   "name": "Chemistry & Materials Building",
+   "short": "Chemistry & Materials Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.176606,
+   "lat": 30.410398,
+   "osm": "way/425641652"
+  },
+  {
+   "id": "engineering-research-and-development-erad-building",
+   "name": "Engineering, Research, and Development (ERAD) Building",
+   "short": "Engineering, Research, and Development (ERAD) Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.180887,
+   "lat": 30.409396,
+   "osm": "way/155026743"
+  },
+  {
+   "id": "a-r-choppin-hall-chemistry",
+   "name": "A. R. Choppin Hall - Chemistry",
+   "short": "A. R. Choppin Hall - Chemistry",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.177208,
+   "lat": 30.410391,
+   "osm": "way/155026901"
+  },
+  {
+   "id": "locket-hall",
+   "name": "Locket Hall",
+   "short": "Lockett Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [
+    "Lockett Hall"
+   ],
+   "lng": -91.18176,
+   "lat": 30.413322,
+   "osm": "way/155026561"
+  },
+  {
+   "id": "hill-memorial-library",
+   "name": "Hill Memorial Library",
+   "short": "Hill Memorial Library",
+   "kind": "library",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.181478,
+   "lat": 30.414379,
+   "osm": "way/155026537"
+  },
+  {
+   "id": "lod-cook-alumni-center",
+   "name": "Lod Cook Alumni Center",
+   "short": "Lod Cook Alumni Center",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.169028,
+   "lat": 30.413748,
+   "osm": "way/157935006"
+  },
+  {
+   "id": "tiger-band-hall",
+   "name": "Tiger Band Hall",
+   "short": "Tiger Band Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.179234,
+   "lat": 30.420175,
+   "osm": "way/466208350"
+  },
+  {
+   "id": "hodges-hall",
+   "name": "Hodges Hall",
+   "short": "Hodges Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.182488,
+   "lat": 30.412928,
+   "osm": "way/155037365"
+  },
+  {
+   "id": "electrical-engineering-building",
+   "name": "Electrical Engineering Building",
+   "short": "Electrical Engineering Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.180409,
+   "lat": 30.410571,
+   "osm": "way/155026759"
+  },
+  {
+   "id": "woodin-hall",
+   "name": "Woodin Hall",
+   "short": "Woodin Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.180704,
+   "lat": 30.41234,
+   "osm": "way/155026533"
+  },
+  {
+   "id": "reilly-theatre-swine-palace",
+   "name": "Reilly Theatre Swine Palace",
+   "short": "Reilly Theatre Swine Palace",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.177368,
+   "lat": 30.407932,
+   "osm": "way/155026738"
+  },
+  {
+   "id": "johnston-hall",
+   "name": "Johnston Hall",
+   "short": "Johnston Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.181923,
+   "lat": 30.411669,
+   "osm": "way/155037357"
+  },
+  {
+   "id": "thomas-boyd-hall",
+   "name": "Thomas Boyd Hall",
+   "short": "Thomas Boyd Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.179329,
+   "lat": 30.415045,
+   "osm": "way/155026560"
+  },
+  {
+   "id": "louisiana-transportation-training-center",
+   "name": "Louisiana Transportation Training Center",
+   "short": "Louisiana Transportation Training Center",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.179306,
+   "lat": 30.404228,
+   "osm": "way/155037341"
+  },
+  {
+   "id": "wilson-laboratories",
+   "name": "Wilson Laboratories",
+   "short": "Wilson Laboratories",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.176915,
+   "lat": 30.4089,
+   "osm": "way/155026899"
+  },
+  {
+   "id": "ingram-hall",
+   "name": "Ingram Hall",
+   "short": "Ingram Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.177732,
+   "lat": 30.408337,
+   "osm": "way/155026726"
+  },
+  {
+   "id": "journalism-building",
+   "name": "Journalism Building",
+   "short": "Journalism Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.182752,
+   "lat": 30.413532,
+   "osm": "way/425641653"
+  },
+  {
+   "id": "stubbs-hall",
+   "name": "Stubbs Hall",
+   "short": "Stubbs Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.180731,
+   "lat": 30.41322,
+   "osm": "way/156100189"
+  },
+  {
+   "id": "audubon-hall",
+   "name": "Audubon Hall",
+   "short": "Audubon Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.180711,
+   "lat": 30.412694,
+   "osm": "way/156100171"
+  },
+  {
+   "id": "sea-grant-building",
+   "name": "Sea Grant Building",
+   "short": "Sea Grant Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.182398,
+   "lat": 30.408517,
+   "osm": "way/155037345"
+  },
+  {
+   "id": "prescott-hall",
+   "name": "Prescott Hall",
+   "short": "Prescott Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.180774,
+   "lat": 30.413532,
+   "osm": "way/156100178"
+  },
+  {
+   "id": "student-health-center-c-and-l-infirmary",
+   "name": "Student Health Center (C&L Infirmary)",
+   "short": "Student Health Center (C&L Infirmary)",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.17941,
+   "lat": 30.416942,
+   "osm": "way/155026666"
+  },
+  {
+   "id": "david-boyd-hall",
+   "name": "David Boyd Hall",
+   "short": "David Boyd Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.178769,
+   "lat": 30.413942,
+   "osm": "way/155026551"
+  },
+  {
+   "id": "virginia-rice-williams-hall",
+   "name": "Virginia Rice Williams Hall",
+   "short": "Virginia Rice Williams Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.177661,
+   "lat": 30.410427,
+   "osm": "way/155026645"
+  },
+  {
+   "id": "lab-school-upper-elementary-building",
+   "name": "Lab School Upper Elementary Building",
+   "short": "Lab School Upper Elementary Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.172191,
+   "lat": 30.413904,
+   "osm": "way/155026657"
+  },
+  {
+   "id": "administrative-services-bldg",
+   "name": "Administrative Services Bldg",
+   "short": "Administrative Services Bldg",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.180484,
+   "lat": 30.409182,
+   "osm": "way/155026788"
+  },
+  {
+   "id": "international-cultural-center",
+   "name": "International Cultural Center",
+   "short": "International Cultural Center",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.17136,
+   "lat": 30.417036,
+   "osm": "way/155026857"
+  },
+  {
+   "id": "agricultural-engineering-shop",
+   "name": "Agricultural Engineering Shop",
+   "short": "Agricultural Engineering Shop",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.178673,
+   "lat": 30.408359,
+   "osm": "way/155026780"
+  },
+  {
+   "id": "center-for-wetland-resources",
+   "name": "Center for Wetland Resources",
+   "short": "Center for Wetland Resources",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.18247,
+   "lat": 30.408906,
+   "osm": "way/155037450"
+  },
+  {
+   "id": "art-building",
+   "name": "Art Building",
+   "short": "Art Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.180781,
+   "lat": 30.411232,
+   "osm": "way/155026536"
+  },
+  {
+   "id": "french-house",
+   "name": "French House",
+   "short": "French House",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.175566,
+   "lat": 30.410997,
+   "osm": "way/155037349"
+  },
+  {
+   "id": "dodson-auditorium",
+   "name": "Dodson Auditorium",
+   "short": "Dodson Auditorium",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.180491,
+   "lat": 30.412962,
+   "osm": "way/156100201"
+  },
+  {
+   "id": "weed-science-building",
+   "name": "Weed Science Building",
+   "short": "Weed Science Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.176971,
+   "lat": 30.403887,
+   "osm": "way/425641661"
+  },
+  {
+   "id": "memorial-tower",
+   "name": "Memorial Tower",
+   "short": "Memorial Tower",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.178906,
+   "lat": 30.414464,
+   "osm": "way/155026538"
+  },
+  {
+   "id": "h-b-nelson-memorial",
+   "name": "H. B. Nelson Memorial",
+   "short": "H. B. Nelson Memorial",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.173477,
+   "lat": 30.406713,
+   "osm": "way/155026756"
+  },
+  {
+   "id": "lahouse-home-and-landscape-resource-center",
+   "name": "LaHouse Home and Landscape Resource Center",
+   "short": "LaHouse Home and Landscape Resource Center",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.187862,
+   "lat": 30.404649,
+   "osm": "way/302939941"
+  },
+  {
+   "id": "grace-king-hall",
+   "name": "Grace King Hall",
+   "short": "Grace King Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.175507,
+   "lat": 30.41179,
+   "osm": "way/155037439"
+  },
+  {
+   "id": "jack-and-priscilla-andonie-museum",
+   "name": "Jack and Priscilla Andonie Museum",
+   "short": "Jack and Priscilla Andonie Museum",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.169202,
+   "lat": 30.4143,
+   "osm": "way/157935019"
+  },
+  {
+   "id": "student-training-and-research-center",
+   "name": "Student Training and Research Center",
+   "short": "Student Training and Research Center",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.173186,
+   "lat": 30.416755,
+   "osm": "way/155026795"
+  },
+  {
+   "id": "demonstration-equip-and-supply-store-building",
+   "name": "Demonstration Equip and Supply Store Building",
+   "short": "Demonstration Equip and Supply Store Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.175323,
+   "lat": 30.404072,
+   "osm": "way/155026769"
+  },
+  {
+   "id": "cotton-fiber-lab",
+   "name": "Cotton Fiber Lab",
+   "short": "Cotton Fiber Lab",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.176656,
+   "lat": 30.403765,
+   "osm": "way/425641660"
+  },
+  {
+   "id": "old-lsu-presidents-house",
+   "name": "Old LSU President's House",
+   "short": "Old LSU President's House",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.17581,
+   "lat": 30.413104,
+   "osm": "way/1550872903"
+  },
+  {
+   "id": "visitor-center",
+   "name": "Visitor Center",
+   "short": "Visitor Center",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.176612,
+   "lat": 30.416038,
+   "osm": "way/155026773"
+  },
+  {
+   "id": "landolt-astronomical-observatory",
+   "name": "Landolt Astronomical Observatory",
+   "short": "Landolt Astronomical Observatory",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.179103,
+   "lat": 30.412447,
+   "osm": "way/863392082"
+  },
+  {
+   "id": "weed-science-building-annex",
+   "name": "Weed Science Building Annex",
+   "short": "Weed Science Building Annex",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.177047,
+   "lat": 30.404,
+   "osm": "way/425641662"
+  },
+  {
+   "id": "vegetation-research-laboratory",
+   "name": "Vegetation Research Laboratory",
+   "short": "Vegetation Research Laboratory",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -91.182766,
+   "lat": 30.409951,
+   "osm": "way/425641651"
+  }
+ ]
+}

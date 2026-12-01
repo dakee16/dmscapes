@@ -1,0 +1,384 @@
+{
+  "halls": {
+    "taylor-hall": {
+      "pin": [
+        -91.182283,
+        30.416188
+      ]
+    },
+    "herget-hall": {
+      "pin": [
+        -91.17232,
+        30.409606
+      ]
+    },
+    "annie-boyd-hall": {
+      "pin": [
+        -91.175024,
+        30.411811
+      ]
+    },
+    "broussard-hall": {
+      "pin": [
+        -91.182779,
+        30.416959
+      ]
+    },
+    "cedar-hall": {
+      "pin": [
+        -91.18166,
+        30.41898
+      ]
+    },
+    "east-campus-apartments": {
+      "pin": [
+        -91.173096,
+        30.412565
+      ]
+    },
+    "west-campus-apartments": {
+      "pin": [
+        -91.182517,
+        30.418402
+      ]
+    },
+    "nicholson-gateway-apartments": {
+      "pin": [
+        -91.18807,
+        30.41596
+      ]
+    }
+  },
+  "places": {
+    "the-five": {
+      "kind": "dining",
+      "short": "The 5",
+      "aliases": [
+        "The 5 Dining Hall",
+        "The 5"
+      ]
+    },
+    "huey-p-long-field-house-maravich-assembly-center": {
+      "hide": true
+    },
+    "natatorium": {
+      "hide": true
+    },
+    "pennington-mckernan-gymnasium-tower": {
+      "hide": true
+    },
+    "west-campus-apartments-building-2": {
+      "hide": true
+    },
+    "west-campus-apartments-building-1": {
+      "hide": true
+    },
+    "west-campus-apartments-building-8": {
+      "hide": true
+    },
+    "west-campus-apartments-building-1-155037489": {
+      "hide": true
+    },
+    "west-campus-apartments-building-10": {
+      "hide": true
+    },
+    "west-campus-apartments-building-7": {
+      "hide": true
+    },
+    "west-campus-apartments-building-9": {
+      "hide": true
+    },
+    "west-campus-apartments-building-5": {
+      "hide": true
+    },
+    "west-campus-apartments-building-6": {
+      "hide": true
+    },
+    "west-campus-apartments-building-3": {
+      "hide": true
+    },
+    "west-campus-apartments-building-4": {
+      "hide": true
+    },
+    "west-campus-apartments-building-12": {
+      "hide": true
+    },
+    "west-campus-apartments-service-building": {
+      "hide": true
+    },
+    "west-campus-apartments-outdoor-pavilion-2": {
+      "hide": true
+    },
+    "helen-b-gordon-east-campus-apartments-building-6": {
+      "hide": true
+    },
+    "t-k-mcknight-east-campus-apartments-building-10": {
+      "hide": true
+    },
+    "theodosia-and-william-gates-east-campus-apartments-building-5": {
+      "hide": true
+    },
+    "charles-w-pipkin-east-campus-apartments-building-11": {
+      "hide": true
+    },
+    "jaccob-k-newman-east-campus-apartments-building-9": {
+      "hide": true
+    },
+    "east-campus-apartments-building-14": {
+      "hide": true
+    },
+    "caroline-w-durieux-east-campus-apartments-building-4": {
+      "hide": true
+    },
+    "francis-w-smith-east-campus-apartments-building-12": {
+      "hide": true
+    },
+    "j-perry-cole-east-campus-apartments-building-2": {
+      "hide": true
+    },
+    "george-h-lowery-east-campus-apartments-building-13": {
+      "hide": true
+    },
+    "john-a-hunter-east-campus-apartments-building-7": {
+      "hide": true
+    },
+    "ione-pike-steel-burden-east-campus-apartments-building-1": {
+      "hide": true
+    },
+    "building-3": {
+      "hide": true
+    },
+    "building-8": {
+      "hide": true
+    },
+    "acacia-fraternity": {
+      "hide": true
+    },
+    "alpha-delta-pi": {
+      "hide": true
+    },
+    "alpha-gamma-rho": {
+      "hide": true
+    },
+    "alpha-phi-alpha": {
+      "hide": true
+    },
+    "delta-kappa-epsilon": {
+      "hide": true
+    },
+    "delta-tau-delta": {
+      "hide": true
+    },
+    "kappa-alpha": {
+      "hide": true
+    },
+    "kappa-sigma": {
+      "hide": true
+    },
+    "lambda-chi-alpha": {
+      "hide": true
+    },
+    "phi-gamma-delta": {
+      "hide": true
+    },
+    "sigma-alpha": {
+      "hide": true
+    },
+    "sigma-chi": {
+      "hide": true
+    },
+    "theta-xi": {
+      "hide": true
+    },
+    "jpii-house": {
+      "hide": true
+    },
+    "the-cook-hotel": {
+      "hide": true
+    },
+    "barnes-and-noble": {
+      "hide": true
+    },
+    "campus-federal-credit-union": {
+      "hide": true
+    },
+    "lsu-sport-shop": {
+      "hide": true
+    },
+    "city-sub": {
+      "hide": true
+    },
+    "lsu-child-care-center": {
+      "hide": true
+    },
+    "faculty-club": {
+      "hide": true
+    },
+    "pentagon-service-building": {
+      "hide": true
+    },
+    "facility-services": {
+      "hide": true
+    },
+    "facility-services-carpenter-shop": {
+      "hide": true
+    },
+    "planning-design-and-construction": {
+      "hide": true
+    },
+    "sea-grant-shop": {
+      "hide": true
+    },
+    "lsu-fieldhouse": {
+      "hide": true
+    },
+    "business-education-rotunda": {
+      "hide": true
+    },
+    "coates-hall-156100215": {
+      "hide": true
+    },
+    "energy-coast-and-environment-building-155037382": {
+      "hide": true
+    },
+    "locket-hall": {
+      "short": "Lockett Hall",
+      "aliases": [
+        "Lockett Hall"
+      ]
+    },
+    "e-j-ourso-college-of-business": {
+      "short": "Business Education Complex",
+      "aliases": [
+        "Business Education Complex",
+        "BEC"
+      ]
+    },
+    "art-and-design": {
+      "short": "Julian T. White Hall",
+      "aliases": [
+        "Julian T. White Hall",
+        "Design Building"
+      ]
+    },
+    "louise-garig-hall": {
+      "hide": true
+    }
+  },
+  "notes": {
+    "taylor-hall": "Taylor Hall (Pentagon) is OSM's 'Zachary Taylor House' (way/155037418, building=dormitory). Without a pin the name rules match Patrick F. Taylor Hall (way/155026599, the engineering building, whose name ends in 'Taylor Hall'). Pinned on way/155037418's centre.",
+    "herget-hall": "OSM misspells it 'Mary Coleman Hereget Hall Dormitory' (way/155037414), so no name rule finds it; pinned on that building.",
+    "annie-boyd-hall": "OSM misspells it 'Anie Boyd Hall' (way/182059678); pinned on that building, between Highland Hall and Evangeline Hall as on LSU's campus map (map.lsu.edu marker 344261).",
+    "broussard-hall": "OSM's 'J. F. Broussard Hall Dormitory' (relation/14671564) only word-matches, and 'Broussard House' (way/1084146505, 4512 Highland Road) shares the word; pinned on the relation's centre (bounding-box centre, which may fall in the courtyard).",
+    "cedar-hall": "Cedar Hall (opened after the 2022 Kirby Smith demolition) is not mapped in OSM. LSU's hall page links its campus-map marker (map.lsu.edu marker 404511) with view centre 30.420079, -91.181664 at zoom 17.89; at that zoom the same links for Acadian, Annie Boyd, Cypress and North sit 0.00085-0.00114 degrees north of their OSM buildings, so the marker is at about 30.41898, -91.18166: west of Spruce Hall and north of the old Kirby Smith site, matching LSU's 'Aster Street at Spruce Lane'. Esri World Imagery shows a large unmapped terracotta-roofed hall at this point, between the West Campus Apartments and Spruce Hall, where OSM still draws the demolished Kirby Smith Hall to its south (checked 2026-12-01).",
+    "east-campus-apartments": "OSM maps the 14 East Campus Apartments buildings separately ('... East Campus Apartments (Building N)'); pinned on the Activities Building (way/155026660, 'Nora N. Power Act East Campus Apartments (Activities Building)'), where the service desk is.",
+    "west-campus-apartments": "OSM maps the 12 West Campus Apartments buildings separately; pinned on the West Campus Apartments Activity Center Building (way/155037353).",
+    "nicholson-gateway-apartments": "Nicholson Gateway (Nicholson Drive between Skip Bertman Drive and W. Chimes Street, per LSU's map) has no buildings in OSM. Esri World Imagery shows the complex as a row of six terracotta-roofed blocks on the west side of Nicholson Drive, across from the Natatorium and the Carl Maddox Field House; pinned on the middle block (checked 2026-12-01). The research pin (-91.1876, 30.415) fell on the lawn beside the southern blocks.",
+    "the-five": "The 5 is LSU's west-campus dining hall (hall pages: 'near The 5 Dining Hall'); OSM tags it building=university with the name 'The Five' (way/155026673), so the override makes it the dining place.",
+    "huey-p-long-field-house-maravich-assembly-center": "OSM sports_centre outline for the PMAC and Huey P. Long Field House area (way/155026568), LSU Athletics venues, not a student gym; students use the LSU Student Recreation Center.",
+    "natatorium": "LSU Athletics' swimming and diving venue (way/419005822, by the Carl Maddox Field House), not the student recreation pool.",
+    "pennington-mckernan-gymnasium-tower": "Building of the University Laboratory School (building=school, way/425641655), a K-12 school, not a student gym.",
+    "west-campus-apartments buildings (hidden)": "OSM names each of the 12 West Campus Apartments buildings, its activity center, service building and pavilion (way/155037343-155037492); they are the west-campus-apartments hall, not class buildings.",
+    "east-campus-apartments buildings (hidden)": "OSM names the 14 East Campus Apartments buildings ('... East Campus Apartments (Building N)', and '(Building 3)', '(Building 8)'); they are the east-campus-apartments hall, not class buildings.",
+    "greek houses (hidden)": "Acacia, Alpha Delta Pi, Alpha Gamma Rho, Alpha Phi Alpha, Delta Kappa Epsilon, Delta Tau Delta, Kappa Alpha, Kappa Sigma, Lambda Chi Alpha, Phi Gamma Delta, Sigma Alpha, Sigma Chi and Theta Xi are fraternity and sorority houses, not class buildings.",
+    "services and shops (hidden)": "JPII House (Christ the King's student social centre), The Cook Hotel, Barnes & Noble, Campus Federal Credit Union, LSU Sport Shop, City Sub (a restaurant), LSU Child Care Center (building=kindergarten), Faculty Club, Pentagon Service Building, Facility Services and its Carpenter Shop, Planning Design and Construction and the Sea Grant Shop are services, shops or offices, not class buildings. 'LSU Fieldhouse' (way/155026732, beside the Natatorium and the track stadium) is LSU Athletics' field house, not a student gym.",
+    "business-education-rotunda": "OSM's 'Business Education Rotunda' (way/425646977) is a small outbuilding in the service yard behind the LSU Police building (Esri imagery, 2026-12-01), not the Business Education Complex; hidden so schedules can't match it.",
+    "e-j-ourso-college-of-business": "The Business Education Complex (BEC, 501 South Quad Drive, the E. J. Ourso College of Business with a Rotunda Commons at its centre, lsu.edu/business/about/bec.php) is OSM's 'E. J. Ourso College of Business' (relation/6323752) east of Patrick F. Taylor Hall: Esri imagery shows its two long wings and the round rotunda (unmapped) beside them. Aliases carry the Registrar's name and code.",
+    "locket-hall": "OSM spells Lockett Hall 'Locket Hall' (way/155026561), west of the Quad between Stubbs and Hodges, where LSU's 2014-15 parking map puts no. 13 Lockett Hall; the alias lets schedules that say Lockett match it.",
+    "art-and-design": "Julian T. White Hall is the former Design Building (design.lsu.edu, 'design building renamed julian t white hall'). LSU's 2014-15 Traffic & Parking map puts no. 23 Design Bldg. just south-west of no. 19 Martin D. Woodin Hall, which is where OSM's 'Art and Design' (way/155026546) stands; medium confidence, so check on the review page.",
+    "coates-hall-156100215": "OSM maps Coates Hall as two adjacent ways (way/155026552 and way/156100215); the larger is kept.",
+    "energy-coast-and-environment-building-155037382": "A small building beside the Sea Grant storage sheds that OSM also names 'Energy, Coast and Environment Building' (way/155037382); the main building, way/155037362, is kept.",
+    "louise-garig-hall": "Louise Garig Hall (way/155037470) is an LSU residence hall that 'is not an option for students during room selection' (LSU Residential Life, checked 2026-12-01), not a class building."
+  },
+  "detours": [
+    {
+      "pairs": [
+        "blake-hall -> livestock-exhibit-building-show-facility-2",
+        "blake-hall -> john-m-parker-agriculture-center",
+        "camellia-hall -> livestock-exhibit-building-show-facility-2",
+        "camellia-hall -> john-m-parker-agriculture-center",
+        "herget-hall -> livestock-exhibit-building-show-facility-2",
+        "herget-hall -> john-m-parker-agriculture-center",
+        "east-laville-hall -> livestock-exhibit-building-show-facility-2",
+        "mcvoy-hall -> livestock-exhibit-building-show-facility-2",
+        "mcvoy-hall -> john-m-parker-agriculture-center"
+      ],
+      "maxRatio": 3.7,
+      "why": "Campus Lake lies between the east halls and the AgCenter's Livestock Exhibit Building and John M. Parker Agriculture Center, so the walks go round the lake, by the causeway road to the east or the road past J. C. Miller Hall to the west (map rendered over Esri World Imagery, 2026-12-01)."
+    },
+    {
+      "pairs": [
+        "acadian-hall -> 459-commons-dining-hall",
+        "annie-boyd-hall -> 459-commons-dining-hall",
+        "camellia-hall -> 459-commons-dining-hall",
+        "evangeline-hall -> 459-commons-dining-hall",
+        "highland-hall -> 459-commons-dining-hall"
+      ],
+      "maxRatio": 3.4,
+      "why": "OSM maps no door on 459 Commons or these halls. The Commons' centroid snaps to the service drive along its south side, so walks from Annie Boyd, Evangeline, Highland and Camellia go round the Laville halls and the Commons to reach it, and Acadian's (its centroid snaps to the footway south of it) loops west round Acadian itself (map rendered over Esri World Imagery, 2026-12-01)."
+    },
+    {
+      "pairs": [
+        "broussard-hall -> the-five"
+      ],
+      "maxRatio": 5.2,
+      "why": "OSM maps no door on Broussard Hall or The Five. Broussard's pin snaps to the Pentagon circle drive south of it, and The Five's centroid to the footway on its east side; the parking aisles between them don't reach that footway, so a 104 m hop is walked south round the Pentagon and back up the footway (6.3 minutes) (map rendered over Esri World Imagery, 2026-12-01)."
+    },
+    {
+      "pairs": [
+        "cedar-hall -> the-five",
+        "north-hall -> the-five"
+      ],
+      "maxRatio": 3.2,
+      "why": "The Five's centroid snaps to the footway on its east side (OSM maps no door on it), so walks from Cedar Hall (north-west of it) and North Hall (west, beyond Broussard) go round the building to that side (map rendered over Esri World Imagery, 2026-12-01)."
+    },
+    {
+      "pairs": [
+        "cypress-hall -> music-and-dramatic-arts",
+        "cypress-hall -> student-health-center-c-and-l-infirmary",
+        "beauregard-hall -> music-and-dramatic-arts",
+        "beauregard-hall -> student-health-center-c-and-l-infirmary",
+        "jackson-hall -> music-and-dramatic-arts",
+        "jackson-hall -> student-health-center-c-and-l-infirmary",
+        "spruce-hall -> tiger-band-hall",
+        "spruce-hall -> student-health-center-c-and-l-infirmary"
+      ],
+      "maxRatio": 3.5,
+      "why": "OSM maps no door on Music and Dramatic Arts, the Student Health Center or Tiger Band Hall. Their centroids snap to the road south of Music and Dramatic Arts, the street north of the health center and the far side of the big parking lot north of Spruce Hall, and the footways through the wooded ground east of the Pentagon don't connect to those points, so the walks go round by the roads (map rendered over Esri World Imagery, 2026-12-01)."
+    },
+    {
+      "pairs": [
+        "acadian-hall -> julian-c-miller-hall-horticulture",
+        "acadian-hall -> wilson-laboratories",
+        "blake-hall -> julian-c-miller-hall-horticulture",
+        "highland-hall -> life-sciences-building",
+        "west-laville-hall -> grace-king-hall"
+      ],
+      "maxRatio": 3,
+      "why": "Doorless buildings whose centroids snap on the far side: Wilson Laboratories and J. C. Miller Hall snap to the drive west of them, below the wooded ground and parking lot south of Acadian and Blake, so those walks go west along the road and back; Life Sciences snaps to its east side behind the Chemistry and Materials Building, and Grace King Hall to the footway on its north side, so West Laville's walk (which starts in its south courtyard) goes round Annie Boyd Hall (map rendered over Esri World Imagery, 2026-12-01)."
+    },
+    {
+      "pairs": [
+        "herget-hall -> lsu-student-recreation-center",
+        "miller-hall -> lsu-student-recreation-center"
+      ],
+      "maxRatio": 3.6,
+      "why": "A drainage canal runs between Herget and Miller halls and the Student Recreation Center, and the Rec Center's centroid snaps to the footway on its north-east side (OSM maps no door on it), so the walks go round, Miller's south by the lakeside road and Herget's north past Azalea Hall (map rendered over Esri World Imagery, 2026-12-01)."
+    },
+    {
+      "pairs": [
+        "east-campus-apartments -> university-administration",
+        "east-campus-apartments -> student-training-and-research-center"
+      ],
+      "maxRatio": 3.1,
+      "why": "The University Laboratory School's fenced grounds lie between the East Campus Apartments and the University Administration Building and the Student Training and Research Center, so the walks go round them, east by the lakeshore road and west through the Greek houses (map rendered over Esri World Imagery, 2026-12-01)."
+    },
+    {
+      "pairs": [
+        "nicholson-gateway-apartments -> veterinary-medicine"
+      ],
+      "maxRatio": 2.8,
+      "why": "The railway along Nicholson Drive and the AgCenter's fenced fields lie between Nicholson Gateway and the School of Veterinary Medicine, so the walk goes south to the road and back north (map rendered over Esri World Imagery, 2026-12-01)."
+    }
+  ]
+}

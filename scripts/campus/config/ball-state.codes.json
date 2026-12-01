@@ -1,0 +1,499 @@
+{
+ "name": "Ball State University Campus Map, Campus Buildings list (bsu.edu/map/building-list), building codes in parentheses; points from each building's campus-map page",
+ "url": "https://www.bsu.edu/map/building-list",
+ "read": "2026-12-01",
+ "buildings": [
+  {
+   "code": "AD",
+   "name": "Administration Building",
+   "lat": 40.198322,
+   "lng": -85.408943
+  },
+  {
+   "code": "AL",
+   "name": "Alumni Center",
+   "lat": 40.214718,
+   "lng": -85.418404
+  },
+  {
+   "code": "AN",
+   "name": "Anthony Apartments",
+   "lat": 40.210873,
+   "lng": -85.41243
+  },
+  {
+   "code": "AT",
+   "name": "Applied Technology Building",
+   "lat": 40.200943,
+   "lng": -85.409218
+  },
+  {
+   "code": "AB",
+   "name": "Architecture Building",
+   "lat": 40.204418,
+   "lng": -85.407181
+  },
+  {
+   "code": "AJ",
+   "name": "Art and Journalism Building",
+   "lat": 40.202194,
+   "lng": -85.40876
+  },
+  {
+   "code": "AC",
+   "name": "Arts and Communications Building",
+   "lat": 40.201008,
+   "lng": -85.406593
+  },
+  {
+   "code": "BC",
+   "name": "Ball Communication Building",
+   "lat": 40.20327,
+   "lng": -85.408958
+  },
+  {
+   "code": "BG",
+   "name": "Ball Gymnasium",
+   "lat": 40.199299,
+   "lng": -85.412064
+  },
+  {
+   "code": "A3",
+   "name": "Benadum Woods Picnic Shelter",
+   "lat": 40.217449,
+   "lng": -85.417946
+  },
+  {
+   "code": "BL",
+   "name": "Bookmark Café",
+   "lat": 40.2025,
+   "lng": -85.4069
+  },
+  {
+   "code": "PR",
+   "name": "Bracken House",
+   "lat": 40.203403,
+   "lng": -85.412086
+  },
+  {
+   "code": "BL",
+   "name": "Bracken Library",
+   "lat": 40.202412,
+   "lng": -85.407234
+  },
+  {
+   "code": "BB",
+   "name": "Burkhardt Building",
+   "lat": 40.198917,
+   "lng": -85.408165
+  },
+  {
+   "code": "BU",
+   "name": "Burris Laboratory School",
+   "lat": 40.196873,
+   "lng": -85.412331
+  },
+  {
+   "code": "PE",
+   "name": "Center for Peace and Conflict Studies",
+   "lat": 40.19619,
+   "lng": -85.407524
+  },
+  {
+   "code": "CC",
+   "name": "Central Chill Plant",
+   "lat": 40.1991,
+   "lng": -85.4135
+  },
+  {
+   "code": "CS",
+   "name": "Cooper Science Building",
+   "lat": 40.199963,
+   "lng": -85.411278
+  },
+  {
+   "code": "LB",
+   "name": "David Letterman Communication and Media Building",
+   "lat": 40.203892,
+   "lng": -85.408882
+  },
+  {
+   "code": "DH",
+   "name": "Dehority Complex",
+   "lat": 40.201141,
+   "lng": -85.403687
+  },
+  {
+   "code": "EN",
+   "name": "District Energy Station North"
+  },
+  {
+   "code": "GH",
+   "name": "Dr. Joe and Alice Rinard Orchid Greenhouse",
+   "lat": 40.198742,
+   "lng": -85.415802
+  },
+  {
+   "code": "EB",
+   "name": "E. B. and Bertha C. Ball Center",
+   "lat": 40.204502,
+   "lng": -85.390968
+  },
+  {
+   "code": "MT",
+   "name": "E. F. Ball Medical Education Building",
+   "lat": 40.195255,
+   "lng": -85.416
+  },
+  {
+   "code": "BA",
+   "name": "Edmund F. and Virginia B. Ball Honors House",
+   "lat": 40.2,
+   "lng": -85.40599
+  },
+  {
+   "code": "EL",
+   "name": "Elliott Hall",
+   "lat": 40.19706,
+   "lng": -85.410797
+  },
+  {
+   "code": "AU",
+   "name": "Emens Auditorium",
+   "lat": 40.20092,
+   "lng": -85.40696
+  },
+  {
+   "code": "RC",
+   "name": "Field Sports Building",
+   "lat": 40.206253,
+   "lng": -85.406136
+  },
+  {
+   "code": "AR",
+   "name": "Fine Arts Building and David Owsley Museum of Art",
+   "lat": 40.199909,
+   "lng": -85.410225
+  },
+  {
+   "code": "FT",
+   "name": "Fisher Football Training Complex",
+   "lat": 40.215178,
+   "lng": -85.416802
+  },
+  {
+   "code": "FB",
+   "name": "Foundational Sciences Building",
+   "lat": 40.200059,
+   "lng": -85.403981
+  },
+  {
+   "code": "MI",
+   "name": "Hahn Recital Hall",
+   "lat": 40.199856,
+   "lng": -85.407215
+  },
+  {
+   "code": "MU",
+   "name": "Hargreaves Music Building",
+   "lat": 40.200974,
+   "lng": -85.407372
+  },
+  {
+   "code": "HP",
+   "name": "Health and Physical Activity Building",
+   "lat": 40.205505,
+   "lng": -85.40696
+  },
+  {
+   "code": "HC",
+   "name": "Health Center, Amelia T. Wood",
+   "lat": 40.204582,
+   "lng": -85.403763
+  },
+  {
+   "code": "HB",
+   "name": "Health Professions Building",
+   "lat": 40.200224,
+   "lng": -85.405092
+  },
+  {
+   "code": "BH",
+   "name": "Heat Plant",
+   "lat": 40.19865,
+   "lng": -85.4135
+  },
+  {
+   "code": "MC",
+   "name": "Ice Cream Shop",
+   "lat": 40.202803,
+   "lng": -85.406091
+  },
+  {
+   "code": "AY",
+   "name": "Indiana Academy House",
+   "lat": 40.197376,
+   "lng": -85.411575
+  },
+  {
+   "code": "BE",
+   "name": "Jack Beyerl Residence Hall",
+   "lat": 40.208735,
+   "lng": -85.408649
+  },
+  {
+   "code": "RC",
+   "name": "Jo Ann Gora Student Recreation and Wellness Center",
+   "lat": 40.205173,
+   "lng": -85.406052
+  },
+  {
+   "code": "JE",
+   "name": "Johnson Halls East: Botsford/Swinford",
+   "lat": 40.208,
+   "lng": -85.409775
+  },
+  {
+   "code": "JW",
+   "name": "Johnson Halls West: Schmidt/Wilson",
+   "lat": 40.207867,
+   "lng": -85.410919
+  },
+  {
+   "code": "KC",
+   "name": "Kitselman Center",
+   "lat": 40.197487,
+   "lng": -85.425949
+  },
+  {
+   "code": "SC",
+   "name": "L. A. Pittenger Student Center",
+   "lat": 40.197235,
+   "lng": -85.409019
+  },
+  {
+   "code": "LP",
+   "name": "Lewellen Pool and Aquatic Center",
+   "lat": 40.205948,
+   "lng": -85.40744
+  },
+  {
+   "code": "LU",
+   "name": "Lucina Hall",
+   "lat": 40.198185,
+   "lng": -85.411293
+  },
+  {
+   "code": "MB",
+   "name": "Maria Bingham Hall Medical Education Building"
+  },
+  {
+   "code": "GL",
+   "name": "Marilyn K. Glick Center for Glass",
+   "lat": 40.1987,
+   "lng": -85.4167
+  },
+  {
+   "code": "SW",
+   "name": "Micro Café",
+   "lat": 40.2034,
+   "lng": -85.402695
+  },
+  {
+   "code": "MC",
+   "name": "Multicultural Center",
+   "lat": 40.202803,
+   "lng": -85.406091
+  },
+  {
+   "code": "MI",
+   "name": "Music Instruction Building",
+   "lat": 40.199829,
+   "lng": -85.406975
+  },
+  {
+   "code": "ND",
+   "name": "North Dining Hall",
+   "lat": 40.20746,
+   "lng": -85.408289
+  },
+  {
+   "code": "NQ",
+   "name": "North Quadrangle Building",
+   "lat": 40.199993,
+   "lng": -85.408546
+  },
+  {
+   "code": "NO",
+   "name": "Noyer Center",
+   "lat": 40.20343,
+   "lng": -85.405144
+  },
+  {
+   "code": "NO",
+   "name": "Noyer Complex",
+   "lat": 40.2033,
+   "lng": -85.405144
+  },
+  {
+   "code": "OW",
+   "name": "Oakwood Building",
+   "lat": 40.214308,
+   "lng": -85.411039
+  },
+  {
+   "code": "PK",
+   "name": "Park Hall",
+   "lat": 40.202122,
+   "lng": -85.403305
+  },
+  {
+   "code": "PH",
+   "name": "Pruis Hall",
+   "lat": 40.201965,
+   "lng": -85.406357
+  },
+  {
+   "code": "PD",
+   "name": "Public Safety Department",
+   "lat": 40.195087,
+   "lng": -85.407524
+  },
+  {
+   "code": "RB",
+   "name": "Robert Bell Building",
+   "lat": 40.204338,
+   "lng": -85.408821
+  },
+  {
+   "code": "SR",
+   "name": "Scheidler Apartments"
+  },
+  {
+   "code": "ST",
+   "name": "Scheumann Stadium",
+   "lat": 40.216015,
+   "lng": -85.416794
+  },
+  {
+   "code": "SV",
+   "name": "Service and Stores Building",
+   "lat": 40.220268,
+   "lng": -85.423912
+  },
+  {
+   "code": "SH",
+   "name": "Shafer Bell Tower",
+   "lat": 40.203808,
+   "lng": -85.408005
+  },
+  {
+   "code": "SO",
+   "name": "Showalter Facilities Planning & Management Building",
+   "lat": 40.219803,
+   "lng": -85.423203
+  },
+  {
+   "code": "SS",
+   "name": "South Service/Christy Woods Office",
+   "lat": 40.198748,
+   "lng": -85.414314
+  },
+  {
+   "code": "RH",
+   "name": "Sponsored Projects Administration",
+   "lat": 40.200588,
+   "lng": -85.410767
+  },
+  {
+   "code": "SE",
+   "name": "Studebaker East Hall",
+   "lat": 40.203411,
+   "lng": -85.401573
+  },
+  {
+   "code": "SW",
+   "name": "Studebaker West Hall",
+   "lat": 40.203274,
+   "lng": -85.402695
+  },
+  {
+   "code": "MI",
+   "name": "Sursa Performance Hall",
+   "lat": 40.199829,
+   "lng": -85.4073
+  },
+  {
+   "code": "TC",
+   "name": "Teachers College Building",
+   "lat": 40.200817,
+   "lng": -85.408485
+  },
+  {
+   "code": "AJ",
+   "name": "The Atrium",
+   "lat": 40.2023,
+   "lng": -85.4087
+  },
+  {
+   "code": "KI",
+   "name": "Thomas J. Kinghorn Hall",
+   "lat": 40.2046,
+   "lng": -85.4024
+  },
+  {
+   "code": "AS",
+   "name": "Transfer Indiana Group",
+   "lat": 40.196819,
+   "lng": -85.4076
+  },
+  {
+   "code": "TH",
+   "name": "University Theatre",
+   "lat": 40.201717,
+   "lng": -85.407021
+  },
+  {
+   "code": "WA",
+   "name": "Wagoner Complex",
+   "lat": 40.19627,
+   "lng": -85.410645
+  },
+  {
+   "code": "WC",
+   "name": "West Campus Field and Shelter",
+   "lat": 40.198475,
+   "lng": -85.417709
+  },
+  {
+   "code": "WQ",
+   "name": "West Quad Building",
+   "lat": 40.198872,
+   "lng": -85.412804
+  },
+  {
+   "code": "WB",
+   "name": "Whitinger Business Building",
+   "lat": 40.203484,
+   "lng": -85.406433
+  },
+  {
+   "code": "WO",
+   "name": "Woodworth Commons",
+   "lat": 40.2011,
+   "lng": -85.40519
+  },
+  {
+   "code": "WO",
+   "name": "Woodworth Complex",
+   "lat": 40.201328,
+   "lng": -85.40519
+  },
+  {
+   "code": "WR",
+   "name": "Worthen Arena",
+   "lat": 40.207027,
+   "lng": -85.406334
+  }
+ ]
+}

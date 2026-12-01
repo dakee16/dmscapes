@@ -1,0 +1,222 @@
+{
+ "collegeId": "western-connecticut-state",
+ "generatedAt": "2026-12-01T21:51:30.156Z",
+ "sources": [
+  {
+   "name": "© OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "license": "ODbL-1.0",
+   "use": "building names, footprints and entrances; the walking network",
+   "fetched": "2026-12-01"
+  },
+  {
+   "name": "WCSU Office of the Registrar, Campus Building Abbreviations (the eight Midtown codes; CC Campus Center, ON O’Neill Center, VPA Visual & Performing Arts Center and WS Westside Classroom Building are Westside)",
+   "url": "https://www.wcsu.edu/registrar/campus-building-abbreviations/",
+   "use": "building codes",
+   "read": "2026-12-01"
+  },
+  {
+   "name": "WCSU Housing & Residence Life: The Residence Halls",
+   "url": "https://www.wcsu.edu/housing/residencehalls/",
+   "use": "first-year and upper-year tags (each hall's yearSource)",
+   "note": "Each hall page names who it is open to: Fairfield first-year students (and returning students as needed), Litchfield and Newbury first-year students. The Westside halls (Centennial 19+ or 9 credits, Grasso 20+ or 24 credits, Pinney 21+ or 57 credits) are excluded from this map."
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.wcsu.edu/housing/residencehalls/fairfield/",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.wcsu.edu/housing/residencehalls/litchfield/",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.wcsu.edu/housing/residencehalls/newbury/",
+   "use": "year tag"
+  },
+  {
+   "name": "Manual fixes from the dev review page",
+   "url": "data/campus/overrides/western-connecticut-state.json",
+   "use": "manual pins, year tags, place codes and aliases"
+  }
+ ],
+ "bounds": [
+  -73.44654,
+  41.39987,
+  -73.4429,
+  41.40215
+ ],
+ "halls": [
+  {
+   "dormId": "fairfield-hall",
+   "name": "Fairfield Hall",
+   "lng": -73.445551,
+   "lat": 41.399963,
+   "pin": "name",
+   "osm": "way/361067261",
+   "year": "first",
+   "yearSource": "https://www.wcsu.edu/housing/residencehalls/fairfield/",
+   "near": {
+    "dining": {
+     "placeId": "berkshire-hall",
+     "minutes": 3.5
+    },
+    "library": {
+     "placeId": "haas-library",
+     "minutes": 3.9
+    }
+   }
+  },
+  {
+   "dormId": "litchfield-hall",
+   "name": "Litchfield Hall",
+   "lng": -73.44302,
+   "lat": 41.39987,
+   "pin": "name",
+   "osm": "relation/11649603",
+   "year": "first",
+   "yearSource": "https://www.wcsu.edu/housing/residencehalls/litchfield/",
+   "near": {
+    "dining": {
+     "placeId": "berkshire-hall",
+     "minutes": 5.2
+    },
+    "library": {
+     "placeId": "haas-library",
+     "minutes": 5.6
+    }
+   }
+  },
+  {
+   "dormId": "newbury-hall",
+   "name": "Newbury Hall",
+   "lng": -73.442896,
+   "lat": 41.400482,
+   "pin": "name",
+   "osm": "way/361067960",
+   "year": "first",
+   "yearSource": "https://www.wcsu.edu/housing/residencehalls/newbury/",
+   "near": {
+    "dining": {
+     "placeId": "berkshire-hall",
+     "minutes": 5
+    },
+    "library": {
+     "placeId": "haas-library",
+     "minutes": 6.7
+    }
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "berkshire-hall",
+   "name": "Berkshire Hall",
+   "short": "Berkshire Hall",
+   "kind": "dining",
+   "codes": [
+    "BR"
+   ],
+   "aliases": [],
+   "lng": -73.445493,
+   "lat": 41.40168,
+   "osm": "way/361067765"
+  },
+  {
+   "id": "science-building",
+   "name": "Science Building",
+   "short": "Science Building",
+   "kind": "academic",
+   "codes": [
+    "SB"
+   ],
+   "aliases": [],
+   "lng": -73.443737,
+   "lat": 41.402147,
+   "osm": "way/361068014"
+  },
+  {
+   "id": "white-hall",
+   "name": "White Hall",
+   "short": "White Hall",
+   "kind": "academic",
+   "codes": [
+    "WH"
+   ],
+   "aliases": [],
+   "lng": -73.446543,
+   "lat": 41.400051,
+   "osm": "way/361067262"
+  },
+  {
+   "id": "higgins-hall",
+   "name": "Higgins Hall",
+   "short": "Higgins Hall",
+   "kind": "academic",
+   "codes": [
+    "HI"
+   ],
+   "aliases": [],
+   "lng": -73.445212,
+   "lat": 41.400813,
+   "osm": "way/361067766"
+  },
+  {
+   "id": "student-center",
+   "name": "Student Center",
+   "short": "Student Center",
+   "kind": "academic",
+   "codes": [
+    "SC"
+   ],
+   "aliases": [],
+   "lng": -73.444272,
+   "lat": 41.40034,
+   "osm": "way/361067910"
+  },
+  {
+   "id": "haas-library",
+   "name": "Haas Library",
+   "short": "Haas Library",
+   "kind": "library",
+   "codes": [
+    "HL"
+   ],
+   "aliases": [],
+   "lng": -73.446264,
+   "lat": 41.401126,
+   "osm": "way/361067348"
+  },
+  {
+   "id": "warner-hall",
+   "name": "Warner Hall",
+   "short": "Warner Hall",
+   "kind": "academic",
+   "codes": [
+    "WA"
+   ],
+   "aliases": [],
+   "lng": -73.446208,
+   "lat": 41.400534,
+   "osm": "way/361067263"
+  },
+  {
+   "id": "alumni-hall",
+   "name": "Alumni Hall",
+   "short": "Kathwari Honors House",
+   "kind": "academic",
+   "codes": [
+    "KH"
+   ],
+   "aliases": [
+    "Kathwari Honors House",
+    "Honors House"
+   ],
+   "lng": -73.444527,
+   "lat": 41.400801,
+   "osm": "way/361071687"
+  }
+ ]
+}

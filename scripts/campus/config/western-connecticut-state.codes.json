@@ -1,0 +1,40 @@
+{
+  "name": "WCSU Office of the Registrar, Campus Building Abbreviations (the eight Midtown codes; CC Campus Center, ON O’Neill Center, VPA Visual & Performing Arts Center and WS Westside Classroom Building are Westside)",
+  "url": "https://www.wcsu.edu/registrar/campus-building-abbreviations/",
+  "also": "https://www.wcsu.edu/registrar/wp-content/uploads/sites/99/2021/08/PDF-Campus-Building-Abbreviations-for-Website-Final.pdf",
+  "read": "2026-12-01",
+  "buildings": [
+    {
+      "code": "BR",
+      "name": "Berkshire Hall"
+    },
+    {
+      "code": "HI",
+      "name": "Higgins Hall"
+    },
+    {
+      "code": "HL",
+      "name": "Haas Library"
+    },
+    {
+      "code": "KH",
+      "name": "Kathwari Honors House"
+    },
+    {
+      "code": "SB",
+      "name": "Science Building"
+    },
+    {
+      "code": "SC",
+      "name": "Student Center"
+    },
+    {
+      "code": "WA",
+      "name": "Warner Hall"
+    },
+    {
+      "code": "WH",
+      "name": "White Hall"
+    }
+  ]
+}

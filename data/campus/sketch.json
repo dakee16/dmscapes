@@ -193,6 +193,48 @@
       }
     ]
   },
+  "ball-state": {
+    "halls": 11,
+    "places": [
+      {
+        "placeId": "teachers-college",
+        "days": 21
+      },
+      {
+        "placeId": "north-quad",
+        "days": 10
+      },
+      {
+        "placeId": "emens-auditorium",
+        "days": 21
+      },
+      {
+        "placeId": "art-and-journalism",
+        "days": 10
+      },
+      {
+        "placeId": "fine-arts-building",
+        "days": 5
+      }
+    ],
+    "top": [
+      {
+        "dormId": "noyer-complex",
+        "name": "Noyer Complex",
+        "weekly": 136.2
+      },
+      {
+        "dormId": "woodworth-complex",
+        "name": "Woodworth Complex",
+        "weekly": 161.6
+      },
+      {
+        "dormId": "park-hall",
+        "name": "Park Hall",
+        "weekly": 166.4
+      }
+    ]
+  },
   "boston-college": {
     "halls": 30,
     "places": [
@@ -1392,6 +1434,48 @@
         "dormId": "wolman-hall",
         "name": "Wolman Hall",
         "weekly": 127.8
+      }
+    ]
+  },
+  "lsu": {
+    "halls": 26,
+    "places": [
+      {
+        "placeId": "nicholson-hall",
+        "days": 21
+      },
+      {
+        "placeId": "dodson-auditorium",
+        "days": 10
+      },
+      {
+        "placeId": "himes-hall",
+        "days": 21
+      },
+      {
+        "placeId": "union-theater",
+        "days": 10
+      },
+      {
+        "placeId": "engineering-shops",
+        "days": 5
+      }
+    ],
+    "top": [
+      {
+        "dormId": "beauregard-hall",
+        "name": "Beauregard Hall (Pentagon)",
+        "weekly": 170
+      },
+      {
+        "dormId": "highland-hall",
+        "name": "Highland Hall",
+        "weekly": 178.6
+      },
+      {
+        "dormId": "south-hall",
+        "name": "South Hall",
+        "weekly": 181.2
       }
     ]
   },
@@ -4307,6 +4391,40 @@
         "dormId": "eggleston-west",
         "name": "Eggleston (West)",
         "weekly": 126
+      }
+    ]
+  },
+  "western-connecticut-state": {
+    "halls": 3,
+    "places": [
+      {
+        "placeId": "higgins-hall",
+        "days": 21
+      },
+      {
+        "placeId": "white-hall",
+        "days": 10
+      },
+      {
+        "placeId": "science-building",
+        "days": 21
+      }
+    ],
+    "top": [
+      {
+        "dormId": "fairfield-hall",
+        "name": "Fairfield Hall",
+        "weekly": 52.4
+      },
+      {
+        "dormId": "litchfield-hall",
+        "name": "Litchfield Hall",
+        "weekly": 80.8
+      },
+      {
+        "dormId": "newbury-hall",
+        "name": "Newbury Hall",
+        "weekly": 84.2
       }
     ]
   },

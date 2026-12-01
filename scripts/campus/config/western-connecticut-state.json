@@ -1,0 +1,42 @@
+{
+  "collegeId": "western-connecticut-state",
+  "area": {
+    "osm": "way/30341915",
+    "bbox": [
+      41.39856,
+      -73.44791,
+      41.40291,
+      -73.44195
+    ]
+  },
+  "areaNote": "OSM maps WCSU as two separate outlines about 4 km apart. Midtown, way/30341915 (181 White Street, amenity=college; about 41.3986-41.4029, -73.4479 to -73.4420), holds Fairfield, Litchfield and Newbury halls and all eight Midtown buildings on the registrar list (Berkshire, Higgins, Haas Library, Science Building, Student Center, Warner, White, and Alumni Hall, now the Kathwari Honors House), all named OSM buildings inside it. Westside, way/849278702 (University Boulevard), holds Centennial, Grasso and Pinney halls, the Campus Center, the O’Neill Center, the Visual & Performing Arts Center and the Westside Classroom Building, but OSM names only the O’Neill Center there. Hall Finder maps Midtown only: the campuses are linked by shuttle, not a walk, and build.mjs drops every place more than 45 minutes from a hall inside the outline, so adding Westside through area.also would drop every building on both campuses. The Westside halls are excluded below.",
+  "walkMarginM": 400,
+  "walkingSpeed": 1.35,
+  "codes": {
+    "file": "scripts/campus/config/western-connecticut-state.codes.json"
+  },
+  "housing": {
+    "title": "WCSU Housing & Residence Life: The Residence Halls",
+    "url": "https://www.wcsu.edu/housing/residencehalls/",
+    "note": "Each hall page names who it is open to: Fairfield first-year students (and returning students as needed), Litchfield and Newbury first-year students. The Westside halls (Centennial 19+ or 9 credits, Grasso 20+ or 24 credits, Pinney 21+ or 57 credits) are excluded from this map."
+  },
+  "years": {
+    "fairfield-hall": {
+      "year": "first",
+      "source": "https://www.wcsu.edu/housing/residencehalls/fairfield/"
+    },
+    "litchfield-hall": {
+      "year": "first",
+      "source": "https://www.wcsu.edu/housing/residencehalls/litchfield/"
+    },
+    "newbury-hall": {
+      "year": "first",
+      "source": "https://www.wcsu.edu/housing/residencehalls/newbury/"
+    }
+  },
+  "excludeHalls": {
+    "centennial-hall": "Westside campus (University Boulevard, off Lake Avenue Extension), about 4 km (2.5 miles) west of Midtown and linked to it by the WCSU shuttle about every 15 minutes on weekdays (wcsu.edu/housing/faq); a walk to Midtown buildings would take about an hour, so it is not on this walking map (campus field in data/schools/western-connecticut-state.json).",
+    "grasso-hall": "Westside campus (University Boulevard, off Lake Avenue Extension), about 4 km (2.5 miles) west of Midtown and linked to it by the WCSU shuttle about every 15 minutes on weekdays (wcsu.edu/housing/faq); a walk to Midtown buildings would take about an hour, so it is not on this walking map (campus field in data/schools/western-connecticut-state.json).",
+    "pinney-hall": "Westside campus (University Boulevard, off Lake Avenue Extension), about 4 km (2.5 miles) west of Midtown and linked to it by the WCSU shuttle about every 15 minutes on weekdays (wcsu.edu/housing/faq); a walk to Midtown buildings would take about an hour, so it is not on this walking map (campus field in data/schools/western-connecticut-state.json)."
+  }
+}
