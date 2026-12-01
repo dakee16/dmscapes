@@ -1,6 +1,7 @@
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import StickyMobileCta from "@/components/site/StickyMobileCta";
+import Snowfall from "@/components/season/Snowfall";
 import JsonLd from "@/components/site/JsonLd";
 import HomeHero from "@/components/home/HomeHero";
 import HomeFlow from "@/components/home/HomeFlow";
@@ -103,6 +104,8 @@ export default function Home() {
       </main>
       <Footer />
       <StickyMobileCta />
+      {/* Holiday season only: falling snow that settles on the headlines, cards and buttons. */}
+      <Snowfall />
     </div>
   );
 }
