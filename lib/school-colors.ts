@@ -53,6 +53,7 @@ export const SCHOOL_COLORS: Record<string, [string, string]> = {
   "notre-dame": ["#0C2340", "#C99700"],
   nyu: ["#57068C", "#FFFFFF"],
   "ohio-state": ["#BB0000", "#666666"],
+  "oklahoma-state": ["#FE5C00", "#000000"],
   "ole-miss": ["#CE1126", "#14213D"],
   "penn-state": ["#001E44", "#FFFFFF"],
   pitt: ["#003594", "#FFB81C"],

@@ -1071,6 +1071,31 @@
     }
    ]
   },
+  "oklahoma-state": {
+   "loft": "no",
+   "bunk": "some",
+   "how": "OSU does not loft beds, and homemade or prefabricated lofts are prohibited; bed risers up to seven inches tall are allowed instead. Stacking two University bed frames into a bunk bed is prohibited unless the furniture was designed for bunking, as in Stout Hall and the University Commons. University furniture must stay in the room, suite or apartment it belongs to.",
+   "own_loft_kits": "no",
+   "risers": "yes",
+   "riser_max_in": 7,
+   "bed_height_in": null,
+   "deadline": null,
+   "notes": "University bed frames leave 10 to 15 inches of space underneath, depending on the room. Beds are XL twin in the community halls and full-size in private bedrooms of suites and apartments (OSU's FAQ); the Hall Finder pages give each hall's bed size, including XL twin in shared suite bedrooms and in the furnished Brumley and West apartments.",
+   "sources": [
+    {
+     "url": "https://reslife.okstate.edu/faqs",
+     "title": "FAQs | Oklahoma State University"
+    },
+    {
+     "url": "https://reslife.okstate.edu/policies/prohibited-items",
+     "title": "Approved and Prohibited Personal Items | Oklahoma State University"
+    },
+    {
+     "url": "https://reslife.okstate.edu/policies/personalizing-your-room",
+     "title": "Personalizing Your Space | Oklahoma State University"
+    }
+   ]
+  },
   "ole-miss": {
    "loft": "some",
    "bunk": "unknown",

@@ -1,0 +1,3142 @@
+{
+ "college_id": "oklahoma-state",
+ "college_name": "Oklahoma State University",
+ "city": "Stillwater",
+ "state": "OK",
+ "aliases": [
+  "oklahoma state",
+  "oklahoma state university",
+  "osu",
+  "ok state",
+  "okstate",
+  "oklahoma state stillwater",
+  "osu stillwater",
+  "oklahoma state cowboys",
+  "osu cowboys"
+ ],
+ "housing_url": "https://reslife.okstate.edu/housing-options/halls",
+ "data_collected": "2026-12-02",
+ "campus_notes": "Compiled 2026-12-02 from Oklahoma State University Housing and Residential Life (reslife.okstate.edu): the Hall Finder and its 33 hall and neighborhood pages (each with a 'Unit Details and Rates' section giving room dimensions and 2026-27 rates), the Housing Options, Apartments, Suites and Community pages, the FAQs, the Approved and Prohibited Personal Items and Personalizing Your Room pages, and the Mail Services page (addresses). OSU's pages turn away automated readers, so they were read in a real browser. For 2026-27 OSU runs these on its Stillwater campus, all included here: the community halls Iba, Parker, Stout and Wentz and the Community Plus halls University Commons North (women only), South and West; the suite halls Bennett, Booker-Stinchcomb, Patchin-Jones, Zink-Allen and Villages A (FIT) to F; the apartment halls Bost, Carreker East and West, Davis, Kamm, McPherson, Morsani-Smith, Payne Ellis, Peterson-Friend, Sitlington and Young; and the apartment neighborhoods Brumley, Demaree, Prosser, Stevens, West and Williams, which OSU's pages offer to upper-division students. First-year halls: Bennett, Bost, Davis, Iba, Morsani-Smith, Parker, Patchin-Jones, Stinchcomb, Allen, University Commons and Villages A, D and F; the rest are for upper-division students, and Stout takes both. Every size is OSU's own ('all dimensions are approximate and may vary from room to room'), recorded per room type; where OSU gives a suite or apartment, the room is the bedroom and the rest of the unit is in the notes. Patchin-Jones's and Zink-Allen's shared suite bedrooms are written '9 feet 2 inches by 24' with no unit, read as 24 ft and kept at medium confidence. Two room types have no OSU size and use the site's estimate fallback: Bennett's shared suite bedrooms (OSU: sizes vary) and Payne Ellis's large shared bedroom. Beds: XL twin in community halls and shared bedrooms; full-size in private bedrooms of suites and apartments (OSU's FAQ) and in Stout's fourth-floor private rooms; furnished Brumley and West apartments have XL twin beds. Left out: rooms offered only through Student Accessibility placement (the single rooms in Iba, Parker, Wentz and the University Commons, and Booker-Stinchcomb's accessible shared-bedroom suite); the married/family units that OSU's Hall Finder lists in its apartment neighborhoods; Greek chapter houses; and private off-campus housing.",
+ "dorms": [
+  {
+   "dorm_id": "bennett-hall",
+   "dorm_name": "Bennett Hall",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/bennett-hall",
+   "address": null,
+   "air_conditioning": true,
+   "building_type": "Suites",
+   "population": 650,
+   "gender": "Co-ed (same-gender suites)",
+   "year_built": 1948,
+   "notes": "OSU's largest legacy hall, opened in 1950 (constructed 1948) across from Gallagher-Iba Arena and Boone Pickens Stadium, for first-year students on a 9-month lease. Suite-style only: standard and Plus suites with private or shared bedrooms and an in-unit bathroom, and Signature suites with a private bedroom and bathroom; a living room in the Plus suites. OSU's FAQ and the hall's at-a-glance list full-size beds in private bedrooms and XL twin in shared ones (the amenities list words it by wing: XL twin in East and West Bennett, full-size in Center Bennett). Community kitchens and free laundry on every floor, The Pit in the basement, an on-site convenience store and dining (Slam Dunk / Fast Break), desk services. Four floors, elevator, central air.",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "4B/2B Suite, medium private bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 10.42,
+      "width_ft": 9.25,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-bennett-hall-floor-plan-2.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/bennett-hall",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: 4 medium private bedrooms of 9'3\" x 10'5\", 2 bathrooms (walk-in shower with glass door, sink, toilet) and a 15' x 15' living room. Windows 45\" x 73\" (1st floor), 45\" x 65\" (2nd and 3rd), 38\" x 56\" (4th). OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    },
+    {
+     "room_type": "single_suite",
+     "room_type_official": "2B/1B Suite, private bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 14.33,
+      "width_ft": 9.33,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/bennett-hall",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: The 2B/1B suite without a living room: 2 private bedrooms of 9'4\" x 14'4\" sharing a 5'3\" x 6'8\" bathroom (walk-in shower with glass door, sink, toilet). Bennett's other 2- and 3-bedroom suites with a living room have bedrooms whose sizes vary (small, medium, large and extra-large rates), which OSU doesn't measure. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    },
+    {
+     "room_type": "single_private_bath",
+     "room_type_official": "1B/1B Signature Suite, medium bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 14.33,
+      "width_ft": 9.33,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-bennett-hall-floor-plan-4.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/bennett-hall",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: 1 medium private bedroom of 9'4\" x 14'4\" with its own 5'3\" x 6'8\" bathroom (walk-in shower with glass door, sink, toilet). OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    },
+    {
+     "room_type": "single_private_bath",
+     "room_type_official": "1B/1B Signature Suite, large bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 15.33,
+      "width_ft": 15,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-bennett-hall-floor-plan-4.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/bennett-hall",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: 1 large private bedroom of 15' x 15'4\" with its own 5'5\" x 5'5\" bathroom (walk-in shower with glass door, sink, toilet). OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    },
+    {
+     "room_type": "double_suite",
+     "room_type_official": "Suite shared bedroom",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "XL twin bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-bennett-hall-floor-plan-3.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/bennett-hall",
+     "data_confidence": "low",
+     "notes": "2 residents per bedroom, in Bennett's 3-bedroom/2-bathroom, 2-bedroom/2-bathroom and 2-bedroom/1-bathroom suites with a 15' x 15' living room; OSU lists the bedroom sizes there as varying. XL twin beds. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "booker-stinchcomb-halls",
+   "dorm_name": "Booker-Stinchcomb Halls",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/booker-stinchcomb-hall",
+   "address": null,
+   "air_conditioning": true,
+   "building_type": "Suites",
+   "population": 339,
+   "gender": "Co-ed (same-gender suites)",
+   "year_built": 2003,
+   "notes": "Two connected four-story suite halls (2003) in the North Monroe Neighborhood between the University Commons and Neal Patterson Stadium: Booker (about 188 residents) for upper-division students on a 10-month Academic Plus lease, Stinchcomb (about 151) for first-year students on a 9-month lease. Each suite has 2 private bedrooms with full-size beds, 1 shared bathroom, a living room and a kitchenette. Accessible units with one shared bedroom (placement through Student Accessibility only) aren't listed here. Desk services at the Griffith Community Center; elevator, central air.",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "2B/1B Suite, private bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 11,
+      "width_ft": 9.25,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 5,
+      "depth_ft": 2,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-booker-and-stinchcomb-20170601.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/booker-stinchcomb-hall",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: 2 private bedrooms of 9'3\" x 11', each with a 2' x 5' closet and a 34\" x 60\" window; a shared 5'11\" x 11'5\" bathroom (two sinks, shower/tub and toilet behind a door), a 10'6\" x 11'9\" living room and a 2' x 5'7\" kitchenette. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "bost-hall",
+   "dorm_name": "Bost Hall",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/bost-hall",
+   "address": null,
+   "air_conditioning": true,
+   "building_type": "Apartments",
+   "population": 96,
+   "gender": "Co-ed (same-gender apartments)",
+   "year_built": 2001,
+   "notes": "Three-story apartment hall (2001) for first-year students on a 9-month lease, in the North Monroe Neighborhood next to the Griffith Community Center. Every unit has 4 private bedrooms with full-size beds, 2 shared bathrooms, a living room, a full kitchen and an in-unit washer and dryer; balcony or patio, central air.",
+   "rooms": [
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "4B/2B Apartment, private bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 11.5,
+      "width_ft": 10,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 5,
+      "depth_ft": 1.83,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "bookcase",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-single-student-apts-4-bed-2-bath-20170601.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/bost-hall",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: 4 private bedrooms of 11'6\" x 10' each, sharing 2 bathrooms (4'11\" x 10'2\", two sinks with the shower/tub and toilet behind a door), a 12'8\" x 20'3\" living room, a 13'3\" x 6'7\" kitchen and a 4'11\" x 4'11\" utility room with a washer and dryer. Each bedroom has a built-in closet with a mirrored door, 22\" x 5', and a 40\" x 46\" window. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "brumley-neighborhood",
+   "dorm_name": "Brumley Neighborhood",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/brumley-neighborhood",
+   "address": "Brumley Apartments, Stillwater, OK 74074",
+   "air_conditioning": true,
+   "building_type": "Apartments",
+   "population": 52,
+   "gender": "Co-ed (same-gender apartments)",
+   "year_built": 1961,
+   "notes": "Two-story apartment buildings (1961, buildings 120-125) at Farm Road and Walnut Street, across from the intramural fields, for upper-division students on a 10-month Academic Plus lease. Furnished 2-bedroom, 1-bathroom apartments with XL twin beds; free on-site laundry; window air conditioning; all utilities, internet and Wi-Fi included. OSU's Hall Finder also lists married/family occupancy for its apartment neighborhoods; only the student apartments are covered here.",
+   "rooms": [
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "2B/1B Apartment, large bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 12.67,
+      "width_ft": 12.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "XL twin bed frame and mattress (OSU)."
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": false,
+       "notes": "Built-in dresser."
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-fgsh-furnished-2-bedroom-20170601-1.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/brumley-neighborhood",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: The large bedroom is 12'2\" x 12'8\" and the small one 9'6\" x 11'6\", sharing a 5'7\" x 4' bathroom, a 14'6\" x 13' living room and a 12'7\" x 5'7\" kitchen. Furnished: each bedroom has an XL twin bed, a built-in dresser, a closet and a linen closet, and the living room is furnished. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    },
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "2B/1B Apartment, small bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 11.5,
+      "width_ft": 9.5,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "XL twin bed frame and mattress (OSU)."
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": false,
+       "notes": "Built-in dresser."
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-fgsh-furnished-2-bedroom-20170601-1.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/brumley-neighborhood",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: The small bedroom is 9'6\" x 11'6\" and the large one 12'2\" x 12'8\", sharing a 5'7\" x 4' bathroom, a 14'6\" x 13' living room and a 12'7\" x 5'7\" kitchen. Furnished: each bedroom has an XL twin bed, a built-in dresser, a closet and a linen closet, and the living room is furnished. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "carreker-east-west-halls",
+   "dorm_name": "Carreker East and West Halls",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/carreker-east-west-halls",
+   "address": "247 N University Place, Stillwater, OK 74075",
+   "air_conditioning": true,
+   "building_type": "Apartments",
+   "population": 144,
+   "gender": "Co-ed (same-gender apartments)",
+   "year_built": 2001,
+   "notes": "Two three-story apartment halls (2001) in the Morrison Neighborhood on the north side of McElroy Street, about 72 residents each, for upper-division students on a 10-month Academic Plus lease. Mail goes to 247 N University Place (Carreker West) and 248 N University Place (Carreker East). Each apartment has 2 private bedrooms with full-size beds, 1 bathroom, a living room, a full-size kitchen and a utility room with a washer and dryer; central air.",
+   "rooms": [
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "2B/1B Apartment, large bedroom (Room B)",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 12,
+      "width_ft": 11.83,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "bookcase",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-payne-ellis-mcpherson-carreker-halls-2-person-1-bath-angled-20170606.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/carreker-east-west-halls",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: Room B, the large bedroom in the angled 2-bedroom/1-bathroom plan, is 11'10\" x 12', with a 9'7\" x 4'7\" walk-in closet (outside the bedroom's own dimensions, so not drawn as a closet). The apartment shares a bathroom (shower/tub, sink, toilet), a 12' x 12' living room, an 8' x 8' kitchen, an 8' x 11' dining area and a 3' x 8' utility room with a washer and dryer. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    },
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "2B/1B Apartment, medium bedroom (Room A)",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 13.5,
+      "width_ft": 9.83,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 5.42,
+      "depth_ft": 2,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "bookcase",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-payne-ellis-mcpherson-carreker-halls-2-person-1-bath-20170606.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/carreker-east-west-halls",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: Room A, the medium bedroom of the 2-bedroom/1-bathroom apartment, is 9'10\" x 13'6\", with a 24\" x 5'5\" built-in closet. The apartment shares a bathroom (shower/tub, sink, toilet), a 12' x 12' living room, an 8' x 8' kitchen, an 8' x 11' dining area and a 3' x 8' utility room with a washer and dryer. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "davis-hall",
+   "dorm_name": "Davis Hall",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/davis-hall",
+   "address": null,
+   "air_conditioning": true,
+   "building_type": "Apartments",
+   "population": 120,
+   "gender": "Co-ed (same-gender apartments)",
+   "year_built": 2001,
+   "notes": "Three-story apartment hall (2001) for first-year students on a 9-month lease, named for Nancy Randolph Davis. Plus apartments have 4 private bedrooms and 2 shared bathrooms; Signature apartments have 2 private bedrooms with their own bathrooms. All have full-size beds, a living room, a full-size kitchen and an in-unit washer and dryer; central air.",
+   "rooms": [
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "4B/2B Apartment, private bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 11.5,
+      "width_ft": 10,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 5,
+      "depth_ft": 1.83,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "bookcase",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-single-student-apts-4-bed-2-bath-20170601.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/davis-hall",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: 4 private bedrooms of 11'6\" x 10' each, sharing 2 bathrooms (4'11\" x 10'2\", two sinks with the shower/tub and toilet behind a door), a 12'8\" x 20'3\" living room, a 13'3\" x 6'7\" kitchen and a 4'11\" x 4'11\" utility room with a washer and dryer. Each bedroom has a built-in closet with a mirrored door, 22\" x 5', and a 40\" x 46\" window. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    },
+    {
+     "room_type": "apartment_single_private_bath",
+     "room_type_official": "2B/2B Signature Apartment, private bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 10,
+      "width_ft": 9.42,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 3.75,
+      "depth_ft": 3,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "bookcase",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-single-student-apts-2-bed-2-bath-20170328.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/davis-hall",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: 2 private bedrooms of 9'5\" x 10', each with a built-in closet with a mirrored door, 3'9\" x 3', and its own bathroom (8'7\" x 4'11\"); a 19'7\" x 10'6\" living room, a 9' x 10'3\" kitchen and a 5'2\" x 2'6\" utility room with a washer and dryer. Exterior window 40\" x 46\". OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "demaree-neighborhood",
+   "dorm_name": "Demaree Neighborhood",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/demaree-neighborhood",
+   "address": "South University Place, Stillwater, OK 74075",
+   "air_conditioning": true,
+   "building_type": "Apartments",
+   "population": 84,
+   "gender": "Co-ed (same-gender apartments)",
+   "year_built": 1962,
+   "notes": "Two-story apartment buildings (1962) on the south side of McElroy Road near the Family Resource Center, for upper-division students on a 12-month annual lease. Semi-furnished 2-bedroom, 1-bathroom apartments; window air conditioning; free use of University Laundry; all utilities, internet and Wi-Fi included. OSU's Hall Finder also lists married/family occupancy for its apartment neighborhoods; only the student apartments are covered here.",
+   "rooms": [
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "2B/1B Apartment, large bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 12.67,
+      "width_ft": 8.42,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": false,
+       "notes": "Built-in dresser."
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-fgsh-2-bedroom-unfurnished-20170601.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/demaree-neighborhood",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: The large bedroom is 12'8\" x 8'5\" and the small one 9'6\" x 10', sharing a 5'7\" x 4' bathroom, a 14'6\" x 11'8\" living room and a 12'7\" x 5'7\" kitchen. Semi-furnished: each bedroom has a full-size bed frame and mattress, a built-in dresser, a closet and a linen closet; living room furniture is not included (it can be requested at registration, at the furnished rate). OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    },
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "2B/1B Apartment, small bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 10,
+      "width_ft": 9.5,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": false,
+       "notes": "Built-in dresser."
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-fgsh-2-bedroom-unfurnished-20170601.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/demaree-neighborhood",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: The small bedroom is 9'6\" x 10' and the large one 12'8\" x 8'5\", sharing a 5'7\" x 4' bathroom, a 14'6\" x 11'8\" living room and a 12'7\" x 5'7\" kitchen. Semi-furnished: each bedroom has a full-size bed frame and mattress, a built-in dresser, a closet and a linen closet; living room furniture is not included (it can be requested at registration, at the furnished rate). OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "iba-hall",
+   "dorm_name": "Iba Hall",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/iba-hall",
+   "address": null,
+   "air_conditioning": true,
+   "building_type": "Community (shared bathrooms)",
+   "population": 240,
+   "gender": "Co-ed (same-gender rooms, separate men's and women's areas)",
+   "year_built": 1967,
+   "notes": "Four-story community hall (1967) at Farm Road and Cleveland Street for first-year students on a 9-month lease, home to the Housing and Residential Life office and the Global Scholars House LLP (second floor). Double rooms with XL twin beds and community bathrooms with private stalls and showers in each living area; community kitchen, free laundry, elevator, central air. A single room is offered only through Student Accessibility placement and isn't listed here.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Community double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 14.58,
+      "width_ft": 10,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 5.08,
+      "depth_ft": 1.83,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "XL twin bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "bookcase",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-traditional-double-20170601.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/iba-hall",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: Room 10' x 14'7\"; closets 5'1\" wide by 1'10\" deep; exterior window 46\" wide by 58\" tall; vinyl wood-plank floor. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "kamm-hall",
+   "dorm_name": "Kamm Hall",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/kamm-hall",
+   "address": null,
+   "air_conditioning": true,
+   "building_type": "Apartments",
+   "population": 96,
+   "gender": "Co-ed (same-gender apartments)",
+   "year_built": 2000,
+   "notes": "Three-story apartment hall (2000) at McFarland Street and Farm Road, next to the Pattillo Community Center and the veterinary school; with Peterson-Friend it forms the KPF Neighborhood. For upper-division students on a 10-month Academic Plus lease. 24 apartments, each with 4 private bedrooms (full-size beds), 2 shared bathrooms, a living room, a full-size kitchen and an in-unit washer and dryer; central air.",
+   "rooms": [
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "4B/2B Apartment, private bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 11.5,
+      "width_ft": 10,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 5,
+      "depth_ft": 2,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "bookcase",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-single-student-apts-4-bed-2-bath-20170601.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/kamm-hall",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: 4 private bedrooms of 11'6\" x 10' each, sharing 2 bathrooms (4'11\" x 10'2\", two sinks with the shower/tub and toilet behind a door), a 12'8\" x 20'3\" living room, a 13'3\" x 6'7\" kitchen and a 4'11\" x 4'11\" utility room with a washer and dryer. Built-in closets are 95\" high by 60\" wide by 24\" deep in the A and D bedrooms and 76\" wide in the B and C bedrooms; exterior window 40\" x 46\". OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "mcpherson-hall",
+   "dorm_name": "McPherson Hall",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/mcpherson-hall",
+   "address": "245 N University Place, Stillwater, OK 74075",
+   "air_conditioning": true,
+   "building_type": "Apartments",
+   "population": 108,
+   "gender": "Co-ed (same-gender apartments)",
+   "year_built": 2001,
+   "notes": "Three-story apartment hall (2001) at Garfield Street and McElroy Road in the Morrison Neighborhood, for upper-division students on a 10-month Academic Plus lease; mail goes to 245 N University Place. Each apartment has 2 private bedrooms with full-size beds, 1 bathroom, a living room, a full-size kitchen and a utility room with a washer and dryer; central air.",
+   "rooms": [
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "2B/1B Apartment, large bedroom (Room B)",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 12,
+      "width_ft": 11.83,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "bookcase",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-payne-ellis-mcpherson-carreker-halls-2-person-1-bath-angled-20170606.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/mcpherson-hall",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: Room B, the large bedroom in the angled 2-bedroom/1-bathroom plan, is 11'10\" x 12', with a 9'7\" x 4'7\" walk-in closet (outside the bedroom's own dimensions, so not drawn as a closet). The apartment shares a bathroom (shower/tub, sink, toilet), a 12' x 12' living room, an 8' x 8' kitchen, an 8' x 11' dining area and a 3' x 8' utility room with a washer and dryer. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    },
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "2B/1B Apartment, medium bedroom (Room A)",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 13.5,
+      "width_ft": 9.83,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 5.42,
+      "depth_ft": 2,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "bookcase",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-payne-ellis-mcpherson-carreker-halls-2-person-1-bath-20170606.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/mcpherson-hall",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: Room A, the medium bedroom of the 2-bedroom/1-bathroom apartment, is 9'10\" x 13'6\", with a 24\" x 5'5\" built-in closet. The apartment shares a bathroom (shower/tub, sink, toilet), a 12' x 12' living room, an 8' x 8' kitchen, an 8' x 11' dining area and a 3' x 8' utility room with a washer and dryer. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "morsani-smith-halls",
+   "dorm_name": "Morsani-Smith Halls",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/morsani-smith-hall",
+   "address": null,
+   "air_conditioning": true,
+   "building_type": "Apartments",
+   "population": 217,
+   "gender": "Co-ed (same-gender apartments)",
+   "year_built": 2001,
+   "notes": "Two connected three-story apartment buildings (2001) in a U around a courtyard on the north side of the Griffith Community Center, for first-year students on a 9-month lease. Plus apartments have 4 private bedrooms and 2 shared bathrooms; Signature apartments have 2 private bedrooms with their own bathrooms. All have full-size beds, a living room, a full-size kitchen and an in-unit washer and dryer; central air.",
+   "rooms": [
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "4B/2B Apartment, private bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 11.5,
+      "width_ft": 10,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 5,
+      "depth_ft": 1.83,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "bookcase",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-single-student-apts-4-bed-2-bath-20170601.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/morsani-smith-hall",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: 4 private bedrooms of 11'6\" x 10' each, sharing 2 bathrooms (4'11\" x 10'2\", two sinks with the shower/tub and toilet behind a door), a 12'8\" x 20'3\" living room, a 13'3\" x 6'7\" kitchen and a 4'11\" x 4'11\" utility room with a washer and dryer. Each bedroom has a built-in closet with a mirrored door, 22\" x 5', and a 40\" x 46\" window. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    },
+    {
+     "room_type": "apartment_single_private_bath",
+     "room_type_official": "2B/2B Signature Apartment, private bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 10,
+      "width_ft": 9.42,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 3.75,
+      "depth_ft": 3,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "bookcase",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-single-student-apts-2-bed-2-bath-20170328.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/morsani-smith-hall",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: 2 private bedrooms of 9'5\" x 10', each with a built-in closet with a mirrored door, 3'9\" x 3', and its own bathroom (8'7\" x 4'11\"); a 19'7\" x 10'6\" living room, a 9' x 10'3\" kitchen and a 5'2\" x 2'6\" utility room with a washer and dryer. Exterior window 40\" x 46\". OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "parker-hall",
+   "dorm_name": "Parker Hall",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/parker-hall",
+   "address": null,
+   "air_conditioning": true,
+   "building_type": "Community (shared bathrooms)",
+   "population": 240,
+   "gender": "Co-ed (same-gender rooms, separate men's and women's areas)",
+   "year_built": 1961,
+   "notes": "Four-story community hall (1961) in the Scott-Parker-Wentz triplex near the Wentz Lane garage, for first-year students on a 9-month lease; all four floors are the College of Engineering, Architecture and Technology (CEAT) LLP. Double rooms with XL twin beds and community bathrooms with private stalls and showers; elevator, central air. A single room is offered only through Student Accessibility placement and isn't listed here.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Community double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 14.58,
+      "width_ft": 10,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 5,
+      "depth_ft": 1.83,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "XL twin bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-traditional-double-parker.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/parker-hall",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: Room 10' x 14'7\"; closets 5' wide by 1'10\" deep; exterior window 46\" wide by 58\" tall; vinyl wood-plank floor. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "patchin-jones-halls",
+   "dorm_name": "Patchin-Jones Halls",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/patchin-jones-hall",
+   "address": null,
+   "air_conditioning": true,
+   "building_type": "Suites",
+   "population": 319,
+   "gender": "Co-ed (same-gender suites)",
+   "year_built": 2000,
+   "notes": "Two connected four-story suite halls (2000) west of Wentz Hall and south of The Villages, about 160 residents each, for first-year students on a 9-month lease. Four-person suites in two plans: 4 private bedrooms (full-size beds) or 2 shared bedrooms (XL twin beds), each with 2 shared bathrooms, a living room and a kitchenette. Community laundry and kitchens; elevator, central air.",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "4B/2B Suite, private bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 11.33,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 5,
+      "depth_ft": 1.83,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "bookcase",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-deluxe-suite-4-person-4-bed-2-bath-20170328.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/patchin-jones-hall",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: 4 private bedrooms of 11'4\" x 9'2\", each with a 22\" x 5' built-in closet with a mirrored door and a 34\" x 60\" window; 2 shared bathrooms (5'3\" x 11'10\", two sinks with the shower/tub and toilet behind a door), an 8'4\" x 13'4\" living room and a 2' x 6' kitchenette. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    },
+    {
+     "room_type": "double_suite",
+     "room_type_official": "2B/2B Suite, shared bedroom",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 24,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "XL twin bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "bookcase",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-deluxe-suite-4-person-2-bed-2-bath-20170328.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/patchin-jones-hall",
+     "data_confidence": "medium",
+     "notes": "OSU's Hall Finder page gives each of the 2 shared bedrooms as '9 feet 2 inches by 24', with the unit of the 24 left off (the same wording on every capture since early 2025). It is read here as 24 ft: a room for two the length of two of the 11'4\" private bedrooms side by side, as the floor plan draws it, so it is kept at medium confidence. Exterior window 44\" x 46\"; 2 shared bathrooms (5'3\" x 11'10\") and an 8'4\" x 13'4\" living room with a kitchenette. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "payne-ellis-hall",
+   "dorm_name": "Payne Ellis Hall",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/payne-ellis-hall",
+   "address": "246 N University Place, Stillwater, OK 74075",
+   "air_conditioning": true,
+   "building_type": "Apartments",
+   "population": 110,
+   "gender": "Co-ed (same-gender apartments)",
+   "year_built": 2001,
+   "notes": "Three-story apartment hall (2001) at Garfield Street and McElroy Road in the Morrison Neighborhood, for upper-division students on a 10-month Academic Plus lease; mail goes to 246 N University Place. Each apartment has 2 private bedrooms with full-size beds (a large shared bedroom with two XL twin beds is offered in the square plan), 1 bathroom, a living room, a full-size kitchen and a utility room with a washer and dryer; ADA-accessible rooms; central air.",
+   "rooms": [
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "2B/1B Apartment, large bedroom (Room B)",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 12,
+      "width_ft": 11.83,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "bookcase",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-payne-ellis-mcpherson-carreker-halls-2-person-1-bath-angled-20170606.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/payne-ellis-hall",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: Room B, the large bedroom in the angled 2-bedroom/1-bathroom plan, is 11'10\" x 12', with a 9'7\" x 4'7\" walk-in closet (outside the bedroom's own dimensions, so not drawn as a closet). The apartment shares a bathroom (shower/tub, sink, toilet), a 12' x 12' living room, an 8' x 8' kitchen, an 8' x 11' dining area and a 3' x 8' utility room with a washer and dryer. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    },
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "2B/1B Apartment, medium bedroom (Room A)",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 13.5,
+      "width_ft": 9.83,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 5.42,
+      "depth_ft": 2,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "bookcase",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-payne-ellis-mcpherson-carreker-halls-2-person-1-bath-20170606.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/payne-ellis-hall",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: Room A, the medium bedroom of the 2-bedroom/1-bathroom apartment, is 9'10\" x 13'6\", with a 24\" x 5'5\" built-in closet. The apartment shares a bathroom (shower/tub, sink, toilet), a 12' x 12' living room, an 8' x 8' kitchen, an 8' x 11' dining area and a 3' x 8' utility room with a washer and dryer. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    },
+    {
+     "room_type": "apartment_double",
+     "room_type_official": "2B/1B Apartment, large shared bedroom",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "XL twin bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-payne-ellis-mcpherson-carreker-halls-2-person-1-bath-20170606.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/payne-ellis-hall",
+     "data_confidence": "low",
+     "notes": "A large shared bedroom for 2 (two XL twin beds, desks, chairs and dressers, a bookcase and a closet), rated on the page for the square 2-bedroom/1-bathroom plan only; OSU gives no size for it. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "peterson-friend-halls",
+   "dorm_name": "Peterson-Friend Halls",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/peterson-friend-hall",
+   "address": null,
+   "air_conditioning": true,
+   "building_type": "Apartments",
+   "population": 214,
+   "gender": "Co-ed (same-gender apartments)",
+   "year_built": 2000,
+   "notes": "Two connected three-story apartment buildings (2000) in a U around a courtyard next to the Pattillo Community Center; with Kamm Hall they form the KPF Neighborhood. For upper-division students on a 10-month Academic Plus lease. Plus apartments have 4 private bedrooms and 2 shared bathrooms; Signature apartments have 2 private bedrooms with their own bathrooms. Full-size beds, living room, full-size kitchen, in-unit washer and dryer; central air.",
+   "rooms": [
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "4B/2B Apartment, private bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 11.5,
+      "width_ft": 10,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 5,
+      "depth_ft": 2,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "bookcase",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-single-student-apts-4-bed-2-bath-20170601.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/peterson-friend-hall",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: 4 private bedrooms of 11'6\" x 10' each, sharing 2 bathrooms (4'11\" x 10'2\", two sinks with the shower/tub and toilet behind a door), a 12'8\" x 20'3\" living room, a 13'3\" x 6'7\" kitchen and a 4'11\" x 4'11\" utility room with a washer and dryer. Built-in closets are 95\" high by 60\" wide by 24\" deep in the A and D bedrooms and 76\" wide in the B and C bedrooms; exterior window 40\" x 46\". OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    },
+    {
+     "room_type": "apartment_single_private_bath",
+     "room_type_official": "2B/2B Signature Apartment, private bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 10,
+      "width_ft": 9.42,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 3.75,
+      "depth_ft": 3,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "bookcase",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-single-student-apts-2-bed-2-bath-20170328.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/peterson-friend-hall",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: 2 private bedrooms of 9'5\" x 10', each with a built-in closet with a mirrored door, 3'9\" x 3', and its own bathroom (8'7\" x 4'11\"); a 19'7\" x 10'6\" living room, a 9' x 10'3\" kitchen and a 5'2\" x 2'6\" utility room with a washer and dryer. Exterior window 40\" x 46\". OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "prosser-neighborhood",
+   "dorm_name": "Prosser Neighborhood",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/prosser-neighborhood",
+   "address": "North University Place, Stillwater, OK 74075",
+   "air_conditioning": true,
+   "building_type": "Apartments",
+   "population": 108,
+   "gender": "Co-ed (same-gender apartments)",
+   "year_built": 1957,
+   "notes": "One- and two-story apartment buildings (1957) north of McElroy Road between Garfield and Walnut Streets, for upper-division students on a 12-month annual lease; one pre-approved pet per apartment. Semi-furnished 2-bedroom, 1-bathroom apartments; window air conditioning; free use of University Laundry; all utilities, internet and Wi-Fi included. OSU's Hall Finder also lists married/family occupancy for its apartment neighborhoods; only the student apartments are covered here.",
+   "rooms": [
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "2B/1B Apartment, large bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 12.67,
+      "width_ft": 8.42,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": false,
+       "notes": "Built-in dresser."
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-fgsh-2-bedroom-unfurnished-20170601.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/prosser-neighborhood",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: The large bedroom is 12'8\" x 8'5\" and the small one 9'6\" x 10', sharing a 5'7\" x 4' bathroom, a 14'6\" x 11'8\" living room and a 12'7\" x 5'7\" kitchen. Semi-furnished: each bedroom has a full-size bed frame and mattress, a built-in dresser, a closet and a linen closet; living room furniture is not included (it can be requested at registration, at the furnished rate). OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    },
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "2B/1B Apartment, small bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 10,
+      "width_ft": 9.5,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": false,
+       "notes": "Built-in dresser."
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-fgsh-2-bedroom-unfurnished-20170601.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/prosser-neighborhood",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: The small bedroom is 9'6\" x 10' (written '9 feet 6 by 10 feet') and the large one 12'8\" x 8'5\", sharing a 5'7\" x 4' bathroom, a 14'6\" x 11'8\" living room and a 12'7\" x 5'7\" kitchen. Semi-furnished: each bedroom has a full-size bed frame and mattress, a built-in dresser, a closet and a linen closet; living room furniture is not included (it can be requested at registration, at the furnished rate). OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "sitlington-hall",
+   "dorm_name": "Sitlington Hall",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/sitlington-hall",
+   "address": null,
+   "air_conditioning": true,
+   "building_type": "Apartments",
+   "population": 48,
+   "gender": "Co-ed (same-gender apartments)",
+   "year_built": 2001,
+   "notes": "Three-story apartment hall (2001) beside the Griffith Community Center in the North Monroe Neighborhood, for upper-division students on a 10-month Academic Plus lease. 24 Signature apartments, each with 2 private bedrooms (full-size beds) and 2 private bathrooms, a living room, a full-size kitchen and an in-unit washer and dryer; central air.",
+   "rooms": [
+    {
+     "room_type": "apartment_single_private_bath",
+     "room_type_official": "2B/2B Signature Apartment, private bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 11.33,
+      "width_ft": 10.83,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 5,
+      "depth_ft": 2,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "bookcase",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/sitlington-young-single-student-apts-2-bed-2-bath-north-ver-dimensions.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/sitlington-hall",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: 2 private bedrooms of 10'10\" x 11'4\", each with a 2' x 5' closet, a 40\" x 46\" window and its own 5'2\" x 8'11\" bathroom; an 11'10\" x 19'3\" living room, a 5'3\" x 10'4\" kitchen and a 5'3\" x 5'3\" utility room with a washer and dryer. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "stevens-neighborhood",
+   "dorm_name": "Stevens Neighborhood",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/stevens-neighborhood",
+   "address": "South University Place, Stillwater, OK 74075",
+   "air_conditioning": true,
+   "building_type": "Apartments",
+   "population": 120,
+   "gender": "Co-ed (same-gender apartments)",
+   "year_built": 1964,
+   "notes": "Two-story apartment buildings (1964) north of Hall of Fame Avenue next to the intramural fields, for upper-division students on a 12-month annual lease. Semi-furnished 2-bedroom, 1-bathroom apartments; window air conditioning; free use of University Laundry; all utilities, internet and Wi-Fi included. OSU's Hall Finder also lists married/family occupancy for its apartment neighborhoods; only the student apartments are covered here.",
+   "rooms": [
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "2B/1B Apartment, large bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 12.67,
+      "width_ft": 8.42,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": false,
+       "notes": "Built-in dresser."
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-fgsh-2-bedroom-unfurnished-20170601.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/stevens-neighborhood",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: The large bedroom is 12'8\" x 8'5\" and the small one 9'6\" x 10', sharing a 5'7\" x 4' bathroom, a 14'6\" x 11'8\" living room and a 12'7\" x 5'7\" kitchen. Semi-furnished: each bedroom has a full-size bed frame and mattress, a built-in dresser, a closet and a linen closet; living room furniture is not included (it can be requested at registration, at the furnished rate). OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    },
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "2B/1B Apartment, small bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 10,
+      "width_ft": 9.5,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": false,
+       "notes": "Built-in dresser."
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-fgsh-2-bedroom-unfurnished-20170601.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/stevens-neighborhood",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: The small bedroom is 9'6\" x 10' and the large one 12'8\" x 8'5\", sharing a 5'7\" x 4' bathroom, a 14'6\" x 11'8\" living room and a 12'7\" x 5'7\" kitchen. Semi-furnished: each bedroom has a full-size bed frame and mattress, a built-in dresser, a closet and a linen closet; living room furniture is not included (it can be requested at registration, at the furnished rate). OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "stout-hall",
+   "dorm_name": "Stout Hall",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/stout-hall",
+   "address": null,
+   "air_conditioning": true,
+   "building_type": "Community (shared bathrooms)",
+   "population": 320,
+   "gender": "Co-ed (same-gender rooms, separate men's and women's areas)",
+   "year_built": 1948,
+   "notes": "Four-story legacy community hall (1948) on the southwest side of campus near Murray Hall and the Greek neighborhood, home to the Honors LLP. Open to undergraduates: double rooms on floors 1-3 (first-year students on a 9-month lease) and private rooms on the fourth floor for upper-division residents (10-month Academic Plus lease). Sink in every room; community bathrooms with private stalls and showers; elevator, central air. Stout's furniture is designed for bunking (OSU's prohibited-items page).",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Community double (floors 1-3)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 12.5,
+      "width_ft": 12.25,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 2.83,
+      "depth_ft": 2,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "XL twin bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-stout-hall-double-20170518.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/stout-hall",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: Room 12'6\" x 12'3\" with a sink; closets 2' deep by 2'10\" wide; exterior window 40\" x 74\" (1st floor) or 40\" x 63\" (2nd and 3rd floors). XL twin beds. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    },
+    {
+     "room_type": "single",
+     "room_type_official": "Community private room (4th floor)",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 13,
+      "width_ft": 12,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 4,
+      "depth_ft": 2,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-stout-hall-4th-floor-single.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/stout-hall",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: Fourth-floor private room for upper-division residents, 12' x 13' with a sink and an angled ceiling; closet 2' deep by 4' wide; exterior window 52\" x 36\". Full-size bed. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "university-commons-north",
+   "dorm_name": "University Commons North",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/university-commons-north",
+   "address": null,
+   "air_conditioning": true,
+   "building_type": "Community Plus (cluster bathrooms)",
+   "population": 320,
+   "gender": "Women only",
+   "year_built": 2015,
+   "notes": "Five-story Community Plus hall opened in 2015 in the University Commons complex at Cleveland Street and Hall of Fame Avenue, next to North Dining and across from the Colvin Recreation Center, for first-year students on a 9-month lease. OSU's only women-only hall. Cluster layout: six to eight double rooms share a bathroom area with fully enclosed, lockable individual spaces. XL twin beds (the furniture is designed for bunking, per OSU's prohibited-items page), two stackable dresser units per resident; desk services at West Commons; elevator, central air. A single room is offered only through Student Accessibility placement and isn't listed here.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Community Plus double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 13.67,
+      "width_ft": 12.42,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 4,
+      "depth_ft": 2.67,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "XL twin bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true,
+       "notes": "Two stackable dresser units per resident."
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-commons-floor-plan.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/university-commons-north",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: Bedroom 12'5\" x 13'8\"; built-in closets 2'8\" x 4'; exterior window 64\" wide by 85\" tall. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "university-commons-south",
+   "dorm_name": "University Commons South",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/university-commons-south",
+   "address": null,
+   "air_conditioning": true,
+   "building_type": "Community Plus (cluster bathrooms)",
+   "population": 320,
+   "gender": "Co-ed (same-gender rooms, separate men's and women's areas)",
+   "year_built": 2015,
+   "notes": "Five-story Community Plus hall opened in 2015 in the University Commons complex at Cleveland Street and Hall of Fame Avenue, next to North Dining and across from the Colvin Recreation Center, for first-year students on a 9-month lease. Cluster layout: six to eight double rooms share a bathroom area with fully enclosed, lockable individual spaces. XL twin beds (the furniture is designed for bunking, per OSU's prohibited-items page), two stackable dresser units per resident; desk services at West Commons; elevator, central air. A single room is offered only through Student Accessibility placement and isn't listed here.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Community Plus double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 13.67,
+      "width_ft": 12.42,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 4,
+      "depth_ft": 2.67,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "XL twin bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true,
+       "notes": "Two stackable dresser units per resident."
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-commons-floor-plan.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/university-commons-south",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: Bedroom 12'5\" x 13'8\"; built-in closets 2'8\" x 4'; exterior window 64\" wide by 85\" tall. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "university-commons-west",
+   "dorm_name": "University Commons West",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/university-commons-west",
+   "address": null,
+   "air_conditioning": true,
+   "building_type": "Community Plus (cluster bathrooms)",
+   "population": 320,
+   "gender": "Co-ed (same-gender rooms, separate men's and women's areas)",
+   "year_built": 2015,
+   "notes": "Five-story Community Plus hall opened in 2015 in the University Commons complex at Cleveland Street and Hall of Fame Avenue, next to North Dining and across from the Colvin Recreation Center, for first-year students on a 9-month lease. Cluster layout: six to eight double rooms share a bathroom area with fully enclosed, lockable individual spaces. XL twin beds (the furniture is designed for bunking, per OSU's prohibited-items page), two stackable dresser units per resident; desk services at West Commons; elevator, central air. A single room is offered only through Student Accessibility placement and isn't listed here.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Community Plus double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 13.67,
+      "width_ft": 12.42,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 4,
+      "depth_ft": 2.67,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "XL twin bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true,
+       "notes": "Two stackable dresser units per resident."
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-commons-floor-plan.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/university-commons-west",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: Bedroom 12'5\" x 13'8\"; built-in closets 2'8\" x 4'; exterior window 64\" wide by 85\" tall. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "village-a",
+   "dorm_name": "Village A (FIT)",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/village-fit",
+   "address": null,
+   "air_conditioning": true,
+   "building_type": "Suites",
+   "population": 114,
+   "gender": "Co-ed (same-gender suites)",
+   "year_built": 2006,
+   "notes": "Four-story suite hall in The Villages (opened 2006), across Walnut Street from the Colvin Recreation Center, home to the Freshmen in Transition (FIT) LLP for first-year Ferguson College of Agriculture students, and to the 24-hour desk services for the undergraduate halls; for first-year students on a 9-month lease. Every bedroom is private with a full-size bed and a sink: two-person suites share a bathroom, and one-person Signature suites have their own. Community kitchen, living room and free laundry on every floor; elevator, central air.",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "2B/1B Suite, private bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 13.5,
+      "width_ft": 9.25,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 5,
+      "depth_ft": 2,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-village-2-bedroom-20170601-onebathroom.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/village-fit",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: 2 private bedrooms of 13'6\" x 9'3\" (written '9 feet 3 three'), each with a 2' x 5' built-in closet, a 34\" x 60\" window and a sink; each bedroom with its closet and the bathroom takes 18'6\" x 18'8\" in all. The shared bathroom is 5'3\" x 6'6\" (shower/tub and toilet). OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    },
+    {
+     "room_type": "single_private_bath",
+     "room_type_official": "1B/1B Signature Suite",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 10.33,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 5,
+      "depth_ft": 2,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-village-1-bedroom-20170601.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/village-fit",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: Bedroom area 10'4\" x 9'2\" within a 22'5\" x 9'2\" suite (bedroom, closet and bathroom); 2' x 5' built-in closet, 34\" x 60\" window, a 5'3\" x 6'6\" private bathroom (shower/tub and toilet); the sink is in the bedroom or the bathroom. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "village-b",
+   "dorm_name": "Village B",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/village-b",
+   "address": null,
+   "air_conditioning": true,
+   "building_type": "Suites",
+   "population": 117,
+   "gender": "Co-ed (same-gender suites)",
+   "year_built": 2006,
+   "notes": "Four-story suite hall in The Villages (opened 2006), across Walnut Street from the Colvin Recreation Center, at Cleveland Street and Oliver Lane near Patchin-Jones; for upper-division students on a 10-month Academic Plus lease. Every bedroom is private with a full-size bed and a sink: two-person suites share a bathroom, and one-person Signature suites have their own. Community kitchen, living room and free laundry on every floor; elevator, central air.",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "2B/1B Suite, private bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 13.5,
+      "width_ft": 9.25,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 5,
+      "depth_ft": 2,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-village-2-bedroom-20170601-onebathroom.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/village-b",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: 2 private bedrooms of 13'6\" x 9'3\" (written '9 feet 3 three'), each with a 2' x 5' built-in closet, a 34\" x 60\" window and a sink; each bedroom with its closet and the bathroom takes 18'6\" x 18'8\" in all. The shared bathroom is 5'3\" x 6'6\" (shower/tub and toilet). OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    },
+    {
+     "room_type": "single_private_bath",
+     "room_type_official": "1B/1B Signature Suite",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 10.33,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 5,
+      "depth_ft": 2,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-village-1-bedroom-20170601.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/village-b",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: Bedroom area 10'4\" x 9'2\" within a 22'5\" x 9'2\" suite (bedroom, closet and bathroom); 2' x 5' built-in closet, 34\" x 60\" window, a 5'3\" x 6'6\" private bathroom (shower/tub and toilet); the sink is in the bedroom or the bathroom. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "village-c",
+   "dorm_name": "Village C",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/village-c",
+   "address": null,
+   "air_conditioning": true,
+   "building_type": "Suites",
+   "population": 155,
+   "gender": "Co-ed (same-gender suites)",
+   "year_built": 2006,
+   "notes": "Four-story suite hall in The Villages (opened 2006), across Walnut Street from the Colvin Recreation Center, at Walnut Street and Farm Road; for upper-division students on a 10-month Academic Plus lease. Every bedroom is private with a full-size bed and a sink: two-person suites share a bathroom, and one-person Signature suites have their own. Community kitchen, living room and free laundry on every floor; elevator, central air.",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "2B/1B Suite, private bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 13.5,
+      "width_ft": 9.25,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 5,
+      "depth_ft": 2,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-village-2-bedroom-20170601-onebathroom.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/village-c",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: 2 private bedrooms of 13'6\" x 9'3\" (written '9 feet 3 three'), each with a 2' x 5' built-in closet, a 34\" x 60\" window and a sink; each bedroom with its closet and the bathroom takes 18'6\" x 18'8\" in all. The shared bathroom is 5'3\" x 6'6\" (shower/tub and toilet). OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    },
+    {
+     "room_type": "single_private_bath",
+     "room_type_official": "1B/1B Signature Suite",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 10.33,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 5,
+      "depth_ft": 2,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-village-1-bedroom-20170601.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/village-c",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: Bedroom area 10'4\" x 9'2\" within a 22'5\" x 9'2\" suite (bedroom, closet and bathroom); 2' x 5' built-in closet, 34\" x 60\" window, a 5'3\" x 6'6\" private bathroom (shower/tub and toilet); the sink is in the bedroom or the bathroom. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "village-d",
+   "dorm_name": "Village D",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/village-d",
+   "address": null,
+   "air_conditioning": true,
+   "building_type": "Suites",
+   "population": 156,
+   "gender": "Co-ed (same-gender suites)",
+   "year_built": 2006,
+   "notes": "Four-story suite hall in The Villages (opened 2006), across Walnut Street from the Colvin Recreation Center, on Walnut Street, home to the Media House (first floor) and Psychology House (fourth floor) LLPs; for first-year students on a 9-month lease. Every bedroom is private with a full-size bed and a sink: two-person suites share a bathroom, and one-person Signature suites have their own. Community kitchen, living room and free laundry on every floor; elevator, central air.",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "2B/1B Suite, private bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 13.5,
+      "width_ft": 9.25,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 5,
+      "depth_ft": 2,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-village-2-bedroom-20170601-onebathroom.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/village-d",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: 2 private bedrooms of 13'6\" x 9'3\" (written '9 feet 3 three'), each with a 2' x 5' built-in closet, a 34\" x 60\" window and a sink; each bedroom with its closet and the bathroom takes 18'6\" x 18'8\" in all. The shared bathroom is 5'3\" x 6'6\" (shower/tub and toilet). OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    },
+    {
+     "room_type": "single_private_bath",
+     "room_type_official": "1B/1B Signature Suite",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 10.33,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 5,
+      "depth_ft": 2,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-village-1-bedroom-20170601.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/village-d",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: Bedroom area 10'4\" x 9'2\" within a 22'5\" x 9'2\" suite (bedroom, closet and bathroom); 2' x 5' built-in closet, 34\" x 60\" window, a 5'3\" x 6'6\" private bathroom (shower/tub and toilet); the sink is in the bedroom or the bathroom. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "village-e",
+   "dorm_name": "Village E",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/village-e",
+   "address": null,
+   "air_conditioning": true,
+   "building_type": "Suites",
+   "population": 155,
+   "gender": "Co-ed (same-gender suites)",
+   "year_built": 2006,
+   "notes": "Four-story suite hall in The Villages (opened 2006), across Walnut Street from the Colvin Recreation Center, on Cleveland Street and Farm Road, with the Spears Business LLP on the fourth floor; OSU's page describes The Villages as open to undergraduates of all classifications. Every bedroom is private with a full-size bed and a sink: two-person suites share a bathroom, and one-person Signature suites have their own. Community kitchen, living room and free laundry on every floor; elevator, central air.",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "2B/1B Suite, private bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 13.5,
+      "width_ft": 9.25,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 5,
+      "depth_ft": 2,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-village-2-bedroom-20170601-onebathroom.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/village-e",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: 2 private bedrooms of 13'6\" x 9'3\" (written '9 feet 3 three'), each with a 2' x 5' built-in closet, a 34\" x 60\" window and a sink; each bedroom with its closet and the bathroom takes 18'6\" x 18'8\" in all. The shared bathroom is 5'3\" x 6'6\" (shower/tub and toilet). OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    },
+    {
+     "room_type": "single_private_bath",
+     "room_type_official": "1B/1B Signature Suite",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 10.33,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 5,
+      "depth_ft": 2,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-village-1-bedroom-20170601.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/village-e",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: Bedroom area 10'4\" x 9'2\" within a 22'5\" x 9'2\" suite (bedroom, closet and bathroom); 2' x 5' built-in closet, 34\" x 60\" window, a 5'3\" x 6'6\" private bathroom (shower/tub and toilet); the sink is in the bedroom or the bathroom. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "village-f",
+   "dorm_name": "Village F",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/village-f",
+   "address": null,
+   "air_conditioning": true,
+   "building_type": "Suites",
+   "population": 156,
+   "gender": "Co-ed (same-gender suites)",
+   "year_built": 2006,
+   "notes": "Four-story suite hall in The Villages (opened 2006), across Walnut Street from the Colvin Recreation Center, on Cleveland Street and Farm Road, with the Spears Business LLP on the fourth floor; for first-year students on a 9-month lease. Every bedroom is private with a full-size bed and a sink: two-person suites share a bathroom, and one-person Signature suites have their own. Community kitchen, living room and free laundry on every floor; elevator, central air.",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "2B/1B Suite, private bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 13.5,
+      "width_ft": 9.25,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 5,
+      "depth_ft": 2,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-village-2-bedroom-20170601-onebathroom.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/village-f",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: 2 private bedrooms of 13'6\" x 9'3\" (written '9 feet 3 three'), each with a 2' x 5' built-in closet, a 34\" x 60\" window and a sink; each bedroom with its closet and the bathroom takes 18'6\" x 18'8\" in all. The shared bathroom is 5'3\" x 6'6\" (shower/tub and toilet). OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    },
+    {
+     "room_type": "single_private_bath",
+     "room_type_official": "1B/1B Signature Suite",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 10.33,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 5,
+      "depth_ft": 2,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-village-1-bedroom-20170601.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/village-f",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: Bedroom area 10'4\" x 9'2\" within a 22'5\" x 9'2\" suite (bedroom, closet and bathroom); 2' x 5' built-in closet, 34\" x 60\" window, a 5'3\" x 6'6\" private bathroom (shower/tub and toilet); the sink is in the bedroom or the bathroom. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "wentz-hall",
+   "dorm_name": "Wentz Hall",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/wentz-hall",
+   "address": null,
+   "air_conditioning": true,
+   "building_type": "Community (shared bathrooms)",
+   "population": 550,
+   "gender": "Co-ed (same-gender rooms, separate men's and women's areas)",
+   "year_built": 1964,
+   "notes": "Ten-story community tower (1964; OSU's hall facts list nine floors) in the Scott-Parker-Wentz triplex, central on campus near the Colvin Recreation Center, for first-year students on a 9-month lease; about 500-550 residents. Double rooms with XL twin beds and community bathrooms with private stalls and showers; elevator, central air. A single room is offered only through Student Accessibility placement and isn't listed here.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Community double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 14.58,
+      "width_ft": 10,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 5.08,
+      "depth_ft": 1.83,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "XL twin bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/wentz-hall-3d-layout.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/wentz-hall",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: Room 10' x 14'7\"; closets 5'1\" x 1'10\"; exterior window 46\" x 58\"; vinyl wood-plank or vinyl tile floor. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "west-neighborhood",
+   "dorm_name": "West Neighborhood",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/west-neighborhood",
+   "address": "South University Place, Stillwater, OK 74075",
+   "air_conditioning": true,
+   "building_type": "Apartments",
+   "population": 120,
+   "gender": "Co-ed (same-gender apartments)",
+   "year_built": 1964,
+   "notes": "Two-story apartment buildings (1964) on McElroy Road across from the Family Resource Center and University Laundry, for upper-division students on a 10-month Academic Plus lease. Furnished 2-bedroom, 1-bathroom apartments with XL twin beds; window air conditioning; free use of University Laundry; all utilities, internet and Wi-Fi included. OSU's Hall Finder also lists married/family occupancy for its apartment neighborhoods; only the student apartments are covered here.",
+   "rooms": [
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "2B/1B Apartment, large bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 12.67,
+      "width_ft": 8.42,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "XL twin bed frame and mattress (OSU)."
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": false,
+       "notes": "Built-in dresser."
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-fgsh-furnished-2-bedroom-20170601-1.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/west-neighborhood",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: The large bedroom is 12'8\" x 8'5\" and the small one 9'6\" x 10', sharing a 5'7\" x 4' bathroom, a 14'6\" x 11'8\" living room and a 12'7\" x 5'7\" kitchen. Furnished: each bedroom has an XL twin bed, a built-in dresser, a closet and a linen closet, and the living room is furnished. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    },
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "2B/1B Apartment, small bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 10,
+      "width_ft": 9.5,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "XL twin bed frame and mattress (OSU)."
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": false,
+       "notes": "Built-in dresser."
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-fgsh-furnished-2-bedroom-20170601-1.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/west-neighborhood",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: The small bedroom is 9'6\" x 10' and the large one 12'8\" x 8'5\", sharing a 5'7\" x 4' bathroom, a 14'6\" x 11'8\" living room and a 12'7\" x 5'7\" kitchen. Furnished: each bedroom has an XL twin bed, a built-in dresser, a closet and a linen closet, and the living room is furnished. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "williams-neighborhood",
+   "dorm_name": "Williams Neighborhood",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/williams-neighborhood",
+   "address": "North University Place, Stillwater, OK 74075",
+   "air_conditioning": true,
+   "building_type": "Apartments",
+   "population": 32,
+   "gender": "Co-ed (same-gender apartments)",
+   "year_built": 1957,
+   "notes": "Apartment buildings north of McElroy Road between McDonald and Tyler Streets, next to the garden plots, for upper-division students on a 12-month annual lease: Williams 12-15 (1957, one story, central heat and window air conditioning) and Williams 101-105 (1962, two stories). Semi-furnished 2-bedroom, 1-bathroom apartments; free use of University Laundry; all utilities, internet and Wi-Fi included. OSU's Hall Finder also lists married/family occupancy for its apartment neighborhoods; only the student apartments are covered here.",
+   "rooms": [
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "2B/1B Apartment, large bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 12.67,
+      "width_ft": 8.42,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": false,
+       "notes": "Built-in dresser."
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-fgsh-2-bedroom-unfurnished-20170601.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/williams-neighborhood",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: The large bedroom is 12'8\" x 8'5\" and the small one 9'6\" x 10', sharing a 5'7\" x 4' bathroom, a 14'6\" x 11'8\" living room and a 12'7\" x 5'7\" kitchen. Semi-furnished: each bedroom has a full-size bed frame and mattress, a built-in dresser, a closet and a linen closet; living room furniture is not included (it can be requested at registration, at the furnished rate). OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    },
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "2B/1B Apartment, small bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 10,
+      "width_ft": 9.5,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": false,
+       "notes": "Built-in dresser."
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-fgsh-2-bedroom-unfurnished-20170601.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/williams-neighborhood",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: The small bedroom is 9'6\" x 10' and the large one 12'8\" x 8'5\", sharing a 5'7\" x 4' bathroom, a 14'6\" x 11'8\" living room and a 12'7\" x 5'7\" kitchen. Semi-furnished: each bedroom has a full-size bed frame and mattress, a built-in dresser, a closet and a linen closet; living room furniture is not included (it can be requested at registration, at the furnished rate). OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "young-hall",
+   "dorm_name": "Young Hall",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/young-hall",
+   "address": null,
+   "air_conditioning": true,
+   "building_type": "Apartments",
+   "population": 48,
+   "gender": "Co-ed (same-gender apartments)",
+   "year_built": 2001,
+   "notes": "Three-story apartment hall (2001) beside the Griffith Community Center in the North Monroe Neighborhood, for upper-division students on a 10-month Academic Plus lease. 24 Signature apartments, each with 2 private bedrooms (full-size beds) and 2 private bathrooms, a living room, a full-size kitchen and an in-unit washer and dryer; central air.",
+   "rooms": [
+    {
+     "room_type": "apartment_single_private_bath",
+     "room_type_official": "2B/2B Signature Apartment, private bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 11.33,
+      "width_ft": 10.83,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 5,
+      "depth_ft": 2,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "bookcase",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/sitlington-young-single-student-apts-2-bed-2-bath-north-ver-dimensions.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/young-hall",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: 2 private bedrooms of 10'10\" x 11'4\", each with a 2' x 5' closet, a 40\" x 46\" window and its own 5'2\" x 8'11\" bathroom; an 11'10\" x 19'3\" living room, a 5'3\" x 10'4\" kitchen and a 5'3\" x 5'3\" utility room with a washer and dryer. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  },
+  {
+   "dorm_id": "zink-allen-halls",
+   "dorm_name": "Zink-Allen Halls",
+   "hall_url": "https://reslife.okstate.edu/housing-options/halls/zink-allen-hall",
+   "address": null,
+   "air_conditioning": true,
+   "building_type": "Suites",
+   "population": 312,
+   "gender": "Co-ed (same-gender suites)",
+   "year_built": 2001,
+   "notes": "Two connected four-story suite halls (2001) next to the Griffith Community Center and the University Commons in the North Monroe Neighborhood: Zink (about 150 residents) for upper-division students on a 10-month Academic Plus lease, Allen (OSU also spells it Allan; about 162) for first-year students on a 9-month lease. Four-person suites in two plans: 4 private bedrooms (full-size beds) or 2 shared bedrooms (XL twin beds), each with 2 shared bathrooms, a living room and a kitchenette. Community laundry and kitchens; elevator, central air.",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "4B/2B Suite, private bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 11.33,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": {
+      "type": "built-in",
+      "width_ft": 5,
+      "depth_ft": 1.83,
+      "wall": null
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full-size bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "bookcase",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-deluxe-suite-4-person-4-bed-2-bath-20170328.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/zink-allen-hall",
+     "data_confidence": "high",
+     "notes": "Published on OSU's Hall Finder page: 4 private bedrooms of 11'4\" x 9'2\", each with a 22\" x 5' built-in closet with a mirrored door and a 34\" x 60\" window; 2 shared bathrooms (5'3\" x 11'10\", two sinks with the shower/tub and toilet behind a door), an 8'4\" x 13'4\" living room and a 2' x 6' kitchenette. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    },
+    {
+     "room_type": "double_suite",
+     "room_type_official": "2B/2B Suite, shared bedroom",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 24,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "XL twin bed frame and mattress (OSU)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "bookcase",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://reslife.okstate.edu/site-files/images/floor-plans/osu-reslife-deluxe-suite-4-person-2-bed-2-bath-20170328.jpg",
+     "data_source": "https://reslife.okstate.edu/housing-options/halls/zink-allen-hall",
+     "data_confidence": "medium",
+     "notes": "OSU's Hall Finder page gives each of the 2 shared bedrooms as '9 feet 2 inches by 24', with the unit of the 24 left off (the same wording on every capture since early 2025, and on the Patchin-Jones page). It is read here as 24 ft: a room for two the length of two of the 11'4\" private bedrooms side by side, as the floor plan draws it, so it is kept at medium confidence. Exterior window 44\" x 46\"; 2 shared bathrooms (5'3\" x 11'10\") and an 8'4\" x 13'4\" living room with a kitchenette. OSU notes that floor plans may be mirror images and all dimensions are approximate and may vary from room to room."
+    }
+   ]
+  }
+ ]
+}
