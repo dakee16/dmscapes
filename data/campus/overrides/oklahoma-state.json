@@ -1,0 +1,207 @@
+{
+  "halls": {
+    "carreker-east-west-halls": {
+      "pin": [
+        -97.073997,
+        36.130951
+      ]
+    },
+    "mcpherson-hall": {
+      "pin": [
+        -97.074495,
+        36.131751
+      ]
+    },
+    "village-a": {
+      "pin": [
+        -97.07607,
+        36.1242
+      ]
+    },
+    "village-b": {
+      "pin": [
+        -97.07604,
+        36.12361
+      ]
+    },
+    "village-c": {
+      "pin": [
+        -97.07662,
+        36.12405
+      ]
+    },
+    "village-d": {
+      "pin": [
+        -97.07661,
+        36.12377
+      ]
+    },
+    "village-e": {
+      "pin": [
+        -97.0753,
+        36.12404
+      ]
+    },
+    "village-f": {
+      "pin": [
+        -97.0753,
+        36.12404
+      ]
+    },
+    "brumley-neighborhood": {
+      "pin": [
+        -97.079021,
+        36.124481
+      ]
+    },
+    "demaree-neighborhood": {
+      "pin": [
+        -97.076173,
+        36.129422
+      ]
+    },
+    "prosser-neighborhood": {
+      "pin": [
+        -97.076648,
+        36.131332
+      ]
+    },
+    "stevens-neighborhood": {
+      "pin": [
+        -97.079107,
+        36.127991
+      ]
+    },
+    "west-neighborhood": {
+      "pin": [
+        -97.078765,
+        36.129593
+      ]
+    },
+    "williams-neighborhood": {
+      "pin": [
+        -97.077835,
+        36.131311
+      ]
+    }
+  },
+  "places": {
+    "scott-hall": {
+      "include": true
+    },
+    "central-market-place": {
+      "kind": "dining"
+    },
+    "adams-market": {
+      "kind": "dining"
+    },
+    "multi-mode-transport-terminal": {
+      "hide": true
+    },
+    "central-dining-services": {
+      "hide": true
+    },
+    "library-annex": {
+      "hide": true
+    },
+    "michael-and-anne-greenwood-school-of-music": {
+      "include": true
+    }
+  },
+  "names": {
+    "way/440433499": "North Dining Hall",
+    "way/538535839": "Michael and Anne Greenwood School of Music"
+  },
+  "codes": {
+    "AGH": "way/1485434766",
+    "BU": "way/539548104",
+    "ARCH": "way/209301010",
+    "ANSI": "way/258851314",
+    "BC": "way/209316697",
+    "NRDW": "way/242157950",
+    "BAEL": "way/242160549",
+    "WWC": "relation/6563785",
+    "USDA": "way/260626101",
+    "VMTH": "way/242159596",
+    "CVHS": "way/462816251",
+    "SCOT": "way/47026325",
+    "SPWC": "way/242157951",
+    "MMTT": null,
+    "GSM": "way/538535839"
+  },
+  "notes": {
+    "carreker-east-west-halls": "Carreker East and West are two OSM buildings, 'Carreker Hall West' (way/258852550, OSU building 308) and 'Carreker Hall East' (way/258852552, 307); OSU's printable campus map labels them the other way round (West the easternmost). The dorm is one entry for both, pinned on the middle building, way/258852550.",
+    "mcpherson-hall": "McPherson Hall is OSM's 'Morrison apartments' (way/258852546, OSU building 310), the northernmost of the four Morrison Neighborhood buildings; OSU's printable campus map (July 2025, #75) puts McPherson there, north of Payne Ellis. Pinned on that building.",
+    "village-a": "The Villages' six buildings are unnamed in OSM (four carry OSU building numbers 321-323). OSU's printable campus map (July 2025) labels the narrow north building west of Cleveland Street as Village Suites FIT (#97) and the one south of it as Village B (#98): Village A (FIT) pinned on way/242159374, Village B on way/242158768.",
+    "village-b": "See village-a: pinned on way/242158768, OSU map #98.",
+    "village-c": "OSU's map labels the pair of buildings between Walnut and the FIT/B buildings 'Village Suites C and D' (#95). OSU's Village C page puts it at the corner of Walnut Street and Farm Road, so C is pinned on the north building (way/367910153) and D on the south one (way/463187896).",
+    "village-d": "See village-c: pinned on way/463187896.",
+    "village-e": "OSU's map labels the pair east of Cleveland Street 'Village Suites E and F' (#96) and the hall pages don't say which building is which, so both are pinned on the north building of the pair (way/367910154); the two buildings are joined and about 30 m apart.",
+    "village-f": "See village-e: pinned on way/367910154 with Village E.",
+    "brumley-neighborhood": "Brumley's buildings are unnamed in OSM; pinned on the central building (way/242159381) of OSM's 'Brumley Apartments' area (way/462816264), OSU map #94 (south of Farm Road, west of Walnut Street).",
+    "demaree-neighborhood": "Pinned on the building nearest the centre (way/258851506) of OSM's 'Demaree Apartments' area (way/260624394), OSU map #71.",
+    "prosser-neighborhood": "Pinned on the building nearest the centre (way/258851647) of OSM's 'Prosser Apartments' area (way/260624342), OSU map #73.",
+    "stevens-neighborhood": "Pinned on the building nearest the centre (way/258851884) of OSM's 'Stevens Apartments' area (way/260624518), OSU map #78.",
+    "west-neighborhood": "Pinned on the building nearest the centre (way/258851583) of OSM's 'West Apartments' area (way/260624513), OSU map #79.",
+    "williams-neighborhood": "Pinned on the building nearest the centre (way/258851645) of OSM's 'Williams Apartments' area (way/1416775370), OSU map #72.",
+    "north-dining-hall": "OSM leaves the North Dining Hall building unnamed (way/440433499, east of University Commons North and South); OSU's printable campus map labels it #64, so overrides.names names it.",
+    "codes": "Codes come from the printable campus map's key, whose names differ from OSM's: AGH Agriculture = 'Agricultural Hall', BU Business = 'Spears School of Business', ARCH = OSM's 'Donald W. Reynold School of Architecture', ANSI = 'Animal Science', BC = 'Bartlett Center', NRDW = OSM's 'Nancy Randolph David West (NRDW)', BAEL, WWC, USDA, VMTH, CVHS = 'CVHS Academic Center' (the word rule had picked the athletics 'Academic Center'), SCOT = Scott Hall (OSM still tags it dormitory; the map lists it as academic/administrative, so places.scott-hall.include keeps it), SPWC = the 'Scott-Parker-Wentz Hall' connector. MMTT (the bus terminal) is left out.",
+    "hidden": "Central Dining Services (dining services' building by the veterinary school) and the Library Annex aren't on the map key and aren't where students eat or study; the Multimodal Transportation Terminal is a bus station.",
+    "michael-and-anne-greenwood-school-of-music": "OSM still tags the Greenwood School of Music building 'construction' with no name (way/538535839, directly south of the McKnight Center); OSU's printable campus map (July 2025) puts GSM (#55) there, so overrides.names names it, places.include keeps it and codes joins GSM to it."
+  },
+  "detours": [
+    {
+      "pairs": [
+        "young-hall -> northern-oklahoma-college",
+        "sitlington-hall -> northern-oklahoma-college",
+        "morsani-smith-halls -> northern-oklahoma-college",
+        "carreker-east-west-halls -> northern-oklahoma-college",
+        "payne-ellis-hall -> northern-oklahoma-college"
+      ],
+      "maxRatio": 4.4,
+      "why": "OSM maps no door on the Northern Oklahoma College building or on the North Monroe and Morrison halls. NOC's centroid snaps to the footway on its west side, which joins only Monroe Street's east sidewalk. The courtyard walks round Young, Sitlington and Morsani-Smith aren't joined to the service drive and sidewalk east of Bost Hall, so those walks go south round Zink-Allen, cross Monroe Street at the crossing by Adams Market and come back north; Carreker's and Payne Ellis's pins snap to the Morrison walks that loop round McPherson Hall before reaching McElroy Road and Monroe Street (rendered from the OSM walk network, 2026-12-02)."
+    },
+    {
+      "pairs": [
+        "bost-hall -> adams-market"
+      ],
+      "maxRatio": 3.3,
+      "why": "OSM maps no door on Bost Hall or Adams Market. Bost's centroid snaps to the walk at its north end, and the sidewalk along Bost's east side isn't joined to the walk at Zink-Allen's east end, so the 150 m hop south to Adams Market is walked through the courtyard and round Zink-Allen's west end (rendered from the OSM walk network, 2026-12-02)."
+    },
+    {
+      "pairs": [
+        "brumley-neighborhood -> seretean-wellness-center",
+        "stevens-neighborhood -> colvin-recreation-center-annex"
+      ],
+      "maxRatio": 3.5,
+      "why": "The Colvin Recreation Center, its annex and the Seretean Wellness Center fill the block between Farm Road and Hall of Fame Avenue west of Cleveland Street, and OSM maps no walk across its west side (the alley south from Hall of Fame Avenue ends behind the Wellness Center). Neither the Wellness Center nor the annex has a mapped door, so the walk from Brumley goes east along Farm Road and north by Cleveland Street to the Wellness Center's north side, and the walk from Stevens goes west and down McFarland Avenue to Farm Road for the annex (rendered from the OSM walk network, 2026-12-02)."
+    },
+    {
+      "pairs": [
+        "peterson-friend-halls -> oklahoma-animal-disease-diagnostic-laboratory",
+        "peterson-friend-halls -> mcelroy-hall",
+        "kamm-hall -> mcelroy-hall",
+        "kamm-hall -> david-l-boren-veterinary-medical-teaching-hospital"
+      ],
+      "maxRatio": 4.1,
+      "why": "OSM maps no door on Kamm Hall, Peterson-Friend, McElroy Hall, the Boren Veterinary Medical Teaching Hospital or the Animal Disease Diagnostic Laboratory. Peterson-Friend's centroid falls in its U-shaped courtyard and snaps to the courtyard walk, which leaves only to the north, so the walk to the diagnostic laboratory beside it (108 m) goes north round the building and down the drive west of the laboratory. Kamm's walks leave by its north-east side and come down to Farm Road, and McElroy Hall's and the teaching hospital's centroids snap to the drives on their west sides inside the veterinary complex, so those walks go round by Farm Road (rendered from the OSM walk network, 2026-12-02)."
+    },
+    {
+      "pairs": [
+        "patchin-jones-halls -> university-assessment-and-testing",
+        "village-b -> university-assessment-and-testing",
+        "village-c -> university-assessment-and-testing"
+      ],
+      "maxRatio": 3.1,
+      "why": "OSM maps no door on University Assessment and Testing, Patchin-Jones or the Villages. The testing center's centroid snaps to the drive on its south side, and the parking-lot walks between it and the Villages aren't joined to the Village walks, so walks from Villages B and C go round the lot and come up from Admiral Avenue, and Patchin-Jones's (its centroid snaps to the walk at its south end) loops south before coming back north (rendered from the OSM walk network, 2026-12-02)."
+    },
+    {
+      "pairs": [
+        "patchin-jones-halls -> scott-parker-wentz-hall",
+        "wentz-hall -> central-market-place"
+      ],
+      "maxRatio": 2.7,
+      "why": "OSM maps no door on Patchin-Jones, Wentz Hall, the Scott-Parker-Wentz connector or Central Market Place, and the walks across the parking and service yard between the Wentz towers and Central Market Place (the old Kerr-Drummond site) aren't joined. The connector's centroid snaps to the walk on its north side, so the walk from Patchin-Jones goes up and round to it, and the 149 m hop from Wentz to Central Market Place goes west to Patchin-Jones's east side, north and back east (rendered from the OSM walk network, 2026-12-02)."
+    }
+  ]
+}

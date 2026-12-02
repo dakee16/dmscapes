@@ -1,0 +1,243 @@
+{
+ "name": "Oklahoma State University printable campus map (Campus Maps page, maps.okstate.edu: 'Printable campus map', July 2025 edition), Academic/Administrative key, building abbreviations in parentheses; read from the Internet Archive's January 2026 capture because the live file turns away automated downloads",
+ "url": "https://go.okstate.edu/site-files/docs/campus-maps/11x17map-202507.pdf",
+ "read": "2026-12-02",
+ "buildings": [
+  {
+   "code": "VAA",
+   "name": "Visual Arts Annex"
+  },
+  {
+   "code": "USIL",
+   "name": "Excelsior"
+  },
+  {
+   "code": "BAEL",
+   "name": "Biosystems & Agricultural Engineering Lab"
+  },
+  {
+   "code": "NOC",
+   "name": "Northern Oklahoma College, Stillwater"
+  },
+  {
+   "code": "AGH",
+   "name": "Agriculture"
+  },
+  {
+   "code": "MMTT",
+   "name": "Multimodal Transportation Terminal"
+  },
+  {
+   "code": "CLBN",
+   "name": "North Classroom"
+  },
+  {
+   "code": "CP",
+   "name": "Central Plant"
+  },
+  {
+   "code": "WWC",
+   "name": "Wes Watkins Center for International Trade Development"
+  },
+  {
+   "code": "ANSI",
+   "name": "Animal Sciences"
+  },
+  {
+   "code": "FAPC",
+   "name": "Robert M. Kerr Food & Agricultural Products Center"
+  },
+  {
+   "code": "LH",
+   "name": "Legacy Hall"
+  },
+  {
+   "code": "NRDW",
+   "name": "Nancy Randolph Davis West"
+  },
+  {
+   "code": "NRD",
+   "name": "Nancy Randolph Davis"
+  },
+  {
+   "code": "HBRC",
+   "name": "Henry Bellmon Research Center"
+  },
+  {
+   "code": "LSW",
+   "name": "Life Sciences West"
+  },
+  {
+   "code": "MSCS",
+   "name": "Math Sciences"
+  },
+  {
+   "code": "ITLE",
+   "name": "Institute for Teaching and Learning Excellence"
+  },
+  {
+   "code": "PS",
+   "name": "Physical Sciences"
+  },
+  {
+   "code": "PI",
+   "name": "Public Information"
+  },
+  {
+   "code": "LSE",
+   "name": "Life Sciences East"
+  },
+  {
+   "code": "WH",
+   "name": "Whitehurst"
+  },
+  {
+   "code": "NRC",
+   "name": "Noble Research Center"
+  },
+  {
+   "code": "EN",
+   "name": "Engineering North"
+  },
+  {
+   "code": "LIB",
+   "name": "Edmon Low Library"
+  },
+  {
+   "code": "ATRC",
+   "name": "Advanced Technology Research Center"
+  },
+  {
+   "code": "CVHS",
+   "name": "CVM Academic Center"
+  },
+  {
+   "code": "VMTH",
+   "name": "David L. Boren Veterinary Medicine Teaching Hospital"
+  },
+  {
+   "code": "OADD",
+   "name": "Oklahoma Animal Disease Diagnostic Laboratory"
+  },
+  {
+   "code": "UAT",
+   "name": "University Assessment and Testing"
+  },
+  {
+   "code": "USDA",
+   "name": "U.S. Department of Agriculture"
+  },
+  {
+   "code": "MCEL",
+   "name": "McElroy Hall"
+  },
+  {
+   "code": "UHS",
+   "name": "University Health Services"
+  },
+  {
+   "code": "ES",
+   "name": "Engineering South"
+  },
+  {
+   "code": "ENDV",
+   "name": "Endeavor"
+  },
+  {
+   "code": "CLB",
+   "name": "Classroom Building"
+  },
+  {
+   "code": "ARCH",
+   "name": "Donald W. Reynolds School of Architecture"
+  },
+  {
+   "code": "BU",
+   "name": "Business"
+  },
+  {
+   "code": "GAB",
+   "name": "General Academic"
+  },
+  {
+   "code": "M",
+   "name": "Morrill"
+  },
+  {
+   "code": "THR",
+   "name": "Thatcher"
+  },
+  {
+   "code": "BC",
+   "name": "Bartlett Center for the Visual Arts"
+  },
+  {
+   "code": "PSY",
+   "name": "Psychology"
+  },
+  {
+   "code": "WLLD",
+   "name": "Willard"
+  },
+  {
+   "code": "SSH",
+   "name": "Social Sciences and Humanities"
+  },
+  {
+   "code": "SU",
+   "name": "Student Union"
+  },
+  {
+   "code": "JB",
+   "name": "Paul Miller Journalism and Broadcasting"
+  },
+  {
+   "code": "GU",
+   "name": "Gundersen"
+  },
+  {
+   "code": "CPAC",
+   "name": "ConocoPhillips OSU Alumni Center"
+  },
+  {
+   "code": "OLDC",
+   "name": "Old Central"
+  },
+  {
+   "code": "GSM",
+   "name": "Michael and Anne Greenwood School of Music"
+  },
+  {
+   "code": "SCPA",
+   "name": "Seretean Center for the Performing Arts"
+  },
+  {
+   "code": "CRC",
+   "name": "Colvin Recreation Center"
+  },
+  {
+   "code": "CRCA",
+   "name": "Colvin Center Annex"
+  },
+  {
+   "code": "WC",
+   "name": "Seretean Wellness Center"
+  },
+  {
+   "code": "FS",
+   "name": "Campus Fire Station"
+  },
+  {
+   "code": "IT",
+   "name": "Information Technology"
+  },
+  {
+   "code": "SCOT",
+   "name": "Scott Hall"
+  },
+  {
+   "code": "SPWC",
+   "name": "Scott-Parker-Wentz Cafeteria"
+  }
+ ]
+}

@@ -1,0 +1,1806 @@
+{
+ "collegeId": "oklahoma-state",
+ "generatedAt": "2026-12-02T19:10:41.236Z",
+ "sources": [
+  {
+   "name": "© OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "license": "ODbL-1.0",
+   "use": "building names, footprints and entrances; the walking network",
+   "fetched": "2026-12-02"
+  },
+  {
+   "name": "Oklahoma State University printable campus map (Campus Maps page, maps.okstate.edu: 'Printable campus map', July 2025 edition), Academic/Administrative key, building abbreviations in parentheses; read from the Internet Archive's January 2026 capture because the live file turns away automated downloads",
+   "url": "https://go.okstate.edu/site-files/docs/campus-maps/11x17map-202507.pdf",
+   "use": "building codes",
+   "read": "2026-12-02"
+  },
+  {
+   "name": "OSU Housing and Residential Life: Hall Finder (each hall's at-a-glance eligibility: first-year or upper-division students)",
+   "url": "https://reslife.okstate.edu/housing-options/halls",
+   "use": "first-year and upper-year tags (each hall's yearSource)"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/bennett-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/booker-stinchcomb-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/bost-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/brumley-neighborhood",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/carreker-east-west-halls",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/davis-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/demaree-neighborhood",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/iba-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/kamm-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/mcpherson-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/morsani-smith-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/parker-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/patchin-jones-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/payne-ellis-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/peterson-friend-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/prosser-neighborhood",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/sitlington-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/stevens-neighborhood",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/stout-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/university-commons-north",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/university-commons-south",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/university-commons-west",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/village-fit",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/village-b",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/village-c",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/village-d",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/village-e",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/village-f",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/wentz-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/west-neighborhood",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/williams-neighborhood",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/young-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://reslife.okstate.edu/housing-options/halls/zink-allen-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Manual fixes from the dev review page",
+   "url": "data/campus/overrides/oklahoma-state.json",
+   "use": "manual pins, year tags, place codes and aliases"
+  }
+ ],
+ "bounds": [
+  -97.08556,
+  36.117,
+  -97.06383,
+  36.13175
+ ],
+ "halls": [
+  {
+   "dormId": "bennett-hall",
+   "name": "Bennett Hall",
+   "lng": -97.063825,
+   "lat": 36.127419,
+   "pin": "name",
+   "osm": "way/209322796",
+   "year": "first",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/bennett-hall",
+   "near": {
+    "gym": {
+     "placeId": "colvin-recreation-center",
+     "minutes": 15.6
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 14.2
+    },
+    "dining": {
+     "placeId": "adams-market",
+     "minutes": 12.7
+    }
+   }
+  },
+  {
+   "dormId": "booker-stinchcomb-halls",
+   "name": "Booker-Stinchcomb Halls",
+   "lng": -97.075284,
+   "lat": 36.12845,
+   "pin": "name",
+   "osm": "way/260624125",
+   "year": "any",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/booker-stinchcomb-hall",
+   "near": {
+    "gym": {
+     "placeId": "colvin-recreation-center",
+     "minutes": 6.5
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 14.4
+    },
+    "dining": {
+     "placeId": "north-dining-hall",
+     "minutes": 3.2
+    }
+   }
+  },
+  {
+   "dormId": "bost-hall",
+   "name": "Bost Hall",
+   "lng": -97.07249,
+   "lat": 36.128996,
+   "pin": "name",
+   "osm": "way/260622822",
+   "year": "first",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/bost-hall",
+   "near": {
+    "gym": {
+     "placeId": "colvin-recreation-center",
+     "minutes": 8.9
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 14.5
+    },
+    "dining": {
+     "placeId": "north-dining-hall",
+     "minutes": 5.6
+    }
+   }
+  },
+  {
+   "dormId": "brumley-neighborhood",
+   "name": "Brumley Neighborhood",
+   "lng": -97.079021,
+   "lat": 36.124481,
+   "pin": "manual",
+   "osm": null,
+   "year": "upper",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/brumley-neighborhood",
+   "near": {
+    "gym": {
+     "placeId": "colvin-recreation-center-annex",
+     "minutes": 2.4
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 13.5
+    },
+    "dining": {
+     "placeId": "central-market-place",
+     "minutes": 6.7
+    }
+   }
+  },
+  {
+   "dormId": "carreker-east-west-halls",
+   "name": "Carreker East and West Halls",
+   "lng": -97.073997,
+   "lat": 36.130951,
+   "pin": "manual",
+   "osm": "way/258852550",
+   "year": "upper",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/carreker-east-west-halls",
+   "near": {
+    "gym": {
+     "placeId": "colvin-recreation-center",
+     "minutes": 13.8
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 21.7
+    },
+    "dining": {
+     "placeId": "north-dining-hall",
+     "minutes": 10.5
+    }
+   }
+  },
+  {
+   "dormId": "davis-hall",
+   "name": "Davis Hall",
+   "lng": -97.074081,
+   "lat": 36.128987,
+   "pin": "name",
+   "osm": "way/260623834",
+   "year": "first",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/davis-hall",
+   "near": {
+    "gym": {
+     "placeId": "colvin-recreation-center",
+     "minutes": 5.9
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 13.8
+    },
+    "dining": {
+     "placeId": "north-dining-hall",
+     "minutes": 2.6
+    }
+   }
+  },
+  {
+   "dormId": "demaree-neighborhood",
+   "name": "Demaree Neighborhood",
+   "lng": -97.076173,
+   "lat": 36.129422,
+   "pin": "manual",
+   "osm": null,
+   "year": "upper",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/demaree-neighborhood",
+   "near": {
+    "gym": {
+     "placeId": "colvin-recreation-center",
+     "minutes": 5.7
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 16.7
+    },
+    "dining": {
+     "placeId": "north-dining-hall",
+     "minutes": 5.3
+    }
+   }
+  },
+  {
+   "dormId": "iba-hall",
+   "name": "Iba Hall",
+   "lng": -97.074948,
+   "lat": 36.124944,
+   "pin": "name",
+   "osm": "way/47026335",
+   "year": "first",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/iba-hall",
+   "near": {
+    "gym": {
+     "placeId": "colvin-recreation-center",
+     "minutes": 3.4
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 9.1
+    },
+    "dining": {
+     "placeId": "central-market-place",
+     "minutes": 3.4
+    }
+   }
+  },
+  {
+   "dormId": "kamm-hall",
+   "name": "Kamm Hall",
+   "lng": -97.082263,
+   "lat": 36.1255,
+   "pin": "name",
+   "osm": "way/442354887",
+   "year": "upper",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/kamm-hall",
+   "near": {
+    "gym": {
+     "placeId": "colvin-recreation-center-annex",
+     "minutes": 5.6
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 17.9
+    },
+    "dining": {
+     "placeId": "central-market-place",
+     "minutes": 11
+    }
+   }
+  },
+  {
+   "dormId": "mcpherson-hall",
+   "name": "McPherson Hall",
+   "lng": -97.074495,
+   "lat": 36.131751,
+   "pin": "manual",
+   "osm": "way/258852546",
+   "year": "upper",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/mcpherson-hall",
+   "near": {
+    "gym": {
+     "placeId": "colvin-recreation-center",
+     "minutes": 12
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 19.9
+    },
+    "dining": {
+     "placeId": "north-dining-hall",
+     "minutes": 8.7
+    }
+   }
+  },
+  {
+   "dormId": "morsani-smith-halls",
+   "name": "Morsani-Smith Halls",
+   "lng": -97.073263,
+   "lat": 36.129868,
+   "pin": "name",
+   "osm": "way/260623385",
+   "year": "first",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/morsani-smith-hall",
+   "near": {
+    "gym": {
+     "placeId": "colvin-recreation-center",
+     "minutes": 8.2
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 14.1
+    },
+    "dining": {
+     "placeId": "north-dining-hall",
+     "minutes": 4.9
+    }
+   }
+  },
+  {
+   "dormId": "parker-hall",
+   "name": "Parker Hall",
+   "lng": -97.073781,
+   "lat": 36.122188,
+   "pin": "name",
+   "osm": "way/47026326",
+   "year": "first",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/parker-hall",
+   "near": {
+    "gym": {
+     "placeId": "colvin-recreation-center",
+     "minutes": 9.4
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 7.1
+    },
+    "dining": {
+     "placeId": "central-market-place",
+     "minutes": 4.7
+    }
+   }
+  },
+  {
+   "dormId": "patchin-jones-halls",
+   "name": "Patchin-Jones Halls",
+   "lng": -97.07601,
+   "lat": 36.122416,
+   "pin": "name",
+   "osm": "way/242157952",
+   "year": "first",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/patchin-jones-hall",
+   "near": {
+    "gym": {
+     "placeId": "colvin-recreation-center",
+     "minutes": 5.7
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 9.6
+    },
+    "dining": {
+     "placeId": "central-market-place",
+     "minutes": 3.1
+    }
+   }
+  },
+  {
+   "dormId": "payne-ellis-hall",
+   "name": "Payne Ellis Hall",
+   "lng": -97.07475,
+   "lat": 36.131093,
+   "pin": "name",
+   "osm": "way/258852547",
+   "year": "upper",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/payne-ellis-hall",
+   "near": {
+    "gym": {
+     "placeId": "colvin-recreation-center",
+     "minutes": 12.8
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 20.7
+    },
+    "dining": {
+     "placeId": "north-dining-hall",
+     "minutes": 9.5
+    }
+   }
+  },
+  {
+   "dormId": "peterson-friend-halls",
+   "name": "Peterson-Friend Halls",
+   "lng": -97.082257,
+   "lat": 36.126161,
+   "pin": "name",
+   "osm": "way/260625060",
+   "year": "upper",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/peterson-friend-hall",
+   "near": {
+    "gym": {
+     "placeId": "seretean-wellness-center",
+     "minutes": 7.6
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 20.5
+    },
+    "dining": {
+     "placeId": "north-dining-hall",
+     "minutes": 12.2
+    }
+   }
+  },
+  {
+   "dormId": "prosser-neighborhood",
+   "name": "Prosser Neighborhood",
+   "lng": -97.076648,
+   "lat": 36.131332,
+   "pin": "manual",
+   "osm": null,
+   "year": "upper",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/prosser-neighborhood",
+   "near": {
+    "gym": {
+     "placeId": "seretean-wellness-center",
+     "minutes": 10
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 20.5
+    },
+    "dining": {
+     "placeId": "north-dining-hall",
+     "minutes": 9.3
+    }
+   }
+  },
+  {
+   "dormId": "sitlington-hall",
+   "name": "Sitlington Hall",
+   "lng": -97.073674,
+   "lat": 36.129247,
+   "pin": "name",
+   "osm": "way/260623583",
+   "year": "upper",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/sitlington-hall",
+   "near": {
+    "gym": {
+     "placeId": "colvin-recreation-center",
+     "minutes": 7
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 14
+    },
+    "dining": {
+     "placeId": "north-dining-hall",
+     "minutes": 3.7
+    }
+   }
+  },
+  {
+   "dormId": "stevens-neighborhood",
+   "name": "Stevens Neighborhood",
+   "lng": -97.079107,
+   "lat": 36.127991,
+   "pin": "manual",
+   "osm": null,
+   "year": "upper",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/stevens-neighborhood",
+   "near": {
+    "gym": {
+     "placeId": "seretean-wellness-center",
+     "minutes": 5.2
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 19.2
+    },
+    "dining": {
+     "placeId": "north-dining-hall",
+     "minutes": 8.1
+    }
+   }
+  },
+  {
+   "dormId": "stout-hall",
+   "name": "Stout Hall",
+   "lng": -97.073434,
+   "lat": 36.120195,
+   "pin": "name",
+   "osm": "way/242157944",
+   "year": "any",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/stout-hall",
+   "near": {
+    "gym": {
+     "placeId": "colvin-recreation-center",
+     "minutes": 13.1
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 8.5
+    },
+    "dining": {
+     "placeId": "central-market-place",
+     "minutes": 8.4
+    }
+   }
+  },
+  {
+   "dormId": "university-commons-north",
+   "name": "University Commons North",
+   "lng": -97.074568,
+   "lat": 36.127771,
+   "pin": "name",
+   "osm": "way/432420687",
+   "year": "first",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/university-commons-north",
+   "near": {
+    "gym": {
+     "placeId": "colvin-recreation-center",
+     "minutes": 3.8
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 12.6
+    },
+    "dining": {
+     "placeId": "north-dining-hall",
+     "minutes": 1.1
+    }
+   }
+  },
+  {
+   "dormId": "university-commons-south",
+   "name": "University Commons South",
+   "lng": -97.074576,
+   "lat": 36.127126,
+   "pin": "name",
+   "osm": "way/432420688",
+   "year": "first",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/university-commons-south",
+   "near": {
+    "gym": {
+     "placeId": "colvin-recreation-center",
+     "minutes": 3.5
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 12.3
+    },
+    "dining": {
+     "placeId": "north-dining-hall",
+     "minutes": 1.3
+    }
+   }
+  },
+  {
+   "dormId": "university-commons-west",
+   "name": "University Commons West",
+   "lng": -97.075304,
+   "lat": 36.127424,
+   "pin": "name",
+   "osm": "way/432420689",
+   "year": "first",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/university-commons-west",
+   "near": {
+    "gym": {
+     "placeId": "colvin-recreation-center",
+     "minutes": 3.1
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 13
+    },
+    "dining": {
+     "placeId": "north-dining-hall",
+     "minutes": 1.7
+    }
+   }
+  },
+  {
+   "dormId": "village-a",
+   "name": "Village A (FIT)",
+   "lng": -97.07607,
+   "lat": 36.1242,
+   "pin": "manual",
+   "osm": "way/242159374",
+   "year": "first",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/village-fit",
+   "near": {
+    "gym": {
+     "placeId": "colvin-recreation-center",
+     "minutes": 3.6
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 10
+    },
+    "dining": {
+     "placeId": "central-market-place",
+     "minutes": 2.9
+    }
+   }
+  },
+  {
+   "dormId": "village-b",
+   "name": "Village B",
+   "lng": -97.07604,
+   "lat": 36.12361,
+   "pin": "manual",
+   "osm": "way/242158768",
+   "year": "upper",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/village-b",
+   "near": {
+    "gym": {
+     "placeId": "colvin-recreation-center",
+     "minutes": 4.1
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 9
+    },
+    "dining": {
+     "placeId": "central-market-place",
+     "minutes": 2
+    }
+   }
+  },
+  {
+   "dormId": "village-c",
+   "name": "Village C",
+   "lng": -97.07662,
+   "lat": 36.12405,
+   "pin": "manual",
+   "osm": null,
+   "year": "upper",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/village-c",
+   "near": {
+    "gym": {
+     "placeId": "colvin-recreation-center",
+     "minutes": 4.1
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 10.5
+    },
+    "dining": {
+     "placeId": "central-market-place",
+     "minutes": 3.4
+    }
+   }
+  },
+  {
+   "dormId": "village-d",
+   "name": "Village D",
+   "lng": -97.07661,
+   "lat": 36.12377,
+   "pin": "manual",
+   "osm": null,
+   "year": "first",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/village-d",
+   "near": {
+    "gym": {
+     "placeId": "colvin-recreation-center",
+     "minutes": 4.4
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 9.8
+    },
+    "dining": {
+     "placeId": "central-market-place",
+     "minutes": 2.7
+    }
+   }
+  },
+  {
+   "dormId": "village-e",
+   "name": "Village E",
+   "lng": -97.0753,
+   "lat": 36.12404,
+   "pin": "manual",
+   "osm": "way/367910154",
+   "year": "any",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/village-e",
+   "near": {
+    "gym": {
+     "placeId": "colvin-recreation-center",
+     "minutes": 3.6
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 7.9
+    },
+    "dining": {
+     "placeId": "central-market-place",
+     "minutes": 0.9
+    }
+   }
+  },
+  {
+   "dormId": "village-f",
+   "name": "Village F",
+   "lng": -97.0753,
+   "lat": 36.12404,
+   "pin": "manual",
+   "osm": "way/367910154",
+   "year": "first",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/village-f",
+   "near": {
+    "gym": {
+     "placeId": "colvin-recreation-center",
+     "minutes": 3.6
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 7.9
+    },
+    "dining": {
+     "placeId": "central-market-place",
+     "minutes": 0.9
+    }
+   }
+  },
+  {
+   "dormId": "wentz-hall",
+   "name": "Wentz Hall",
+   "lng": -97.075044,
+   "lat": 36.122061,
+   "pin": "name",
+   "osm": "way/47026323",
+   "year": "first",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/wentz-hall",
+   "near": {
+    "gym": {
+     "placeId": "colvin-recreation-center",
+     "minutes": 7.2
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 8.5
+    },
+    "dining": {
+     "placeId": "central-market-place",
+     "minutes": 4.7
+    }
+   }
+  },
+  {
+   "dormId": "west-neighborhood",
+   "name": "West Neighborhood",
+   "lng": -97.078765,
+   "lat": 36.129593,
+   "pin": "manual",
+   "osm": null,
+   "year": "upper",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/west-neighborhood",
+   "near": {
+    "gym": {
+     "placeId": "seretean-wellness-center",
+     "minutes": 8.4
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 22.4
+    },
+    "dining": {
+     "placeId": "north-dining-hall",
+     "minutes": 11.3
+    }
+   }
+  },
+  {
+   "dormId": "williams-neighborhood",
+   "name": "Williams Neighborhood",
+   "lng": -97.077835,
+   "lat": 36.131311,
+   "pin": "manual",
+   "osm": null,
+   "year": "upper",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/williams-neighborhood",
+   "near": {
+    "gym": {
+     "placeId": "seretean-wellness-center",
+     "minutes": 9.6
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 22
+    },
+    "dining": {
+     "placeId": "north-dining-hall",
+     "minutes": 10.8
+    }
+   }
+  },
+  {
+   "dormId": "young-hall",
+   "name": "Young Hall",
+   "lng": -97.072842,
+   "lat": 36.129253,
+   "pin": "name",
+   "osm": "way/260623384",
+   "year": "upper",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/young-hall",
+   "near": {
+    "gym": {
+     "placeId": "colvin-recreation-center",
+     "minutes": 7.9
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 13.5
+    },
+    "dining": {
+     "placeId": "north-dining-hall",
+     "minutes": 4.6
+    }
+   }
+  },
+  {
+   "dormId": "zink-allen-halls",
+   "name": "Zink-Allen Halls",
+   "lng": -97.073258,
+   "lat": 36.128297,
+   "pin": "name",
+   "osm": "way/260622604",
+   "year": "any",
+   "yearSource": "https://reslife.okstate.edu/housing-options/halls/zink-allen-hall",
+   "near": {
+    "gym": {
+     "placeId": "colvin-recreation-center",
+     "minutes": 6.3
+    },
+    "library": {
+     "placeId": "edmon-low-library",
+     "minutes": 12.1
+    },
+    "dining": {
+     "placeId": "north-dining-hall",
+     "minutes": 2.9
+    }
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "colvin-recreation-center",
+   "name": "Colvin Recreation Center",
+   "short": "Colvin Recreation Center",
+   "kind": "gym",
+   "codes": [
+    "CRC"
+   ],
+   "aliases": [],
+   "lng": -97.077314,
+   "lat": 36.126054,
+   "osm": "way/209482840"
+  },
+  {
+   "id": "student-union",
+   "name": "Student Union",
+   "short": "Student Union",
+   "kind": "academic",
+   "codes": [
+    "SU"
+   ],
+   "aliases": [],
+   "lng": -97.068535,
+   "lat": 36.12111,
+   "osm": "way/152668665"
+  },
+  {
+   "id": "david-l-boren-veterinary-medical-teaching-hospital",
+   "name": "David L Boren Veterinary Medical Teaching Hospital",
+   "short": "David L Boren Veterinary Medical Teaching Hospital",
+   "kind": "academic",
+   "codes": [
+    "VMTH"
+   ],
+   "aliases": [
+    "David L. Boren Veterinary Medicine Teaching Hospital"
+   ],
+   "lng": -97.084476,
+   "lat": 36.123953,
+   "osm": "way/242159596"
+  },
+  {
+   "id": "noble-research-center",
+   "name": "Noble Research Center",
+   "short": "Noble Research Center",
+   "kind": "academic",
+   "codes": [
+    "NRC"
+   ],
+   "aliases": [],
+   "lng": -97.070092,
+   "lat": 36.124837,
+   "osm": "way/209300075"
+  },
+  {
+   "id": "mcelroy-hall",
+   "name": "McElroy Hall",
+   "short": "McElroy Hall",
+   "kind": "academic",
+   "codes": [
+    "MCEL"
+   ],
+   "aliases": [],
+   "lng": -97.082257,
+   "lat": 36.123979,
+   "osm": "way/242159591"
+  },
+  {
+   "id": "agricultural-hall",
+   "name": "Agricultural Hall",
+   "short": "Agricultural Hall",
+   "kind": "academic",
+   "codes": [
+    "AGH"
+   ],
+   "aliases": [
+    "Agriculture"
+   ],
+   "lng": -97.071219,
+   "lat": 36.12534,
+   "osm": "way/1485434766"
+  },
+  {
+   "id": "seretean-center-for-performing-arts",
+   "name": "Seretean Center for Performing Arts",
+   "short": "Seretean Center for Performing Arts",
+   "kind": "academic",
+   "codes": [
+    "SCPA"
+   ],
+   "aliases": [
+    "Seretean Center for the Performing Arts"
+   ],
+   "lng": -97.065661,
+   "lat": 36.121157,
+   "osm": "way/209472048"
+  },
+  {
+   "id": "robert-m-kerr-food-and-agricultural-products-center",
+   "name": "Robert M. Kerr Food & Agricultural Products Center",
+   "short": "Robert M. Kerr Food & Agricultural Products Center",
+   "kind": "academic",
+   "codes": [
+    "FAPC"
+   ],
+   "aliases": [],
+   "lng": -97.072541,
+   "lat": 36.125017,
+   "osm": "way/258851312"
+  },
+  {
+   "id": "advanced-technology-research-center",
+   "name": "Advanced Technology Research Center",
+   "short": "Advanced Technology Research Center",
+   "kind": "academic",
+   "codes": [
+    "ATRC"
+   ],
+   "aliases": [],
+   "lng": -97.068467,
+   "lat": 36.123861,
+   "osm": "way/116506566"
+  },
+  {
+   "id": "wes-watkins-center",
+   "name": "Wes Watkins Center",
+   "short": "Wes Watkins Center",
+   "kind": "academic",
+   "codes": [
+    "WWC"
+   ],
+   "aliases": [
+    "Wes Watkins Center for International Trade Development"
+   ],
+   "lng": -97.068762,
+   "lat": 36.127345,
+   "osm": "relation/6563785"
+  },
+  {
+   "id": "henry-bellmon-research-center",
+   "name": "Henry Bellmon Research Center",
+   "short": "Henry Bellmon Research Center",
+   "kind": "academic",
+   "codes": [
+    "HBRC"
+   ],
+   "aliases": [],
+   "lng": -97.071429,
+   "lat": 36.124013,
+   "osm": "way/209300058"
+  },
+  {
+   "id": "legacy-hall",
+   "name": "Legacy Hall",
+   "short": "Legacy Hall",
+   "kind": "academic",
+   "codes": [
+    "LH"
+   ],
+   "aliases": [],
+   "lng": -97.072403,
+   "lat": 36.124001,
+   "osm": "way/242159770"
+  },
+  {
+   "id": "edmon-low-library",
+   "name": "Edmon Low Library",
+   "short": "Edmon Low Library",
+   "kind": "library",
+   "codes": [
+    "LIB"
+   ],
+   "aliases": [],
+   "lng": -97.069696,
+   "lat": 36.123025,
+   "osm": "way/116506567"
+  },
+  {
+   "id": "oklahoma-animal-disease-diagnostic-laboratory",
+   "name": "Oklahoma Animal Disease Diagnostic Laboratory",
+   "short": "Oklahoma Animal Disease Diagnostic Laboratory",
+   "kind": "academic",
+   "codes": [
+    "OADD"
+   ],
+   "aliases": [],
+   "lng": -97.083147,
+   "lat": 36.125511,
+   "osm": "way/258851965"
+  },
+  {
+   "id": "biosystems-and-agricultural-eng-lab",
+   "name": "Biosystems & Agricultural Eng. Lab",
+   "short": "Biosystems & Agricultural Eng. Lab",
+   "kind": "academic",
+   "codes": [
+    "BAEL"
+   ],
+   "aliases": [
+    "Biosystems & Agricultural Engineering Lab"
+   ],
+   "lng": -97.075185,
+   "lat": 36.126343,
+   "osm": "way/242160549"
+  },
+  {
+   "id": "colvin-recreation-center-annex",
+   "name": "Colvin Recreation Center Annex",
+   "short": "Colvin Recreation Center Annex",
+   "kind": "gym",
+   "codes": [
+    "CRCA"
+   ],
+   "aliases": [
+    "Colvin Center Annex"
+   ],
+   "lng": -97.078785,
+   "lat": 36.125203,
+   "osm": "way/260627327"
+  },
+  {
+   "id": "nancy-randolph-davis",
+   "name": "Nancy Randolph Davis",
+   "short": "Nancy Randolph Davis",
+   "kind": "academic",
+   "codes": [
+    "NRD"
+   ],
+   "aliases": [],
+   "lng": -97.072481,
+   "lat": 36.123142,
+   "osm": "way/437358034"
+  },
+  {
+   "id": "willard",
+   "name": "Willard",
+   "short": "Willard",
+   "kind": "academic",
+   "codes": [
+    "WLLD"
+   ],
+   "aliases": [],
+   "lng": -97.071184,
+   "lat": 36.121238,
+   "osm": "way/209323053"
+  },
+  {
+   "id": "physical-sciences",
+   "name": "Physical Sciences",
+   "short": "Physical Sciences",
+   "kind": "academic",
+   "codes": [
+    "PS"
+   ],
+   "aliases": [],
+   "lng": -97.070541,
+   "lat": 36.123969,
+   "osm": "way/209300063"
+  },
+  {
+   "id": "spears-school-of-business",
+   "name": "Spears School of Business",
+   "short": "Spears School of Business",
+   "kind": "academic",
+   "codes": [
+    "BU"
+   ],
+   "aliases": [
+    "Business"
+   ],
+   "lng": -97.067203,
+   "lat": 36.122567,
+   "osm": "way/539548104"
+  },
+  {
+   "id": "information-technology",
+   "name": "Information Technology",
+   "short": "Information Technology",
+   "kind": "academic",
+   "codes": [
+    "IT"
+   ],
+   "aliases": [],
+   "lng": -97.081318,
+   "lat": 36.127334,
+   "osm": "way/439623851"
+  },
+  {
+   "id": "alumni-center",
+   "name": "Alumni Center",
+   "short": "Alumni Center",
+   "kind": "academic",
+   "codes": [
+    "CPAC"
+   ],
+   "aliases": [
+    "ConocoPhillips OSU Alumni Center"
+   ],
+   "lng": -97.067322,
+   "lat": 36.120804,
+   "osm": "way/152668841"
+  },
+  {
+   "id": "donald-w-reynold-school-of-architecture",
+   "name": "Donald W. Reynold School of Architecture",
+   "short": "Donald W. Reynold School of Architecture",
+   "kind": "academic",
+   "codes": [
+    "ARCH"
+   ],
+   "aliases": [
+    "Donald W. Reynolds School of Architecture"
+   ],
+   "lng": -97.066568,
+   "lat": 36.123834,
+   "osm": "way/209301010"
+  },
+  {
+   "id": "north-dining-hall",
+   "name": "North Dining Hall",
+   "short": "North Dining Hall",
+   "kind": "dining",
+   "codes": [],
+   "aliases": [],
+   "lng": -97.073887,
+   "lat": 36.12747,
+   "osm": "way/440433499"
+  },
+  {
+   "id": "engineering-south",
+   "name": "Engineering South",
+   "short": "Engineering South",
+   "kind": "academic",
+   "codes": [
+    "ES"
+   ],
+   "aliases": [],
+   "lng": -97.068603,
+   "lat": 36.123211,
+   "osm": "way/152673861"
+  },
+  {
+   "id": "central-market-place",
+   "name": "Central Market Place",
+   "short": "Central Market Place",
+   "kind": "dining",
+   "codes": [],
+   "aliases": [],
+   "lng": -97.074855,
+   "lat": 36.123393,
+   "osm": "way/1556488379"
+  },
+  {
+   "id": "nancy-randolph-david-west-nrdw",
+   "name": "Nancy Randolph David West (NRDW)",
+   "short": "Nancy Randolph David West (NRDW)",
+   "kind": "academic",
+   "codes": [
+    "NRDW"
+   ],
+   "aliases": [
+    "Nancy Randolph Davis West"
+   ],
+   "lng": -97.073078,
+   "lat": 36.122647,
+   "osm": "way/242157950"
+  },
+  {
+   "id": "classroom-building-north",
+   "name": "Classroom Building North",
+   "short": "Classroom Building North",
+   "kind": "academic",
+   "codes": [
+    "CLBN"
+   ],
+   "aliases": [
+    "North Classroom"
+   ],
+   "lng": -97.071337,
+   "lat": 36.126333,
+   "osm": "way/209471648"
+  },
+  {
+   "id": "social-sciences-and-humanities",
+   "name": "Social Sciences and Humanities",
+   "short": "Social Sciences and Humanities",
+   "kind": "academic",
+   "codes": [
+    "SSH"
+   ],
+   "aliases": [],
+   "lng": -97.072331,
+   "lat": 36.120193,
+   "osm": "way/242157943"
+  },
+  {
+   "id": "university-health-services",
+   "name": "University Health Services",
+   "short": "University Health Services",
+   "kind": "academic",
+   "codes": [
+    "UHS"
+   ],
+   "aliases": [],
+   "lng": -97.07397,
+   "lat": 36.124993,
+   "osm": "way/238911957"
+  },
+  {
+   "id": "institute-for-teaching-and-learning-excellence",
+   "name": "Institute for Teaching and Learning Excellence",
+   "short": "Institute for Teaching and Learning Excellence",
+   "kind": "academic",
+   "codes": [
+    "ITLE"
+   ],
+   "aliases": [],
+   "lng": -97.072864,
+   "lat": 36.121692,
+   "osm": "way/242157947"
+  },
+  {
+   "id": "ceat-endeavor-lab",
+   "name": "CEAT Endeavor lab",
+   "short": "CEAT Endeavor lab",
+   "kind": "academic",
+   "codes": [
+    "ENDV"
+   ],
+   "aliases": [
+    "Endeavor"
+   ],
+   "lng": -97.067365,
+   "lat": 36.123968,
+   "osm": "way/1056670829"
+  },
+  {
+   "id": "michael-and-anne-greenwood-school-of-music",
+   "name": "Michael and Anne Greenwood School of Music",
+   "short": "Michael and Anne Greenwood School of Music",
+   "kind": "academic",
+   "codes": [
+    "GSM"
+   ],
+   "aliases": [],
+   "lng": -97.06723,
+   "lat": 36.117001,
+   "osm": "way/538535839"
+  },
+  {
+   "id": "whitehurst",
+   "name": "Whitehurst",
+   "short": "Whitehurst",
+   "kind": "academic",
+   "codes": [
+    "WH"
+   ],
+   "aliases": [],
+   "lng": -97.070658,
+   "lat": 36.121977,
+   "osm": "way/209300089"
+  },
+  {
+   "id": "life-sciences-east",
+   "name": "Life Sciences East",
+   "short": "Life Sciences East",
+   "kind": "academic",
+   "codes": [
+    "LSE"
+   ],
+   "aliases": [],
+   "lng": -97.070652,
+   "lat": 36.123205,
+   "osm": "way/209300084"
+  },
+  {
+   "id": "united-states-deptment-of-agriculture",
+   "name": "United States Deptment of Agriculture",
+   "short": "United States Deptment of Agriculture",
+   "kind": "academic",
+   "codes": [
+    "USDA"
+   ],
+   "aliases": [
+    "U.S. Department of Agriculture"
+   ],
+   "lng": -97.080762,
+   "lat": 36.123934,
+   "osm": "way/260626101"
+  },
+  {
+   "id": "classroom-building",
+   "name": "Classroom Building",
+   "short": "Classroom Building",
+   "kind": "academic",
+   "codes": [
+    "CLB"
+   ],
+   "aliases": [],
+   "lng": -97.068739,
+   "lat": 36.121974,
+   "osm": "way/116506569"
+  },
+  {
+   "id": "northern-oklahoma-college",
+   "name": "Northern Oklahoma College",
+   "short": "Northern Oklahoma College",
+   "kind": "academic",
+   "codes": [
+    "NOC"
+   ],
+   "aliases": [
+    "NOC",
+    "Northern Oklahoma College, Stillwater"
+   ],
+   "lng": -97.071459,
+   "lat": 36.129165,
+   "osm": "way/959101528"
+  },
+  {
+   "id": "engineering-north",
+   "name": "Engineering North",
+   "short": "Engineering North",
+   "kind": "academic",
+   "codes": [
+    "EN"
+   ],
+   "aliases": [],
+   "lng": -97.069121,
+   "lat": 36.123877,
+   "osm": "way/116506570"
+  },
+  {
+   "id": "animal-science",
+   "name": "Animal Science",
+   "short": "Animal Science",
+   "kind": "academic",
+   "codes": [
+    "ANSI"
+   ],
+   "aliases": [
+    "Animal Sciences"
+   ],
+   "lng": -97.072215,
+   "lat": 36.125935,
+   "osm": "way/258851314"
+  },
+  {
+   "id": "seretean-wellness-center",
+   "name": "Seretean Wellness Center",
+   "short": "Seretean Wellness Center",
+   "kind": "gym",
+   "codes": [
+    "WC"
+   ],
+   "aliases": [],
+   "lng": -97.078268,
+   "lat": 36.126374,
+   "osm": "way/209482845"
+  },
+  {
+   "id": "paul-miller-journalism",
+   "name": "Paul Miller Journalism",
+   "short": "Paul Miller Journalism",
+   "kind": "academic",
+   "codes": [
+    "JB"
+   ],
+   "aliases": [
+    "Paul Miller Journalism and Broadcasting"
+   ],
+   "lng": -97.068311,
+   "lat": 36.120662,
+   "osm": "way/209472079"
+  },
+  {
+   "id": "life-sciences-west",
+   "name": "Life Sciences West",
+   "short": "Life Sciences West",
+   "kind": "academic",
+   "codes": [
+    "LSW"
+   ],
+   "aliases": [],
+   "lng": -97.071482,
+   "lat": 36.123027,
+   "osm": "way/209300096"
+  },
+  {
+   "id": "math-sciences",
+   "name": "Math Sciences",
+   "short": "Math Sciences",
+   "kind": "academic",
+   "codes": [
+    "MSCS"
+   ],
+   "aliases": [],
+   "lng": -97.071486,
+   "lat": 36.122136,
+   "osm": "way/209300065"
+  },
+  {
+   "id": "visual-arts-annex",
+   "name": "Visual Arts Annex",
+   "short": "Visual Arts Annex",
+   "kind": "academic",
+   "codes": [
+    "VAA"
+   ],
+   "aliases": [],
+   "lng": -97.085558,
+   "lat": 36.131084,
+   "osm": "way/258851785"
+  },
+  {
+   "id": "morrill-hall",
+   "name": "Morrill Hall",
+   "short": "Morrill Hall",
+   "kind": "academic",
+   "codes": [
+    "M"
+   ],
+   "aliases": [
+    "Morrill"
+   ],
+   "lng": -97.066522,
+   "lat": 36.122142,
+   "osm": "way/209301008"
+  },
+  {
+   "id": "general-academic-building",
+   "name": "General Academic Building",
+   "short": "General Academic Building",
+   "kind": "academic",
+   "codes": [
+    "GAB"
+   ],
+   "aliases": [
+    "General Academic"
+   ],
+   "lng": -97.067276,
+   "lat": 36.122132,
+   "osm": "way/152673893"
+  },
+  {
+   "id": "adams-market",
+   "name": "Adams Market",
+   "short": "Adams Market",
+   "kind": "dining",
+   "codes": [],
+   "aliases": [],
+   "lng": -97.073241,
+   "lat": 36.127789,
+   "osm": "way/258851408"
+  },
+  {
+   "id": "bartlett-center",
+   "name": "Bartlett Center",
+   "short": "Bartlett Center",
+   "kind": "academic",
+   "codes": [
+    "BC"
+   ],
+   "aliases": [
+    "Bartlett Center for the Visual Arts"
+   ],
+   "lng": -97.065614,
+   "lat": 36.122158,
+   "osm": "way/209316697"
+  },
+  {
+   "id": "gundersen-hall",
+   "name": "Gundersen Hall",
+   "short": "Gundersen Hall",
+   "kind": "academic",
+   "codes": [
+    "GU"
+   ],
+   "aliases": [
+    "Gundersen"
+   ],
+   "lng": -97.067315,
+   "lat": 36.121436,
+   "osm": "way/152668312"
+  },
+  {
+   "id": "excelsior-usil",
+   "name": "Excelsior(USIL)",
+   "short": "Excelsior(USIL)",
+   "kind": "academic",
+   "codes": [
+    "USIL"
+   ],
+   "aliases": [
+    "Excelsior"
+   ],
+   "lng": -97.082634,
+   "lat": 36.131006,
+   "osm": "way/959099983"
+  },
+  {
+   "id": "scott-hall",
+   "name": "Scott Hall",
+   "short": "Scott Hall",
+   "kind": "academic",
+   "codes": [
+    "SCOT"
+   ],
+   "aliases": [],
+   "lng": -97.074366,
+   "lat": 36.121807,
+   "osm": "way/47026325"
+  },
+  {
+   "id": "scott-parker-wentz-hall",
+   "name": "Scott-Parker-Wentz Hall",
+   "short": "Scott-Parker-Wentz Hall",
+   "kind": "academic",
+   "codes": [
+    "SPWC"
+   ],
+   "aliases": [
+    "Scott-Parker-Wentz Cafeteria"
+   ],
+   "lng": -97.074449,
+   "lat": 36.122365,
+   "osm": "way/242157951"
+  },
+  {
+   "id": "psychology",
+   "name": "Psychology",
+   "short": "Psychology",
+   "kind": "academic",
+   "codes": [
+    "PSY"
+   ],
+   "aliases": [],
+   "lng": -97.072601,
+   "lat": 36.120918,
+   "osm": "way/242157945"
+  },
+  {
+   "id": "thatcher-hall",
+   "name": "Thatcher Hall",
+   "short": "Thatcher Hall",
+   "kind": "academic",
+   "codes": [
+    "THR"
+   ],
+   "aliases": [
+    "Thatcher"
+   ],
+   "lng": -97.065477,
+   "lat": 36.122965,
+   "osm": "way/47026275"
+  },
+  {
+   "id": "university-assessment-and-testing",
+   "name": "University Assessment & Testing",
+   "short": "University Assessment & Testing",
+   "kind": "academic",
+   "codes": [
+    "UAT"
+   ],
+   "aliases": [],
+   "lng": -97.077101,
+   "lat": 36.122986,
+   "osm": "way/242158766"
+  },
+  {
+   "id": "public-information",
+   "name": "Public Information",
+   "short": "Public Information",
+   "kind": "academic",
+   "codes": [
+    "PI"
+   ],
+   "aliases": [],
+   "lng": -97.072408,
+   "lat": 36.121705,
+   "osm": "way/242157948"
+  },
+  {
+   "id": "cvhs-academic-center",
+   "name": "CVHS Academic Center",
+   "short": "CVHS Academic Center",
+   "kind": "academic",
+   "codes": [
+    "CVHS"
+   ],
+   "aliases": [
+    "CVM Academic Center"
+   ],
+   "lng": -97.085006,
+   "lat": 36.124481,
+   "osm": "way/462816251"
+  },
+  {
+   "id": "old-central",
+   "name": "Old Central",
+   "short": "Old Central",
+   "kind": "academic",
+   "codes": [
+    "OLDC"
+   ],
+   "aliases": [],
+   "lng": -97.066593,
+   "lat": 36.120805,
+   "osm": "way/209462073"
+  }
+ ]
+}

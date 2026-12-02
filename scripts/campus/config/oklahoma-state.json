@@ -1,0 +1,156 @@
+{
+  "collegeId": "oklahoma-state",
+  "area": {
+    "osm": "relation/7214944",
+    "bbox": [
+      36.1165,
+      -97.0865,
+      36.134,
+      -97.062
+    ]
+  },
+  "areaNote": "OSM's Oklahoma State University multipolygon, relation/7214944 (amenity=university; about 36.1135-36.1449, -97.1052 to -97.0600, 14 km2), takes in the Stillwater campus with its farms, research land and athletic fields. The bbox is the walkable core where every 2026-27 hall stands: from the McKnight Center and the Greenwood School of Music in the south (36.1165) to the Bert Cooper Engineering Laboratory and the Williams and Prosser neighborhoods north of McElroy Road (36.134), and from the Visual Arts Annex and the veterinary school in the west (-97.0865) to Bennett Hall and Boone Pickens Stadium in the east (-97.062). Halls run from Stout (about 36.1202) to the Morrison Neighborhood (about 36.1318), and from Kamm and Peterson-Friend (-97.0823) to Bennett (-97.0638). The farms, research stations and outlying land in the rest of the outline are outside this walking map.",
+  "walkMarginM": 400,
+  "walkingSpeed": 1.35,
+  "codes": {
+    "file": "scripts/campus/config/oklahoma-state.codes.json"
+  },
+  "housing": {
+    "title": "OSU Housing and Residential Life: Hall Finder (each hall's at-a-glance eligibility: first-year or upper-division students)",
+    "url": "https://reslife.okstate.edu/housing-options/halls"
+  },
+  "years": {
+    "bennett-hall": {
+      "year": "first",
+      "source": "https://reslife.okstate.edu/housing-options/halls/bennett-hall"
+    },
+    "bost-hall": {
+      "year": "first",
+      "source": "https://reslife.okstate.edu/housing-options/halls/bost-hall"
+    },
+    "davis-hall": {
+      "year": "first",
+      "source": "https://reslife.okstate.edu/housing-options/halls/davis-hall"
+    },
+    "iba-hall": {
+      "year": "first",
+      "source": "https://reslife.okstate.edu/housing-options/halls/iba-hall"
+    },
+    "morsani-smith-halls": {
+      "year": "first",
+      "source": "https://reslife.okstate.edu/housing-options/halls/morsani-smith-hall"
+    },
+    "parker-hall": {
+      "year": "first",
+      "source": "https://reslife.okstate.edu/housing-options/halls/parker-hall"
+    },
+    "patchin-jones-halls": {
+      "year": "first",
+      "source": "https://reslife.okstate.edu/housing-options/halls/patchin-jones-hall"
+    },
+    "university-commons-north": {
+      "year": "first",
+      "source": "https://reslife.okstate.edu/housing-options/halls/university-commons-north"
+    },
+    "university-commons-south": {
+      "year": "first",
+      "source": "https://reslife.okstate.edu/housing-options/halls/university-commons-south"
+    },
+    "university-commons-west": {
+      "year": "first",
+      "source": "https://reslife.okstate.edu/housing-options/halls/university-commons-west"
+    },
+    "village-a": {
+      "year": "first",
+      "source": "https://reslife.okstate.edu/housing-options/halls/village-fit"
+    },
+    "village-d": {
+      "year": "first",
+      "source": "https://reslife.okstate.edu/housing-options/halls/village-d"
+    },
+    "village-f": {
+      "year": "first",
+      "source": "https://reslife.okstate.edu/housing-options/halls/village-f"
+    },
+    "wentz-hall": {
+      "year": "first",
+      "source": "https://reslife.okstate.edu/housing-options/halls/wentz-hall"
+    },
+    "brumley-neighborhood": {
+      "year": "upper",
+      "source": "https://reslife.okstate.edu/housing-options/halls/brumley-neighborhood"
+    },
+    "carreker-east-west-halls": {
+      "year": "upper",
+      "source": "https://reslife.okstate.edu/housing-options/halls/carreker-east-west-halls"
+    },
+    "demaree-neighborhood": {
+      "year": "upper",
+      "source": "https://reslife.okstate.edu/housing-options/halls/demaree-neighborhood"
+    },
+    "kamm-hall": {
+      "year": "upper",
+      "source": "https://reslife.okstate.edu/housing-options/halls/kamm-hall"
+    },
+    "mcpherson-hall": {
+      "year": "upper",
+      "source": "https://reslife.okstate.edu/housing-options/halls/mcpherson-hall"
+    },
+    "payne-ellis-hall": {
+      "year": "upper",
+      "source": "https://reslife.okstate.edu/housing-options/halls/payne-ellis-hall"
+    },
+    "peterson-friend-halls": {
+      "year": "upper",
+      "source": "https://reslife.okstate.edu/housing-options/halls/peterson-friend-hall"
+    },
+    "prosser-neighborhood": {
+      "year": "upper",
+      "source": "https://reslife.okstate.edu/housing-options/halls/prosser-neighborhood"
+    },
+    "sitlington-hall": {
+      "year": "upper",
+      "source": "https://reslife.okstate.edu/housing-options/halls/sitlington-hall"
+    },
+    "stevens-neighborhood": {
+      "year": "upper",
+      "source": "https://reslife.okstate.edu/housing-options/halls/stevens-neighborhood"
+    },
+    "west-neighborhood": {
+      "year": "upper",
+      "source": "https://reslife.okstate.edu/housing-options/halls/west-neighborhood"
+    },
+    "williams-neighborhood": {
+      "year": "upper",
+      "source": "https://reslife.okstate.edu/housing-options/halls/williams-neighborhood"
+    },
+    "young-hall": {
+      "year": "upper",
+      "source": "https://reslife.okstate.edu/housing-options/halls/young-hall"
+    },
+    "village-b": {
+      "year": "upper",
+      "source": "https://reslife.okstate.edu/housing-options/halls/village-b"
+    },
+    "village-c": {
+      "year": "upper",
+      "source": "https://reslife.okstate.edu/housing-options/halls/village-c"
+    },
+    "stout-hall": {
+      "year": "any",
+      "source": "https://reslife.okstate.edu/housing-options/halls/stout-hall"
+    },
+    "booker-stinchcomb-halls": {
+      "year": "any",
+      "source": "https://reslife.okstate.edu/housing-options/halls/booker-stinchcomb-hall"
+    },
+    "zink-allen-halls": {
+      "year": "any",
+      "source": "https://reslife.okstate.edu/housing-options/halls/zink-allen-hall"
+    },
+    "village-e": {
+      "year": "any",
+      "source": "https://reslife.okstate.edu/housing-options/halls/village-e"
+    }
+  }
+}

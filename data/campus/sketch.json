@@ -2051,6 +2051,48 @@
       }
     ]
   },
+  "oklahoma-state": {
+    "halls": 33,
+    "places": [
+      {
+        "placeId": "life-sciences-east",
+        "days": 21
+      },
+      {
+        "placeId": "whitehurst",
+        "days": 10
+      },
+      {
+        "placeId": "nancy-randolph-davis",
+        "days": 21
+      },
+      {
+        "placeId": "engineering-north",
+        "days": 10
+      },
+      {
+        "placeId": "classroom-building",
+        "days": 5
+      }
+    ],
+    "top": [
+      {
+        "dormId": "parker-hall",
+        "name": "Parker Hall",
+        "weekly": 134.2
+      },
+      {
+        "dormId": "stout-hall",
+        "name": "Stout Hall",
+        "weekly": 163.8
+      },
+      {
+        "dormId": "wentz-hall",
+        "name": "Wentz Hall",
+        "weekly": 167.4
+      }
+    ]
+  },
   "ole-miss": {
     "halls": 17,
     "places": [
