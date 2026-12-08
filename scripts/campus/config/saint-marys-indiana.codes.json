@@ -1,0 +1,17 @@
+{
+ "name": "Saint Mary's College Registrar: Explanation of Codes and Definitions (schedule of classes), Building Codes, October 2012; still the registrar's live code sheet",
+ "url": "https://www.saintmarys.edu/files/EXPLANATION.pdf",
+ "read": "2026-12-07",
+ "buildings": [
+  { "code": "AN", "name": "Angela Athletic" },
+  { "code": "HW", "name": "Havican Hall" },
+  { "code": "LB", "name": "Library" },
+  { "code": "LE", "name": "Le Mans Hall" },
+  { "code": "MA", "name": "Madeleva Hall" },
+  { "code": "MO", "name": "Moreau Hall" },
+  { "code": "RE", "name": "Regina Hall" },
+  { "code": "SC", "name": "Science Hall" },
+  { "code": "ST", "name": "Student Center" },
+  { "code": "SU", "name": "Spes Unica" }
+ ]
+}

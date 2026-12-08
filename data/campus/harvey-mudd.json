@@ -1,0 +1,455 @@
+{
+ "collegeId": "harvey-mudd",
+ "generatedAt": "2026-12-08T02:03:30.080Z",
+ "sources": [
+  {
+   "name": "© OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "license": "ODbL-1.0",
+   "use": "building names, footprints and entrances; the walking network",
+   "fetched": "2026-12-08"
+  },
+  {
+   "name": "Manual fixes from the dev review page",
+   "url": "data/campus/overrides/harvey-mudd.json",
+   "use": "manual pins, year tags, place codes and aliases"
+  }
+ ],
+ "bounds": [
+  -117.71277,
+  34.10213,
+  -117.70551,
+  34.10648
+ ],
+ "halls": [
+  {
+   "dormId": "east-hall",
+   "name": "East Hall (Mildred E. Mudd Hall)",
+   "lng": -117.708256,
+   "lat": 34.105712,
+   "pin": "manual",
+   "osm": "way/119010949",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "dining": {
+     "placeId": "hoch-shanahan-dining-commons",
+     "minutes": 2.2
+    },
+    "library": {
+     "placeId": "honnold-library",
+     "minutes": 11.4
+    },
+    "gym": {
+     "placeId": "linde-activities-center",
+     "minutes": 2.2
+    }
+   }
+  },
+  {
+   "dormId": "west-hall",
+   "name": "West Hall",
+   "lng": -117.708914,
+   "lat": 34.105727,
+   "pin": "manual",
+   "osm": "way/119010934",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "dining": {
+     "placeId": "hoch-shanahan-dining-commons",
+     "minutes": 1.7
+    },
+    "library": {
+     "placeId": "honnold-library",
+     "minutes": 10.9
+    },
+    "gym": {
+     "placeId": "linde-activities-center",
+     "minutes": 2.6
+    }
+   }
+  },
+  {
+   "dormId": "north-hall",
+   "name": "North Hall",
+   "lng": -117.708257,
+   "lat": 34.106412,
+   "pin": "manual",
+   "osm": "way/119010948",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "dining": {
+     "placeId": "hoch-shanahan-dining-commons",
+     "minutes": 2.9
+    },
+    "library": {
+     "placeId": "honnold-library",
+     "minutes": 12
+    },
+    "gym": {
+     "placeId": "linde-activities-center",
+     "minutes": 1.5
+    }
+   }
+  },
+  {
+   "dormId": "south-hall",
+   "name": "South Hall (Marks Hall)",
+   "lng": -117.709029,
+   "lat": 34.106444,
+   "pin": "manual",
+   "osm": "way/119010946",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "dining": {
+     "placeId": "hoch-shanahan-dining-commons",
+     "minutes": 2.1
+    },
+    "library": {
+     "placeId": "honnold-library",
+     "minutes": 11.2
+    },
+    "gym": {
+     "placeId": "linde-activities-center",
+     "minutes": 2.1
+    }
+   }
+  },
+  {
+   "dormId": "atwood-residence-hall",
+   "name": "J.L. Atwood Residence Hall",
+   "lng": -117.706853,
+   "lat": 34.105555,
+   "pin": "manual",
+   "osm": "relation/12992130",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "dining": {
+     "placeId": "hoch-shanahan-dining-commons",
+     "minutes": 3.7
+    },
+    "library": {
+     "placeId": "honnold-library",
+     "minutes": 12
+    },
+    "gym": {
+     "placeId": "linde-activities-center",
+     "minutes": 2.9
+    }
+   }
+  },
+  {
+   "dormId": "case-residence-hall",
+   "name": "Case Residence Hall",
+   "lng": -117.705969,
+   "lat": 34.105512,
+   "pin": "name",
+   "osm": "way/119010947",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "dining": {
+     "placeId": "hoch-shanahan-dining-commons",
+     "minutes": 5.8
+    },
+    "library": {
+     "placeId": "honnold-library",
+     "minutes": 12.9
+    },
+    "gym": {
+     "placeId": "linde-activities-center",
+     "minutes": 5
+    }
+   }
+  },
+  {
+   "dormId": "linde-residence-hall",
+   "name": "Linde Residence Hall",
+   "lng": -117.705513,
+   "lat": 34.106071,
+   "pin": "manual",
+   "osm": "way/119010941",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "dining": {
+     "placeId": "hoch-shanahan-dining-commons",
+     "minutes": 5.7
+    },
+    "library": {
+     "placeId": "honnold-library",
+     "minutes": 14.6
+    },
+    "gym": {
+     "placeId": "linde-activities-center",
+     "minutes": 4.1
+    }
+   }
+  },
+  {
+   "dormId": "sontag-residence-hall",
+   "name": "Sontag Residence Hall",
+   "lng": -117.706778,
+   "lat": 34.106412,
+   "pin": "name",
+   "osm": "way/119010953",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "dining": {
+     "placeId": "hoch-shanahan-dining-commons",
+     "minutes": 4.3
+    },
+    "library": {
+     "placeId": "honnold-library",
+     "minutes": 13.3
+    },
+    "gym": {
+     "placeId": "linde-activities-center",
+     "minutes": 2.7
+    }
+   }
+  },
+  {
+   "dormId": "drinkward-residence-hall",
+   "name": "Drinkward Residence Hall",
+   "lng": -117.706168,
+   "lat": 34.106399,
+   "pin": "name",
+   "osm": "way/486279905",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "dining": {
+     "placeId": "hoch-shanahan-dining-commons",
+     "minutes": 5.8
+    },
+    "library": {
+     "placeId": "honnold-library",
+     "minutes": 14.9
+    },
+    "gym": {
+     "placeId": "linde-activities-center",
+     "minutes": 3.9
+    }
+   }
+  },
+  {
+   "dormId": "garrett-house",
+   "name": "Garrett House",
+   "lng": -117.707615,
+   "lat": 34.105118,
+   "pin": "name",
+   "osm": "way/215361416",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "dining": {
+     "placeId": "hoch-shanahan-dining-commons",
+     "minutes": 3.9
+    },
+    "library": {
+     "placeId": "honnold-library",
+     "minutes": 10.8
+    },
+    "gym": {
+     "placeId": "linde-activities-center",
+     "minutes": 3.8
+    }
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "hoch-shanahan-dining-commons",
+   "name": "Hoch-Shanahan Dining Commons",
+   "short": "Hoch-Shanahan Dining Commons",
+   "kind": "dining",
+   "codes": [],
+   "aliases": [],
+   "lng": -117.709805,
+   "lat": 34.105771,
+   "osm": "relation/6931026"
+  },
+  {
+   "id": "platt-campus-center",
+   "name": "Platt Campus Center",
+   "short": "Platt Campus Center",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [
+    "Joseph B. Platt Campus Center",
+    "Platt"
+   ],
+   "lng": -117.709821,
+   "lat": 34.106417,
+   "osm": "relation/6931018"
+  },
+  {
+   "id": "r-michael-shanahan-center-for-teaching-and-learning",
+   "name": "R. Michael Shanahan Center for Teaching and Learning",
+   "short": "Shanahan Center",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [
+    "Shanahan Center",
+    "Shanahan"
+   ],
+   "lng": -117.710929,
+   "lat": 34.106456,
+   "osm": "relation/6931016"
+  },
+  {
+   "id": "honnold-library",
+   "name": "Honnold Library",
+   "short": "Honnold/Mudd Library",
+   "kind": "library",
+   "codes": [],
+   "aliases": [
+    "Honnold/Mudd Library",
+    "Honnold Mudd Library",
+    "Claremont Colleges Library"
+   ],
+   "lng": -117.712655,
+   "lat": 34.102134,
+   "osm": "way/378787887"
+  },
+  {
+   "id": "linde-activities-center",
+   "name": "Linde Activities Center",
+   "short": "Linde Activities Center",
+   "kind": "gym",
+   "codes": [],
+   "aliases": [
+    "Ronald and Maxine Linde Activities Center",
+    "LAC"
+   ],
+   "lng": -117.70759,
+   "lat": 34.106376,
+   "osm": "way/119010951"
+  },
+  {
+   "id": "parsons-engineering-building",
+   "name": "Parsons Engineering Building",
+   "short": "Parsons Engineering Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -117.712017,
+   "lat": 34.106482,
+   "osm": "way/150583714"
+  },
+  {
+   "id": "scott-a-mcgregor-computer-science-center",
+   "name": "Scott A. McGregor Computer Science Center",
+   "short": "Scott A. McGregor Computer Science Center",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -117.712714,
+   "lat": 34.10567,
+   "osm": "way/150549873"
+  },
+  {
+   "id": "jacobs-science-center",
+   "name": "Jacobs Science Center",
+   "short": "Jacobs Science Center",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -117.711866,
+   "lat": 34.105699,
+   "osm": "way/150583712"
+  },
+  {
+   "id": "kingston-hall",
+   "name": "Kingston Hall",
+   "short": "Kingston Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -117.711029,
+   "lat": 34.10587,
+   "osm": "relation/6931023"
+  },
+  {
+   "id": "f-w-olin-science-center",
+   "name": "F. W. Olin Science Center",
+   "short": "F. W. Olin Science Center",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -117.712773,
+   "lat": 34.106108,
+   "osm": "way/145483651"
+  },
+  {
+   "id": "sprague-center",
+   "name": "Sprague Center",
+   "short": "Sprague Center",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [
+    "Norman F. Sprague Center",
+    "Sprague"
+   ],
+   "lng": -117.712232,
+   "lat": 34.106104,
+   "osm": "way/150549872"
+  },
+  {
+   "id": "wm-keck-laboratories",
+   "name": "W.M. Keck Laboratories",
+   "short": "W.M. Keck Laboratories",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -117.712204,
+   "lat": 34.105744,
+   "osm": "way/380202125"
+  },
+  {
+   "id": "galileo-hall",
+   "name": "Galileo Hall",
+   "short": "Galileo Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [
+    "Galileo Hall (Basement Level)",
+    "Galileo"
+   ],
+   "lng": -117.71192,
+   "lat": 34.106101,
+   "osm": "way/961799679"
+  },
+  {
+   "id": "beckman-hall",
+   "name": "Beckman Hall",
+   "short": "Beckman Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [
+    "Beckman Hall (Basement Level)",
+    "Beckman"
+   ],
+   "lng": -117.71245,
+   "lat": 34.10611,
+   "osm": "relation/6931034"
+  },
+  {
+   "id": "the-cafe",
+   "name": "The Café",
+   "short": "The Café",
+   "kind": "dining",
+   "codes": [],
+   "aliases": [],
+   "lng": -117.711135,
+   "lat": 34.106425,
+   "osm": "way/1000598229"
+  }
+ ]
+}

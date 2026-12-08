@@ -1,0 +1,114 @@
+{
+  "halls": {
+    "east-hall": {
+      "pin": [
+        -117.708256,
+        34.105712
+      ]
+    },
+    "west-hall": {
+      "pin": [
+        -117.708914,
+        34.105727
+      ]
+    },
+    "north-hall": {
+      "pin": [
+        -117.708257,
+        34.106412
+      ]
+    },
+    "south-hall": {
+      "pin": [
+        -117.709029,
+        34.106444
+      ]
+    },
+    "atwood-residence-hall": {
+      "pin": [
+        -117.706853,
+        34.105555
+      ]
+    },
+    "linde-residence-hall": {
+      "pin": [
+        -117.705513,
+        34.106071
+      ]
+    }
+  },
+  "names": {
+    "relation/6931034": "Beckman Hall",
+    "way/961799679": "Galileo Hall"
+  },
+  "places": {
+    "beckman-hall": {
+      "include": true,
+      "aliases": [
+        "Beckman Hall (Basement Level)",
+        "Beckman"
+      ]
+    },
+    "galileo-hall": {
+      "include": true,
+      "aliases": [
+        "Galileo Hall (Basement Level)",
+        "Galileo"
+      ]
+    },
+    "linde-activities-center": {
+      "kind": "gym",
+      "short": "Linde Activities Center",
+      "aliases": [
+        "Ronald and Maxine Linde Activities Center",
+        "LAC"
+      ]
+    },
+    "platt-campus-center": {
+      "aliases": [
+        "Joseph B. Platt Campus Center",
+        "Platt"
+      ]
+    },
+    "r-michael-shanahan-center-for-teaching-and-learning": {
+      "short": "Shanahan Center",
+      "aliases": [
+        "Shanahan Center",
+        "Shanahan"
+      ]
+    },
+    "sprague-center": {
+      "aliases": [
+        "Norman F. Sprague Center",
+        "Sprague"
+      ]
+    },
+    "the-cafe": {
+      "kind": "dining"
+    },
+    "honnold-library": {
+      "short": "Honnold/Mudd Library",
+      "aliases": [
+        "Honnold/Mudd Library",
+        "Honnold Mudd Library",
+        "Claremont Colleges Library"
+      ]
+    },
+    "honnold-library-378787887": {
+      "hide": true
+    }
+  },
+  "notes": {
+    "east-hall": "OSM's 'East Hall' and 'West Hall' (way/380201592, way/380201593) are Pitzer College's halls, so a name rule pins HMC's East and West there. HMC's East Hall (Mildred E. Mudd Hall) is OSM's 'East Dorm' (way/119010949); pinned on its footprint centroid, beside HMC's campus map point (hmc.edu/map, 34.105762, -117.708252, in the courtyard).",
+    "west-hall": "HMC's West Hall is OSM's 'West Dorm' (way/119010934), a U around a courtyard whose centroid falls in the courtyard; pinned inside the footprint, 4 m from HMC's campus map point (34.105762, -117.708916). See east-hall for Pitzer's West Hall.",
+    "north-hall": "OSM's 'North Dorm' (way/119010948); 'North' also matches Pitzer's and Pomona's buildings (Bauer North), so no name rule picks it. Pinned on the footprint centroid; HMC's campus map point (34.106503, -117.708252) is inside the same footprint.",
+    "south-hall": "South Hall (Marks Hall) is OSM's 'South Dorm' (way/119010946), the northernmost of the four inner dorms; 'South' also matches Bauer South. Pinned on the footprint centroid; HMC's campus map point (34.106491, -117.708908) is inside the same footprint.",
+    "atwood-residence-hall": "OSM's 'Atwood Dorm' (relation/12992130); the name rules don't join 'J.L. Atwood Residence Hall' to it. Pinned on its footprint centroid, 7 m from HMC's campus map point (34.105614, -117.706779).",
+    "linde-residence-hall": "OSM's 'Linde Dorm' (way/119010941); 'Linde' also names the Linde Activities Center, so the word rule finds two buildings. Pinned on HMC's campus map point (34.106071, -117.705513), inside that footprint (its centroid falls outside the L).",
+    "names": "Galileo Hall and Beckman Hall are basement-level lecture and class buildings (HMC's campus map lists them as 'Galileo Hall (Basement Level)' at 34.10614, -117.711876 and 'Beckman Hall (Basement Level)' at 34.106167, -117.712517). OSM maps only the plaza roofs over them, unnamed building=roof (way/961799679, 10 m from HMC's Galileo point; relation/6931034, 8 m from its Beckman point), so those footprints carry the names and are kept as places.",
+    "linde-activities-center": "The LAC, HMC's gym and pool (HMC campus map; F&M FAQ). OSM tags it building=college, so its kind is set to gym.",
+    "the-cafe": "The Café, HMC Dining's coffee shop by the Shanahan Center (OSM cuisine=coffee_shop; HMC's campus map lists it under Dining); kept as a dining place.",
+    "honnold-library": "The Claremont Colleges' shared Honnold/Mudd Library, HMC's library (2026-2027 Student Handbook); OSM maps it as two footprints, 'Honnold Library' and 'Mudd Library', and config.area.also adds Honnold, the main one.",
+    "honnold-library-378787887": "The same footprint a second time: way/378787887 comes back from the fetch once as a building and once as the area.also outline, so the copy is hidden."
+  }
+}

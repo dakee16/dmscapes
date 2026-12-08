@@ -1,0 +1,20 @@
+{
+  "collegeId": "harvey-mudd",
+  "area": {
+    "osm": "way/34037202",
+    "bbox": [
+      34.10487,
+      -117.71309,
+      34.10687,
+      -117.70436
+    ],
+    "also": [
+      "way/378787887"
+    ]
+  },
+  "walkMarginM": 400,
+  "walkingSpeed": 1.35,
+  "codes": null,
+  "noCodes": "Harvey Mudd College publishes no building-code list: the Registrar's pages (hmc.edu/registrar), the 2026-2027 Student Handbook, Facilities and Maintenance's student resources (the Shanahan classroom-location sheet gives room numbers only) and the campus map (hmc.edu/map) name buildings in full; the only numbered key, F&M's 2021 Parking Map & Directory, numbers buildings 1-23 as map labels, not schedule codes (checked 2026-12-07).",
+  "areaNote": "OSM's Harvey Mudd College outline, way/34037202 (amenity=university; about 34.1049-34.1069, -117.7131 to -117.7044, 0.18 km2), is HMC's own campus between Foothill Boulevard (north) and the Scripps and Pitzer campuses (south), from the Olin, McGregor and Parsons buildings on the west to Linde and Case halls on the east; all ten HMC residences, its academic buildings, the Hoch-Shanahan Dining Commons and the Linde Activities Center are inside it. The other Claremont Colleges' outlines are not used. area.also adds one building, Honnold Library (way/378787887), the main footprint of the Claremont Colleges' shared Honnold/Mudd Library on North Dartmouth Avenue, about 400 m south-west of HMC: HMC has no library of its own (its former Sprague Library is now the Sprague Center), and the 2026-2027 Student Handbook sends HMC students to Honnold/Mudd. No other Claremont Colleges building is on this map, although HMC students also take classes and eat at the other colleges."
+}

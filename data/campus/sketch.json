@@ -1273,6 +1273,40 @@
       }
     ]
   },
+  "harvey-mudd": {
+    "halls": 10,
+    "places": [
+      {
+        "placeId": "kingston-hall",
+        "days": 21
+      },
+      {
+        "placeId": "sprague-center",
+        "days": 10
+      },
+      {
+        "placeId": "platt-campus-center",
+        "days": 21
+      }
+    ],
+    "top": [
+      {
+        "dormId": "west-hall",
+        "name": "West Hall",
+        "weekly": 48.4
+      },
+      {
+        "dormId": "south-hall",
+        "name": "South Hall (Marks Hall)",
+        "weekly": 48.6
+      },
+      {
+        "dormId": "east-hall",
+        "name": "East Hall (Mildred E. Mudd Hall)",
+        "weekly": 56.4
+      }
+    ]
+  },
   "indiana": {
     "halls": 18,
     "places": [
@@ -2456,6 +2490,40 @@
         "dormId": "joan-of-arc-hall",
         "name": "Joan of Arc Hall",
         "weekly": 45.8
+      }
+    ]
+  },
+  "saint-marys-indiana": {
+    "halls": 7,
+    "places": [
+      {
+        "placeId": "spes-unica-hall",
+        "days": 21
+      },
+      {
+        "placeId": "science-building",
+        "days": 10
+      },
+      {
+        "placeId": "madeleva-memorial-classroom-building",
+        "days": 21
+      }
+    ],
+    "top": [
+      {
+        "dormId": "opus-hall",
+        "name": "Opus Hall",
+        "weekly": 79.8
+      },
+      {
+        "dormId": "le-mans-hall",
+        "name": "Le Mans Hall",
+        "weekly": 83
+      },
+      {
+        "dormId": "mccandless-hall",
+        "name": "McCandless Hall",
+        "weekly": 97
       }
     ]
   },

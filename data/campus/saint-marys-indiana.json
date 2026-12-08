@@ -1,0 +1,346 @@
+{
+ "collegeId": "saint-marys-indiana",
+ "generatedAt": "2026-12-08T02:03:30.169Z",
+ "sources": [
+  {
+   "name": "© OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "license": "ODbL-1.0",
+   "use": "building names, footprints and entrances; the walking network",
+   "fetched": "2026-12-08"
+  },
+  {
+   "name": "Saint Mary's College Registrar: Explanation of Codes and Definitions (schedule of classes), Building Codes, October 2012; still the registrar's live code sheet",
+   "url": "https://www.saintmarys.edu/files/EXPLANATION.pdf",
+   "use": "building codes",
+   "read": "2026-12-07"
+  },
+  {
+   "name": "Saint Mary's College Residence Life: How to Apply for Housing (first-year students pointed to Regina and McCandless) and the hall pages (Opus seniors only; Annunciata, Holy Cross's fourth floor, juniors and seniors)",
+   "url": "https://www.saintmarys.edu/housing/how-to-apply",
+   "use": "first-year and upper-year tags (each hall's yearSource)"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.saintmarys.edu/housing/how-to-apply",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.saintmarys.edu/housing/holy-cross-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.saintmarys.edu/housing/opus-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Manual fixes from the dev review page",
+   "url": "data/campus/overrides/saint-marys-indiana.json",
+   "use": "manual pins, year tags, place codes and aliases"
+  }
+ ],
+ "bounds": [
+  -86.2604,
+  41.70532,
+  -86.25406,
+  41.71029
+ ],
+ "halls": [
+  {
+   "dormId": "mccandless-hall",
+   "name": "McCandless Hall",
+   "lng": -86.258043,
+   "lat": 41.70886,
+   "pin": "name",
+   "osm": "way/207273204",
+   "year": "first",
+   "yearSource": "https://www.saintmarys.edu/housing/how-to-apply",
+   "near": {
+    "gym": {
+     "placeId": "angela-athletic-facility",
+     "minutes": 3.3
+    },
+    "dining": {
+     "placeId": "student-center-dining-hall",
+     "minutes": 2.8
+    },
+    "library": {
+     "placeId": "cushwa-leighton-library",
+     "minutes": 2.8
+    }
+   }
+  },
+  {
+   "dormId": "regina-hall",
+   "name": "Regina Hall",
+   "lng": -86.260386,
+   "lat": 41.707081,
+   "pin": "name",
+   "osm": "relation/2788533",
+   "year": "first",
+   "yearSource": "https://www.saintmarys.edu/housing/how-to-apply",
+   "near": {
+    "gym": {
+     "placeId": "angela-athletic-facility",
+     "minutes": 8.3
+    },
+    "dining": {
+     "placeId": "student-center-dining-hall",
+     "minutes": 4.9
+    },
+    "library": {
+     "placeId": "cushwa-leighton-library",
+     "minutes": 7.2
+    }
+   }
+  },
+  {
+   "dormId": "holy-cross-hall",
+   "name": "Holy Cross Hall",
+   "lng": -86.259405,
+   "lat": 41.705579,
+   "pin": "name",
+   "osm": "way/334665776",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "gym": {
+     "placeId": "angela-athletic-facility",
+     "minutes": 8.5
+    },
+    "dining": {
+     "placeId": "student-center-dining-hall",
+     "minutes": 5.2
+    },
+    "library": {
+     "placeId": "cushwa-leighton-library",
+     "minutes": 7.4
+    }
+   }
+  },
+  {
+   "dormId": "annunciata-hall",
+   "name": "Annunciata Hall",
+   "lng": -86.259395,
+   "lat": 41.705575,
+   "pin": "manual",
+   "osm": "way/334665776",
+   "year": "upper",
+   "yearSource": "https://www.saintmarys.edu/housing/holy-cross-hall",
+   "near": {
+    "gym": {
+     "placeId": "angela-athletic-facility",
+     "minutes": 7.7
+    },
+    "dining": {
+     "placeId": "student-center-dining-hall",
+     "minutes": 4.5
+    },
+    "library": {
+     "placeId": "cushwa-leighton-library",
+     "minutes": 6.7
+    }
+   }
+  },
+  {
+   "dormId": "le-mans-hall",
+   "name": "Le Mans Hall",
+   "lng": -86.257246,
+   "lat": 41.707315,
+   "pin": "name",
+   "osm": "way/334665777",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "gym": {
+     "placeId": "angela-athletic-facility",
+     "minutes": 6.1
+    },
+    "dining": {
+     "placeId": "student-center-dining-hall",
+     "minutes": 3.5
+    },
+    "library": {
+     "placeId": "cushwa-leighton-library",
+     "minutes": 4.6
+    }
+   }
+  },
+  {
+   "dormId": "opus-hall",
+   "name": "Opus Hall",
+   "lng": -86.255207,
+   "lat": 41.710291,
+   "pin": "name",
+   "osm": "way/232012426",
+   "year": "upper",
+   "yearSource": "https://www.saintmarys.edu/housing/opus-hall",
+   "near": {
+    "gym": {
+     "placeId": "angela-athletic-facility",
+     "minutes": 2.7
+    },
+    "dining": {
+     "placeId": "student-center-dining-hall",
+     "minutes": 5.9
+    },
+    "library": {
+     "placeId": "cushwa-leighton-library",
+     "minutes": 3.9
+    }
+   }
+  },
+  {
+   "dormId": "lourdes-hall",
+   "name": "Lourdes Hall",
+   "lng": -86.2604,
+   "lat": 41.70532,
+   "pin": "manual",
+   "osm": null,
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "gym": {
+     "placeId": "angela-athletic-facility",
+     "minutes": 9.6
+    },
+    "dining": {
+     "placeId": "student-center-dining-hall",
+     "minutes": 6.4
+    },
+    "library": {
+     "placeId": "cushwa-leighton-library",
+     "minutes": 8.6
+    }
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "angela-athletic-facility",
+   "name": "Angela Athletic Facility",
+   "short": "Angela Athletic & Wellness Complex",
+   "kind": "gym",
+   "codes": [
+    "AN"
+   ],
+   "aliases": [
+    "Angela Athletic & Wellness Complex",
+    "Angela Athletic",
+    "Angela"
+   ],
+   "lng": -86.256951,
+   "lat": 41.709645,
+   "osm": "way/207272753"
+  },
+  {
+   "id": "student-center-dining-hall",
+   "name": "Student Center Dining Hall",
+   "short": "Student Center",
+   "kind": "dining",
+   "codes": [
+    "ST"
+   ],
+   "aliases": [
+    "Student Center",
+    "Noble Family Dining Hall",
+    "Dining Hall"
+   ],
+   "lng": -86.258463,
+   "lat": 41.708177,
+   "osm": "way/207270914"
+  },
+  {
+   "id": "science-building",
+   "name": "Science Building",
+   "short": "Science Hall",
+   "kind": "academic",
+   "codes": [
+    "SC"
+   ],
+   "aliases": [
+    "Science Hall"
+   ],
+   "lng": -86.255462,
+   "lat": 41.708203,
+   "osm": "way/207325414"
+  },
+  {
+   "id": "spes-unica-hall",
+   "name": "Spes Unica Hall",
+   "short": "Spes Unica Hall",
+   "kind": "academic",
+   "codes": [
+    "SU"
+   ],
+   "aliases": [
+    "Spes Unica"
+   ],
+   "lng": -86.254059,
+   "lat": 41.708204,
+   "osm": "way/334665782"
+  },
+  {
+   "id": "havican-hall",
+   "name": "Havican Hall",
+   "short": "Havican Hall",
+   "kind": "academic",
+   "codes": [
+    "HW"
+   ],
+   "aliases": [],
+   "lng": -86.255701,
+   "lat": 41.709127,
+   "osm": "way/207273283"
+  },
+  {
+   "id": "moreau-center-for-the-arts",
+   "name": "Moreau Center for the Arts",
+   "short": "Moreau Center for the Arts",
+   "kind": "academic",
+   "codes": [
+    "MO"
+   ],
+   "aliases": [
+    "Moreau Hall",
+    "Moreau"
+   ],
+   "lng": -86.2585,
+   "lat": 41.706643,
+   "osm": "way/334665778"
+  },
+  {
+   "id": "madeleva-memorial-classroom-building",
+   "name": "Madeleva Memorial Classroom Building",
+   "short": "Madeleva Hall",
+   "kind": "academic",
+   "codes": [
+    "MA"
+   ],
+   "aliases": [
+    "Madeleva Hall",
+    "Madeleva"
+   ],
+   "lng": -86.254615,
+   "lat": 41.707294,
+   "osm": "way/207325412"
+  },
+  {
+   "id": "cushwa-leighton-library",
+   "name": "Cushwa-Leighton Library",
+   "short": "Cushwa-Leighton Library",
+   "kind": "library",
+   "codes": [
+    "LB"
+   ],
+   "aliases": [
+    "Library"
+   ],
+   "lng": -86.256367,
+   "lat": 41.708237,
+   "osm": "way/207325413"
+  }
+ ]
+}

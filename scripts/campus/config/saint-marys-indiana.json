@@ -1,0 +1,40 @@
+{
+  "collegeId": "saint-marys-indiana",
+  "area": {
+    "osm": "way/207271976",
+    "bbox": [
+      41.70393,
+      -86.26278,
+      41.71253,
+      -86.25043
+    ]
+  },
+  "walkMarginM": 400,
+  "walkingSpeed": 1.35,
+  "codes": {
+    "file": "scripts/campus/config/saint-marys-indiana.codes.json"
+  },
+  "housing": {
+    "title": "Saint Mary's College Residence Life: How to Apply for Housing (first-year students pointed to Regina and McCandless) and the hall pages (Opus seniors only; Annunciata, Holy Cross's fourth floor, juniors and seniors)",
+    "url": "https://www.saintmarys.edu/housing/how-to-apply"
+  },
+  "years": {
+    "regina-hall": {
+      "year": "first",
+      "source": "https://www.saintmarys.edu/housing/how-to-apply"
+    },
+    "mccandless-hall": {
+      "year": "first",
+      "source": "https://www.saintmarys.edu/housing/how-to-apply"
+    },
+    "annunciata-hall": {
+      "year": "upper",
+      "source": "https://www.saintmarys.edu/housing/holy-cross-hall"
+    },
+    "opus-hall": {
+      "year": "upper",
+      "source": "https://www.saintmarys.edu/housing/opus-hall"
+    }
+  },
+  "areaNote": "OSM's Saint Mary's College outline, way/207271976 (amenity=college, operator Sisters of Holy Cross; about 41.7039-41.7125, -86.2628 to -86.2504, 0.98 km2), holds the campus west of Indiana SR 933: Holy Cross, Le Mans, McCandless, Regina and Opus halls, the classroom buildings (Madeleva, Spes Unica, Science Hall, Havican), the Moreau Center, the Student Center with the dining hall, the Cushwa-Leighton Library and the Angela Athletic & Wellness Complex. Its east edge is SR 933, so the University of Notre Dame across the road (its own outline, relation/16066037) is outside it: Notre Dame buildings inside the fetch margin (Carroll Hall, Beichner Hall and others) are never Saint Mary's places. Lourdes Hall, bought from the Sisters of the Holy Cross and new for 2026-27, stands in the Sisters' complex at the outline's south-west corner and is pinned by hand (see the overrides)."
+}

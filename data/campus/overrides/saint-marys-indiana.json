@@ -1,0 +1,73 @@
+{
+  "halls": {
+    "annunciata-hall": {
+      "pin": [
+        -86.259395,
+        41.705575
+      ]
+    },
+    "lourdes-hall": {
+      "pin": [
+        -86.2604,
+        41.70532
+      ]
+    }
+  },
+  "places": {
+    "angela-athletic-facility": {
+      "kind": "gym",
+      "short": "Angela Athletic & Wellness Complex",
+      "aliases": [
+        "Angela Athletic & Wellness Complex",
+        "Angela Athletic",
+        "Angela"
+      ]
+    },
+    "student-center-dining-hall": {
+      "short": "Student Center",
+      "aliases": [
+        "Student Center",
+        "Noble Family Dining Hall",
+        "Dining Hall"
+      ]
+    },
+    "madeleva-memorial-classroom-building": {
+      "short": "Madeleva Hall",
+      "aliases": [
+        "Madeleva Hall",
+        "Madeleva"
+      ]
+    },
+    "moreau-center-for-the-arts": {
+      "aliases": [
+        "Moreau Hall",
+        "Moreau"
+      ]
+    },
+    "science-building": {
+      "short": "Science Hall",
+      "aliases": [
+        "Science Hall"
+      ]
+    }
+  },
+  "notes": {
+    "annunciata-hall": "Annunciata Hall is the fourth floor of Holy Cross Hall (Saint Mary's Holy Cross & Annunciata Hall page), so it shares Holy Cross's OSM footprint (way/334665776); pinned on that footprint's centroid.",
+    "lourdes-hall": "Lourdes Hall isn't in OSM by name: it is part of the Sisters of the Holy Cross convent complex, which OSM maps as one unnamed building=college footprint (way/334665783). Saint Mary's 2026 campus map (smc-campus-map-2026.pdf) draws it as #24 between Bertrand Hall (#22) and Saint Mary's Convent (F), west of Holy Cross Hall (#12). Located by fitting that map to five OSM buildings (Guest House, Holy Cross, Moreau, Regina and Le Mans; residuals about 12 m); the fit puts Bertrand Hall on its own footprint and Our Lady of Loretto church on the church. Pinned at the fitted #24 spot inside the convent footprint; it may be off by 15 m or so.",
+    "angela-athletic-facility": "Saint Mary's Angela Athletic & Wellness Complex (campus map #2; registrar code AN 'Angela Athletic'); kind set to gym.",
+    "student-center-dining-hall": "OSM's 'Student Center Dining Hall' is the Student Center (registrar code ST; campus map #3: Dining Hall, 1844 Café, Bookstore, Vander Vennet Theatre), home of the Noble Family Dining Hall.",
+    "madeleva-memorial-classroom-building": "Registrar code MA 'Madeleva Hall'; campus map #6.",
+    "moreau-center-for-the-arts": "Registrar code MO 'Moreau Hall'; campus map #4, Moreau Center for the Arts.",
+    "science-building": "Registrar code SC 'Science Hall'; OSM names it 'Science Building'."
+  },
+  "detours": [
+    {
+      "pairs": [
+        "le-mans-hall -> havican-hall",
+        "le-mans-hall -> cushwa-leighton-library"
+      ],
+      "maxRatio": 3.0,
+      "why": "OSM maps no entrances on Le Mans Hall (way/334665777, about 108 x 121 m) or Havican Hall, so both snap by centroid: Le Mans onto the drive along its south side, Havican onto the path on its north side. The walks to Havican and the Cushwa-Leighton Library therefore leave Le Mans southward and go round its east wing, instead of crossing the quad from its north doors (rendered OSM walk network, 2026-12-07). Le Mans's other walks stay under 2.5."
+    }
+  ]
+}
