@@ -18,7 +18,7 @@ const APP = /^\/(my-room|rooms?)(\/|$)/;
 export default function SaleBanner() {
   if (APP.test(usePathname() ?? "")) return null;
   return (
-    <div className="ds-sale-banner" data-sale-show="" role="region" aria-label="Black Friday sale">
+    <div className="ds-top-banner ds-sale-banner" data-sale-show="" role="region" aria-label="Black Friday sale">
       <Link href="/pricing">
         <b>Black Friday</b>{" "}
         {`Plus $${PLUS_SALE_PRICE_USD.toFixed(2)}, Pro $${PRO_SALE_PRICE_USD.toFixed(2)}`}

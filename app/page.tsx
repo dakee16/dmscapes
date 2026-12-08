@@ -1,4 +1,5 @@
 import Nav from "@/components/Nav";
+import NoticeBanner from "@/components/site/NoticeBanner";
 import Footer from "@/components/Footer";
 import StickyMobileCta from "@/components/site/StickyMobileCta";
 import Snowfall from "@/components/season/Snowfall";
@@ -82,7 +83,7 @@ export default function Home() {
           softwareApplicationJsonLd(),
         ]}
       />
-      {/* No top strip here: the hero carries the Black Friday ticker (components/home/SaleMarquee). */}
+      <NoticeBanner />
       <Nav overlay cardOnScroll />
       <main id="page-content" tabIndex={-1}>
         <HomeHero schoolCount={SCHOOL_COUNT} roomCount={LAYOUT_COUNT} />

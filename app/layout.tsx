@@ -8,6 +8,7 @@ import GoogleAnalytics from "@/components/site/GoogleAnalytics";
 import RevealObserver from "@/components/ds/RevealObserver";
 import { SEASON_ENABLED, SEASON_SCRIPT } from "@/lib/season";
 import { SALE_ENABLED, SALE_SCRIPT } from "@/lib/sale";
+import { NOTICE_SCRIPT } from "@/lib/notice";
 import "./globals.css";
 import "./experience.css";
 import "./ds.css";
@@ -90,6 +91,7 @@ export default function RootLayout({
       <head>
         {SEASON_ENABLED && <script dangerouslySetInnerHTML={{ __html: SEASON_SCRIPT }} />}
         {SALE_ENABLED && <script dangerouslySetInnerHTML={{ __html: SALE_SCRIPT }} />}
+        <script dangerouslySetInnerHTML={{ __html: NOTICE_SCRIPT }} />
       </head>
       <body className="min-h-screen antialiased">
         <MotionProvider>
