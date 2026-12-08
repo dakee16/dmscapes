@@ -65,7 +65,9 @@ for (const s of sources) {
   for (const d of s.dorms ?? []) {
     for (const r of d.rooms ?? []) {
       const dim = r.dimensions ?? {};
-      if (!dim.length_ft || !dim.width_ft) continue;
+      // dims_whole_unit: the published size covers a whole suite (bedrooms + common
+      // area), so the room keeps it but other schools' bedrooms don't learn from it.
+      if (!dim.length_ft || !dim.width_ft || r.dims_whole_unit) continue;
       const occ = occupancyOf(r);
       add(bySlug, r.room_type, dim.length_ft, dim.width_ft);
       if (occ != null) {

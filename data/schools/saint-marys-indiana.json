@@ -250,6 +250,7 @@
      "room_type": "double_suite",
      "room_type_official": "Double (R-Double - Sink): two single rooms and a shared common area",
      "occupants": 2,
+     "dims_whole_unit": true,
      "dimensions": {
       "length_ft": 24,
       "width_ft": 12,
@@ -300,6 +301,7 @@
      "room_type": "quad_suite",
      "room_type_official": "Quad (R-Quad - Sink): two double rooms sharing a common area",
      "occupants": 4,
+     "dims_whole_unit": true,
      "dimensions": {
       "length_ft": 27,
       "width_ft": 12,
