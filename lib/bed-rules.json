@@ -651,6 +651,35 @@
     }
    ]
   },
+  "harvey-mudd": {
+   "loft": "yes",
+   "bunk": "yes",
+   "how": "Students may not loft or bunk their beds themselves; submit a Facilities and Maintenance work order at the beginning of the semester and F&M lofts or adjusts the bed, first come, first served. Students may adjust the height of their beds on their own. A safety rail for a lofted or bunked bed is also installed on request by work order.",
+   "own_loft_kits": "unknown",
+   "risers": "unknown",
+   "riser_max_in": null,
+   "bed_height_in": null,
+   "deadline": "Work order at the beginning of each semester; first come, first served",
+   "notes": "F&M's safety-rail sheet says many of the College beds are designed to be lofted or bunked. Mattresses are twin XL (HMC: regular twin sheets will not fit). The housing contract bars changes to existing furnishings without F&M's written authorization.",
+   "sources": [
+    {
+     "url": "https://catalog.hmc.edu/content.php?catoid=29&navoid=1506",
+     "title": "Housing & Residential Life Policies - Harvey Mudd College (2026-2027 Student Handbook)"
+    },
+    {
+     "url": "https://www.hmc.edu/facilities-maintenance/dorm-resources/frequently-asked-questions-faqs/",
+     "title": "F&M Frequently Asked Questions | Facilities and Maintenance | Harvey Mudd College"
+    },
+    {
+     "url": "https://www.hmc.edu/facilities-maintenance/wp-content/uploads/sites/17/2013/11/safety-rail.pdf",
+     "title": "Safety Rail for Loft or Bunk Bed (Harvey Mudd College Facilities and Maintenance, PDF)"
+    },
+    {
+     "url": "https://www.hmc.edu/student-life/orientation/dorm-faqs/",
+     "title": "Residence Hall Information | Student Life | Harvey Mudd College"
+    }
+   ]
+  },
   "indiana": {
    "loft": "some",
    "bunk": "some",

@@ -32,6 +32,7 @@ const SHORT: Record<string, string> = {
   "csu-la": "Cal State LA",
   "cu-boulder": "CU Boulder",
   fsu: "Florida State",
+  "harvey-mudd": "Harvey Mudd",
   indiana: "Indiana University",
   lsu: "LSU",
   "michigan-tech": "Michigan Tech",

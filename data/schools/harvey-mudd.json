@@ -1,0 +1,1202 @@
+{
+ "college_id": "harvey-mudd",
+ "college_name": "Harvey Mudd College",
+ "city": "Claremont",
+ "state": "CA",
+ "aliases": [
+  "harvey mudd",
+  "harvey mudd college",
+  "hmc",
+  "mudd",
+  "harvey mudd claremont",
+  "harvey mudd college claremont",
+  "hmc claremont",
+  "harveymudd",
+  "mudd college"
+ ],
+ "housing_url": "https://www.hmc.edu/residential/halls/",
+ "data_collected": "2026-12-07",
+ "campus_notes": "Compiled 2026-12-07 from Harvey Mudd College's Office of Housing and Residential Life (hmc.edu/residential): the Residence Halls page (each hall's 'Rooms offered' with square footage) and Housing Policies page; the Residence Hall Information page (the table of approximate square footage by hall and room type, furniture, air conditioning and sheets); the 2026-2027 Student Handbook's Housing & Residential Life Policies (catalog.hmc.edu); Facilities and Maintenance's student resources, FAQ and safety-rail sheet; the 2026 Annual Fire Safety and Security Report (addresses and years built); and HMC's campus map. Room layouts and resident counts come from HMC's 2015 hall pages and 2022 campus tour, read on the Internet Archive. For 2026-27 HMC houses students in nine residence halls on its Claremont campus, all included: the four 'inner dorms' East (Mildred E. Mudd), West, North and South (Marks), built 1957-1968 around courtyards with rooms paired by a shared bathroom, and the 'outer dorms' Atwood, Case, Linde, Sontag and Drinkward, mostly suites (Case has corridors); plus Garrett House, the former president's house, now a residential leadership community listed on the Residence Halls page and campus map. HMC publishes each room type's approximate floor area (90 to 292 sq ft) but no length x width, so every room records the area in floor_area_sqft and uses the site's estimate fallback for its footprint; Case's quads, Drinkward's doubles (on the archived tour, not the current pages) and all of Garrett House's rooms have no published size at all. Every student gets a bed, mattress, dresser, closet, desk and desk chair (some rooms add bookshelves or an easy chair); mattresses are twin XL; every residence hall has air conditioning. All first-year students live on campus. HMC lists no graduate or family housing; private off-campus housing (upperclass students file an Off-Campus Housing Form) and summer housing (the same halls) are left out. HMC is one of the Claremont Colleges (5Cs): HMC students take classes on the other campuses and can use their meal plan's Board Plus dollars at any Claremont College dining hall, but only HMC's own residences are listed here.",
+ "dorms": [
+  {
+   "dorm_id": "east-hall",
+   "dorm_name": "East Hall (Mildred E. Mudd Hall)",
+   "hall_url": "https://www.hmc.edu/residential/halls/",
+   "address": "445 Platt Blvd., Claremont, CA 91711",
+   "air_conditioning": true,
+   "building_type": "Inner dorm: rooms paired by a shared bathroom, around a courtyard",
+   "gender": "Co-ed",
+   "year_built": 1957,
+   "notes": "Officially Mildred E. Mudd Hall, completed in 1957 (HMC's 2026 fire safety report lists 1958): the oldest residence hall and one of the four two-story 'inner dorms', U-shaped around a courtyard with the lounge at the center; rooms open onto the courtyard in pairs connected by a bathroom. Card readers on all doors; gender-inclusive common bathrooms. HMC's 2022 campus tour (archived) counts 88 residents in singles and doubles.",
+   "rooms": [
+    {
+     "room_type": "single",
+     "room_type_official": "Single",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 130,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Twin XL (HMC: all residence hall mattresses take twin XL sheets). Students may not loft or bunk beds themselves; F&M lofts or adjusts a bed on a work order. Students may adjust the bed height themselves."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.hmc.edu/student-life/orientation/dorm-faqs/",
+     "data_confidence": "medium",
+     "notes": "HMC publishes this room at about 130 sq ft (the Residence Hall Information table of 'approximate square footage of residence hall rooms by type and location', repeated on the Residence Halls page); it gives no length x width. Rooms open onto the courtyard in pairs that share a bathroom. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "double",
+     "room_type_official": "Double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 200,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL (HMC: all residence hall mattresses take twin XL sheets). Students may not loft or bunk beds themselves; F&M lofts or adjusts a bed on a work order. Students may adjust the bed height themselves."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.hmc.edu/student-life/orientation/dorm-faqs/",
+     "data_confidence": "medium",
+     "notes": "HMC publishes this room at about 200 sq ft (the Residence Hall Information table of 'approximate square footage of residence hall rooms by type and location', repeated on the Residence Halls page); it gives no length x width. Rooms open onto the courtyard in pairs that share a bathroom. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "west-hall",
+   "dorm_name": "West Hall",
+   "hall_url": "https://www.hmc.edu/residential/halls/",
+   "address": "425 Platt Blvd., Claremont, CA 91711",
+   "air_conditioning": true,
+   "building_type": "Inner dorm: rooms paired by a shared bathroom, around a courtyard",
+   "gender": "Co-ed",
+   "year_built": 1958,
+   "notes": "Completed in 1958, the second-oldest residence hall, named for its place west of East. An inner dorm: two stories around a courtyard, single and double rooms with bathrooms between pairs of rooms, and a main lounge; the closest hall to the dining hall (HMC's 2015 hall page, archived). Gender-inclusive common bathrooms. HMC's 2022 campus tour (archived) counts 88 residents.",
+   "rooms": [
+    {
+     "room_type": "single",
+     "room_type_official": "Single",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 130,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Twin XL (HMC: all residence hall mattresses take twin XL sheets). Students may not loft or bunk beds themselves; F&M lofts or adjusts a bed on a work order. Students may adjust the bed height themselves."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.hmc.edu/student-life/orientation/dorm-faqs/",
+     "data_confidence": "medium",
+     "notes": "HMC publishes this room at about 130 sq ft (the Residence Hall Information table of 'approximate square footage of residence hall rooms by type and location', repeated on the Residence Halls page); it gives no length x width. Rooms open onto the courtyard in pairs that share a bathroom. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "double",
+     "room_type_official": "Double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 200,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL (HMC: all residence hall mattresses take twin XL sheets). Students may not loft or bunk beds themselves; F&M lofts or adjusts a bed on a work order. Students may adjust the bed height themselves."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.hmc.edu/student-life/orientation/dorm-faqs/",
+     "data_confidence": "medium",
+     "notes": "HMC publishes this room at about 200 sq ft (the Residence Hall Information table of 'approximate square footage of residence hall rooms by type and location', repeated on the Residence Halls page); it gives no length x width. Rooms open onto the courtyard in pairs that share a bathroom. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "north-hall",
+   "dorm_name": "North Hall",
+   "hall_url": "https://www.hmc.edu/residential/halls/",
+   "address": "440 E. Foothill Blvd., Claremont, CA 91711",
+   "air_conditioning": true,
+   "building_type": "Inner dorm: rooms paired by a shared bathroom, around a courtyard",
+   "gender": "Co-ed",
+   "year_built": 1959,
+   "notes": "Completed in 1959 (HMC's fire safety report and 2015 hall page). An inner dorm: two stories around a courtyard, single and double rooms with bathrooms between pairs of rooms. Gender-inclusive common bathrooms; an AED in the building. HMC's 2022 campus tour (archived) counts 88 residents.",
+   "rooms": [
+    {
+     "room_type": "single",
+     "room_type_official": "Single",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 130,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Twin XL (HMC: all residence hall mattresses take twin XL sheets). Students may not loft or bunk beds themselves; F&M lofts or adjusts a bed on a work order. Students may adjust the bed height themselves."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.hmc.edu/student-life/orientation/dorm-faqs/",
+     "data_confidence": "medium",
+     "notes": "HMC publishes this room at about 130 sq ft (the Residence Hall Information table of 'approximate square footage of residence hall rooms by type and location', repeated on the Residence Halls page); it gives no length x width. Rooms open onto the courtyard in pairs that share a bathroom. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "double",
+     "room_type_official": "Double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 200,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL (HMC: all residence hall mattresses take twin XL sheets). Students may not loft or bunk beds themselves; F&M lofts or adjusts a bed on a work order. Students may adjust the bed height themselves."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.hmc.edu/student-life/orientation/dorm-faqs/",
+     "data_confidence": "medium",
+     "notes": "HMC publishes this room at about 200 sq ft (the Residence Hall Information table of 'approximate square footage of residence hall rooms by type and location', repeated on the Residence Halls page); it gives no length x width. Rooms open onto the courtyard in pairs that share a bathroom. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "south-hall",
+   "dorm_name": "South Hall (Marks Hall)",
+   "hall_url": "https://www.hmc.edu/residential/halls/",
+   "address": "400 E. Foothill Blvd., Claremont, CA 91711",
+   "air_conditioning": true,
+   "building_type": "Inner dorm: suites of singles around a courtyard, plus doubles",
+   "gender": "Co-ed",
+   "year_built": 1968,
+   "notes": "Marks Residence Hall (David X. Marks Hall), completed in 1968: the last inner dorm built and, despite its name, the northernmost of the four. Mostly three- and four-person suites of single rooms with a living area and bathroom, plus four doubles traditionally reserved for first-years; a community kitchen, central lounge and courtyard. Card readers on suite entrances. HMC's 2022 campus tour (archived) counts 72 residents.",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "Single (suite)",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 100,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Twin XL (HMC: all residence hall mattresses take twin XL sheets). Students may not loft or bunk beds themselves; F&M lofts or adjusts a bed on a work order. Students may adjust the bed height themselves."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.hmc.edu/student-life/orientation/dorm-faqs/",
+     "data_confidence": "medium",
+     "notes": "HMC publishes this room at about 100 sq ft (the Residence Hall Information table of 'approximate square footage of residence hall rooms by type and location', repeated on the Residence Halls page); it gives no length x width. In a three- or four-person suite of singles with a living area and bathroom (HMC campus tour, 2022). Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "double",
+     "room_type_official": "Double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 212,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL (HMC: all residence hall mattresses take twin XL sheets). Students may not loft or bunk beds themselves; F&M lofts or adjusts a bed on a work order. Students may adjust the bed height themselves."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.hmc.edu/student-life/orientation/dorm-faqs/",
+     "data_confidence": "medium",
+     "notes": "HMC publishes this room at about 212 sq ft (the Residence Hall Information table of 'approximate square footage of residence hall rooms by type and location', repeated on the Residence Halls page); it gives no length x width. South has four doubles, traditionally reserved for first-years (HMC hall page 2015 and campus tour 2022). Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "atwood-residence-hall",
+   "dorm_name": "J.L. Atwood Residence Hall",
+   "hall_url": "https://www.hmc.edu/residential/halls/",
+   "address": "1200 N. Mills Ave., Claremont, CA 91711",
+   "air_conditioning": true,
+   "building_type": "Suites",
+   "gender": "Co-ed",
+   "year_built": 1981,
+   "notes": "Completed in 1981, an 'outer dorm' of three floors. HMC's 2022 campus tour (archived) describes 12 identical suites, each with a living area, two large bathrooms, a triple, a double and four singles, plus 12 doubles that open directly onto the center courtyard, six of them with kitchens; 120 residents. The Student Handbook names Atwood's 'efficiencies and column doubles' among rooms that open directly to the outside; the efficiency rooms are exempt from the meal plan requirement.",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "Single (suite)",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 157,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Twin XL (HMC: all residence hall mattresses take twin XL sheets). Students may not loft or bunk beds themselves; F&M lofts or adjusts a bed on a work order. Students may adjust the bed height themselves."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.hmc.edu/student-life/orientation/dorm-faqs/",
+     "data_confidence": "medium",
+     "notes": "HMC publishes this room at about 157 sq ft (the Residence Hall Information table of 'approximate square footage of residence hall rooms by type and location', repeated on the Residence Halls page); it gives no length x width. One of four singles in a suite with a triple, a double, a living area and two bathrooms (HMC campus tour, 2022). Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "double",
+     "room_type_official": "Double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 207,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL (HMC: all residence hall mattresses take twin XL sheets). Students may not loft or bunk beds themselves; F&M lofts or adjusts a bed on a work order. Students may adjust the bed height themselves."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.hmc.edu/student-life/orientation/dorm-faqs/",
+     "data_confidence": "medium",
+     "notes": "HMC publishes this room at about 207 sq ft (the Residence Hall Information table of 'approximate square footage of residence hall rooms by type and location', repeated on the Residence Halls page); it gives no length x width. HMC gives one double size for Atwood, which has a double in each suite and 12 doubles opening onto the courtyard, six with kitchens (HMC campus tour, 2022). Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "triple_suite",
+     "room_type_official": "Triple (suite)",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 292,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "movable": true,
+       "notes": "Twin XL (HMC: all residence hall mattresses take twin XL sheets). Students may not loft or bunk beds themselves; F&M lofts or adjusts a bed on a work order. Students may adjust the bed height themselves."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.hmc.edu/student-life/orientation/dorm-faqs/",
+     "data_confidence": "medium",
+     "notes": "HMC publishes this room at about 292 sq ft (the Residence Hall Information table of 'approximate square footage of residence hall rooms by type and location', repeated on the Residence Halls page); it gives no length x width. One triple per suite, alongside a double, four singles, a living area and two bathrooms (HMC campus tour, 2022). Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "case-residence-hall",
+   "dorm_name": "Case Residence Hall",
+   "hall_url": "https://www.hmc.edu/residential/halls/",
+   "address": "560 E. Foothill Blvd., Claremont, CA 91711",
+   "air_conditioning": true,
+   "building_type": "Traditional (corridors)",
+   "gender": "Co-ed",
+   "year_built": 1985,
+   "notes": "Completed in 1985 in pink brick, the only hall with a traditional corridor layout: residents are known by the 'L' they live in. HMC's 2022 campus tour (archived) describes four sections with single and double rooms plus four quads, three communal bathrooms per section and 100 residents. Communal kitchen; card readers on the L's and O's; an AED in the building.",
+   "rooms": [
+    {
+     "room_type": "single",
+     "room_type_official": "Single",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 181,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Twin XL (HMC: all residence hall mattresses take twin XL sheets). Students may not loft or bunk beds themselves; F&M lofts or adjusts a bed on a work order. Students may adjust the bed height themselves."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.hmc.edu/student-life/orientation/dorm-faqs/",
+     "data_confidence": "medium",
+     "notes": "HMC publishes this room at about 181 sq ft (the Residence Hall Information table of 'approximate square footage of residence hall rooms by type and location', repeated on the Residence Halls page); it gives no length x width. HMC: Case has some of the biggest singles. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "double",
+     "room_type_official": "Double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 251,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL (HMC: all residence hall mattresses take twin XL sheets). Students may not loft or bunk beds themselves; F&M lofts or adjusts a bed on a work order. Students may adjust the bed height themselves."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.hmc.edu/student-life/orientation/dorm-faqs/",
+     "data_confidence": "medium",
+     "notes": "HMC publishes this room at about 251 sq ft (the Residence Hall Information table of 'approximate square footage of residence hall rooms by type and location', repeated on the Residence Halls page); it gives no length x width. HMC lists Case's doubles and triples together at 251 sq ft. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "triple",
+     "room_type_official": "Triple",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 251,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "movable": true,
+       "notes": "Twin XL (HMC: all residence hall mattresses take twin XL sheets). Students may not loft or bunk beds themselves; F&M lofts or adjusts a bed on a work order. Students may adjust the bed height themselves."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.hmc.edu/student-life/orientation/dorm-faqs/",
+     "data_confidence": "medium",
+     "notes": "HMC publishes this room at about 251 sq ft (the Residence Hall Information table of 'approximate square footage of residence hall rooms by type and location', repeated on the Residence Halls page); it gives no length x width. HMC lists Case's doubles and triples together at 251 sq ft. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "quad",
+     "room_type_official": "Quad",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "movable": true,
+       "notes": "Twin XL (HMC: all residence hall mattresses take twin XL sheets). Students may not loft or bunk beds themselves; F&M lofts or adjusts a bed on a work order. Students may adjust the bed height themselves."
+      },
+      {
+       "type": "desk",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.hmc.edu/residential/halls/",
+     "data_confidence": "low",
+     "notes": "HMC's Residence Halls page says Case 'also has a few quads' (four, per HMC's 2022 campus tour) but gives no size. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "linde-residence-hall",
+   "dorm_name": "Linde Residence Hall",
+   "hall_url": "https://www.hmc.edu/residential/halls/",
+   "address": "550 E. Foothill Blvd., Claremont, CA 91711",
+   "air_conditioning": true,
+   "building_type": "Suites",
+   "gender": "Co-ed",
+   "year_built": 1993,
+   "notes": "Ronald and Maxine Linde Residence Hall, completed in 1993: the hall farthest from the academic side of campus. HMC's 2022 campus tour (archived) describes four- and six-person suites, each with a living area, bathroom, and double and single rooms; 80 residents. Communal kitchen and a large lounge; rooms are exempt from the meal plan requirement; certain suites are not carpeted.",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "Single (suite)",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 120,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Twin XL (HMC: all residence hall mattresses take twin XL sheets). Students may not loft or bunk beds themselves; F&M lofts or adjusts a bed on a work order. Students may adjust the bed height themselves."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.hmc.edu/student-life/orientation/dorm-faqs/",
+     "data_confidence": "medium",
+     "notes": "HMC publishes this room at about 120 sq ft (the Residence Hall Information table of 'approximate square footage of residence hall rooms by type and location', repeated on the Residence Halls page); it gives no length x width. In a four- or six-person suite with a living area and bathroom. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "double_suite",
+     "room_type_official": "Double (suite)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 196,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL (HMC: all residence hall mattresses take twin XL sheets). Students may not loft or bunk beds themselves; F&M lofts or adjusts a bed on a work order. Students may adjust the bed height themselves."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.hmc.edu/student-life/orientation/dorm-faqs/",
+     "data_confidence": "medium",
+     "notes": "HMC publishes this room at about 196 sq ft (the Residence Hall Information table of 'approximate square footage of residence hall rooms by type and location', repeated on the Residence Halls page); it gives no length x width. In a four- or six-person suite with a living area and bathroom. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "sontag-residence-hall",
+   "dorm_name": "Sontag Residence Hall",
+   "hall_url": "https://www.hmc.edu/residential/halls/",
+   "address": "524 E. Foothill Blvd., Claremont, CA 91711",
+   "air_conditioning": true,
+   "building_type": "Suites with kitchens",
+   "gender": "Co-ed",
+   "year_built": 2004,
+   "notes": "Frederick and Susan Sontag Residence Hall, completed in 2004: suites of singles and doubles, each with a full kitchen; residents are mostly first-years and seniors. The 2022 campus tour (archived) calls it the first LEED-certified residence hall in California and counts 78 residents. Sontag suites are exempt from the meal plan requirement for non-first-year students.",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "Single (suite)",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 90,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Twin XL (HMC: all residence hall mattresses take twin XL sheets). Students may not loft or bunk beds themselves; F&M lofts or adjusts a bed on a work order. Students may adjust the bed height themselves."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.hmc.edu/student-life/orientation/dorm-faqs/",
+     "data_confidence": "medium",
+     "notes": "HMC publishes this room at about 90 sq ft (the Residence Hall Information table of 'approximate square footage of residence hall rooms by type and location', repeated on the Residence Halls page); it gives no length x width. In a suite with a full kitchen. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "double_suite",
+     "room_type_official": "Double (suite)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 196,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL (HMC: all residence hall mattresses take twin XL sheets). Students may not loft or bunk beds themselves; F&M lofts or adjusts a bed on a work order. Students may adjust the bed height themselves."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.hmc.edu/student-life/orientation/dorm-faqs/",
+     "data_confidence": "medium",
+     "notes": "HMC publishes this room at about 196 sq ft (the Residence Hall Information table of 'approximate square footage of residence hall rooms by type and location', repeated on the Residence Halls page); it gives no length x width. In a suite with a full kitchen. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "drinkward-residence-hall",
+   "dorm_name": "Drinkward Residence Hall",
+   "hall_url": "https://www.hmc.edu/residential/halls/",
+   "address": "540 E. Foothill Blvd., Claremont, CA 91711",
+   "air_conditioning": true,
+   "building_type": "Mixed: corridor 'O' side and suites",
+   "gender": "Co-ed",
+   "year_built": 2015,
+   "notes": "Wayne '73 and Julie Drinkward Residence Hall, completed in 2015: the newest hall, three floors and 131 student bed spaces, home of the Living Learning Community. HMC's 2022 campus tour (archived) describes an 'O' side with three stories of singles, doubles and triples and a large co-ed bathroom on each floor, and a suite side of 12 suites, each with three singles, one triple, a bathroom, kitchen and common area. A main kitchen and lounge; not carpeted; LEED Silver. Gender-inclusive common bathrooms.",
+   "rooms": [
+    {
+     "room_type": "single",
+     "room_type_official": "Single",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 120,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Twin XL (HMC: all residence hall mattresses take twin XL sheets). Students may not loft or bunk beds themselves; F&M lofts or adjusts a bed on a work order. Students may adjust the bed height themselves."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.hmc.edu/student-life/orientation/dorm-faqs/",
+     "data_confidence": "medium",
+     "notes": "HMC publishes this room at about 120 sq ft (the Residence Hall Information table of 'approximate square footage of residence hall rooms by type and location', repeated on the Residence Halls page); it gives no length x width. On the O side and in the suites (three singles per suite). Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "triple",
+     "room_type_official": "Triple",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 236,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "movable": true,
+       "notes": "Twin XL (HMC: all residence hall mattresses take twin XL sheets). Students may not loft or bunk beds themselves; F&M lofts or adjusts a bed on a work order. Students may adjust the bed height themselves."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.hmc.edu/student-life/orientation/dorm-faqs/",
+     "data_confidence": "medium",
+     "notes": "HMC publishes this room at about 236 sq ft (the Residence Hall Information table of 'approximate square footage of residence hall rooms by type and location', repeated on the Residence Halls page); it gives no length x width. On the O side and in the suites (one triple per suite). Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "double",
+     "room_type_official": "Double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL (HMC: all residence hall mattresses take twin XL sheets). Students may not loft or bunk beds themselves; F&M lofts or adjusts a bed on a work order. Students may adjust the bed height themselves."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://web.archive.org/web/20220628040338/https://www.hmc.edu/campus-tour/stop-10/",
+     "data_confidence": "low",
+     "notes": "HMC's 2022 campus tour (archived) lists doubles on Drinkward's O side; the current Residence Halls page and size table list only Drinkward singles and triples, and no double size. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "garrett-house",
+   "dorm_name": "Garrett House",
+   "hall_url": "https://www.hmc.edu/residential/halls/",
+   "address": "495 E. Platt Blvd., Claremont, CA 91711",
+   "air_conditioning": null,
+   "building_type": "House",
+   "gender": "Co-ed",
+   "year_built": 1959,
+   "notes": "Built in 1959 as the college president's house (HMC campus map), now a residential leadership community where residents take part in programming on leadership, communication and community responsibility. Exempt from the meal plan requirement. Not in HMC's 2026 fire safety report's list of residence halls.",
+   "rooms": [
+    {
+     "room_type": "single",
+     "room_type_official": "Single",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Twin XL (HMC: all residence hall mattresses take twin XL sheets). Students may not loft or bunk beds themselves; F&M lofts or adjusts a bed on a work order. Students may adjust the bed height themselves."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.hmc.edu/residential/halls/",
+     "data_confidence": "low",
+     "notes": "HMC lists 'Single, Doubles and Triples' at Garrett House without sizes. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "double",
+     "room_type_official": "Double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL (HMC: all residence hall mattresses take twin XL sheets). Students may not loft or bunk beds themselves; F&M lofts or adjusts a bed on a work order. Students may adjust the bed height themselves."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.hmc.edu/residential/halls/",
+     "data_confidence": "low",
+     "notes": "HMC lists 'Single, Doubles and Triples' at Garrett House without sizes. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    },
+    {
+     "room_type": "triple",
+     "room_type_official": "Triple",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": null,
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "movable": true,
+       "notes": "Twin XL (HMC: all residence hall mattresses take twin XL sheets). Students may not loft or bunk beds themselves; F&M lofts or adjusts a bed on a work order. Students may adjust the bed height themselves."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.hmc.edu/residential/halls/",
+     "data_confidence": "low",
+     "notes": "HMC lists 'Single, Doubles and Triples' at Garrett House without sizes. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  }
+ ]
+}
