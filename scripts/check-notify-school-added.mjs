@@ -41,7 +41,7 @@ assert.match(e.text, /3 residence halls and 14 room types/);
 assert.match(e.text, /Every one has the size the school publishes/);
 assert(!e.html.includes("is in.") && !e.html.includes("dormscape, "), "no hall card or postal line unless given");
 e = schoolAddedEmail({ ...base, published: 0, hallFinder: false, requestedHall: { id: "bogner-hall", name: "Bogner <Hall>" }, mailingAddress: " 1 Elm St, Town, NY 11570 " });
-assert.match(e.text, /doesn't publish room sizes/);
+assert.match(e.text, /doesn't publish room dimensions/);
 assert(!e.html.includes("hall-finder") && !e.text.includes("hall-finder"), "no Hall Finder link for a school without it");
 assert(e.html.includes("Bogner &lt;Hall&gt; is in.") && e.html.includes("/colleges/molloy/bogner-hall?"), "the requested hall, escaped and linked");
 assert(e.html.includes("/plan?school=molloy&amp;dorm=bogner-hall&amp;utm_source"), "the button plans that hall");

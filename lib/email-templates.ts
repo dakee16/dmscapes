@@ -113,7 +113,7 @@ export function schoolAddedEmail({ school, halls, rooms, published, hallFinder, 
   const sizes = published === rooms
     ? "Every one has the size the school publishes."
     : published === 0
-      ? "The school doesn't publish room sizes, so each size is an estimate from similar rooms, and it's labelled as one."
+      ? "The school doesn't publish room dimensions, so each size is an estimate from similar rooms, and it's labelled as one."
       : `${published} have the size the school publishes; the rest are estimates from similar rooms, labelled as such.`;
   const intro = `You asked us to add ${school.name}. It's live: ${plural(halls, "residence hall")} and ${plural(rooms, "room type")}.`;
   const items: [string, string, string][] = [
