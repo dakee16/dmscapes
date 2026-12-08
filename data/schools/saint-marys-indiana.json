@@ -1,0 +1,1062 @@
+{
+ "college_id": "saint-marys-indiana",
+ "college_name": "Saint Mary's College",
+ "city": "Notre Dame",
+ "state": "IN",
+ "aliases": [
+  "saint mary's",
+  "saint marys",
+  "st. mary's",
+  "st marys",
+  "st mary's",
+  "smc",
+  "saint mary's college",
+  "saint marys college",
+  "saint mary's college notre dame",
+  "saint mary's college indiana",
+  "saint marys indiana",
+  "st. mary's college notre dame",
+  "smc notre dame",
+  "belles",
+  "saint mary's belles"
+ ],
+ "housing_url": "https://www.saintmarys.edu/housing/living-campus",
+ "data_collected": "2026-12-07",
+ "campus_notes": "Compiled 2026-12-07 from Saint Mary's College Residence Life (saintmarys.edu/housing): the Living on Campus page and its FAQs, the five hall pages (Regina, McCandless, Holy Cross & Annunciata, Le Mans, Opus) with their downloadable floor plans and room dimension sheets, How to Apply for Housing, What to Bring, the 2026-2027 Guide to Residence Hall Living and the 2026 campus map. Saint Mary's is a women's college; its page names five residence halls (McCandless, Regina, Le Mans, Holy Cross and Opus), and the 2026-2027 Guide adds Lourdes Hall, which opens in fall 2026 for seniors and graduate students. Included: McCandless and Regina (North and South towers), the halls Saint Mary's points first-year students to; Holy Cross and its fourth floor, Annunciata Hall (juniors and seniors), listed separately; Le Mans; Opus (apartments, seniors only); and Lourdes. Sizes come from Saint Mary's own room dimension sheets (McCandless, Holy Cross/Annunciata and Le Mans dated 2024; Regina North and South), which list every room. McCandless and Regina rooms come in standard sizes; in Holy Cross, Annunciata and Le Mans each room differs, so each room type uses the room of median floor area and its note gives the range. Regina's doubles and quads are suites (two singles or two doubles around a shared common area), so their sizes are whole units; the Regina quad is kept at medium confidence because the floor plan draws it longer than the sheet's 27 ft. Opus and Lourdes have no published sizes and use the site's estimate fallback. Every room has a regular twin bed (not extra long), a dresser, a wardrobe or closet, a desk and a chair; McCandless residents also get a desk in a shared air-conditioned study carrel. Saint Mary's states that Notre Dame's Campus Dining meal plan gives Saint Mary's students expanded options within the tri-campus community; University of Notre Dame halls are a separate school on this site. Left out: graduate students' placements outside Lourdes (they were previously housed on Regina South's second floor, per The Observer), staff and RA rooms on the dimension sheets, and all private off-campus housing.",
+ "dorms": [
+  {
+   "dorm_id": "mccandless-hall",
+   "dorm_name": "McCandless Hall",
+   "hall_url": "https://www.saintmarys.edu/housing/mccandless-hall",
+   "address": null,
+   "air_conditioning": null,
+   "building_type": "Traditional",
+   "gender": "Women",
+   "notes": "Five-floor traditional hall (North and South wings) with a sink in every room and community bathrooms on each floor. Every resident, whatever the room type, is also assigned her own desk and chair in a shared air-conditioned study carrel outside the room. A lounge with a TV on each floor and the renovated Niner's Lounge for cooking and studying. Saint Mary's How to Apply page points first-year students to Regina and McCandless; meal plan required.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 15,
+      "width_ft": 11,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 165,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Standard twin, not extra long (Saint Mary's: \"Beds are regular twin-sized (not extra long) on a three foot adjustable bed frame\"); a standard twin mattress is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "movable": true,
+       "notes": "Saint Mary's lists a wardrobe or a closet, depending on the room."
+      }
+     ],
+     "floor_plan_url": "https://www.saintmarys.edu/files/2019/01/RL%20-%20McCandless%20Hall%20FloorPlans.pdf",
+     "data_source": "https://www.saintmarys.edu/files/2024/06/McCandless%20Dimensions.pdf",
+     "data_confidence": "high",
+     "notes": "Published: Saint Mary's McCandless Room Dimensions sheet (2024) lists the standard double at 11 ft x 15 ft, 165 sq ft, with a sink and a separate study carrel; 56 of the 63 student doubles on the sheet have this size. Doubles 301, 401 and 501 are larger (19.4 x 14.42 ft, about 280 sq ft) with the study carrel in the room; doubles x38 (238 to 538) have a private full bathroom, and the sheet gives them only 10 x 7.58 ft (75.8 sq ft), which looks like the bathroom rather than the room."
+    },
+    {
+     "room_type": "single",
+     "room_type_official": "Single",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 15.5,
+      "width_ft": 8,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 124,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Standard twin, not extra long (Saint Mary's: \"Beds are regular twin-sized (not extra long) on a three foot adjustable bed frame\"); a standard twin mattress is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 1,
+       "movable": true,
+       "notes": "Saint Mary's lists a wardrobe or a closet, depending on the room."
+      }
+     ],
+     "floor_plan_url": "https://www.saintmarys.edu/files/2019/01/RL%20-%20McCandless%20Hall%20FloorPlans.pdf",
+     "data_source": "https://www.saintmarys.edu/files/2024/06/McCandless%20Dimensions.pdf",
+     "data_confidence": "high",
+     "notes": "Published: Saint Mary's McCandless Room Dimensions sheet (2024) lists all 32 student singles at 8 ft x 15.5 ft, 124 sq ft, each with a sink and a separate study carrel. McCandless has fewer singles than Regina (hall page)."
+    },
+    {
+     "room_type": "triple",
+     "room_type_official": "Triple",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": 20.75,
+      "width_ft": 11,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 228.25,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Standard twin, not extra long (Saint Mary's: \"Beds are regular twin-sized (not extra long) on a three foot adjustable bed frame\"); a standard twin mattress is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 3,
+       "movable": true,
+       "notes": "Saint Mary's lists a wardrobe or a closet, depending on the room."
+      }
+     ],
+     "floor_plan_url": "https://www.saintmarys.edu/files/2019/01/RL%20-%20McCandless%20Hall%20FloorPlans.pdf",
+     "data_source": "https://www.saintmarys.edu/files/2024/06/McCandless%20Dimensions.pdf",
+     "data_confidence": "high",
+     "notes": "Published: Saint Mary's McCandless Room Dimensions sheet (2024) lists the standard triple at 11 ft x 20.75 ft, 228.25 sq ft (24 of 32 triples), with a sink and separate study carrels. Corner triples are larger: 16 x 25 ft (400 sq ft; x21 rooms) and 14 to 14.3 x 25 ft (350 to 358 sq ft; x18 rooms)."
+    }
+   ]
+  },
+  {
+   "dorm_id": "regina-hall",
+   "dorm_name": "Regina Hall",
+   "hall_url": "https://www.saintmarys.edu/housing/regina-hall",
+   "address": null,
+   "air_conditioning": null,
+   "building_type": "Traditional",
+   "gender": "Women",
+   "notes": "Regina North and Regina South towers, each with access to the courtyard and a renovated lounge and kitchen. Traditional style with community bathrooms on each floor; every room on the upper floors has a sink. Room types: singles, doubles (two single rooms and a shared common area) and quads (two double rooms sharing a common area). Saint Mary's How to Apply page points first-year students to Regina and McCandless; meal plan required.",
+   "rooms": [
+    {
+     "room_type": "single",
+     "room_type_official": "Single (R-Single - Sink)",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 12,
+      "width_ft": 8,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 96,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Standard twin, not extra long (Saint Mary's: \"Beds are regular twin-sized (not extra long) on a three foot adjustable bed frame\"); a standard twin mattress is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 1,
+       "movable": true,
+       "notes": "Saint Mary's lists a wardrobe or a closet, depending on the room."
+      }
+     ],
+     "floor_plan_url": "https://www.saintmarys.edu/files/2019/01/Regina%20floors%20plans%2015-16.pdf",
+     "data_source": "https://www.saintmarys.edu/files/2019/01/Regina%20North%20dimensions.pdf",
+     "data_confidence": "high",
+     "notes": "Published: Saint Mary's Regina North and Regina South room dimension sheets list every single at 12 ft x 8 ft, 96 sq ft (with a sink on floors 2 and up; the first-floor singles in Regina North have no sink). Regina South sheet: https://www.saintmarys.edu/files/2019/07/RS%20dimensions.pdf."
+    },
+    {
+     "room_type": "double_suite",
+     "room_type_official": "Double (R-Double - Sink): two single rooms and a shared common area",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 24,
+      "width_ft": 12,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 288,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Standard twin, not extra long (Saint Mary's: \"Beds are regular twin-sized (not extra long) on a three foot adjustable bed frame\"); a standard twin mattress is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "movable": true,
+       "notes": "Saint Mary's lists a wardrobe or a closet, depending on the room."
+      }
+     ],
+     "floor_plan_url": "https://www.saintmarys.edu/files/2019/01/Regina%20floors%20plans%2015-16.pdf",
+     "data_source": "https://www.saintmarys.edu/files/2019/01/Regina%20North%20dimensions.pdf",
+     "data_confidence": "high",
+     "notes": "Published: Saint Mary's Regina North and South dimension sheets list the standard double at 12 ft x 24 ft, 288 sq ft, with a sink. Saint Mary's describes Regina's doubles as two single rooms and a shared common area, so 12 x 24 ft is the whole unit. Regina North's first floor also has a 12 x 25 ft double (101) and a 12 x 16.42 ft double (124) without the suite layout."
+    },
+    {
+     "room_type": "quad_suite",
+     "room_type_official": "Quad (R-Quad - Sink): two double rooms sharing a common area",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": 27,
+      "width_ft": 12,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 324,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Standard twin, not extra long (Saint Mary's: \"Beds are regular twin-sized (not extra long) on a three foot adjustable bed frame\"); a standard twin mattress is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 4,
+       "movable": true,
+       "notes": "Saint Mary's lists a wardrobe or a closet, depending on the room."
+      }
+     ],
+     "floor_plan_url": "https://www.saintmarys.edu/files/2019/01/Regina%20floors%20plans%2015-16.pdf",
+     "data_source": "https://www.saintmarys.edu/files/2019/01/Regina%20North%20dimensions.pdf",
+     "data_confidence": "medium",
+     "notes": "Published: Saint Mary's Regina North and South dimension sheets list the standard quad at 12 ft x 27 ft, 324 sq ft, with a sink; Saint Mary's describes Regina's quads as two double rooms sharing a common area, so this is the whole unit. Kept at medium confidence: Saint Mary's floor plan draws these quads (x02 and x07) much longer than the 24 ft doubles, closer to the 12 x 42 ft first-floor quad 110, so the 27 ft figure may understate them. Regina North's first floor also has quads 127 and 129 at 25 x 16.16 ft (404 sq ft) and a triple (114) at 12 x 33.33 ft."
+    }
+   ]
+  },
+  {
+   "dorm_id": "holy-cross-hall",
+   "dorm_name": "Holy Cross Hall",
+   "hall_url": "https://www.saintmarys.edu/housing/holy-cross-hall",
+   "address": null,
+   "air_conditioning": null,
+   "building_type": "Traditional",
+   "gender": "Women",
+   "notes": "Historic traditional hall with tall ceilings and large windows; each room is a little different from the next. Some rooms have sinks, some private baths, and others share bathrooms on the floor. Room types on the hall page: singles, doubles and triples; the 2024 dimension sheet and the 2025 floor plans also list quads. The fourth floor is Annunciata Hall, for juniors and seniors (listed separately). Campus Safety is across from Holy Cross.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 15.08,
+      "width_ft": 11.6,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 175.83,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Standard twin, not extra long (Saint Mary's: \"Beds are regular twin-sized (not extra long) on a three foot adjustable bed frame\"); a standard twin mattress is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "movable": true,
+       "notes": "Saint Mary's lists a wardrobe or a closet, depending on the room."
+      }
+     ],
+     "floor_plan_url": "https://www.saintmarys.edu/files/2025/10/Holy%20Cross%202025.pdf",
+     "data_source": "https://www.saintmarys.edu/files/2024/06/Holy%20Cross%20Dimnesions.pdf",
+     "data_confidence": "high",
+     "notes": "Published: Saint Mary's sheet lists every room separately and sizes vary; this is the room of median floor area (346, 11.6 x 15.08 ft, 175.83 sq ft). Holy Cross doubles on the 2024 sheet run from about 161 to 287 sq ft; the most common size is about 15 x 11.5 ft."
+    },
+    {
+     "room_type": "single",
+     "room_type_official": "Single",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 12.66,
+      "width_ft": 10,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 126.6,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Standard twin, not extra long (Saint Mary's: \"Beds are regular twin-sized (not extra long) on a three foot adjustable bed frame\"); a standard twin mattress is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 1,
+       "movable": true,
+       "notes": "Saint Mary's lists a wardrobe or a closet, depending on the room."
+      }
+     ],
+     "floor_plan_url": "https://www.saintmarys.edu/files/2025/10/Holy%20Cross%202025.pdf",
+     "data_source": "https://www.saintmarys.edu/files/2024/06/Holy%20Cross%20Dimnesions.pdf",
+     "data_confidence": "high",
+     "notes": "Published: Saint Mary's sheet lists every room separately and sizes vary; this is the room of median floor area (316, 10 x 12.66 ft, 126.6 sq ft). Holy Cross singles on the 2024 sheet run from about 110 to 208 sq ft."
+    },
+    {
+     "room_type": "triple",
+     "room_type_official": "Triple",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": 19.58,
+      "width_ft": 15.1,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 296.83,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Standard twin, not extra long (Saint Mary's: \"Beds are regular twin-sized (not extra long) on a three foot adjustable bed frame\"); a standard twin mattress is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 3,
+       "movable": true,
+       "notes": "Saint Mary's lists a wardrobe or a closet, depending on the room."
+      }
+     ],
+     "floor_plan_url": "https://www.saintmarys.edu/files/2025/10/Holy%20Cross%202025.pdf",
+     "data_source": "https://www.saintmarys.edu/files/2024/06/Holy%20Cross%20Dimnesions.pdf",
+     "data_confidence": "high",
+     "notes": "Published: Saint Mary's sheet lists every room separately and sizes vary; this is the room of median floor area (315, 15.1 x 19.58 ft, 296.83 sq ft). Holy Cross triples on the 2024 sheet run from about 188 to 375 sq ft."
+    },
+    {
+     "room_type": "quad",
+     "room_type_official": "Quad",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": 28.75,
+      "width_ft": 14.1,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 407.1,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Standard twin, not extra long (Saint Mary's: \"Beds are regular twin-sized (not extra long) on a three foot adjustable bed frame\"); a standard twin mattress is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 4,
+       "movable": true,
+       "notes": "Saint Mary's lists a wardrobe or a closet, depending on the room."
+      }
+     ],
+     "floor_plan_url": "https://www.saintmarys.edu/files/2025/10/Holy%20Cross%202025.pdf",
+     "data_source": "https://www.saintmarys.edu/files/2024/06/Holy%20Cross%20Dimnesions.pdf",
+     "data_confidence": "high",
+     "notes": "Published: Saint Mary's sheet lists every room separately and sizes vary; this is the room of median floor area (227, 14.1 x 28.75 ft, 407.1 sq ft, with a sink). Holy Cross quads on the 2024 sheet run from about 169 to 512 sq ft. The hall page lists singles, doubles and triples only, but the 2024 sheet and the 2025 floor plans both show quads."
+    }
+   ]
+  },
+  {
+   "dorm_id": "annunciata-hall",
+   "dorm_name": "Annunciata Hall",
+   "hall_url": "https://www.saintmarys.edu/housing/holy-cross-hall",
+   "address": null,
+   "air_conditioning": null,
+   "building_type": "Traditional",
+   "gender": "Women",
+   "notes": "The fourth floor of Holy Cross Hall, known as Annunciata Hall and reserved for juniors and seniors (Saint Mary's Holy Cross & Annunciata Hall page). The 2024 dimension sheet lists its rooms under 'Annunciata Hall': mostly singles, with seven doubles, two triples and one quad (418, 26.6 x 31 ft); none of its rooms is listed with an in-room sink or bathroom.",
+   "rooms": [
+    {
+     "room_type": "single",
+     "room_type_official": "Single",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 14.8,
+      "width_ft": 11.7,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 173.2,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Standard twin, not extra long (Saint Mary's: \"Beds are regular twin-sized (not extra long) on a three foot adjustable bed frame\"); a standard twin mattress is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 1,
+       "movable": true,
+       "notes": "Saint Mary's lists a wardrobe or a closet, depending on the room."
+      }
+     ],
+     "floor_plan_url": "https://www.saintmarys.edu/files/2025/10/Holy%20Cross%202025.pdf",
+     "data_source": "https://www.saintmarys.edu/files/2024/06/Holy%20Cross%20Dimnesions.pdf",
+     "data_confidence": "high",
+     "notes": "Published: Saint Mary's sheet lists every room separately and sizes vary; this is the room of median floor area (450, 11.7 x 14.8 ft, 173.2 sq ft). Annunciata singles on the 2024 sheet run from about 116 to 218 sq ft."
+    },
+    {
+     "room_type": "double",
+     "room_type_official": "Double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 17,
+      "width_ft": 13.2,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 224.4,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Standard twin, not extra long (Saint Mary's: \"Beds are regular twin-sized (not extra long) on a three foot adjustable bed frame\"); a standard twin mattress is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "movable": true,
+       "notes": "Saint Mary's lists a wardrobe or a closet, depending on the room."
+      }
+     ],
+     "floor_plan_url": "https://www.saintmarys.edu/files/2025/10/Holy%20Cross%202025.pdf",
+     "data_source": "https://www.saintmarys.edu/files/2024/06/Holy%20Cross%20Dimnesions.pdf",
+     "data_confidence": "high",
+     "notes": "Published: Saint Mary's sheet lists every room separately and sizes vary; this is the room of median floor area (412, 13.2 x 17 ft, 224.4 sq ft). Annunciata's seven doubles on the 2024 sheet run from about 143 to 272 sq ft."
+    },
+    {
+     "room_type": "triple",
+     "room_type_official": "Triple",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": 28.2,
+      "width_ft": 17.8,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 502,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Standard twin, not extra long (Saint Mary's: \"Beds are regular twin-sized (not extra long) on a three foot adjustable bed frame\"); a standard twin mattress is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 3,
+       "movable": true,
+       "notes": "Saint Mary's lists a wardrobe or a closet, depending on the room."
+      }
+     ],
+     "floor_plan_url": "https://www.saintmarys.edu/files/2025/10/Holy%20Cross%202025.pdf",
+     "data_source": "https://www.saintmarys.edu/files/2024/06/Holy%20Cross%20Dimnesions.pdf",
+     "data_confidence": "high",
+     "notes": "Published: Saint Mary's Holy Cross dimension sheet (2024) lists two Annunciata triples: 427 at 17.8 x 28.2 ft (502 sq ft, used here) and 425 at 20.4 x 27.3 ft (556.9 sq ft)."
+    }
+   ]
+  },
+  {
+   "dorm_id": "le-mans-hall",
+   "dorm_name": "Le Mans Hall",
+   "hall_url": "https://www.saintmarys.edu/housing/le-mans-hall",
+   "address": null,
+   "air_conditioning": null,
+   "building_type": "Traditional",
+   "gender": "Women",
+   "notes": "'The castle' at the end of The Avenue. The ground floor is administrative offices; residents live on the upper three floors, divided into sections (the Annex, Infirmary, Library, Queen's Court and the Mains), with a mix of private, shared and communal bathrooms. Reignbeaux and Stapleton lounges, and a basement lounge and kitchen with an underground walkway to the Student Center. Meal plan required.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 14,
+      "width_ft": 13.33,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 186.62,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Standard twin, not extra long (Saint Mary's: \"Beds are regular twin-sized (not extra long) on a three foot adjustable bed frame\"); a standard twin mattress is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "movable": true,
+       "notes": "Saint Mary's lists a wardrobe or a closet, depending on the room."
+      }
+     ],
+     "floor_plan_url": "https://www.saintmarys.edu/files/2025/10/Le%20Mans%202025_0.pdf",
+     "data_source": "https://www.saintmarys.edu/files/2024/06/Le%20Mans%20Dimensions_0.pdf",
+     "data_confidence": "high",
+     "notes": "Published: Saint Mary's sheet lists every room separately and sizes vary; this is the room of median floor area (358, 13.33 x 14 ft, 186.62 sq ft). Le Mans doubles on the 2024 sheet run from about 130 to 340 sq ft, and many are long and narrow (about 17 x 9.5 ft)."
+    },
+    {
+     "room_type": "single",
+     "room_type_official": "Single",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 13.42,
+      "width_ft": 9.42,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 126.42,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Standard twin, not extra long (Saint Mary's: \"Beds are regular twin-sized (not extra long) on a three foot adjustable bed frame\"); a standard twin mattress is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 1,
+       "movable": true,
+       "notes": "Saint Mary's lists a wardrobe or a closet, depending on the room."
+      }
+     ],
+     "floor_plan_url": "https://www.saintmarys.edu/files/2025/10/Le%20Mans%202025_0.pdf",
+     "data_source": "https://www.saintmarys.edu/files/2024/06/Le%20Mans%20Dimensions_0.pdf",
+     "data_confidence": "high",
+     "notes": "Published: Saint Mary's sheet lists every room separately and sizes vary; this is the room of median floor area (360, 9.42 x 13.42 ft, 126.42 sq ft, with a sink). Le Mans singles on the 2024 sheet run from about 98 to 260 sq ft."
+    },
+    {
+     "room_type": "triple",
+     "room_type_official": "Triple",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": 17.16,
+      "width_ft": 15.7,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 270.27,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Standard twin, not extra long (Saint Mary's: \"Beds are regular twin-sized (not extra long) on a three foot adjustable bed frame\"); a standard twin mattress is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 3,
+       "movable": true,
+       "notes": "Saint Mary's lists a wardrobe or a closet, depending on the room."
+      }
+     ],
+     "floor_plan_url": "https://www.saintmarys.edu/files/2025/10/Le%20Mans%202025_0.pdf",
+     "data_source": "https://www.saintmarys.edu/files/2024/06/Le%20Mans%20Dimensions_0.pdf",
+     "data_confidence": "high",
+     "notes": "Published: Saint Mary's sheet lists every room separately and sizes vary; this is the room of median floor area (216, 15.7 x 17.16 ft, 270.27 sq ft). Le Mans triples on the 2024 sheet run from about 150 to 390 sq ft."
+    },
+    {
+     "room_type": "quad",
+     "room_type_official": "Quad",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": 21,
+      "width_ft": 17.6,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": 370.86,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Standard twin, not extra long (Saint Mary's: \"Beds are regular twin-sized (not extra long) on a three foot adjustable bed frame\"); a standard twin mattress is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 4,
+       "movable": true,
+       "notes": "Saint Mary's lists a wardrobe or a closet, depending on the room."
+      }
+     ],
+     "floor_plan_url": "https://www.saintmarys.edu/files/2025/10/Le%20Mans%202025_0.pdf",
+     "data_source": "https://www.saintmarys.edu/files/2024/06/Le%20Mans%20Dimensions_0.pdf",
+     "data_confidence": "high",
+     "notes": "Published: Saint Mary's sheet lists every room separately and sizes vary; this is the room of median floor area (388, 17.6 x 21 ft, 370.86 sq ft). Le Mans quads on the 2024 sheet run from about 186 to 542 sq ft."
+    }
+   ]
+  },
+  {
+   "dorm_id": "opus-hall",
+   "dorm_name": "Opus Hall",
+   "hall_url": "https://www.saintmarys.edu/housing/opus-hall",
+   "address": null,
+   "air_conditioning": null,
+   "building_type": "Apartment",
+   "gender": "Women",
+   "notes": "Apartment-style hall for seniors only (eligibility and an Opus lottery on the hall page). Single bedrooms in 2 to 4 bedroom apartments with 1 to 2 shared bathrooms; apartments come with the standard bedroom furniture plus a couch, end table and lamps in the living room, and a kitchen with a dishwasher. Opus meal plan required.",
+   "rooms": [
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "Single in a 2-4 bedroom apartment",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Standard twin, not extra long (Saint Mary's: \"Beds are regular twin-sized (not extra long) on a three foot adjustable bed frame\"); a standard twin mattress is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 1,
+       "movable": true,
+       "notes": "Saint Mary's lists a wardrobe or a closet, depending on the room."
+      }
+     ],
+     "floor_plan_url": "https://www.saintmarys.edu/files/2025/10/Opus%20Floor%20Plans%202025.pdf",
+     "data_source": "https://www.saintmarys.edu/housing/opus-hall",
+     "data_confidence": "low",
+     "notes": "Saint Mary's 2025 Opus floor plans label the bedrooms but give no dimensions, and no Opus dimension sheet is published. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  },
+  {
+   "dorm_id": "lourdes-hall",
+   "dorm_name": "Lourdes Hall",
+   "hall_url": null,
+   "address": null,
+   "air_conditioning": null,
+   "building_type": null,
+   "gender": "Women",
+   "notes": "Opens fall 2026 for seniors and graduate students. Saint Mary's 2026-2027 Guide to Residence Hall Living lists Lourdes among the residence halls (loft kits and visitation rules), and the 2026 campus map shows it as building 24, beside the Sisters of the Holy Cross. Saint Mary's bought it from the Sisters in 2021 and took full possession in March 2026. Per The Observer (Feb 10, 2026), quoting Saint Mary's director of residence life: 44 rooms on the third and fourth floors, 'predominantly singles, so there's one triple and two doubles', a large second-floor lounge, kitchens and laundry on each floor, and in-unit air conditioners in the hot months. Saint Mary's has no Lourdes hall page yet.",
+   "rooms": [
+    {
+     "room_type": "single",
+     "room_type_official": "Single",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.25,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Standard twin, not extra long (Saint Mary's: \"Beds are regular twin-sized (not extra long) on a three foot adjustable bed frame\"); a standard twin mattress is 38\" x 75\"."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 1,
+       "movable": true,
+       "notes": "Saint Mary's lists a wardrobe or a closet, depending on the room."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.saintmarys.edu/files/2026/08/Guide%20to%20Residential%20Living%202026-2027.docx_0.pdf",
+     "data_confidence": "low",
+     "notes": "Room types from The Observer (https://www.ndsmcobserver.com/article/2026/02/new-hall-expected-to-open-next-semester), quoting Saint Mary's director of residence life; Saint Mary's itself publishes no Lourdes room list, floor plan or sizes. Room type published by the school without a ft x ft figure; dims left null and filled by the site's estimate fallback (median of same-type published rooms), flagged 'Estimated based on similar rooms. Official size not published.'"
+    }
+   ]
+  }
+ ]
+}

@@ -1302,6 +1302,31 @@
     }
    ]
   },
+  "saint-marys-indiana": {
+   "loft": "yes",
+   "bunk": "unknown",
+   "how": "Beds are regular twin (not extra long) on a three-foot adjustable frame. Students can take a College loft kit, which raises the bed to about 5 ft: no preorder is needed, kits are available in each residence hall on Move-In Day, and a $50 fee is added to the student account after the loft is inspected in the first week of school. Only the College's loft kits are allowed (bed lofts are on the Do Not Bring list). High lofts need safety rails, the mattress may not sit higher than the frame posts, beds may not block windows, vents, heaters or emergency exits, and lofts come down before spring finals week or when switching rooms.",
+   "own_loft_kits": "no",
+   "risers": "unknown",
+   "riser_max_in": null,
+   "bed_height_in": null,
+   "deadline": null,
+   "notes": "Bed risers: Saint Mary's What to Bring page lists bed risers among things to bring, but the 2026-2027 Guide to Residence Hall Living prohibits 'unauthorized lofts or bed risers not issued by the College', so check with Residence Life first. Loft kits differ by hall: Regina and Lourdes beds use two 72-inch headboards, a mattress platform, a support bar and a slide-on safety rail; Le Mans, McCandless and Holy Cross lofts stack two sets of bed ends with bed pins, a mattress support and spreader bars, with a bolted safety rail. Bunking two beds isn't mentioned. Bedding is for a twin mattress, not twin XL.",
+   "sources": [
+    {
+     "url": "https://www.saintmarys.edu/housing/living-campus",
+     "title": "Living on Campus | Saint Mary's College"
+    },
+    {
+     "url": "https://www.saintmarys.edu/files/2026/08/Guide%20to%20Residential%20Living%202026-2027.docx_0.pdf",
+     "title": "Guide to Residence Hall Living 2026-2027 | Saint Mary's College"
+    },
+    {
+     "url": "https://www.saintmarys.edu/housing/what-to-bring",
+     "title": "What to Bring | Saint Mary's College"
+    }
+   ]
+  },
   "seattleu": {
    "loft": "yes",
    "bunk": "yes",
