@@ -40,6 +40,10 @@ export const TWIN_XL_FAQS = [
     a: `Not well. A Twin XL mattress is ${xl.l} inches long and a Twin is ${twin.l}, so a Twin fitted sheet is ${shortBy} inches too short and will pop off the corners. Buy Twin XL fitted sheets.`,
   },
   {
+    q: "Do I need deep-pocket sheets if I add a topper?",
+    a: "Check before you buy. A fitted sheet can be the right length and still pop off if it isn't deep enough: its pocket depth has to wrap the mattress and the topper together. Measure the two stacked, then pick Twin XL sheets whose listed pocket depth covers that total, with room to spare so the elastic tucks under the mattress.",
+  },
+  {
     q: "How big is a Twin XL mattress?",
     a: `A standard Twin XL is ${xl.w} × ${xl.l} inches. Some schools list their dorm mattresses at slightly different widths, so check your housing office's furniture page if you're buying a topper.`,
   },

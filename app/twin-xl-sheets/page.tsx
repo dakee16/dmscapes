@@ -19,7 +19,7 @@ import dsz from "@/components/dorm-size/DormSize.module.css";
 
 // Mattress sizes and the schools with other beds come from lib/guide-twin-xl.
 const PATH = "/twin-xl-sheets";
-const UPDATED = "2026-10-30";
+const UPDATED = "2026-12-10";
 const DESCRIPTION = fitDescription(
   `Almost every dorm bed is a Twin XL (${xl.w} × ${xl.l} in), ${shortBy} inches longer than a Twin. Of ${LAYOUT_COUNT.toLocaleString("en-US")} room types we track, schools list another size for ${other.length}. See which schools, and which sheets fit.`,
   `Almost every dorm bed is a Twin XL (${xl.w} × ${xl.l} in). See which schools use other sizes, and which sheets fit.`
