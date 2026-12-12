@@ -504,6 +504,17 @@ html.q-js{scroll-behavior:auto!important}
 @media (min-width:901px){
   .pg-board{padding-top:0;margin-top:calc(-1 * var(--leak))}
 }
+/* Owner, Dec 12, after Spline's homepage: the board rises 10vh faster than the page and its lights come up
+   (36% to full) as it scrolls in, ending where it always rests. A scroll-driven CSS animation of translate and
+   opacity, so it runs on the compositor with no script. Without support, with reduced motion or with motion off,
+   the board just sits there, lit. */
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){
+  .pg-board{view-timeline:--pg-board block}
+  .dm-app:not(.ds-still) .q-hb__board{animation:pg-rise linear both;animation-timeline:--pg-board;animation-range:cover 10vh cover 74vh}
+  .dm-app:not(.ds-still) .q-hb__board::after{content:"";position:absolute;inset:0;z-index:9;border-radius:inherit;background:#16161d;pointer-events:none;animation:pg-lights linear both;animation-timeline:--pg-board;animation-range:cover 10vh cover 74vh}
+}}
+@keyframes pg-rise{from{translate:0 10vh}to{translate:none}}
+@keyframes pg-lights{from{opacity:.64}to{opacity:0}}
 /* owner, 2026-12-12: more room around the marquee than the reference, so the board's cast shadow clears the label */
 .pg-schools>#colleges{position:relative;z-index:2;background:transparent;padding:clamp(64px,7.8vw,112px) 0 clamp(36px,4.4vw,64px)}
 .pg-schools>#colleges .hm-collegesTitle{margin:0 0 clamp(14px,1.6vw,20px);text-align:center;font:600 12px/1.3 var(--ds-mono);letter-spacing:.06em;text-transform:none;color:#16161d99}
