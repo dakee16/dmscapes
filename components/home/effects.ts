@@ -236,6 +236,7 @@ export function board(root: HTMLElement, still: boolean): Off {
       } else v.pause();
     }
     room?.classList.toggle("is-paused", !on);
+    room?.classList.toggle("is-still", still);   // motion off: rest on the finished plan, not frame 0
     if (hf && $(".q-hfa", f)) { if (on) hf.play(); else hf.pause(); }
   });
   const place = () => {
@@ -624,7 +625,7 @@ export function pricing(sec: HTMLElement, still: boolean): Off {
   const b = bag();
   const mk = $(".q-mk", sec);
   if (mk) { if (still) mk.classList.add("on"); else b.once(mk, () => mk.classList.add("on"), 0.9); }
-  b.once(sec, () => sec.classList.add("q-seen"), 0.2);
+  if (!still) b.once(sec, () => sec.classList.add("q-seen"), 0.2);   // still: the tags simply sit there
   return b.off;
 }
 
