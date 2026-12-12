@@ -504,7 +504,8 @@ html.q-js{scroll-behavior:auto!important}
 @media (min-width:901px){
   .pg-board{padding-top:0;margin-top:calc(-1 * var(--leak))}
 }
-.pg-schools>#colleges{position:relative;z-index:2;background:transparent;padding:clamp(34px,4.4vw,56px) 0 clamp(18px,2.4vw,30px)}
+/* owner, 2026-12-12: more room around the marquee than the reference, so the board's cast shadow clears the label */
+.pg-schools>#colleges{position:relative;z-index:2;background:transparent;padding:clamp(64px,7.8vw,112px) 0 clamp(36px,4.4vw,64px)}
 .pg-schools>#colleges .hm-collegesTitle{margin:0 0 clamp(14px,1.6vw,20px);text-align:center;font:600 12px/1.3 var(--ds-mono);letter-spacing:.06em;text-transform:none;color:#16161d99}
 .pg-schools>#colleges .hm-cview{-webkit-mask-image:linear-gradient(90deg,#0000,#000 12%,#000 88%,#0000);mask-image:linear-gradient(90deg,#0000,#000 12%,#000 88%,#0000)}
 .pg-schools>#colleges .hm-ctrack li{font:750 clamp(19px,1.8vw,26px)/1.2 var(--ds-sans);font-stretch:92%;letter-spacing:-.02em;color:#16161d6b}
