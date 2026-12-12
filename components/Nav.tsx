@@ -15,24 +15,23 @@ import { useHallFinderOn } from "@/components/hall-finder/useHallFinderOn";
 import { track } from "@/lib/analytics";
 import s from "./ds/SiteNav.module.css";
 
-/** The links the nav shows (design-handoff/designs/site/SiteNav, minus How it works). */
+/** The links the nav shows (design-handoff/homepage-v26 header). */
 const PRIMARY = [
   { key: "colleges", label: "Colleges", href: "/colleges" },
   { key: "pricing", label: "Pricing", href: "/pricing" },
-  { key: "3d", label: "3D Builder", href: "/plan/draw/3d" },
-  { key: "workspace", label: "Workspace", href: "/my-room" },
+  { key: "workspace", label: "My Room", href: "/my-room" },
   { key: "blog", label: "Blog", href: "/blog" },
 ] as const;
 
-type GroupLink = { label: string; href: string; detail?: string; tag?: string; isNew?: boolean; hot?: boolean };
+type GroupLink = { label: string; href: string; detail?: string; tag?: string; hot?: boolean };
 type Group = { key: string; label: string; caption: string; links: GroupLink[] };
 
 /** Everything else lives one click away, under More (and in the phone menu). */
 const GROUPS: Group[] = [
   { key: "plan", label: "Plan", caption: "Make room for your next chapter.", links: [
-    { label: "Plan my room", href: "/plan", detail: "A layout and shopping list, together" },
+    { label: "Plan my dorm free", href: "/plan", detail: "A layout and shopping list, together" },
     { label: "Draw in 2D", href: "/plan/draw", detail: "Start with your own dimensions" },
-    { label: "Build in 3D", href: "/plan/draw/3d", detail: "Walls, doors and windows with Pro" },
+    { label: "3D Room Builder", href: "/plan/draw/3d", detail: "Walls, doors and windows with Pro" },
     { label: "Room gallery", href: "/gallery", detail: "Real layouts students shared" },
   ] },
   { key: "rooms", label: "My rooms", caption: "A place for your plans and your people.", links: [
@@ -61,7 +60,7 @@ const GROUPS: Group[] = [
 const HALL_FINDER_LINK = { key: "hall-finder", label: "Hall Finder", href: "/hall-finder" } as const;
 function withHallFinder(groups: Group[]): Group[] {
   return groups.map((g) => {
-    if (g.key === "plan") return { ...g, links: [g.links[0], { label: "Hall Finder", href: "/hall-finder", detail: "Rank halls by your class schedule", isNew: true, hot: true }, ...g.links.slice(1)] };
+    if (g.key === "plan") return { ...g, links: [g.links[0], { label: "Hall Finder", href: "/hall-finder", detail: "Rank halls by your class schedule", hot: true }, ...g.links.slice(1)] };
     if (g.key === "rooms") return { ...g, links: [...g.links.slice(0, 2), { label: "My Hall Finder", href: "/rooms#hall-finder", detail: "Your saved places and rankings" }, ...g.links.slice(2)] };
     if (g.key === "help") return { ...g, links: g.links.map((l) => (l.href === "/blog" ? { ...l, label: "Blog and room guides" } : l)) };
     return g;
@@ -76,7 +75,6 @@ function activeKey(pathname: string): string | null {
   if (/^\/colleges\/[^/]+\/hall-finder/.test(pathname) || pathname.startsWith("/hall-finder")) return "hall-finder";
   if (pathname.startsWith("/colleges") || pathname.startsWith("/add-school")) return "colleges";
   if (pathname.startsWith("/pricing")) return "pricing";
-  if (pathname.startsWith("/plan/draw/3d")) return "3d";
   if (pathname.startsWith("/blog")) return "blog";
   // Shared rooms and joining live under /rooms/; plain /rooms is My designs.
   if (pathname === "/my-room" || pathname.startsWith("/rooms/")) return "workspace";
@@ -120,48 +118,6 @@ function PlanSketch() {
   );
 }
 
-/** An opaque computed background-color, or null for transparent/translucent. */
-function opaque(color: string): string | null {
-  const rgba = color.match(/^rgba?\(([^)]+)\)$/);
-  if (!rgba) return color && color !== "transparent" ? color : null;
-  const alpha = rgba[1].split(/[\s,/]+/).filter(Boolean)[3];
-  return alpha === undefined || parseFloat(alpha) >= 1 ? color : null;
-}
-
-/** Paper text reads better than ink on it (WCAG luminance below ~0.18). */
-function isDark(color: string): boolean {
-  const rgb = color.match(/^rgba?\(\s*([\d.]+)[\s,]+([\d.]+)[\s,]+([\d.]+)/);
-  if (!rgb) return false;
-  const [r, g, b] = rgb.slice(1, 4).map((v) => {
-    const c = Number(v) / 255;
-    return c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
-  });
-  return 0.2126 * r + 0.7152 * g + 0.0722 * b < 0.18;
-}
-
-/** Fixed or sticky chrome (a post's reading bar, the pinned homepage hero
- *  copy) isn't the section behind the header. */
-function pinned(el: Element): boolean {
-  for (let n: Element | null = el; n && n !== document.body; n = n.parentElement) {
-    const position = getComputedStyle(n).position;
-    if (position === "fixed" || position === "sticky") return true;
-  }
-  return false;
-}
-
-/** The colour of the page section directly behind the header: the topmost
- *  opaque element 8px in from the left, just below it. */
-function groundBehind(header: HTMLElement): string | null {
-  const y = header.getBoundingClientRect().bottom + 1;
-  if (y >= window.innerHeight) return null;
-  for (const el of document.elementsFromPoint(8, y)) {
-    if (header.contains(el)) continue;
-    const color = opaque(getComputedStyle(el).backgroundColor);
-    if (color && !pinned(el)) return color;
-  }
-  return null;
-}
-
 export default function Nav({
   overlay = false,
   cardOnScroll = false,
@@ -171,7 +127,7 @@ export default function Nav({
   overlay?: boolean;
   /** No card or ruler at the top of the page; they appear once it scrolls (homepage). */
   cardOnScroll?: boolean;
-  /** "dark" forces the dark tone; otherwise a dark ground switches to it. */
+  /** "dark" for pages that open on a night ground (the 3D builder). */
   tone?: "light" | "dark";
 }) {
   const pathname = usePathname();
@@ -181,50 +137,29 @@ export default function Nav({
   const [feedback, setFeedback] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [hidden, setHidden] = useState(false);
-  const [groundDark, setGroundDark] = useState(tone === "dark");
   const close = () => { setMore(false); setMobileOpen(false); };
   const current = activeKey(pathname);
   const hallFinder = useHallFinderOn();
   const { user, loading } = useAuth();
   const signedIn = !loading && user !== null;
-  const dark = tone === "dark" || groundDark;
+  const dark = tone === "dark";
 
   useEffect(close, [pathname]);
-  // One passive, rAF-throttled listener: scrolled state and the card's ground
-  // colour (re-read on resize and route change).
+  // Scrolled past 8px: the pill. Past 240px it slides away on a deliberate scroll
+  // down (6px a frame) and comes back on one up. State only changes on a flip.
   useEffect(() => {
-    const header = root.current;
-    if (!header) return;
-    let frame = 0, lastY = window.scrollY;
-    // The page's first block (the hero): its bottom, in page coordinates.
-    const heroBottom = () => {
-      const first = Array.from(document.getElementById("page-content")?.children ?? []).find((el) => (el as HTMLElement).offsetHeight > 0);
-      return first ? first.getBoundingClientRect().bottom + window.scrollY : window.innerHeight;
-    };
-    const update = () => {
-      frame = 0;
-      const y = window.scrollY, dy = y - lastY;
+    let lastY = window.scrollY;
+    const tick = () => {
+      const y = window.scrollY;
       setScrolled(y > 8);
-      // Past the hero the header slides away while scrolling down and comes back on any scroll up.
-      if (y < heroBottom()) { setHidden(false); lastY = y; }
-      // A deliberate scroll, not a trackpad wobble: 12px down to hide, 8px up to show.
-      else if (dy > 12 || dy < -8) { setHidden(dy > 0); lastY = y; }
-      const ground = groundBehind(header);
-      const darkGround = ground !== null && isDark(ground);
-      header.style.setProperty("--nav-ground",
-        tone === "dark" && !darkGround ? "var(--ds-night)" : ground ?? "var(--ds-paper)");
-      setGroundDark(darkGround);
+      if (y > lastY + 6 && y > 240) setHidden(true);
+      else if (y < lastY - 6) setHidden(false);
+      lastY = y;
     };
-    const schedule = () => { if (!frame) frame = requestAnimationFrame(update); };
-    schedule();
-    window.addEventListener("scroll", schedule, { passive: true });
-    window.addEventListener("resize", schedule);
-    return () => {
-      cancelAnimationFrame(frame);
-      window.removeEventListener("scroll", schedule);
-      window.removeEventListener("resize", schedule);
-    };
-  }, [pathname, tone]);
+    tick();
+    window.addEventListener("scroll", tick, { passive: true });
+    return () => window.removeEventListener("scroll", tick);
+  }, [pathname]);
   useEffect(() => {
     if (!more && !mobileOpen) return;
     const outside = (event: PointerEvent) => {
@@ -268,9 +203,8 @@ export default function Nav({
     <>
       <span className={s.rowText}>
         <span className={s.rowLabel}>
-          {link.isNew ? <span>{link.label}<span className="ds-sr-inline">, </span></span> : link.label}
+          {link.label}
           {link.tag && <span className={s.rowTag}><span className="ds-sr">, </span>{link.tag}</span>}
-          {link.isNew && <span className={s.newTag}>New</span>}
         </span>
         {link.detail && <small className={s.rowDetail}>{link.detail}</small>}
       </span>
@@ -307,9 +241,8 @@ export default function Nav({
                   aria-current={pathname === link.href ? "page" : undefined}
                   onClick={() => { if (link.href.includes("hall-finder")) track("hall_finder_entry_clicked", { where: "more" }); close(); }}>
                   <b>
-                    {link.isNew ? <span>{link.label}<span className="ds-sr-inline">, </span></span> : link.label}
+                    {link.label}
                     {link.tag && <span className={s.rowTag}><span className="ds-sr">, </span>{link.tag}</span>}
-                    {link.isNew && <span className={s.newTag}>New</span>}
                   </b>
                   {link.detail && <small>{link.detail}</small>}
                 </Link>
@@ -374,7 +307,7 @@ export default function Nav({
             <Link key={link.key} href={link.href} className={s.link}
               aria-current={current === link.key ? "page" : undefined}
               onClick={link.key === "hall-finder" ? () => track("hall_finder_entry_clicked", { where: "nav" }) : undefined}>
-              {link.key === "hall-finder" ? <><span>{link.label}<span className="ds-sr-inline">, </span></span><span className={s.newTag}>New</span></> : link.label}
+              {link.label}
             </Link>)}
           <div className={s.moreWrap}>
             <button type="button" className={s.link} data-more aria-expanded={more}
@@ -394,6 +327,7 @@ export default function Nav({
           {moreColumn(["rooms"], s.moreCol)}
           {moreColumn(["help", "about"], `${s.moreCol} ${s.moreSide}`)}
           <div className={s.moreFoot}>
+            <MotionToggle />
             <div>{footLinks(LEGAL)}</div>
             <div>{footLinks(FOOT_ACTIONS)}</div>
           </div>
@@ -406,7 +340,7 @@ export default function Nav({
             {signedIn ? (
               <><PlusIcon size={16} /><span className={s.ctaLong}>New design</span><span className={s.ctaShort}>New</span></>
             ) : (
-              "Plan free"
+              "Plan dorm"
             )}
           </Link>
           <button type="button" className={s.menuBtn} aria-label={mobileOpen ? "Close menu" : "Open menu"}
@@ -426,7 +360,7 @@ export default function Nav({
               <Link key={link.key} href={link.href} className={s.sheetBig}
                 onClick={() => { if (link.key === "hall-finder") track("hall_finder_entry_clicked", { where: "nav" }); close(); }}
                 aria-current={current === link.key ? "page" : undefined} style={{ "--i": i } as CSSProperties}>
-                {link.key === "hall-finder" ? <><span>{link.label}<span className="ds-sr-inline">, </span></span><span className={s.newTag}>New</span></> : link.label}<ArrowRight size={22} />
+                {link.label}<ArrowRight size={22} />
               </Link>
             ))}
           </div>
