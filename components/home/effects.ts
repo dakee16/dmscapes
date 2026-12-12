@@ -628,9 +628,11 @@ export function twine(root: HTMLElement, still: boolean): Off {
   b.listen(document, "visibilitychange", sync);
   tw.classList.add("is-js");
   const re = () => { measure(); sagNow = sag; paint(0); };
-  re();
-  b.listen(window, "resize", re);
-  b.add(() => cancelAnimationFrame(raf));
+  // first callback after layout (so mounting never forces one), then on every width change
+  let lastW = -1;
+  const ro = new ResizeObserver(([e]) => { if (e.contentRect.width !== lastW) { lastW = e.contentRect.width; re(); } });
+  ro.observe(tw);
+  b.add(() => { ro.disconnect(); cancelAnimationFrame(raf); });
   return b.off;
 }
 

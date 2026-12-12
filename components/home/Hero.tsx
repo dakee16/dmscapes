@@ -38,7 +38,7 @@ const nf = (n: number) => n.toLocaleString("en-US");
 
 /** The poster: shown until the room is ready and when WebGL isn't there; the LCP image. */
 function Poster() {
-  const common = { alt: "", sizes: "100vw", priority: true } as const;
+  const common = { alt: "", sizes: "100vw", loading: "eager", fetchPriority: "high" } as const;   // <picture> loads one source
   const { props: { srcSet: desk } } = getImageProps({ ...common, src: "/hero/poster-desktop.jpg", width: 1440, height: 880 });
   const { props: { srcSet: phone, ...rest } } = getImageProps({ ...common, src: "/hero/poster-phone.jpg", width: 780, height: 920 });
   return (
