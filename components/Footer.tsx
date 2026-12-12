@@ -2,6 +2,7 @@ import Link from "next/link";
 import Wordmark from "@/components/site/Wordmark";
 import FeedbackLink from "@/components/site/FeedbackLink";
 import { FooterLink as HallFinderLink } from "@/components/hall-finder/Entry";
+import FooterGroup from "@/components/site/FooterGroup";
 import SocialLinks from "@/components/ds/SocialLinks";
 import AskAi from "@/components/site/AskAi";
 import PreferredSource from "@/components/site/PreferredSource";
@@ -9,7 +10,7 @@ import { POPULAR_SCHOOLS } from "@/lib/popular-schools";
 import { COMPARE_NAMES } from "@/lib/compare-names";
 import s from "./ds/SiteFooter.module.css";
 
-type FooterLinkItem = { label: string; href?: string; anchor?: boolean; feedback?: boolean; hallFinder?: boolean };
+type FooterLinkItem = { label: string; href?: string; feedback?: boolean; hallFinder?: boolean };
 type Group = { heading: string; links: FooterLinkItem[] };
 
 // Five columns; a column can stack two short groups. The footer also renders on a
@@ -19,7 +20,7 @@ const COLUMNS: Group[][] = [
     {
       heading: "Plan",
       links: [
-        { label: "Plan my room", href: "/plan" },
+        { label: "Plan my dorm free", href: "/plan" },
         { label: "Dorm room planner", href: "/dorm-room-planner" },
         { label: "Draw your room", href: "/plan/draw" },
         { label: "3D Room Builder", href: "/plan/draw/3d" },
@@ -77,14 +78,6 @@ const COLUMNS: Group[][] = [
   ],
   [
     {
-      heading: "On the homepage",
-      links: [
-        { label: "How it works", href: "/#how-it-works", anchor: true },
-        { label: "Vibes & styles", href: "/#vibes", anchor: true },
-        { label: "Room in 3D", href: "/#room-in-3d", anchor: true },
-      ],
-    },
-    {
       heading: "Legal",
       links: [
         { label: "Terms of Service", href: "/terms" },
@@ -101,14 +94,6 @@ export default function Footer() {
       <div className={s.tape} aria-hidden="true" />
       <div className={s.inner}>
         <div className={s.top}>
-          <div className={s.brand}>
-            <p className={s.motto}>
-              Measure. Imagine.{" "}
-              <br />
-              Make room.
-            </p>
-            <p className={s.tagline}>Your next chapter, planned.</p>
-          </div>
           <div className={s.side}>
             <p className={s.sideHead}>Follow dormscape</p>
             <SocialLinks />
@@ -122,9 +107,7 @@ export default function Footer() {
           {COLUMNS.map((groups) => (
             <div key={groups[0].heading} className={s.col}>
               {groups.map((group) => (
-                <div key={group.heading}>
-                  <h2 className={s.colHead}>{group.heading}</h2>
-                  <ul>
+                <FooterGroup key={group.heading} heading={group.heading} id={`footer-${group.heading.toLowerCase().replace(/\W+/g, "-")}`}>
                     {group.links.map((link) =>
                       link.hallFinder ? (
                         <HallFinderLink key={link.label} />
@@ -132,16 +115,13 @@ export default function Footer() {
                         <li key={link.label}>
                           {link.feedback ? (
                             <FeedbackLink />
-                          ) : link.anchor ? (
-                            <a href={link.href}>{link.label}</a>
                           ) : (
                             <Link href={link.href ?? "#"}>{link.label}</Link>
                           )}
                         </li>
                       )
                     )}
-                  </ul>
-                </div>
+                </FooterGroup>
               ))}
             </div>
           ))}

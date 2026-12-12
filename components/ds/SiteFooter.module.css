@@ -22,17 +22,19 @@
   grid-template-columns: minmax(0, 1fr);
   gap: 48px;
 }
-/* Motto on the left; follow and ask-AI on the right */
+/* Follow, ask-AI and Google sit in one row from the left (>=761px). */
 .top { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 32px 40px; }
 .side { display: flex; flex-direction: column; align-items: flex-end; gap: 12px; }
 .sideHead {
   margin: 0;
-  font: 700 11px var(--ds-mono);
+  font: 700 12.5px var(--ds-sans);
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: #9a98a6;
 }
 .side .socials { margin: 0; }
+.side .sideHead:not(:first-child) { margin-top: 10px; }
+.socials { margin: 0; }
 .side .sideHead:not(:first-child) { margin-top: 10px; }
 .brand { display: flex; flex-direction: column; gap: 12px; }
 .motto {
@@ -79,7 +81,7 @@
 .col { display: flex; flex-direction: column; gap: 36px; }
 .colHead {
   margin: 0 0 12px;
-  font: 700 11px var(--ds-mono);
+  font: 700 12.5px var(--ds-sans);
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: #9a98a6;
@@ -116,8 +118,8 @@
   border-top: 1px solid rgba(255, 255, 255, 0.14);
 }
 .mark { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
-.copy { margin: 0; font: 500 11px var(--ds-mono); letter-spacing: 0.08em; text-transform: uppercase; color: #9a98a6; }
-.data { font: 600 12px var(--ds-mono); letter-spacing: 0.08em; text-transform: uppercase; color: #c9c6d4; text-decoration: none; }
+.copy { margin: 0; font: 500 13px var(--ds-sans); letter-spacing: 0.08em; text-transform: uppercase; color: #9a98a6; }
+.data { display: inline-flex; align-items: center; min-height: 32px; font: 600 13px var(--ds-sans); letter-spacing: 0.08em; text-transform: uppercase; color: #c9c6d4; text-decoration: none; }
 .data:hover { color: var(--ds-yellow); }
 
 @media (max-width: 1023px) {
@@ -126,4 +128,40 @@
 @media (max-width: 640px) {
   .columns { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 20px; }
   .side { align-items: flex-start; }
+}
+@media (min-width: 761px) {
+  .top { justify-content: flex-start; }
+  .side { display: grid; grid-template-rows: auto auto; grid-auto-flow: column; justify-content: start; align-items: start; column-gap: 56px; row-gap: 12px; }
+  .side .sideHead:not(:first-child) { margin-top: 0; }
+  .side .socials { margin: 0; }
+}
+/* Phones: one column; each title folds its list (FooterGroup). */
+.fold {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 48px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.fold::after { content: "+"; font: 400 22px/1 var(--ds-sans); }
+.fold[aria-expanded="true"]::after { content: "–"; }
+@media (max-width: 640px) {
+  .inner { gap: 24px; padding: 36px 0 24px; }
+  .top { gap: 22px; padding-bottom: 20px; }
+  .side { gap: 10px; }
+  .columns { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .col { display: block; }
+  .colHead { margin: 0; border-bottom: 1px solid #ffffff1f; }
+  .col ul[data-fold]:not([data-open]) { display: none; }
+  .col ul a { display: flex; align-items: center; min-height: 44px; }
+  .bottom { padding-top: 16px; }
 }
