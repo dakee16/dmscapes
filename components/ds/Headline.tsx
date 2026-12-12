@@ -2,7 +2,7 @@ import { Fragment, type ReactNode } from "react";
 
 export interface HeadlineLine {
   text: ReactNode;
-  /** Fraunces italic, the second voice. Page titles (h1) only; on smaller headings the line is set in Archivo like the rest. */
+  /** Fraunces italic, the second voice. Page titles (h1) only; on smaller headings the line is set in the brand sans like the rest. */
   serif?: boolean;
   /** pink/blue riso shadow (display lines only) */
   riso?: boolean;
@@ -10,7 +10,7 @@ export interface HeadlineLine {
 }
 
 /**
- * The two-voice headline: Archivo display lines and Fraunces italic lines,
+ * The two-voice headline: sans display lines and Fraunces italic lines,
  * each in its own mask so the motion system can raise it into view.
  * `load` plays the reveal on first paint (heroes); otherwise it plays when
  * the headline scrolls into view.

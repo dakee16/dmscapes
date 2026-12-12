@@ -14,18 +14,25 @@ import "./experience.css";
 import "./ds.css";
 import "./ds-dialog.css";
 
-// Redesign type system: Archivo (UI and display, wght + wdth axes), Fraunces
-// italic (the second line of every headline), Martian Mono (labels and tags).
-// Self-hosted variable fonts, SIL OFL (licenses beside the files), trimmed to
-// the axis ranges the design uses (fontTools instancer): Archivo wght 400–900
-// and wdth 84–100%; Fraunces pinned at opsz 144 / SOFT 30 / WONK 1, wght
-// 300–700; Martian Mono at wdth 100, wght 400–800.
-const archivo = localFont({
-  src: "./fonts/archivo.woff2",
-  variable: "--font-archivo",
-  weight: "400 900",
+// Type system: Be Vietnam Pro (every sans setting: UI, display, labels; static
+// weights 400–800), Fraunces italic (the occasional second voice), Martian Mono
+// (numbers). Self-hosted, SIL OFL (licenses beside the files). Fraunces is
+// trimmed to opsz 144 / SOFT 30 / WONK 1, wght 300–700; Martian Mono to wdth
+// 100, wght 400–800 (fontTools instancer).
+const brand = localFont({
+  // next/font needs literal options, so the five weights are spelled out.
+  src: [
+    { path: "./fonts/be-vietnam-pro-400.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/be-vietnam-pro-500.woff2", weight: "500", style: "normal" },
+    { path: "./fonts/be-vietnam-pro-600.woff2", weight: "600", style: "normal" },
+    { path: "./fonts/be-vietnam-pro-700.woff2", weight: "700", style: "normal" },
+    { path: "./fonts/be-vietnam-pro-800.woff2", weight: "800", style: "normal" },
+  ],
+  variable: "--font-brand",
   display: "swap",
-  declarations: [{ prop: "font-stretch", value: "84% 100%" }],
+  // The metric-matched Arial fallback is declared in app/ds.css with the design's exact overrides.
+  adjustFontFallback: false,
+  fallback: ["be vietnam pro Fallback"],
 });
 const fraunces = localFont({
   src: "./fonts/fraunces-italic.woff2",
@@ -85,7 +92,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${archivo.variable} ${fraunces.variable} ${martian.variable}`}
+      className={`${brand.variable} ${fraunces.variable} ${martian.variable}`}
       suppressHydrationWarning // the season script sets data-season before hydration
     >
       <head>

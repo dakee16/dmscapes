@@ -48,7 +48,7 @@ export const pad2 = (n: number) => String(n).padStart(2, "0");
 export const dollars = (n: number) => `$${Math.round(n).toLocaleString("en-US")}`;
 export const price = (n: number) => `$${n.toFixed(2)}`;
 
-/** 5′ × 7′ for floor pieces, 14″ × 48″ for small ones. Set in Archivo (the mono has no ′ ″). */
+/** 5′ × 7′ for floor pieces, 14″ × 48″ for small ones. Set in the sans (the mono has no ′ ″). */
 export function feetInches(ft: number): string {
   const inches = Math.round(ft * 12);
   const f = Math.floor(inches / 12), i = inches % 12;

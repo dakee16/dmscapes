@@ -23,7 +23,7 @@
   --color-ds-amber: #e8a622;
   --color-ds-night: #0a102c;
   --color-ds-plan: #fbfaf6;
-  --font-ds-sans: var(--font-archivo);
+  --font-ds-sans: var(--font-brand);
   --font-ds-serif: var(--font-fraunces);
   --font-ds-mono: var(--font-martian);
   --color-grid: #e4e9f4;
@@ -36,8 +36,8 @@
   --color-amber: #f0b100;
   --color-card: #ffffff;
 
-  --font-display: var(--font-archivo);
-  --font-sans: var(--font-archivo);
+  --font-display: var(--font-brand);
+  --font-sans: var(--font-brand);
   --font-mono: var(--font-martian);
 }
 
@@ -46,7 +46,7 @@ html {
 }
 
 body {
-  background: var(--color-paper);
+  /* the paper (with its dots and grain) is on html: app/ds.css */
   color: var(--color-ink);
   font-family: var(--font-sans), system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;

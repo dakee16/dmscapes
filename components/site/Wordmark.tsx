@@ -5,7 +5,7 @@ import { useAuth } from "@/lib/auth-context";
 import { isPlusTier, isPro } from "@/lib/plan";
 
 /**
- * The dormscape wordmark: "dormscape" in Archivo plus a round dot, blue on
+ * The dormscape wordmark: "dormscape" in the brand sans plus a round dot, blue on
  * light grounds and a lighter blue on dark. Never pink. The tier marker (Plus
  * "+" or a "PRO" tag) is rendered here, inside the logo itself, so it appears
  * in every header the member sees. Free users just see "dormscape".

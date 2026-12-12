@@ -49,7 +49,7 @@ type Selected = { kind: "opening" | "closet" | "wall" | "corner"; index: number 
 const snap = (v: number) => Math.round(v * 2) / 2;
 const round2 = (v: number) => Math.round(v * 100) / 100;
 
-/** Length in feet-and-inches, e.g. 10.5 -> 10′ 6″, 12 -> 12′ 0″ (set in Archivo: Martian Mono has no primes). */
+/** Length in feet-and-inches, e.g. 10.5 -> 10′ 6″, 12 -> 12′ 0″ (set in the sans: Martian Mono has no primes). */
 function ftIn(ft: number): string {
   const t = Math.round(ft * 12);
   const f = Math.floor(t / 12);
@@ -58,7 +58,7 @@ function ftIn(ft: number): string {
 }
 
 /** Konva draws on a canvas, so it needs the real font family names behind next/font's CSS variables. */
-const FALLBACK_FONTS = { sans: "Archivo, 'Arial Narrow', Arial, sans-serif", mono: "ui-monospace, monospace" };
+const FALLBACK_FONTS = { sans: "Arial, sans-serif", mono: "ui-monospace, monospace" };
 function useCanvasFonts(ref: React.RefObject<HTMLElement | null>) {
   const [fonts, setFonts] = useState(FALLBACK_FONTS);
   useEffect(() => {
@@ -66,7 +66,7 @@ function useCanvasFonts(ref: React.RefObject<HTMLElement | null>) {
     const read = () => {
       const el = ref.current ?? document.body;
       const cs = getComputedStyle(el);
-      const sans = cs.getPropertyValue("--font-archivo").trim();
+      const sans = cs.getPropertyValue("--font-brand").trim();
       const mono = cs.getPropertyValue("--font-martian").trim();
       if (alive) setFonts({ sans: sans ? `${sans}, Arial, sans-serif` : FALLBACK_FONTS.sans, mono: mono ? `${mono}, ui-monospace, monospace` : FALLBACK_FONTS.mono });
     };
