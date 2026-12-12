@@ -96,7 +96,6 @@
 :root:not([data-sale="bf2026"]) [data-sale-show] { display: none !important; }
 :root[data-sale="bf2026"] [data-sale-hide] { display: none !important; }
 :root[data-sale-banner="off"] .ds-sale-banner { display: none !important; }
-:root[data-notice="off"] .ds-notice-banner { display: none !important; }
 /* "Black Friday · regularly $4.99 · +2 bonus credits (5 total) · ends Mon 11:59pm ET" under a price. */
 .ds-sale-note { display: block; margin-top: 8px; font: 700 11px/1.45 var(--ds-mono); letter-spacing: 0.04em; text-transform: uppercase; }
 .ds-sale-note b, .ds-top-banner b {
