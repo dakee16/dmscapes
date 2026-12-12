@@ -38,9 +38,19 @@
   --ds-pumpkin-ink: #a8420a; /* small orange text, 5.8:1 on paper */
   --ds-grape: #4b2a6b;
 
-  --ds-sans: var(--font-archivo), "Arial Narrow", Arial, sans-serif;
+  /* Be Vietnam Pro sets everything, labels included; Martian Mono stays on numbers (--q-num). */
+  --ds-sans: var(--font-brand), Arial, sans-serif;
   --ds-serif: var(--font-fraunces), Georgia, serif;
-  --ds-mono: var(--font-martian), ui-monospace, monospace;
+  --ds-mono: var(--ds-sans);
+  --q-num: var(--font-martian), ui-monospace, monospace;
+
+  /* Paper: a 22px dot grid on the page, a fixed grain layer above it (html::before). */
+  --q-tint: #e9e6dc;
+  --q-dots: radial-gradient(#16161d26 1px, #0000 1.3px);
+  --q-grain: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='g' x='0' y='0' width='1' height='1'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' seed='7' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .086  0 0 0 0 .086  0 0 0 0 .114  .26 0 0 0 -.105'/></filter><rect width='220' height='220' filter='url(%23g)'/></svg>");
+  /* Soft cast shadows, falling down and to the right */
+  --q-cast: 14px 20px 22px -8px #16161d30, 3px 5px 8px -3px #16161d1f;
+  --q-cast-l: 24px 34px 40px -16px #16161d33, 5px 8px 14px -6px #16161d1f;
 
   --ds-ease: cubic-bezier(0.16, 1, 0.3, 1);
   --ds-ease-back: cubic-bezier(0.34, 1.56, 0.64, 1);
@@ -136,6 +146,34 @@
 /* Phones: two lines, not three; the pricing cards spell out the bonus. */
 @media (max-width: 599px) { .ds-top-banner i { display: none; } }
 
+/* Be Vietnam Pro's stand-in while it loads (app/layout.tsx): Arial sized to its metrics. */
+@font-face {
+  font-family: "be vietnam pro Fallback";
+  src: local(Arial), local("Liberation Sans");
+  ascent-override: 90.15%;
+  descent-override: 23.89%;
+  line-gap-override: 0%;
+  size-adjust: 110.93%;
+}
+
+/* ---------- Paper ----------
+   The page itself carries the paper: dots on html, the grain fixed above them.
+   Page roots (.ds directly inside the app shell) and body stay clear so both show. */
+html { background: var(--ds-paper) var(--q-dots) 0 0 / 22px 22px; }
+html::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: var(--q-grain) 0 0 / 220px 220px;
+}
+@media (forced-colors: active), print {
+  html { background-image: none; }
+  html::before { display: none; }
+}
+body, .dm-app > .ds { background: transparent; }
+
 /* ---------- Page root ---------- */
 .ds {
   background: var(--ds-paper);
@@ -166,7 +204,7 @@
 /* ---------- Type ---------- */
 .ds-eyebrow {
   margin: 0;
-  font-family: var(--ds-mono);
+  font-family: var(--ds-sans);
   font-size: clamp(11px, 0.9vw, 13px);
   font-weight: 600;
   line-height: 1.5;
@@ -259,6 +297,25 @@
 .ds-btn--white { background: #fff; color: var(--ds-ink); }
 .ds-btn--ghost { background: transparent; color: inherit; box-shadow: inset 0 0 0 1.5px currentColor; }
 .ds-btn--ghost-ink { background: #fff; color: var(--ds-ink); box-shadow: inset 0 0 0 1.5px rgba(22, 22, 29, 0.2); }
+/* Primary buttons in a page press like keys: a hard offset shadow (blue under ink
+   and white buttons, ink under coloured ones) that grows on hover and is pushed
+   flat on press. Search-form buttons sit flush. */
+main .ds-btn {
+  --sh: var(--ds-blue);
+  box-shadow: 4px 4px 0 var(--sh);
+  transition: transform 0.18s var(--ds-ease), box-shadow 0.18s var(--ds-ease), background-color 0.2s;
+}
+main .ds-btn--blue, main .ds-btn--pink, main .ds-btn--yellow { --sh: var(--ds-ink); }
+main .ds-btn:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--sh); }
+main .ds-btn:active { transform: translate(4px, 4px); box-shadow: 0 0 0 var(--sh); transition-duration: 0.08s; }
+main .ds-btn:focus-visible { outline: 3px solid var(--ds-yellow); outline-offset: 3px; }
+main .ds-btn svg { transition: transform 0.25s var(--ds-ease); }
+main .ds-btn:hover svg { transform: translateX(3px); }
+main form[role="search"] .ds-btn { box-shadow: none; }
+main form[role="search"] .ds-btn:hover, main form[role="search"] .ds-btn:active { transform: none; box-shadow: none; }
+@media (prefers-reduced-motion: reduce) {
+  main .ds-btn, main .ds-btn svg { transition: none; }
+}
 
 /* The underline is a background line so hover can pull it off to the right
    and draw it back in from the left. */
@@ -520,6 +577,10 @@
 .ds-still [data-anim], .ds-still [data-anim] *, .ds-still [data-anim]::before, .ds-still [data-anim]::after,
 .ds-still [data-anim] *::before, .ds-still [data-anim] *::after { animation: none !important; }
 
+/* Motion off: anything still animating holds its frame. */
+.dm-app[data-motion="paused"] *, .dm-app[data-motion="paused"] *::before, .dm-app[data-motion="paused"] *::after {
+  animation-play-state: paused !important;
+}
 /* Visually hidden, still read aloud */
 .ds-sr {
   position: absolute !important;
