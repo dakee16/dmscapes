@@ -500,18 +500,24 @@ html.q-js{scroll-behavior:auto!important}
 @media (max-width:900px){
   .dh .dh-search{padding:5px 5px 5px 16px}
 }
-.pg-board{--ds-mono:var(--font-martian),ui-monospace,monospace;--leak:calc(clamp(16px,2.2vw,30px) + 36px);position:relative;z-index:21;padding:clamp(40px,5vw,72px) 0 0}
+.pg-board{--ds-mono:var(--font-martian),ui-monospace,monospace;--leak:calc(clamp(16px,2.2vw,30px) + 46px);position:relative;z-index:21;padding:clamp(40px,5vw,72px) 0 0}
 @media (min-width:901px){
   .pg-board{padding-top:0;margin-top:calc(-1 * var(--leak))}
 }
 /* Owner, Dec 12, after Spline's homepage: the board rises 10vh faster than the page and its lights come up
-   (36% to full) as it scrolls in, ending where it always rests. A scroll-driven CSS animation of translate and
-   opacity, so it runs on the compositor with no script. Without support, with reduced motion or with motion off,
-   the board just sits there, lit. */
+   (36% to full) as it scrolls in. A scroll-driven CSS animation of translate and opacity, so it runs on the
+   compositor with no script. Desktop: it peeks --leak into the hero on load (owner: the caption and the card's top
+   edge), so it rests 10vh higher, is drawn 10vh lower, and runs on the page's own scroll from the top, which
+   keeps the first frame exact. It passes over the hero's Lights switch once the page has scrolled a little.
+   Without support, with reduced motion or with motion off, the board sits lit at --leak. */
 @supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){
   .pg-board{view-timeline:--pg-board block}
   .dm-app:not(.ds-still) .q-hb__board{animation:pg-rise linear both;animation-timeline:--pg-board;animation-range:cover 10vh cover 74vh}
   .dm-app:not(.ds-still) .q-hb__board::after{content:"";position:absolute;inset:0;z-index:9;border-radius:inherit;background:#16161d;pointer-events:none;animation:pg-lights linear both;animation-timeline:--pg-board;animation-range:cover 10vh cover 74vh}
+  @media (min-width:901px){
+    .dm-app:not(.ds-still) .pg-board{margin-top:calc(-1 * var(--leak) - 10vh)}
+    .dm-app:not(.ds-still) .q-hb__board,.dm-app:not(.ds-still) .q-hb__board::after{animation-timeline:scroll(root);animation-range:0 55vh}
+  }
 }}
 @keyframes pg-rise{from{translate:0 10vh}to{translate:none}}
 @keyframes pg-lights{from{opacity:.64}to{opacity:0}}
