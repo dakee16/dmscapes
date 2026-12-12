@@ -880,7 +880,7 @@ export default function Board({ halls }: { halls: number }) {
                           src="/home/hero-room-v6-1200.webp"
                           fill
                           sizes="(max-width: 640px) 100vw, 34vw"
-                          alt=""
+                          alt="The Geary Hall double in 3D, furnished"
                         />
                       </span>
                       <span className="hh-ly hh-lyRug">
@@ -888,7 +888,7 @@ export default function Board({ halls }: { halls: number }) {
                           src="/home/hero-rug-v3.webp"
                           fill
                           sizes="(max-width: 640px) 100vw, 34vw"
-                          alt=""
+                          alt="A rug between the beds"
                         />
                       </span>
                       <span className="hh-ly hh-lyOcc">
@@ -896,7 +896,7 @@ export default function Board({ halls }: { halls: number }) {
                           src="/home/hero-occluder-v6.webp"
                           fill
                           sizes="(max-width: 640px) 100vw, 34vw"
-                          alt=""
+                          alt="The near bed frame"
                         />
                       </span>
                       <span className="hh-ly hh-lyBean">
@@ -904,7 +904,7 @@ export default function Board({ halls }: { halls: number }) {
                           src="/home/hero-bean-v3.webp"
                           fill
                           sizes="(max-width: 640px) 100vw, 34vw"
-                          alt=""
+                          alt="A bean bag chair"
                         />
                       </span>
                       <svg

@@ -45,7 +45,7 @@ export default function Questions() {
           <div className="q-mv__scene">
             <Image
               src="/home/hills-photo-1400.webp"
-              alt=""
+              alt="Rolling green hills under a blue sky with big white clouds."
               className="q-mv__bg"
               width="1400"
               height="792"
@@ -171,7 +171,7 @@ export default function Questions() {
                   <div className="q-ip__lock">
                     <Image
                       src="/home/lock-night-600.webp"
-                      alt=""
+                      alt="A phone lock screen at night"
                       width="600"
                       height="1232"
                       sizes="300px"

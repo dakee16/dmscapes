@@ -45,7 +45,7 @@ function Poster() {
     <picture>
       <source media="(min-width: 901px)" srcSet={desk} />
       <source media="(max-width: 900px)" srcSet={phone} />
-      <img {...rest} className="dh-poster" alt="" />
+      <img {...rest} className="dh-poster" alt="A planned dorm double in 3D: two beds with storage drawers, a mini fridge and microwave under the window, string lights and an orange rug." />
     </picture>
   );
 }

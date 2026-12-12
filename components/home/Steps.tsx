@@ -70,7 +70,7 @@ export default function Steps() {
               <figure className="q-ac__ph q-ac__ph--film">
                 <Image
                   src="/home/cine-hall-1600.webp"
-                  alt=""
+                  alt="A residence hall corridor in late sun, one room door standing open."
                   className="q-ac__f0"
                   width="1600"
                   height="900"
