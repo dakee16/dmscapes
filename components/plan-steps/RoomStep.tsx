@@ -19,7 +19,7 @@ import type { RoomSummary, SchoolSummary, SelectedRoom } from "@/lib/types";
 import css from "./Room.module.css";
 
 const PIECE_NAMES: Record<string, string> = { bed: "Bed", desk: "Desk", desk_chair: "Desk chair", dresser: "Dresser" };
-/** Feet for the spec list, e.g. 3.17′ (set in Archivo: the mono face has no prime). */
+/** Feet for the spec list, e.g. 3.17′ (set in the sans: the mono face has no prime). */
 const feet = (n: number) => `${Math.round(n * 100) / 100}′`;
 
 /**

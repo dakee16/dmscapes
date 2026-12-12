@@ -8,8 +8,8 @@
   height: 20px;
   padding: 0 7px;
   border-radius: 5px;
-  background: var(--ds-pink);
-  color: var(--ds-ink);
+  background: var(--ds-blue);
+  color: #fff;
   font: 700 9.5px var(--ds-mono);
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -314,8 +314,6 @@
 .perkLink { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .perkLink:hover { color: inherit; }
 
-.footer { color: var(--ds-yellow) !important; font-weight: 700 !important; }
-.footer .new { margin-left: 6px; height: 18px; padding: 0 6px; font-size: 9px; }
 
 .walk { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 48px; align-items: start; }
 .walkText p { margin: 0 0 18px; max-width: 680px; font-size: 19px; line-height: 1.55; color: var(--ds-body); }

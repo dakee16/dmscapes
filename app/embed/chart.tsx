@@ -6,8 +6,8 @@ import { SITE_URL } from "@/lib/seo";
 
 // The PNG behind "Embed this chart", in the site's type and colours. The
 // routes are prerendered at build, so the fonts are only read there. They are
-// static Latin subsets of app/fonts (same OFL licences): ImageResponse can't
-// read woff2 or variable fonts.
+// TTF copies of app/fonts (same OFL licences): ImageResponse can't read woff2
+// or variable fonts.
 const font = (file: string) => readFile(path.join(process.cwd(), "app/embed/fonts", file));
 
 const INK = "#16161d";
@@ -15,8 +15,8 @@ const BLUE = "#2449ff";
 const CAPTION = "#55555f";
 
 export async function chartImage(c: Chart) {
-  const [display, bold, regular, serif, mono] = await Promise.all(
-    ["archivo-display.ttf", "archivo-800.ttf", "archivo-400.ttf", "fraunces-italic-400.ttf", "martian-mono-600.ttf"].map(font),
+  const [bold, regular, serif, mono] = await Promise.all(
+    ["be-vietnam-pro-800.ttf", "be-vietnam-pro-400.ttf", "fraunces-italic-400.ttf", "martian-mono-600.ttf"].map(font),
   );
   const max = Math.max(...c.rows.map((r) => r.sqft));
   const site = SITE_URL.replace(/^https?:\/\//, "");
@@ -31,13 +31,13 @@ export async function chartImage(c: Chart) {
           padding: "56px 64px 44px",
           background: "#f4f3ee",
           color: INK,
-          fontFamily: "Archivo",
+          fontFamily: "Be Vietnam Pro",
         }}
       >
         <div style={{ fontFamily: "Martian Mono", fontSize: 17, color: BLUE }}>{c.eyebrow}</div>
         <div style={{ display: "flex", flexDirection: "column", marginTop: 14 }}>
           <div
-            style={{ fontFamily: "Archivo Display", fontSize: 64, lineHeight: 1.05, letterSpacing: -1.9, textShadow: "-3px -2px 0 rgba(36, 73, 255, 0.4)" }}
+            style={{ fontWeight: 800, fontSize: 64, lineHeight: 1.05, letterSpacing: -3.2, textShadow: "-3px -2px 0 rgba(36, 73, 255, 0.4)" }}
           >
             {c.lines[0]}
           </div>
@@ -75,7 +75,7 @@ export async function chartImage(c: Chart) {
             <div style={{ fontFamily: "Martian Mono", fontSize: 16 }}>{`Source: dormscape · ${site}${c.page}`}</div>
             <div style={{ fontSize: 16, color: CAPTION, marginTop: 6 }}>{c.note}</div>
           </div>
-          <div style={{ display: "flex", alignItems: "baseline", fontFamily: "Archivo Display", fontSize: 34, letterSpacing: -1 }}>
+          <div style={{ display: "flex", alignItems: "baseline", fontWeight: 800, fontSize: 34, letterSpacing: -1.4 }}>
             dormscape
             <div style={{ width: 8, height: 8, marginLeft: 3, borderRadius: 999, background: BLUE }} />
           </div>
@@ -86,9 +86,8 @@ export async function chartImage(c: Chart) {
       width: CHART_WIDTH,
       height: chartHeight(c.rows.length),
       fonts: [
-        { name: "Archivo Display", data: display, weight: 800, style: "normal" },
-        { name: "Archivo", data: bold, weight: 800, style: "normal" },
-        { name: "Archivo", data: regular, weight: 400, style: "normal" },
+        { name: "Be Vietnam Pro", data: bold, weight: 800, style: "normal" },
+        { name: "Be Vietnam Pro", data: regular, weight: 400, style: "normal" },
         { name: "Fraunces", data: serif, weight: 400, style: "italic" },
         { name: "Martian Mono", data: mono, weight: 600, style: "normal" },
       ],

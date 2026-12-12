@@ -173,7 +173,7 @@ function floorTile(theme: RoomTheme, res: number): HTMLCanvasElement {
  * over the room, but crisp enough to read as intentional branding when shared.
  */
 function buildBrandWatermark(stageW: number, stageH: number): Konva.Group {
-  const WM_FONT = `${getComputedStyle(document.documentElement).getPropertyValue("--font-archivo").trim() || "system-ui"}, Arial, sans-serif`;
+  const WM_FONT = `${getComputedStyle(document.documentElement).getPropertyValue("--font-brand").trim() || "system-ui"}, Arial, sans-serif`;
   const fontSize = 14;
   const iconSize = 26;
   const gap = 6; // icon-to-wordmark
@@ -306,7 +306,7 @@ const RoomCanvas = forwardRef<RoomCanvasHandle, RoomCanvasProps>(function RoomCa
   // Konva draws to <canvas>, so it needs the *real* font family next/font
   // generated (a hashed name), not the human name, otherwise it silently
   // falls back to a system font and the labels look off. We read it from the
-  // CSS variables the layout sets (--font-martian / --font-archivo) and force a redraw once webfonts finish.
+  // CSS variables the layout sets (--font-martian / --font-brand) and force a redraw once webfonts finish.
   const [labelFont, setLabelFont] = useState("ui-monospace, monospace");
   const [sansFont, setSansFont] = useState("Arial, sans-serif");
   const ui = useStudioUI();
@@ -378,10 +378,10 @@ const RoomCanvas = forwardRef<RoomCanvasHandle, RoomCanvasProps>(function RoomCa
   // measured against the real glyphs rather than the fallback.
   useEffect(() => {
     if (typeof window === "undefined") return;
-    // Martian Mono for plan labels and pins, Archivo for sizes and measurements.
+    // Martian Mono for plan labels and pins, the brand sans for sizes and measurements.
     const root = getComputedStyle(document.documentElement);
     const mono = root.getPropertyValue("--font-martian").trim();
-    const sans = root.getPropertyValue("--font-archivo").trim();
+    const sans = root.getPropertyValue("--font-brand").trim();
     if (mono) setLabelFont(`${mono}, ui-monospace, monospace`);
     if (sans) setSansFont(`${sans}, "Arial Narrow", Arial, sans-serif`);
     let cancelled = false;
