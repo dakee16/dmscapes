@@ -1102,12 +1102,6 @@ export default function Board({ halls }: { halls: number }) {
                 </div>
               </figure>
             </div>
-            <div className="q-hb__pick" aria-hidden="true">
-              <i className="k tl"></i>
-              <i className="k tr"></i>
-              <i className="k bl"></i>
-              <i className="k br"></i>
-            </div>
           </div>
         </div>
         <Fx name="board" />

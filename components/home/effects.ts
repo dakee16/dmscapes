@@ -15,6 +15,22 @@ const mod = (a: number, n: number) => ((a % n) + n) % n;
 const reduced = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 const finePointer = () => matchMedia("(hover: hover) and (pointer: fine)").matches;
 
+/**
+ * The window's size, read once and again on resize. Reading innerWidth or innerHeight mid-frame can force a
+ * layout, so nothing here reads them while the page scrolls.
+ */
+const vp = { w: 0, h: 0 };
+let vpOn = false;
+export function viewport() {
+  if (!vpOn) {
+    vpOn = true;
+    const r = () => { vp.w = innerWidth; vp.h = innerHeight; };
+    r();
+    addEventListener("resize", r, { passive: true });
+  }
+  return vp;
+}
+
 /** A bag of cleanups: listen(), io() and once() register theirs. */
 function bag() {
   const offs: Off[] = [];
@@ -65,6 +81,7 @@ function loadVideo(v: Vid | null) {
    ================================================================================================ */
 export function page(main: HTMLElement, still: boolean): Off {
   const b = bag();
+  viewport();
   const html = document.documentElement;
   // v4 always, q-js when the scroll scenes run (app.js): both scope the homepage's CSS.
   html.classList.add("q-v4");
@@ -106,7 +123,7 @@ export function page(main: HTMLElement, still: boolean): Off {
       const p = ev, rects = btns.map((x) => x.getBoundingClientRect());
       btns.forEach((x, i) => {
         const r = rects[i];
-        if (r.bottom < 0 || r.top > innerHeight) { if (near.has(x)) leave(x); return; }
+        if (r.bottom < 0 || r.top > vp.h) { if (near.has(x)) leave(x); return; }
         const dx = p.clientX - (r.left + r.width / 2), dy = p.clientY - (r.top + r.height / 2);
         const inside = !still && Math.abs(dx) < r.width / 2 + 36 && Math.abs(dy) < r.height / 2 + 30;
         if (inside) {
@@ -156,7 +173,7 @@ export function page(main: HTMLElement, still: boolean): Off {
     let raf = 0, idle = 0;
     const frame = () => {
       raf = 0;
-      const SC = clamp(innerWidth / 1200, 0.62, 1);
+      const SC = clamp(vp.w / 1200, 0.62, 1);
       let changed = false;
       for (const it of items) {
         if (!it.vis) continue;
@@ -186,25 +203,31 @@ export function page(main: HTMLElement, still: boolean): Off {
   // v9 v12 depth · slow parallax on [data-par] photos: one passive listener, one rAF, translate only.
   const par = $$("[data-par]", main).filter((el) => isFinite(+el.dataset.par!));
   if (par.length && !still) {
+    // Each photo's section is measured only when <main> changes size (an FAQ opening, a resize); while the
+    // page scrolls, the offset comes from scrollY alone, so a scroll frame never reads layout.
     const hosts = par.map((el) => el.closest("section") ?? el.parentElement!);
-    const last = par.map(() => "");
+    const last = par.map(() => ""), tops = par.map(() => 0), hs = par.map(() => 0);
     let ticking = 0;
     const upd = () => {
       ticking = 0;
-      const vh = innerHeight, rects = hosts.map((h) => h.getBoundingClientRect());
+      const vh = vp.h, y = scrollY;
       par.forEach((el, i) => {
-        const r = rects[i];
-        if (r.bottom < -100 || r.top > vh + 100) return;
-        const p = clamp((r.top + r.height / 2 - vh / 2) / (vh / 2 + r.height / 2), -1, 1);
-        const v = `0 ${(p * +el.dataset.par! * r.height).toFixed(1)}px`;
+        const top = tops[i] - y, h = hs[i];
+        if (!h || top + h < -100 || top > vh + 100) return;
+        const p = clamp((top + h / 2 - vh / 2) / (vh / 2 + h / 2), -1, 1);
+        const v = `0 ${(p * +el.dataset.par! * h).toFixed(1)}px`;
         if (v !== last[i]) { last[i] = v; el.style.translate = v; }
       });
     };
     const kick = () => { if (!ticking) ticking = requestAnimationFrame(upd); };
+    const ro = new ResizeObserver(() => {
+      const y = scrollY;
+      hosts.forEach((h, i) => { const r = h.getBoundingClientRect(); tops[i] = r.top + y; hs[i] = r.height; });
+      kick();
+    });
+    ro.observe(main);
     b.listen(window, "scroll", kick, { passive: true });
-    b.listen(window, "resize", kick);
-    b.add(() => { cancelAnimationFrame(ticking); par.forEach((el) => { el.style.translate = ""; }); });
-    kick();
+    b.add(() => { ro.disconnect(); cancelAnimationFrame(ticking); par.forEach((el) => { el.style.translate = ""; }); });
   }
 
   // v6 §2 · lazy media: a video's file and poster load when it comes within about a screen.
@@ -223,9 +246,10 @@ export function board(root: HTMLElement, still: boolean): Off {
   const b = bag();
   const bd = $(".q-hb__board", root);
   if (!bd) return b.off;
-  const frames = $$(".q-hb__frame", bd), pick = $(".q-hb__pick", bd)!;
+  const frames = $$(".q-hb__frame", bd);
   const hf = hallFinder($(".q-hfa", bd));
   if (hf) b.add(hf.dispose);
+  viewport();
   let cur = 1, bvis = false, timer = 0, hold = 0;
   const play = () => frames.forEach((f) => {
     const on = bvis && !still && !document.hidden, v = $<Vid>("video", f), room = $(".q-hb__room", f);
@@ -239,14 +263,10 @@ export function board(root: HTMLElement, still: boolean): Off {
     room?.classList.toggle("is-still", still);   // motion off: rest on the finished plan, not frame 0
     if (hf && $(".q-hfa", f)) { if (on) hf.play(); else hf.pause(); }
   });
-  const place = () => {
-    const shot = $(".q-hb__shot", frames[cur])!, r0 = bd.getBoundingClientRect(), r = shot.getBoundingClientRect();
-    Object.assign(pick.style, { left: r.left - r0.left + "px", top: r.top - r0.top + "px", width: r.width + "px", height: r.height + "px" });
-  };
-  const select = (i: number) => { cur = mod(i, frames.length); frames.forEach((f, k) => f.classList.toggle("is-on", k === cur)); place(); play(); };
+  const select = (i: number) => { cur = mod(i, frames.length); frames.forEach((f, k) => f.classList.toggle("is-on", k === cur)); play(); };
   const cycle = () => {
     clearTimeout(timer);
-    if (bvis && !still && innerWidth > 640) timer = window.setTimeout(() => { if (performance.now() > hold) select(cur + 1); cycle(); }, 4200);
+    if (bvis && !still && vp.w > 640) timer = window.setTimeout(() => { if (performance.now() > hold) select(cur + 1); cycle(); }, 4200);
   };
   frames.forEach((f, i) => {
     b.listen(f, "pointerenter", (e: PointerEvent) => { if (e.pointerType === "mouse") { hold = performance.now() + 9000; select(i); } });
@@ -254,14 +274,12 @@ export function board(root: HTMLElement, still: boolean): Off {
   });
   // phones: the frame row scrolls; the one in the middle is the chosen one
   const row = $(".q-hb__frames", bd)!;
-  const ph = new IntersectionObserver((es) => es.forEach((e) => { if (innerWidth <= 640 && e.isIntersecting) select(frames.indexOf(e.target as HTMLElement)); }), { root: row, threshold: 0.65 });
+  const ph = new IntersectionObserver((es) => es.forEach((e) => { if (vp.w <= 640 && e.isIntersecting) select(frames.indexOf(e.target as HTMLElement)); }), { root: row, threshold: 0.65 });
   frames.forEach((f) => ph.observe(f));
   b.add(() => ph.disconnect());
-  b.io(bd, (es) => { bvis = es[0].isIntersecting; play(); cycle(); if (bvis) pick.classList.add("is-on"); }, { threshold: 0.25 });
-  const ro = new ResizeObserver(place);
-  ro.observe(bd);
+  b.io(bd, (es) => { bvis = es[0].isIntersecting; play(); cycle(); }, { threshold: 0.25 });
   b.listen(document, "visibilitychange", play);
-  b.add(() => { ro.disconnect(); clearTimeout(timer); frames.forEach((f) => $<Vid>("video", f)?.pause()); });
+  b.add(() => { clearTimeout(timer); frames.forEach((f) => $<Vid>("video", f)?.pause()); });
   select(1);
   return b.off;
 }
@@ -428,7 +446,7 @@ export function steps(ac: HTMLElement, still: boolean): Off {
   const playFilm = () => {
     if (!vid || !film) return;
     if (still) { film.classList.add("is-done"); return; }
-    if (!vid.getAttribute("src")) vid.src = innerWidth < 1100 ? vid.dataset.lsrcS! : vid.dataset.lsrc!;
+    if (!vid.getAttribute("src")) vid.src = viewport().w < 1100 ? vid.dataset.lsrcS! : vid.dataset.lsrc!;
     film.classList.remove("is-done");
     try { vid.currentTime = 0; } catch { /* not loaded yet */ }
     vid.play().then(() => film.classList.add("is-play"), () => film.classList.add("is-done"));
@@ -457,8 +475,7 @@ export function steps(ac: HTMLElement, still: boolean): Off {
   });
   if (still && film) film.classList.add("is-done");
   open(cur);
-  measure();
-  const ro = new ResizeObserver(measure);
+  const ro = new ResizeObserver(measure);   // its first callback measures, after layout
   ro.observe(list);
   b.add(() => ro.disconnect());
   b.io(list, (es) => es.forEach((e) => {

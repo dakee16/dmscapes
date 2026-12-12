@@ -6,6 +6,7 @@ import { getImageProps } from "next/image";
 import { seasonOn } from "@/lib/season";
 import HomeSearch from "./HomeSearch";
 import { useStillNow } from "./Fx";
+import { viewport } from "./effects";
 
 /** The engine's API (design-handoff/homepage-v26/hero-3d/handoff/README.md). */
 type RoomController = {
@@ -131,10 +132,15 @@ export default function Hero({ schools, halls, layouts }: { schools: number; hal
     // Look around: mouse parallax and drag (mouse or touch); vertical swipes still scroll the page.
     let drag: { x: number; y: number } | null = null;
     const down = (e: PointerEvent) => { if (e.pointerType === "mouse" && e.button !== 0) return; drag = { x: e.clientX, y: e.clientY }; };
+    // The hero is the page's first box (top 0, left 0), so the pointer maths needs only its size, kept by
+    // an observer; nothing reads layout while the pointer or the page moves.
+    const vp = viewport();
+    let heroW = 1, heroH = 1;
+    const ro = new ResizeObserver(([e]) => { const [s] = e.borderBoxSize; heroW = s.inlineSize || 1; heroH = s.blockSize || 1; });
+    if (root.current) ro.observe(root.current);
     const move = (e: PointerEvent) => {
-      if (e.pointerType === "mouse" && root.current) {
-        const r = root.current.getBoundingClientRect();
-        c.pointer(((e.clientX - r.left) / r.width) * 2 - 1, ((e.clientY - r.top) / r.height) * 2 - 1);
+      if (e.pointerType === "mouse" && scrollY < heroH) {
+        c.pointer((e.clientX / heroW) * 2 - 1, ((e.clientY + scrollY) / heroH) * 2 - 1);
       }
       if (drag) { c.dragBy(e.clientX - drag.x, e.clientY - drag.y); drag = { x: e.clientX, y: e.clientY }; }
     };
@@ -142,7 +148,7 @@ export default function Hero({ schools, halls, layouts }: { schools: number; hal
     // Scrolling past the hero walks you further into the room (written only when it changes).
     let walk = -1;
     const scroll = () => {
-      const w = Math.min(1, window.scrollY / Math.max(1, window.innerHeight));
+      const w = Math.min(1, scrollY / Math.max(1, vp.h));
       if (w !== walk) { walk = w; c.setWalk(w); }
     };
     el.addEventListener("pointerdown", down);
@@ -152,6 +158,7 @@ export default function Hero({ schools, halls, layouts }: { schools: number; hal
     scroll();
     return () => {
       clearInterval(tick);
+      ro.disconnect();
       el.removeEventListener("webglcontextlost", lost);
       el.removeEventListener("pointerdown", down);
       window.removeEventListener("pointermove", move);
