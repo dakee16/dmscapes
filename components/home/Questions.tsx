@@ -20,9 +20,10 @@ export default function Questions() {
             <video
               className="q-vid"
               data-src="/home/media/rugdoor.mp4"
+              data-src-s="/home/media/rugdoor-720.mp4"
               data-poster="/home/media/rugdoor-p.webp"
-              width="832"
-              height="832"
+              width="1080"
+              height="1080"
               muted
               playsInline
               loop

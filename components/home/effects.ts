@@ -68,11 +68,16 @@ const blobOf = (url: string) => {
   return blobs.get(url)!;
 };
 type Vid = HTMLVideoElement & { _ld?: boolean };
+/** Phones, Save-Data and 2g/3g connections: take a video's small file (data-src-s) when it has one. */
+const lite = () => {
+  const c = (navigator as Navigator & { connection?: { saveData?: boolean; effectiveType?: string } }).connection;
+  return viewport().w <= 760 || !!c?.saveData || /[23]g$/.test(c?.effectiveType ?? "");
+};
 function loadVideo(v: Vid | null) {
   if (!v || v._ld || !v.dataset.src) return;
   v._ld = true;
   if (v.dataset.poster && !v.getAttribute("poster")) v.poster = v.dataset.poster;
-  blobOf(v.dataset.src).then((u) => { v.src = u; v.load(); });
+  blobOf((v.dataset.srcS && lite() && v.dataset.srcS) || v.dataset.src).then((u) => { v.src = u; v.load(); });
 }
 
 /* ================================================================================================
