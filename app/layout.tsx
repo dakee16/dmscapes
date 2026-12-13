@@ -14,6 +14,9 @@ import "./globals.css";
 import "./experience.css";
 import "./ds.css";
 import "./ds-dialog.css";
+// The 404 page's styles ship with the site stylesheet: Next otherwise preloads them on every page as the
+// root not-found boundary's CSS, unused, which the browser flags as a wasted preload.
+import "@/components/not-found/NotFound.module.css";
 
 // Type system: Be Vietnam Pro (every sans setting: UI, display, labels; static
 // weights 400–800), Fraunces italic (the occasional second voice), Martian Mono
