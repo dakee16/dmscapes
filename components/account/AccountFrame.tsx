@@ -18,7 +18,6 @@ const NAV: { label: string; page: Page; items: NavItem[] }[] = [
       { id: "profile", label: "Profile" },
       { id: "security", label: "Sign-in and security" },
       { id: "emails", label: "Emails" },
-      { id: "prefs", label: "Preferences" },
       { id: "delete", label: "Delete account", danger: true },
     ],
   },

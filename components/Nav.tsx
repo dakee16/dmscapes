@@ -3,7 +3,6 @@
 import { useEffect, useRef, useState, type CSSProperties, type KeyboardEvent } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { MotionToggle } from "@/components/experience/MotionProvider";
 import ProfileMenu from "@/components/auth/ProfileMenu";
 import Wordmark from "@/components/site/Wordmark";
 import SearchPalette from "@/components/site/SearchPalette";
@@ -327,7 +326,6 @@ export default function Nav({
           {moreColumn(["rooms"], s.moreCol)}
           {moreColumn(["help", "about"], `${s.moreCol} ${s.moreSide}`)}
           <div className={s.moreFoot}>
-            <MotionToggle />
             <div>{footLinks(LEGAL)}</div>
             <div>{footLinks(FOOT_ACTIONS)}</div>
           </div>
@@ -365,7 +363,6 @@ export default function Nav({
             ))}
           </div>
           <div className={s.sheetGroups}>{groups.map(groupCard("sheet"))}</div>
-          <div className={s.sheetFoot}><MotionToggle /></div>
         </div>
       </div>
     </header>

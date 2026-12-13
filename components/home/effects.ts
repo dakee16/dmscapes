@@ -1,6 +1,6 @@
 // The homepage's moving parts (design-handoff/homepage-v26 SPEC §2), ported from the reference scripts
 // (reference/app.js, v4.js, v6.js, v9.js, v13.js, v26.js) almost line for line. Each effect takes its
-// section's root and `still` (reduced motion or the motion switch) and returns a cleanup. They run from
+// section's root and `still` (reduced motion) and returns a cleanup. They run from
 // the small client islands in ./Fx.tsx; the markup itself is server-rendered.
 //
 // Scroll rules (SPEC §5): loops start and stop on IntersectionObserver; anything that follows the scroll

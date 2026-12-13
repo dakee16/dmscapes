@@ -78,8 +78,8 @@ export default function Hero({ schools, halls, layouts }: { schools: number; hal
   const ctrl = useRef<RoomController | null>(null);
   const [engine, setEngine] = useState(false);
   const [lights, setLights] = useState(true);
-  // The visitor's choice, read when the room (re)mounts: a click before the engine loads, or before motion is
-  // switched off or on, must not be undone by the mount.
+  // The visitor's choice, read when the room (re)mounts: a click before the engine loads, or before the
+  // reduce-motion setting changes, must not be undone by the mount.
   const lightsRef = useRef(true);
   const [ready, setReady] = useState(false);
   const [noGL, setNoGL] = useState(false);
@@ -95,7 +95,7 @@ export default function Hero({ schools, halls, layouts }: { schools: number; hal
     return () => clearTimeout(t);
   }, []);
 
-  // Mount the room once the engine has loaded; remount when motion is switched off or on.
+  // Mount the room once the engine has loaded; remount when the reduce-motion setting changes.
   useEffect(() => {
     const el = canvas.current;
     if (!engine || !el || !window.DormscapeRoom) return;

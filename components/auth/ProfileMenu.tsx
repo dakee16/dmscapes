@@ -10,7 +10,6 @@ import { ChevronDown } from "@/components/ds/Icons";
 import RollingNumber from "@/components/ds/RollingNumber";
 import Avatar from "@/components/site/Avatar";
 import { FeedbackDialog } from "@/components/site/FeedbackLink";
-import { useExperienceMotion } from "@/components/experience/MotionProvider";
 import { useHallFinderOn } from "@/components/hall-finder/useHallFinderOn";
 import css from "@/components/site/HeaderMenus.module.css";
 
@@ -19,7 +18,7 @@ import css from "@/components/site/HeaderMenus.module.css";
  * the account capsule (designs left on a scrap of tape, then the avatar); in the
  * planner header, avatar + @username + chevron. Either opens the same menu: who you
  * are, designs left on a strip of tape (with Recharge), your rooms, account and billing,
- * help, feedback and the Motion switch, then Log out with the legal links. Closes on
+ * help and feedback, then Log out with the legal links. Closes on
  * outside click, Escape, and route change.
  */
 export default function ProfileMenu({
@@ -37,7 +36,6 @@ export default function ProfileMenu({
   const [open, setOpen] = useState(false);
   const [loggingOut, setLoggingOut] = useState(false);
   const [feedback, setFeedback] = useState(false);
-  const { paused, toggle: toggleMotion } = useExperienceMotion();
   const hallFinder = useHallFinderOn();
   const rootRef = useRef<HTMLDivElement>(null);
   const router = useRouter();
@@ -233,13 +231,6 @@ export default function ProfileMenu({
               className={css.item}
             >
               Send feedback
-            </button>
-            <button type="button" role="menuitemcheckbox" aria-checked={!paused} onClick={toggleMotion} className={`${css.item} ${css.motionItem}`}>
-              <span className={css.motionText}>
-                Motion
-                <span>Animations across the site</span>
-              </span>
-              <span className={css.switch} aria-hidden="true" />
             </button>
           </div>
 
