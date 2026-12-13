@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import { pageMetadata } from "@/lib/seo";
+import { pageMetadata, softwareApplicationJsonLd } from "@/lib/seo";
 import PlannerShell from "@/components/plan-steps/PlannerShell";
+import JsonLd from "@/components/site/JsonLd";
 
 export const metadata: Metadata = {
   ...pageMetadata({
@@ -17,8 +18,14 @@ export const metadata: Metadata = {
 /**
  * School → Room → Vibe → Budget get the planner app bar and <main>
  * (PlannerShell). /plan/result and /plan/draw/** render their own chrome,
- * so the shell passes them through bare.
+ * so the shell passes them through bare. Every page under /plan is the planner
+ * itself, so each carries its WebApplication node (url /plan, @id /#app).
  */
 export default function PlanLayout({ children }: { children: React.ReactNode }) {
-  return <PlannerShell>{children}</PlannerShell>;
+  return (
+    <>
+      <JsonLd data={softwareApplicationJsonLd()} />
+      <PlannerShell>{children}</PlannerShell>
+    </>
+  );
 }
