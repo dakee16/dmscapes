@@ -6,7 +6,7 @@ import BlogBrowser from "@/components/blog/BlogBrowser";
 import { TOPICS, summarize } from "@/components/blog/topics";
 import { POSTS } from "@/content/blog";
 import { BLOG_BASE, BLOG_DESCRIPTION as DESCRIPTION, isoDateTime } from "@/lib/blog";
-import { RSS_FEED } from "@/lib/seo";
+import { FOUNDER_AUTHOR, RSS_FEED, SITE_URL } from "@/lib/seo";
 import css from "@/components/blog/Blog.module.css";
 
 export const metadata: Metadata = {
@@ -45,7 +45,12 @@ export default function BlogIndexPage() {
     name: "The dormscape Blog",
     description: DESCRIPTION,
     url: `${BLOG_BASE}/blog`,
-    publisher: { "@type": "Organization", name: "dormscape", url: BLOG_BASE },
+    inLanguage: "en-US",
+    // The newest post's date, as in the sitemap; the cards show each post's date.
+    dateModified: isoDateTime(POSTS.map((p) => p.updated ?? p.date).sort().at(-1) ?? ""),
+    author: FOUNDER_AUTHOR,
+    // The root layout puts the Organization node on every page.
+    publisher: { "@id": `${SITE_URL}/#organization` },
     blogPost: POSTS.map((p) => ({
       "@type": "BlogPosting",
       headline: p.title,
@@ -53,6 +58,7 @@ export default function BlogIndexPage() {
       url: `${BLOG_BASE}/blog/${p.slug}`,
       datePublished: isoDateTime(p.date),
       dateModified: isoDateTime(p.updated ?? p.date),
+      author: FOUNDER_AUTHOR,
     })),
   };
 
