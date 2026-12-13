@@ -197,10 +197,11 @@ export function webSiteJsonLd() {
 }
 
 /**
- * A guide or tool page as a dated WebPage written by the founder for dormscape, in one @graph
- * with the organization and site it belongs to, so the page read on its own
- * still says who made it and when it last changed. `name` is the page's visible
- * H1; dates are YYYY-MM-DD and must match the date shown on the page.
+ * A guide or tool page as a dated WebPage written by the founder for dormscape,
+ * so the page read on its own still says who made it and when it last changed
+ * (the organization and site it points at are on every page, from the root
+ * layout). `name` is the page's visible H1; dates are YYYY-MM-DD and must match
+ * the date shown on the page.
  */
 export function guidePageJsonLd({
   path,
@@ -235,8 +236,6 @@ export function guidePageJsonLd({
         isPartOf: { "@id": webSite["@id"] },
         ...(about ? { about } : {}),
       },
-      organization,
-      webSite,
     ],
   };
 }

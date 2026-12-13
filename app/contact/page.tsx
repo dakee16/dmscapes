@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { CONTACT_EMAIL, INSTAGRAM_URL, TIKTOK_URL, SITE_URL, absoluteUrl, organizationJsonLd, pageMetadata } from "@/lib/seo";
+import { CONTACT_EMAIL, INSTAGRAM_URL, TIKTOK_URL, SITE_URL, absoluteUrl, pageMetadata } from "@/lib/seo";
 import JsonLd from "@/components/site/JsonLd";
 import Link from "next/link";
 import PageShell from "@/components/ds/PageShell";
@@ -79,7 +79,6 @@ export default function ContactPage() {
             about: { "@id": `${SITE_URL}/#organization` },
             mainEntity: { "@id": `${SITE_URL}/#organization` },
           },
-          organizationJsonLd(),
         ]}
       />
       <PageHero

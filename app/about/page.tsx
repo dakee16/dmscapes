@@ -8,7 +8,7 @@ import { ArrowRight } from "@/components/ds/Icons";
 import PlanCta from "@/components/site/PlanCta";
 import BlindPlans from "@/components/about/BlindPlans";
 import JsonLd from "@/components/site/JsonLd";
-import { FOUNDER, absoluteUrl, founderJsonLd, organizationJsonLd, SITE_URL } from "@/lib/seo";
+import { FOUNDER, absoluteUrl, founderJsonLd, SITE_URL } from "@/lib/seo";
 import { SCHOOLS } from "@/lib/schools";
 import { STYLES } from "@/lib/styles";
 import css from "@/components/about/About.module.css";
@@ -77,7 +77,6 @@ export default function AboutPage() {
             about: { "@id": `${SITE_URL}/#organization` },
             mainEntity: { "@id": `${SITE_URL}/#organization` },
           },
-          organizationJsonLd(),
           founderJsonLd(),
         ]}
       />

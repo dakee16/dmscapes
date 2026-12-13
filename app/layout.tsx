@@ -6,6 +6,8 @@ import { UpgradeProvider } from "@/lib/upgrade-context";
 import CookieConsent from "@/components/site/CookieConsent";
 import GoogleAnalytics from "@/components/site/GoogleAnalytics";
 import RevealObserver from "@/components/ds/RevealObserver";
+import JsonLd from "@/components/site/JsonLd";
+import { organizationJsonLd, webSiteJsonLd } from "@/lib/seo";
 import { SEASON_ENABLED, SEASON_SCRIPT } from "@/lib/season";
 import { SALE_ENABLED, SALE_SCRIPT } from "@/lib/sale";
 import "./globals.css";
@@ -99,6 +101,8 @@ export default function RootLayout({
         {SALE_ENABLED && <script dangerouslySetInnerHTML={{ __html: SALE_SCRIPT }} />}
       </head>
       <body className="min-h-screen antialiased">
+        {/* Who publishes every page: the nodes that pages' publisher/isPartOf/@id references point at. */}
+        <JsonLd data={[organizationJsonLd(), webSiteJsonLd()]} />
         <MotionProvider>
           <CookieConsent />
           <GoogleAnalytics />

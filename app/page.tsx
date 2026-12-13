@@ -14,13 +14,7 @@ import Faq from "@/components/home/Faq";
 import Final from "@/components/home/Final";
 import Fx from "@/components/home/Fx";
 import "@/components/home/home.css";
-import {
-  pageMetadata,
-  organizationJsonLd,
-  webSiteJsonLd,
-  softwareApplicationJsonLd,
-  webPageJsonLd,
-} from "@/lib/seo";
+import { pageMetadata, softwareApplicationJsonLd, webPageJsonLd } from "@/lib/seo";
 import { SCHOOLS, getSchool } from "@/lib/schools";
 import { HALL_COUNT, LAYOUT_COUNT, SCHOOL_COUNT } from "@/lib/home-data";
 
@@ -46,8 +40,7 @@ export default function Home() {
     <div id="top" className="ds hm-root">
       <JsonLd
         data={[
-          organizationJsonLd(),
-          webSiteJsonLd(),
+          // Organization and WebSite come from the root layout, on every page.
           // The image search results should prefer for the homepage: the final
           // section's room-with-its-door-open (clearer as a small thumbnail than
           // the hero's room-over-plan). Social cards keep og.png.
