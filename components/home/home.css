@@ -504,6 +504,11 @@ html.q-js{scroll-behavior:auto!important}
 @media (min-width:901px){
   .pg-board{padding-top:0;margin-top:calc(-1 * var(--leak))}
 }
+/* Only the board card takes the pointer. On desktop the section reaches up into the hero further than the card
+   shows (the leak, plus 10vh while the rise below runs), and that empty strip sat over the hero's Lights switch,
+   the drag hint and the bottom of the room. Hit-testing follows the card's translate. */
+.pg-board,.pg-board .q-hb__boardw{pointer-events:none}
+.pg-board .q-hb__board{pointer-events:auto}
 /* Owner, Dec 12, after Spline's homepage: the board rises 10vh faster than the page and its lights come up
    (36% to full) as it scrolls in. A scroll-driven CSS animation of translate and opacity, so it runs on the
    compositor with no script. Desktop: it peeks --leak into the hero on load (owner: the caption and the card's top
