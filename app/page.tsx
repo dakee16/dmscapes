@@ -42,9 +42,9 @@ export default function Home() {
         data={[
           // Organization and WebSite come from the root layout, on every page.
           // The image search results should prefer for the homepage: the final
-          // section's room-with-its-door-open (clearer as a small thumbnail than
-          // the hero's room-over-plan). Social cards keep og.png.
-          webPageJsonLd({ path: "/", name: TITLE, image: { path: "/redesign/home-cta-room-door.jpg", width: 960, height: 1200 } }),
+          // section's sunlit empty room (a still photo on the page, clearer as a
+          // small thumbnail than the hero's live 3D room). Social cards keep og.png.
+          webPageJsonLd({ path: "/", name: TITLE, image: { path: "/home/cta-sunlit-1083.webp", width: 1083, height: 1452 } }),
           softwareApplicationJsonLd(),
         ]}
       />
