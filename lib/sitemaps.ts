@@ -17,7 +17,8 @@ import { HALL_FINDER_BUILT, hallFinderUpdated } from "@/lib/hall-finder-seo";
  * blog posts (and the blog index and FAQ from the newest post), and school and
  * hall pages from the date their room data was collected (lib/school-dates.json,
  * written by scripts/build-schools-index.mjs). Pages built from the whole
- * dataset (home, colleges, dorm room size) take the newest of those dates, and
+ * dataset (home, colleges, dorm room size) take the newest of those dates (home: or its
+ * redesign date in PAGE_UPDATED, whichever is later), and
  * the hand-written pages (planner, pricing, legal…) the dates in PAGE_UPDATED.
  * No changefreq or priority: Google and Bing ignore both.
  */
@@ -35,6 +36,8 @@ export const METHODOLOGY_UPDATED = "2026-11-03";
  * three legal pages match the "Last updated" date each one shows.
  */
 const PAGE_UPDATED: Record<string, string> = {
+  // The homepage also shows the dataset, so its lastmod is the later of this and the newest data date.
+  "/": "2026-12-12",
   "/plan": "2026-11-15",
   "/plan/draw": "2026-10-25",
   "/plan/draw/3d": "2026-10-31",
@@ -56,7 +59,7 @@ export function sitemapEntries(group: string): MetadataRoute.Sitemap {
   switch (group) {
     case "pages":
       return [
-        { url: `${BASE}/`, lastModified: NEWEST_DATA },
+        { url: `${BASE}/`, lastModified: [NEWEST_DATA ?? "", PAGE_UPDATED["/"]].sort().at(-1) },
         { url: `${BASE}/plan`, lastModified: PAGE_UPDATED["/plan"] },
         { url: `${BASE}/plan/draw`, lastModified: PAGE_UPDATED["/plan/draw"] },
         { url: `${BASE}/plan/draw/3d`, lastModified: PAGE_UPDATED["/plan/draw/3d"] },
