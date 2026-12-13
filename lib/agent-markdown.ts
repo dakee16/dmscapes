@@ -139,11 +139,12 @@ export function llmsFullTxt(): string {
 /** The homepage as Markdown: the hero's own words, then the same map as /llms.txt. */
 export function homeMarkdown(): string {
   return [
-    "# dormscape: your dorm, planned to the inch.",
+    // The homepage's own headline and lede (components/home/Hero.tsx), so agents read what people see.
+    "# Plan your dorm before you pack.",
     "",
     `> ${SITE_TAGLINE}`,
     "",
-    "Find your exact room, choose a style and set a budget. Get a layout that fits and a shoppable list, before move-in day.",
+    "Find your exact room, pick a vibe and a budget, and get a layout that fits plus a list you can shop.",
     "",
     "No account needed to explore. Saving is always free.",
     "",
