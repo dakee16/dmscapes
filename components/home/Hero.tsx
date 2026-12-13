@@ -78,6 +78,9 @@ export default function Hero({ schools, halls, layouts }: { schools: number; hal
   const ctrl = useRef<RoomController | null>(null);
   const [engine, setEngine] = useState(false);
   const [lights, setLights] = useState(true);
+  // The visitor's choice, read when the room (re)mounts: a click before the engine loads, or before the
+  // reduce-motion setting changes, must not be undone by the mount.
+  const lightsRef = useRef(true);
   const [ready, setReady] = useState(false);
   const [noGL, setNoGL] = useState(false);
   const still = useStillNow();
@@ -92,7 +95,7 @@ export default function Hero({ schools, halls, layouts }: { schools: number; hal
     return () => clearTimeout(t);
   }, []);
 
-  // Mount the room once the engine has loaded; remount when motion is switched off or on.
+  // Mount the room once the engine has loaded; remount when the reduce-motion setting changes.
   useEffect(() => {
     const el = canvas.current;
     if (!engine || !el || !window.DormscapeRoom) return;
@@ -113,7 +116,7 @@ export default function Hero({ schools, halls, layouts }: { schools: number; hal
     let c: RoomController;
     try {
       c = window.DormscapeRoom.mount(el, {
-        lights: true,
+        lights: lightsRef.current,
         maxDpr: 1.3,
         reducedMotion: still,
         holiday: seasonOn("holiday") ? HOLIDAY : false,
@@ -121,11 +124,11 @@ export default function Hero({ schools, halls, layouts }: { schools: number; hal
       });
     } catch (err) {
       console.warn("[dormscape hero] 3D unavailable, showing the poster:", err);
+      lightsRef.current = false;
       setNoGL(true); setLights(false); setReady(true);
       return;
     }
     ctrl.current = c;
-    setLights(true);
     const lost = () => setNoGL(true);
     el.addEventListener("webglcontextlost", lost);
 
@@ -170,7 +173,8 @@ export default function Hero({ schools, halls, layouts }: { schools: number; hal
   }, [engine, still]);
 
   const toggleLights = () => {
-    const on = !lights;
+    const on = !lightsRef.current;
+    lightsRef.current = on;
     setLights(on);
     ctrl.current?.setLights(on);
   };

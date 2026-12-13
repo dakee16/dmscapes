@@ -17,16 +17,14 @@ const ROOTS = {
 } as const;
 
 /**
- * useStill() with the right answer on the first client render too: the motion switch's saved choice
- * and the system setting are read straight away, so an effect never starts and then stops on load.
+ * useStill() with the right answer on the first client render too: the system setting is read straight
+ * away, so an effect never starts and then stops on load.
  * Only for effects; markup must keep using useStill() so hydration matches.
  */
 export function useStillNow() {
   const still = useStill();
   if (typeof window === "undefined" || still) return still;
-  let saved = false;
-  try { saved = localStorage.getItem("dormscape-motion-paused") === "true"; } catch { /* storage off */ }
-  return saved || matchMedia("(prefers-reduced-motion: reduce)").matches;
+  return matchMedia("(prefers-reduced-motion: reduce)").matches;
 }
 
 /** A small client island: runs one of ./effects on its server-rendered section, again when motion changes. */

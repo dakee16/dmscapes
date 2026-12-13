@@ -10,7 +10,7 @@ import {
 } from "framer-motion";
 import { usePathname } from "next/navigation";
 
-const MotionContext = createContext({ paused: false, toggle: () => {} });
+const MotionContext = createContext({ paused: false });
 export const useExperienceMotion = () => useContext(MotionContext);
 
 export default function MotionProvider({
@@ -20,20 +20,14 @@ export default function MotionProvider({
 }) {
   const reduced = useReducedMotion();
   const [hydrated, setHydrated] = useState(false);
-  const [choice, setChoice] = useState<boolean | null>(null);
   const pathname = usePathname();
-  const paused = choice ?? (hydrated && !!reduced);
+  // Decorative motion follows the device's reduce-motion setting; the site has no switch of its own.
+  const paused = hydrated && !!reduced;
   const { scrollYProgress } = useScroll();
   const progress = useSpring(scrollYProgress, { stiffness: 180, damping: 35 });
 
   useEffect(() => {
     setHydrated(true);
-    try {
-      const stored = localStorage.getItem("dormscape-motion-paused");
-      if (stored !== null) setChoice(stored === "true");
-    } catch {
-      /* Motion still works when storage is unavailable. */
-    }
   }, []);
 
   // A cross-page hash can arrive before Next's streamed section exists. Honor
@@ -74,20 +68,12 @@ export default function MotionProvider({
     };
   }, [pathname]);
 
-  function toggle() {
-    const next = !paused;
-    setChoice(next);
-    try {
-      localStorage.setItem("dormscape-motion-paused", String(next));
-    } catch {}
-  }
-
   const page =
     pathname === "/"
       ? "home"
       : pathname.split("/").filter(Boolean).slice(0, 2).join("-");
   return (
-    <MotionContext.Provider value={{ paused, toggle }}>
+    <MotionContext.Provider value={{ paused }}>
       <MotionConfig reducedMotion={paused ? "always" : "user"}>
         <div
           className={paused ? "dm-app ds-still" : "dm-app"}
@@ -109,26 +95,5 @@ export default function MotionProvider({
         </div>
       </MotionConfig>
     </MotionContext.Provider>
-  );
-}
-
-export function MotionToggle() {
-  const { paused, toggle } = useExperienceMotion();
-  return (
-    <button
-      type="button"
-      className="dm-motion-toggle"
-      onClick={toggle}
-      aria-pressed={paused}
-      aria-label={
-        paused ? "Resume decorative motion" : "Pause decorative motion"
-      }
-      title={paused ? "Resume motion" : "Pause motion"}
-    >
-      <span aria-hidden="true">{paused ? "▷" : "Ⅱ"}</span>
-      <span className="dm-motion-label">
-        {paused ? "Motion off" : "Motion on"}
-      </span>
-    </button>
   );
 }

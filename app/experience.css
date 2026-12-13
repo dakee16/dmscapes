@@ -1,5 +1,5 @@
 /* Legacy site chrome still in use after the redesign: skip link, scroll
-   progress line, motion toggle, save nudge and a few global defaults.
+   progress line, save nudge and a few global defaults.
    Everything else moved to app/ds.css and the component CSS modules. */
 :root {
   --dm-rule: rgba(23, 23, 43, 0.16);
@@ -46,36 +46,6 @@ body {
 }
 .dm-skip:focus {
   top: 12px;
-}
-.dm-motion-toggle {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  font-family: var(--ds-mono);
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  cursor: pointer;
-  color: var(--color-ink-soft);
-  min-height: 36px;
-  min-width: 32px;
-  justify-content: center;
-}
-.dm-motion-toggle > span:first-child {
-  font-size: 19px;
-}
-.dm-motion-label {
-  display: none;
-}
-@media (min-width: 1600px) {
-.dm-motion-label {
-    display: inline;
-  }
-}
-@media (max-width: 480px) {
-.dm-motion-toggle {
-    min-width: 24px;
-  }
 }
 .dm-app[data-motion="paused"] section {
   animation: none !important;

@@ -8,7 +8,6 @@ import { fmtDate, oauthLabel } from "@/components/account/AccountUI";
 import { useAuth } from "@/lib/auth-context";
 import { getBrowserClient } from "@/lib/supabase-browser";
 import { passwordMeetsPolicy } from "@/lib/password";
-import { useExperienceMotion } from "@/components/experience/MotionProvider";
 import PasswordChecklist from "@/components/auth/PasswordChecklist";
 import DeleteAccountSection from "@/components/account/DeleteAccountSection";
 import ProfilePhoto, { PHOTO_HINT } from "@/components/account/ProfilePhoto";
@@ -25,7 +24,6 @@ type Field = "full_name" | "username" | "phone" | "email" | "password";
 export default function AccountSettingsPage() {
   const router = useRouter();
   const { user, profile, loading, openAuthModal, refreshProfile, signOut } = useAuth();
-  const { paused, toggle: toggleMotion } = useExperienceMotion();
   const guardedRef = useRef(false);
 
   // Access control: logged-out visitors go home and get the login prompt.
@@ -533,16 +531,6 @@ export default function AccountSettingsPage() {
                 value="Receipts, room invites and password resets"
                 helper="Needed to run your account."
                 action={<span className={`${c.chip} ${c.green}`}>Always on</span>}
-              />
-            </Card>
-
-            <Card id="prefs" title="Preferences" purpose="How the site looks and moves for you.">
-              <Row
-                label="Motion"
-                labelId="prefs-motion-label"
-                value="Animations across the site"
-                helper="Turn off for a still page. Your device's reduce-motion setting is respected either way."
-                action={<Switch on={!paused} labelledBy="prefs-motion-label" onToggle={toggleMotion} />}
               />
             </Card>
 

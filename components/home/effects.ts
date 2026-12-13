@@ -1,6 +1,6 @@
 // The homepage's moving parts (design-handoff/homepage-v26 SPEC §2), ported from the reference scripts
 // (reference/app.js, v4.js, v6.js, v9.js, v13.js, v26.js) almost line for line. Each effect takes its
-// section's root and `still` (reduced motion or the motion switch) and returns a cleanup. They run from
+// section's root and `still` (reduced motion) and returns a cleanup. They run from
 // the small client islands in ./Fx.tsx; the markup itself is server-rendered.
 //
 // Scroll rules (SPEC §5): loops start and stop on IntersectionObserver; anything that follows the scroll
@@ -68,11 +68,16 @@ const blobOf = (url: string) => {
   return blobs.get(url)!;
 };
 type Vid = HTMLVideoElement & { _ld?: boolean };
+/** Phones, Save-Data and 2g/3g connections: take a video's small file (data-src-s) when it has one. */
+const lite = () => {
+  const c = (navigator as Navigator & { connection?: { saveData?: boolean; effectiveType?: string } }).connection;
+  return viewport().w <= 760 || !!c?.saveData || /[23]g$/.test(c?.effectiveType ?? "");
+};
 function loadVideo(v: Vid | null) {
   if (!v || v._ld || !v.dataset.src) return;
   v._ld = true;
   if (v.dataset.poster && !v.getAttribute("poster")) v.poster = v.dataset.poster;
-  blobOf(v.dataset.src).then((u) => { v.src = u; v.load(); });
+  blobOf((v.dataset.srcS && lite() && v.dataset.srcS) || v.dataset.src).then((u) => { v.src = u; v.load(); });
 }
 
 /* ================================================================================================
