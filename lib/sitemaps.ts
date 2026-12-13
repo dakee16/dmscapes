@@ -49,7 +49,8 @@ const PAGE_UPDATED: Record<string, string> = {
   "/cookies": "2026-11-02",
 };
 const schoolDate = (id: string): string | undefined => (SCHOOL_DATES as Record<string, string>)[id];
-const NEWEST_DATA = Object.values(SCHOOL_DATES as Record<string, string>).sort().at(-1);
+/** The newest school-data collection date: the date of the pages built from the whole dataset. */
+export const NEWEST_DATA = Object.values(SCHOOL_DATES as Record<string, string>).sort().at(-1);
 
 export function sitemapEntries(group: string): MetadataRoute.Sitemap {
   switch (group) {

@@ -10,16 +10,19 @@ import { ArrowRight } from "@/components/ds/Icons";
 import JsonLd from "@/components/site/JsonLd";
 import { SCHOOLS, publishedDimsCount } from "@/lib/schools";
 import { shortName, sortKey } from "@/lib/school-names";
-import { pageMetadata, breadcrumbJsonLd, itemListJsonLd } from "@/lib/seo";
+import { pageMetadata, breadcrumbJsonLd, dataPageJsonLd, itemListJsonLd } from "@/lib/seo";
+import { NEWEST_DATA } from "@/lib/sitemaps";
 import css from "@/components/colleges/Colleges.module.css";
 
 const DORM_COUNT = SCHOOLS.reduce((n, s) => n + s.dorms.length, 0);
 const ROOM_TYPES = SCHOOLS.reduce((n, s) => n + s.dorms.reduce((m, d) => m + d.rooms.length, 0), 0);
 const PUBLISHED = SCHOOLS.reduce((n, s) => n + publishedDimsCount(s), 0);
 
+const DESCRIPTION = `Browse ${SCHOOLS.length} colleges and ${DORM_COUNT} residence halls with dorm room dimensions preloaded. Pick your school and building, then plan your exact room free.`;
+
 export const metadata: Metadata = pageMetadata({
   title: "Dorm Room Dimensions by College",
-  description: `Browse ${SCHOOLS.length} colleges and ${DORM_COUNT} residence halls with dorm room dimensions preloaded. Pick your school and building, then plan your exact room free.`,
+  description: DESCRIPTION,
   path: "/colleges",
 });
 
@@ -48,6 +51,17 @@ export default function CollegesPage() {
     <PageShell navOverlay>
       <JsonLd
         data={[
+          // The index of every school page, dated by the newest room data (as in the sitemap); name is the H1.
+          {
+            ...dataPageJsonLd({
+              path: "/colleges",
+              name: "Find your campus.",
+              about: { "@type": "Thing", name: "Dorm room dimensions by college" },
+              dateModified: NEWEST_DATA,
+            }),
+            "@type": "CollectionPage",
+            description: DESCRIPTION,
+          },
           breadcrumbJsonLd(crumbs),
           itemListJsonLd(
             "Colleges with dorm room dimensions",
