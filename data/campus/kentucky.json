@@ -1,0 +1,1661 @@
+{
+ "collegeId": "kentucky",
+ "generatedAt": "2026-12-15T03:42:07.047Z",
+ "sources": [
+  {
+   "name": "© OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "license": "ODbL-1.0",
+   "use": "building names, footprints and entrances; the walking network",
+   "fetched": "2026-12-15"
+  },
+  {
+   "name": "UK Campus Housing (Wildcat Living): Residence Halls, Freshman and Sophomore and Above Room Types (halls marked + are primarily for sophomores and above; the rest also take first-year students)",
+   "url": "https://wildcatliving.uky.edu/residence-halls",
+   "use": "first-year and upper-year tags (each hall's yearSource)"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://wildcatliving.uky.edu/boyd-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://wildcatliving.uky.edu/university-flats-undergraduate-wing",
+   "use": "year tag"
+  },
+  {
+   "name": "Manual fixes from the dev review page",
+   "url": "data/campus/overrides/kentucky.json",
+   "use": "manual pins, year tags, place codes and aliases"
+  }
+ ],
+ "bounds": [
+  -84.51077,
+  38.01965,
+  -84.49785,
+  38.04264
+ ],
+ "halls": [
+  {
+   "dormId": "baldwin-hall",
+   "name": "Baldwin Hall",
+   "lng": -84.500554,
+   "lat": 38.029173,
+   "pin": "name",
+   "osm": "way/150159712",
+   "year": "any",
+   "yearSource": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types",
+   "near": {
+    "dining": {
+     "placeId": "the-90",
+     "minutes": 4.2
+    },
+    "gym": {
+     "placeId": "johnson-center",
+     "minutes": 4.5
+    },
+    "library": {
+     "placeId": "william-t-young-library",
+     "minutes": 5.7
+    }
+   }
+  },
+  {
+   "dormId": "ball-hall",
+   "name": "Ball Hall",
+   "lng": -84.499495,
+   "lat": 38.031448,
+   "pin": "name",
+   "osm": "way/398278294",
+   "year": "any",
+   "yearSource": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types",
+   "near": {
+    "dining": {
+     "placeId": "the-90",
+     "minutes": 4.2
+    },
+    "gym": {
+     "placeId": "johnson-center",
+     "minutes": 8.1
+    },
+    "library": {
+     "placeId": "william-t-young-library",
+     "minutes": 4.2
+    }
+   }
+  },
+  {
+   "dormId": "blazer-hall",
+   "name": "Blazer Hall",
+   "lng": -84.500554,
+   "lat": 38.041076,
+   "pin": "name",
+   "osm": "way/398278281",
+   "year": "any",
+   "yearSource": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types",
+   "near": {
+    "dining": {
+     "placeId": "gatton-student-center",
+     "minutes": 2.9
+    },
+    "gym": {
+     "placeId": "johnson-center",
+     "minutes": 23.3
+    },
+    "library": {
+     "placeId": "lucille-c-little-fine-arts-library",
+     "minutes": 6.8
+    }
+   }
+  },
+  {
+   "dormId": "boyd-hall",
+   "name": "Boyd Hall",
+   "lng": -84.501829,
+   "lat": 38.041869,
+   "pin": "name",
+   "osm": "way/398278285",
+   "year": "upper",
+   "yearSource": "https://wildcatliving.uky.edu/boyd-hall",
+   "near": {
+    "dining": {
+     "placeId": "gatton-student-center",
+     "minutes": 3.7
+    },
+    "gym": {
+     "placeId": "johnson-center",
+     "minutes": 25.1
+    },
+    "library": {
+     "placeId": "lucille-c-little-fine-arts-library",
+     "minutes": 8.6
+    }
+   }
+  },
+  {
+   "dormId": "chellgren-hall",
+   "name": "Chellgren Hall",
+   "lng": -84.500319,
+   "lat": 38.030948,
+   "pin": "name",
+   "osm": "way/398278296",
+   "year": "any",
+   "yearSource": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types",
+   "near": {
+    "dining": {
+     "placeId": "the-90",
+     "minutes": 4.2
+    },
+    "gym": {
+     "placeId": "johnson-center",
+     "minutes": 7.4
+    },
+    "library": {
+     "placeId": "william-t-young-library",
+     "minutes": 5.4
+    }
+   }
+  },
+  {
+   "dormId": "donovan-hall",
+   "name": "Donovan Hall",
+   "lng": -84.503894,
+   "lat": 38.031983,
+   "pin": "name",
+   "osm": "way/398278280",
+   "year": "any",
+   "yearSource": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types",
+   "near": {
+    "dining": {
+     "placeId": "the-90",
+     "minutes": 5.7
+    },
+    "gym": {
+     "placeId": "johnson-center",
+     "minutes": 8.1
+    },
+    "library": {
+     "placeId": "william-t-young-library",
+     "minutes": 3.6
+    }
+   }
+  },
+  {
+   "dormId": "haggin-hall",
+   "name": "Haggin Hall",
+   "lng": -84.504212,
+   "lat": 38.032685,
+   "pin": "name",
+   "osm": "way/398278283",
+   "year": "any",
+   "yearSource": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types",
+   "near": {
+    "dining": {
+     "placeId": "the-90",
+     "minutes": 5.3
+    },
+    "gym": {
+     "placeId": "johnson-center",
+     "minutes": 8.4
+    },
+    "library": {
+     "placeId": "william-t-young-library",
+     "minutes": 3.2
+    }
+   }
+  },
+  {
+   "dormId": "holmes-hall",
+   "name": "Holmes Hall",
+   "lng": -84.50293,
+   "lat": 38.04142,
+   "pin": "name",
+   "osm": "way/398278284",
+   "year": "any",
+   "yearSource": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types",
+   "near": {
+    "dining": {
+     "placeId": "gatton-student-center",
+     "minutes": 2.3
+    },
+    "gym": {
+     "placeId": "johnson-center",
+     "minutes": 23.3
+    },
+    "library": {
+     "placeId": "lucille-c-little-fine-arts-library",
+     "minutes": 7.1
+    }
+   }
+  },
+  {
+   "dormId": "ingels-hall",
+   "name": "Ingels Hall",
+   "lng": -84.501055,
+   "lat": 38.028498,
+   "pin": "name",
+   "osm": "way/150159811",
+   "year": "any",
+   "yearSource": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types",
+   "near": {
+    "dining": {
+     "placeId": "the-90",
+     "minutes": 5.1
+    },
+    "gym": {
+     "placeId": "johnson-center",
+     "minutes": 4
+    },
+    "library": {
+     "placeId": "william-t-young-library",
+     "minutes": 6.6
+    }
+   }
+  },
+  {
+   "dormId": "jewell-hall",
+   "name": "Jewell Hall",
+   "lng": -84.501415,
+   "lat": 38.04034,
+   "pin": "name",
+   "osm": "way/398278282",
+   "year": "any",
+   "yearSource": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types",
+   "near": {
+    "dining": {
+     "placeId": "gatton-student-center",
+     "minutes": 2.1
+    },
+    "gym": {
+     "placeId": "johnson-center",
+     "minutes": 21.8
+    },
+    "library": {
+     "placeId": "lucille-c-little-fine-arts-library",
+     "minutes": 5.3
+    }
+   }
+  },
+  {
+   "dormId": "kirwan-blanding-hall",
+   "name": "Kirwan-Blanding Hall",
+   "lng": -84.50136,
+   "lat": 38.029533,
+   "pin": "manual",
+   "osm": null,
+   "year": "any",
+   "yearSource": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types",
+   "near": {
+    "dining": {
+     "placeId": "the-90",
+     "minutes": 5.1
+    },
+    "gym": {
+     "placeId": "johnson-center",
+     "minutes": 3.6
+    },
+    "library": {
+     "placeId": "william-t-young-library",
+     "minutes": 6.6
+    }
+   }
+  },
+  {
+   "dormId": "lewis-hall",
+   "name": "Lewis Hall",
+   "lng": -84.502868,
+   "lat": 38.031514,
+   "pin": "name",
+   "osm": "relation/12486685",
+   "year": "any",
+   "yearSource": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types",
+   "near": {
+    "dining": {
+     "placeId": "the-90",
+     "minutes": 2.4
+    },
+    "gym": {
+     "placeId": "johnson-center",
+     "minutes": 5.7
+    },
+    "library": {
+     "placeId": "william-t-young-library",
+     "minutes": 2.2
+    }
+   }
+  },
+  {
+   "dormId": "lyman-t-johnson-hall",
+   "name": "Lyman T. Johnson Hall",
+   "lng": -84.503339,
+   "lat": 38.032378,
+   "pin": "name",
+   "osm": "way/398278286",
+   "year": "any",
+   "yearSource": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types",
+   "near": {
+    "dining": {
+     "placeId": "the-90",
+     "minutes": 5
+    },
+    "gym": {
+     "placeId": "johnson-center",
+     "minutes": 8.9
+    },
+    "library": {
+     "placeId": "william-t-young-library",
+     "minutes": 2.8
+    }
+   }
+  },
+  {
+   "dormId": "pigman-hall",
+   "name": "Pigman Hall",
+   "lng": -84.49889,
+   "lat": 38.030252,
+   "pin": "name",
+   "osm": "way/398278293",
+   "year": "any",
+   "yearSource": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types",
+   "near": {
+    "dining": {
+     "placeId": "the-90",
+     "minutes": 4.6
+    },
+    "gym": {
+     "placeId": "johnson-center",
+     "minutes": 7.8
+    },
+    "library": {
+     "placeId": "william-t-young-library",
+     "minutes": 5.1
+    }
+   }
+  },
+  {
+   "dormId": "roselle-hall",
+   "name": "Roselle Hall",
+   "lng": -84.502356,
+   "lat": 38.040705,
+   "pin": "name",
+   "osm": "way/150174030",
+   "year": "any",
+   "yearSource": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types",
+   "near": {
+    "dining": {
+     "placeId": "gatton-student-center",
+     "minutes": 1.3
+    },
+    "gym": {
+     "placeId": "johnson-center",
+     "minutes": 22.7
+    },
+    "library": {
+     "placeId": "lucille-c-little-fine-arts-library",
+     "minutes": 6.2
+    }
+   }
+  },
+  {
+   "dormId": "smith-hall",
+   "name": "Smith Hall",
+   "lng": -84.500709,
+   "lat": 38.03018,
+   "pin": "name",
+   "osm": "way/150159624",
+   "year": "any",
+   "yearSource": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types",
+   "near": {
+    "dining": {
+     "placeId": "the-90",
+     "minutes": 2.9
+    },
+    "gym": {
+     "placeId": "johnson-center",
+     "minutes": 4.9
+    },
+    "library": {
+     "placeId": "william-t-young-library",
+     "minutes": 4.5
+    }
+   }
+  },
+  {
+   "dormId": "university-flats",
+   "name": "University Flats (Undergraduate Wing)",
+   "lng": -84.504203,
+   "lat": 38.030102,
+   "pin": "name",
+   "osm": "way/398278292",
+   "year": "upper",
+   "yearSource": "https://wildcatliving.uky.edu/university-flats-undergraduate-wing",
+   "near": {
+    "dining": {
+     "placeId": "the-90",
+     "minutes": 5.2
+    },
+    "gym": {
+     "placeId": "johnson-center",
+     "minutes": 6.3
+    },
+    "library": {
+     "placeId": "william-t-young-library",
+     "minutes": 5
+    }
+   }
+  },
+  {
+   "dormId": "wildcat-coal-lodge",
+   "name": "Wildcat Coal Lodge",
+   "lng": -84.499261,
+   "lat": 38.038988,
+   "pin": "name",
+   "osm": "way/257127566",
+   "year": "any",
+   "yearSource": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types",
+   "near": {
+    "dining": {
+     "placeId": "gatton-student-center",
+     "minutes": 7.4
+    },
+    "gym": {
+     "placeId": "johnson-center",
+     "minutes": 21.3
+    },
+    "library": {
+     "placeId": "lucille-c-little-fine-arts-library",
+     "minutes": 7.5
+    }
+   }
+  },
+  {
+   "dormId": "woodland-glen-iv",
+   "name": "Woodland Glen IV",
+   "lng": -84.499763,
+   "lat": 38.028873,
+   "pin": "name",
+   "osm": "way/398278295",
+   "year": "any",
+   "yearSource": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types",
+   "near": {
+    "dining": {
+     "placeId": "the-90",
+     "minutes": 5.4
+    },
+    "gym": {
+     "placeId": "johnson-center",
+     "minutes": 6.9
+    },
+    "library": {
+     "placeId": "william-t-young-library",
+     "minutes": 6.8
+    }
+   }
+  },
+  {
+   "dormId": "woodland-glen-v",
+   "name": "Woodland Glen V",
+   "lng": -84.499907,
+   "lat": 38.029924,
+   "pin": "name",
+   "osm": "way/398278297",
+   "year": "any",
+   "yearSource": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types",
+   "near": {
+    "dining": {
+     "placeId": "the-90",
+     "minutes": 4.5
+    },
+    "gym": {
+     "placeId": "johnson-center",
+     "minutes": 7.2
+    },
+    "library": {
+     "placeId": "william-t-young-library",
+     "minutes": 5.4
+    }
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "gatton-student-center",
+   "name": "Gatton Student Center",
+   "short": "Gatton Student Center",
+   "kind": "dining",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.503231,
+   "lat": 38.039968,
+   "osm": "way/398278288"
+  },
+  {
+   "id": "johnson-center",
+   "name": "Johnson Center",
+   "short": "Johnson Center",
+   "kind": "gym",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.503932,
+   "lat": 38.027674,
+   "osm": "way/161734367"
+  },
+  {
+   "id": "william-t-young-library",
+   "name": "William T. Young Library",
+   "short": "William T. Young Library",
+   "kind": "library",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.50171,
+   "lat": 38.032884,
+   "osm": "way/23873603"
+  },
+  {
+   "id": "seaton-center",
+   "name": "Seaton Center",
+   "short": "Seaton Center",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.504586,
+   "lat": 38.028363,
+   "osm": "way/161734357"
+  },
+  {
+   "id": "ce-barnhart-building",
+   "name": "CE Barnhart Building",
+   "short": "CE Barnhart Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.509632,
+   "lat": 38.026836,
+   "osm": "way/402006390"
+  },
+  {
+   "id": "don-and-cathy-jacobs-science-building",
+   "name": "Don and Cathy Jacobs Science Building",
+   "short": "Don and Cathy Jacobs Science Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.505009,
+   "lat": 38.033393,
+   "osm": "way/398278278"
+  },
+  {
+   "id": "gatton-college-of-business",
+   "name": "Gatton College of Business",
+   "short": "Gatton College of Business",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.506395,
+   "lat": 38.038036,
+   "osm": "way/130061843"
+  },
+  {
+   "id": "singletary-center-for-the-arts",
+   "name": "Singletary Center for the Arts",
+   "short": "Singletary Center for the Arts",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.50122,
+   "lat": 38.037808,
+   "osm": "way/130061555"
+  },
+  {
+   "id": "chemistry-physics-chem-phys-building",
+   "name": "Chemistry Physics (Chem-Phys) Building",
+   "short": "Chemistry Physics (Chem-Phys) Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.503961,
+   "lat": 38.03564,
+   "osm": "way/23873425"
+  },
+  {
+   "id": "the-90",
+   "name": "The 90",
+   "short": "The 90",
+   "kind": "dining",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.502164,
+   "lat": 38.031049,
+   "osm": "way/398278290"
+  },
+  {
+   "id": "oswald-building",
+   "name": "Oswald Building",
+   "short": "Oswald Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.503696,
+   "lat": 38.024802,
+   "osm": "way/402007716"
+  },
+  {
+   "id": "taylor-education-building",
+   "name": "Taylor Education Building",
+   "short": "Taylor Education Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.507283,
+   "lat": 38.04067,
+   "osm": "way/262906987"
+  },
+  {
+   "id": "fine-arts",
+   "name": "Fine Arts",
+   "short": "Fine Arts",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.502066,
+   "lat": 38.036979,
+   "osm": "way/144057060"
+  },
+  {
+   "id": "gray-design-building",
+   "name": "Gray Design Building",
+   "short": "Gray Design Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.508789,
+   "lat": 38.042027,
+   "osm": "way/161732755"
+  },
+  {
+   "id": "uk-college-of-agriculture",
+   "name": "UK College of Agriculture",
+   "short": "UK College of Agriculture",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.509184,
+   "lat": 38.028724,
+   "osm": "way/175006141"
+  },
+  {
+   "id": "william-r-willard-medical-science",
+   "name": "William R. Willard (Medical Science)",
+   "short": "William R. Willard (Medical Science)",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.506688,
+   "lat": 38.030985,
+   "osm": "way/332010976"
+  },
+  {
+   "id": "healthy-kentucky-research-building",
+   "name": "Healthy Kentucky Research Building",
+   "short": "Healthy Kentucky Research Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.50982,
+   "lat": 38.034426,
+   "osm": "way/965505502"
+  },
+  {
+   "id": "uk-school-of-art-and-visual-studies-sa-vs",
+   "name": "UK School of Art & Visual Studies (SA/VS)",
+   "short": "UK School of Art & Visual Studies (SA/VS)",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.506606,
+   "lat": 38.042562,
+   "osm": "way/257471351"
+  },
+  {
+   "id": "college-of-pharmacy",
+   "name": "College of Pharmacy",
+   "short": "College of Pharmacy",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.509763,
+   "lat": 38.033661,
+   "osm": "way/162039207"
+  },
+  {
+   "id": "white-hall-classroom-building",
+   "name": "White Hall Classroom Building",
+   "short": "White Hall Classroom Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.503852,
+   "lat": 38.038062,
+   "osm": "way/23873595"
+  },
+  {
+   "id": "biomedical-biological-sciences-research-building",
+   "name": "Biomedical Biological Sciences Research Building",
+   "short": "Biomedical Biological Sciences Research Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.509043,
+   "lat": 38.034322,
+   "osm": "way/161734398"
+  },
+  {
+   "id": "gluck-equine-research-building",
+   "name": "Gluck Equine Research Building",
+   "short": "Gluck Equine Research Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.510769,
+   "lat": 38.025148,
+   "osm": "way/402006394"
+  },
+  {
+   "id": "wethington-building",
+   "name": "Wethington Building",
+   "short": "Wethington Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.508652,
+   "lat": 38.031956,
+   "osm": "way/173037386"
+  },
+  {
+   "id": "college-of-law",
+   "name": "College of Law",
+   "short": "College of Law",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.507231,
+   "lat": 38.036562,
+   "osm": "way/149763933"
+  },
+  {
+   "id": "margaret-i-king-library",
+   "name": "Margaret I King Library",
+   "short": "Margaret I King Library",
+   "kind": "library",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.503495,
+   "lat": 38.036815,
+   "osm": "way/149763936"
+  },
+  {
+   "id": "regulatory-services-building",
+   "name": "Regulatory Services Building",
+   "short": "Regulatory Services Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.509401,
+   "lat": 38.020532,
+   "osm": "way/366337862"
+  },
+  {
+   "id": "lancaster-aquatic-center",
+   "name": "Lancaster Aquatic Center",
+   "short": "Lancaster Aquatic Center",
+   "kind": "gym",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.504009,
+   "lat": 38.028582,
+   "osm": "way/161734394"
+  },
+  {
+   "id": "plant-sciences-building",
+   "name": "Plant Sciences building",
+   "short": "Plant Sciences building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.508646,
+   "lat": 38.026496,
+   "osm": "way/402006396"
+  },
+  {
+   "id": "mining-and-minerals-research-building",
+   "name": "Mining & Minerals Research Building",
+   "short": "Mining & Minerals Research Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.503206,
+   "lat": 38.034693,
+   "osm": "way/149763935"
+  },
+  {
+   "id": "funkhouser-building",
+   "name": "Funkhouser Building",
+   "short": "Funkhouser Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.505682,
+   "lat": 38.03576,
+   "osm": "way/162039225"
+  },
+  {
+   "id": "thomas-hunt-morgan-building",
+   "name": "Thomas Hunt Morgan Building",
+   "short": "Thomas Hunt Morgan Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.505941,
+   "lat": 38.033964,
+   "osm": "way/161734347"
+  },
+  {
+   "id": "boone-center",
+   "name": "Boone Center",
+   "short": "Boone Center",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.50268,
+   "lat": 38.035169,
+   "osm": "way/262872683"
+  },
+  {
+   "id": "academic-tech-building",
+   "name": "Academic Tech Building",
+   "short": "Academic Tech Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.502518,
+   "lat": 38.024421,
+   "osm": "way/402006272"
+  },
+  {
+   "id": "multidisciplinary-lab-3",
+   "name": "Multidisciplinary Lab #3",
+   "short": "Multidisciplinary Lab #3",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.50771,
+   "lat": 38.03447,
+   "osm": "way/257727297"
+  },
+  {
+   "id": "uk-college-of-nursing",
+   "name": "UK College of Nursing",
+   "short": "UK College of Nursing",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.507659,
+   "lat": 38.032669,
+   "osm": "way/173037390"
+  },
+  {
+   "id": "moloney-building",
+   "name": "Moloney Building",
+   "short": "Moloney Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.503773,
+   "lat": 38.025371,
+   "osm": "way/402006732"
+  },
+  {
+   "id": "scovell-hall",
+   "name": "Scovell Hall",
+   "short": "Scovell Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.507234,
+   "lat": 38.034952,
+   "osm": "way/162039224"
+  },
+  {
+   "id": "lucille-c-little-fine-arts-library",
+   "name": "Lucille C. Little Fine Arts Library",
+   "short": "Lucille C. Little Fine Arts Library",
+   "kind": "library",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.50295,
+   "lat": 38.037262,
+   "osm": "way/402327041"
+  },
+  {
+   "id": "anderson-tower",
+   "name": "Anderson Tower",
+   "short": "Anderson Tower",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.505678,
+   "lat": 38.037423,
+   "osm": "way/23873427"
+  },
+  {
+   "id": "astecc",
+   "name": "ASTeCC",
+   "short": "ASTeCC",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.505083,
+   "lat": 38.03677,
+   "osm": "way/162039215"
+  },
+  {
+   "id": "ralph-g-anderson-building",
+   "name": "Ralph G. Anderson Building",
+   "short": "Ralph G. Anderson Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.504775,
+   "lat": 38.037574,
+   "osm": "way/23873429"
+  },
+  {
+   "id": "barker-hall-and-buell-armory",
+   "name": "Barker Hall and Buell Armory",
+   "short": "Barker Hall and Buell Armory",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.504097,
+   "lat": 38.039415,
+   "osm": "way/402327014"
+  },
+  {
+   "id": "peter-b-bosomworth-health-sciences-research",
+   "name": "Peter B. Bosomworth Health Sciences Research",
+   "short": "Peter B. Bosomworth Health Sciences Research",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.505886,
+   "lat": 38.030723,
+   "osm": "way/332010981"
+  },
+  {
+   "id": "multidisciplinary-science-building",
+   "name": "Multidisciplinary Science Building",
+   "short": "Multidisciplinary Science Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.507082,
+   "lat": 38.033145,
+   "osm": "way/402327043"
+  },
+  {
+   "id": "mandrell-hall",
+   "name": "Mandrell Hall",
+   "short": "Mandrell Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.509353,
+   "lat": 38.037189,
+   "osm": "way/302972151"
+  },
+  {
+   "id": "dorothy-enslow-combs-cancer-research-building",
+   "name": "Dorothy Enslow Combs Cancer Research Building",
+   "short": "Dorothy Enslow Combs Cancer Research Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.505919,
+   "lat": 38.031775,
+   "osm": "way/375748170"
+  },
+  {
+   "id": "oliver-h-raymond-civil-engineering-buiding",
+   "name": "Oliver H. Raymond Civil Engineering Buiding",
+   "short": "Oliver H. Raymond Civil Engineering Buiding",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.505213,
+   "lat": 38.03718,
+   "osm": "way/23873431"
+  },
+  {
+   "id": "college-of-dentistry",
+   "name": "College of Dentistry",
+   "short": "College of Dentistry",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.506227,
+   "lat": 38.031297,
+   "osm": "way/332010979"
+  },
+  {
+   "id": "kastle-hall",
+   "name": "Kastle Hall",
+   "short": "Kastle Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.504775,
+   "lat": 38.036097,
+   "osm": "way/402327039"
+  },
+  {
+   "id": "reynolds-2",
+   "name": "Reynolds #2",
+   "short": "Reynolds #2",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.508565,
+   "lat": 38.042319,
+   "osm": "way/161732738"
+  },
+  {
+   "id": "james-f-hardymon-building",
+   "name": "James F. Hardymon building",
+   "short": "James F. Hardymon building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.497851,
+   "lat": 38.039765,
+   "osm": "way/161627589"
+  },
+  {
+   "id": "dickey-hall",
+   "name": "Dickey Hall",
+   "short": "Dickey Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.508083,
+   "lat": 38.040804,
+   "osm": "way/163057393"
+  },
+  {
+   "id": "patterson-office-tower",
+   "name": "Patterson Office Tower",
+   "short": "Patterson Office Tower",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.504214,
+   "lat": 38.038667,
+   "osm": "way/23873594"
+  },
+  {
+   "id": "crms",
+   "name": "CRMS",
+   "short": "CRMS",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.50548,
+   "lat": 38.037007,
+   "osm": "way/23873428"
+  },
+  {
+   "id": "agricultural-machine-research-lab",
+   "name": "Agricultural Machine Research Lab",
+   "short": "Agricultural Machine Research Lab",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.501739,
+   "lat": 38.020371,
+   "osm": "way/402006811"
+  },
+  {
+   "id": "thomas-poe-cooper-building",
+   "name": "Thomas Poe Cooper Building",
+   "short": "Thomas Poe Cooper Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.505826,
+   "lat": 38.032776,
+   "osm": "way/263279833"
+  },
+  {
+   "id": "patterson-hall",
+   "name": "Patterson Hall",
+   "short": "Patterson Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.502082,
+   "lat": 38.041503,
+   "osm": "way/327701766"
+  },
+  {
+   "id": "research-facility-1",
+   "name": "Research Facility #1",
+   "short": "Research Facility #1",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.507019,
+   "lat": 38.03558,
+   "osm": "way/162039204"
+  },
+  {
+   "id": "dimock-animal-pathology",
+   "name": "Dimock Animal Pathology",
+   "short": "Dimock Animal Pathology",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.5054,
+   "lat": 38.031275,
+   "osm": "way/375748171"
+  },
+  {
+   "id": "mcvey-hall",
+   "name": "McVey Hall",
+   "short": "McVey Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.50513,
+   "lat": 38.036438,
+   "osm": "way/23873432"
+  },
+  {
+   "id": "davis-marksbury-building",
+   "name": "Davis Marksbury Building",
+   "short": "Davis Marksbury Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.49835,
+   "lat": 38.039147,
+   "osm": "way/238005112"
+  },
+  {
+   "id": "pence-hall",
+   "name": "Pence Hall",
+   "short": "Pence Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.504091,
+   "lat": 38.036563,
+   "osm": "way/162039217"
+  },
+  {
+   "id": "environmental-quality-management",
+   "name": "Environmental Quality Management",
+   "short": "Environmental Quality Management",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.507909,
+   "lat": 38.027688,
+   "osm": "way/235818110"
+  },
+  {
+   "id": "college-of-medicine",
+   "name": "College of Medicine",
+   "short": "College of Medicine",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.510439,
+   "lat": 38.033349,
+   "osm": "way/173037392"
+  },
+  {
+   "id": "university-of-kentucky-its",
+   "name": "University of Kentucky ITS",
+   "short": "University of Kentucky ITS",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.507739,
+   "lat": 38.042641,
+   "osm": "way/161732767"
+  },
+  {
+   "id": "james-w-stuckert-career-center",
+   "name": "James W. Stuckert Career Center",
+   "short": "James W. Stuckert Career Center",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.500262,
+   "lat": 38.037132,
+   "osm": "way/264858321"
+  },
+  {
+   "id": "erikson-hall",
+   "name": "Erikson Hall",
+   "short": "Erikson Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.506426,
+   "lat": 38.03634,
+   "osm": "way/162039209"
+  },
+  {
+   "id": "slone-research-building",
+   "name": "Slone Research Building",
+   "short": "Slone Research Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.506364,
+   "lat": 38.035362,
+   "osm": "way/149763931"
+  },
+  {
+   "id": "grehan-journalism-building",
+   "name": "Grehan Journalism Building",
+   "short": "Grehan Journalism Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.50458,
+   "lat": 38.036825,
+   "osm": "way/162039223"
+  },
+  {
+   "id": "lafferty-hall",
+   "name": "Lafferty Hall",
+   "short": "Lafferty Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.503313,
+   "lat": 38.037642,
+   "osm": "way/402327040"
+  },
+  {
+   "id": "w-p-garrigus-building",
+   "name": "W. P. Garrigus Building",
+   "short": "W. P. Garrigus Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.508773,
+   "lat": 38.027998,
+   "osm": "way/175006142"
+  },
+  {
+   "id": "memorial-hall",
+   "name": "Memorial Hall",
+   "short": "Memorial Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.506434,
+   "lat": 38.036872,
+   "osm": "way/130062032"
+  },
+  {
+   "id": "bowman-hall",
+   "name": "Bowman Hall",
+   "short": "Bowman Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.505263,
+   "lat": 38.034698,
+   "osm": "way/162039208"
+  },
+  {
+   "id": "main-building",
+   "name": "Main Building",
+   "short": "Main Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.504888,
+   "lat": 38.038888,
+   "osm": "way/130061680"
+  },
+  {
+   "id": "college-of-medicine-learning-center",
+   "name": "College of Medicine Learning Center",
+   "short": "College of Medicine Learning Center",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.509998,
+   "lat": 38.033199,
+   "osm": "way/403419794"
+  },
+  {
+   "id": "king-alumni-house",
+   "name": "King Alumni House",
+   "short": "King Alumni House",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.499886,
+   "lat": 38.037412,
+   "osm": "way/264858322"
+  },
+  {
+   "id": "miller-hall",
+   "name": "Miller Hall",
+   "short": "Miller Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.504675,
+   "lat": 38.038011,
+   "osm": "way/402327042"
+  },
+  {
+   "id": "still-building",
+   "name": "Still Building",
+   "short": "Still Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.510135,
+   "lat": 38.026896,
+   "osm": "way/1541973570"
+  },
+  {
+   "id": "sturgill-building",
+   "name": "Sturgill Building",
+   "short": "Sturgill Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.501109,
+   "lat": 38.036592,
+   "osm": "way/264858319"
+  },
+  {
+   "id": "william-e-casiana-schmidt-vocal-arts-center",
+   "name": "William E. Casiana Schmidt Vocal Arts Center",
+   "short": "William E. Casiana Schmidt Vocal Arts Center",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.500538,
+   "lat": 38.036887,
+   "osm": "way/264858320"
+  },
+  {
+   "id": "communications-building",
+   "name": "Communications Building",
+   "short": "Communications Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.501473,
+   "lat": 38.019786,
+   "osm": "way/402006546"
+  },
+  {
+   "id": "bradley-hall",
+   "name": "Bradley Hall",
+   "short": "Bradley Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.504799,
+   "lat": 38.034678,
+   "osm": "way/149763934"
+  },
+  {
+   "id": "arts-metal-building",
+   "name": "Arts Metal Building",
+   "short": "Arts Metal Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.508117,
+   "lat": 38.041955,
+   "osm": "way/965518861"
+  },
+  {
+   "id": "breckinridge-hall",
+   "name": "Breckinridge Hall",
+   "short": "Breckinridge Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.505225,
+   "lat": 38.035051,
+   "osm": "way/162039214"
+  },
+  {
+   "id": "terrell-civil-engineering",
+   "name": "Terrell Civil Engineering",
+   "short": "Terrell Civil Engineering",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.506785,
+   "lat": 38.035896,
+   "osm": "way/402327015"
+  },
+  {
+   "id": "frazee-hall",
+   "name": "Frazee Hall",
+   "short": "Frazee Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.50416,
+   "lat": 38.040063,
+   "osm": "way/130063558"
+  },
+  {
+   "id": "kinkhead-hall",
+   "name": "Kinkhead Hall",
+   "short": "Kinkhead Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.504826,
+   "lat": 38.035004,
+   "osm": "way/162039222"
+  },
+  {
+   "id": "mineral-industries-building",
+   "name": "Mineral Industries Building",
+   "short": "Mineral Industries Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.506981,
+   "lat": 38.036163,
+   "osm": "way/162039211"
+  },
+  {
+   "id": "thomas-d-clark-building",
+   "name": "Thomas D. Clark Building",
+   "short": "Thomas D. Clark Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.508395,
+   "lat": 38.035782,
+   "osm": "way/307160101"
+  },
+  {
+   "id": "cooper-house",
+   "name": "Cooper House",
+   "short": "Cooper House",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.510445,
+   "lat": 38.027221,
+   "osm": "way/296886621"
+  },
+  {
+   "id": "commonwealth-house",
+   "name": "Commonwealth House",
+   "short": "Commonwealth House",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.498829,
+   "lat": 38.040573,
+   "osm": "way/262898048"
+  },
+  {
+   "id": "engineering-annex",
+   "name": "Engineering Annex",
+   "short": "Engineering Annex",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.504259,
+   "lat": 38.037108,
+   "osm": "way/23873430"
+  },
+  {
+   "id": "ezra-gillis-building",
+   "name": "Ezra Gillis Building",
+   "short": "Ezra Gillis Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.505432,
+   "lat": 38.038566,
+   "osm": "way/130684941"
+  },
+  {
+   "id": "bingham-davis-house",
+   "name": "Bingham Davis House",
+   "short": "Bingham Davis House",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.498896,
+   "lat": 38.040815,
+   "osm": "way/235891063"
+  },
+  {
+   "id": "environmental-health-and-sciences-building",
+   "name": "Environmental Health and Sciences Building",
+   "short": "Environmental Health and Sciences Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.498046,
+   "lat": 38.04014,
+   "osm": "way/262871944"
+  },
+  {
+   "id": "maturation-building",
+   "name": "Maturation Building",
+   "short": "Maturation Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.510713,
+   "lat": 38.026662,
+   "osm": "way/1541973569"
+  },
+  {
+   "id": "tobacco-research-laboratory",
+   "name": "Tobacco Research Laboratory",
+   "short": "Tobacco Research Laboratory",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.506195,
+   "lat": 38.034389,
+   "osm": "way/402327067"
+  },
+  {
+   "id": "raymond-betts-house",
+   "name": "Raymond Betts House",
+   "short": "Raymond Betts House",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.498557,
+   "lat": 38.040567,
+   "osm": "way/262898049"
+  },
+  {
+   "id": "the-appalachian-center",
+   "name": "The Appalachian Center",
+   "short": "The Appalachian Center",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.508326,
+   "lat": 38.036676,
+   "osm": "way/268823394"
+  },
+  {
+   "id": "small-animal-lab",
+   "name": "Small Animal Lab",
+   "short": "Small Animal Lab",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.506649,
+   "lat": 38.034004,
+   "osm": "way/402327017"
+  },
+  {
+   "id": "old-engineering-building",
+   "name": "Old Engineering Building",
+   "short": "Old Engineering Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.501204,
+   "lat": 38.037128,
+   "osm": "way/243447653"
+  },
+  {
+   "id": "university-of-kentucky-math-house",
+   "name": "University of Kentucky Math House",
+   "short": "University of Kentucky Math House",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.509116,
+   "lat": 38.036015,
+   "osm": "way/419731548"
+  },
+  {
+   "id": "birp-building",
+   "name": "BIRP Building",
+   "short": "BIRP Building",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -84.501,
+   "lat": 38.019647,
+   "osm": "way/402006549"
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "halls": {
+  "kirwan-blanding-hall": {
+   "pin": [
+    -84.50136,
+    38.029533
+   ]
+  }
+ },
+ "places": {
+  "agricultural-distribution-center": {
+   "hide": true
+  },
+  "alpha-chi-omega-sorority": {
+   "hide": true
+  },
+  "alpha-gamma-rho-fraternity": {
+   "hide": true
+  },
+  "alpha-phi-sorority": {
+   "hide": true
+  },
+  "american-cancer-society-hope-lodge": {
+   "hide": true
+  },
+  "american-cancer-society-hope-lodge-office-building": {
+   "hide": true
+  },
+  "beta-theta-pi-fraternity": {
+   "hide": true
+  },
+  "blazer-dining": {
+   "hide": true
+  },
+  "boone-tennis-center": {
+   "hide": true
+  },
+  "building-100": {
+   "hide": true
+  },
+  "building-200": {
+   "hide": true
+  },
+  "building-300": {
+   "hide": true
+  },
+  "building-400": {
+   "hide": true
+  },
+  "burley-tobacco-growers-cooperative-association": {
+   "hide": true
+  },
+  "child-development-center": {
+   "hide": true
+  },
+  "christian-student-fellowship-csf": {
+   "hide": true
+  },
+  "coffea-frozen-yogurt-ky-korner-liquor-store": {
+   "hide": true
+  },
+  "cooling-plant-2": {
+   "hide": true
+  },
+  "delta-gamma-sorority-house": {
+   "hide": true
+  },
+  "el-cid": {
+   "hide": true
+  },
+  "fire-station-6": {
+   "hide": true
+  },
+  "football-training-facility": {
+   "hide": true
+  },
+  "gatton-student-center": {
+   "kind": "dining"
+  },
+  "good-samaritan-hospital": {
+   "hide": true
+  },
+  "greg-page-food-store-and-laundry": {
+   "hide": true
+  },
+  "hitting-pavilion": {
+   "hide": true
+  },
+  "holy-spirit-parish-the-newman-center": {
+   "hide": true
+  },
+  "indoor-track-and-field": {
+   "hide": true
+  },
+  "k-club": {
+   "hide": true
+  },
+  "kappa-alpha-theta-sorority": {
+   "hide": true
+  },
+  "kappa-kappa-gamma-sorority-house": {
+   "hide": true
+  },
+  "kentucky-clinic": {
+   "hide": true
+  },
+  "kentucky-educational-television": {
+   "hide": true
+  },
+  "kentucky-humanities-council": {
+   "hide": true
+  },
+  "kentucky-proud-park": {
+   "hide": true
+  },
+  "markey-cancer-center": {
+   "hide": true
+  },
+  "marylou-whitney-and-john-hendrickson-cancer-facility-for-women": {
+   "hide": true
+  },
+  "max-kade-house-and-cultural-center": {
+   "hide": true
+  },
+  "maxwell-place": {
+   "hide": true
+  },
+  "medical-center-heating-and-cooling-plant": {
+   "hide": true
+  },
+  "medical-office-building": {
+   "hide": true
+  },
+  "memorial-coliseum": {
+   "hide": true
+  },
+  "new-farmhouse-fraternity": {
+   "hide": true
+  },
+  "nutter-field-house": {
+   "hide": true
+  },
+  "nutter-training-center": {
+   "hide": true
+  },
+  "off-the-hookah": {
+   "hide": true
+  },
+  "pavillion-h": {
+   "hide": true
+  },
+  "pavillion-ha": {
+   "hide": true
+  },
+  "peterson-service-building": {
+   "hide": true
+  },
+  "phi-kappa-tau-fraternity": {
+   "hide": true
+  },
+  "phi-mu": {
+   "hide": true
+  },
+  "pi-beta-phi": {
+   "hide": true
+  },
+  "professional-arts-building": {
+   "hide": true
+  },
+  "ronald-mcdonald-house": {
+   "hide": true
+  },
+  "royal-lexington": {
+   "hide": true
+  },
+  "shively-sports-center": {
+   "hide": true
+  },
+  "shriners-hospital-for-children": {
+   "hide": true
+  },
+  "sigma-alpha-epsilon-frat-house": {
+   "hide": true
+  },
+  "the-90": {
+   "kind": "dining"
+  },
+  "the-fishtank": {
+   "hide": true
+  },
+  "uk-athletics-soccer-softball-offices": {
+   "hide": true
+  },
+  "uk-hospital-pavilion-a": {
+   "hide": true
+  },
+  "uk-hospital-pavillion-h": {
+   "hide": true
+  },
+  "university-health-services": {
+   "hide": true
+  },
+  "va-troy-bowling-campus": {
+   "hide": true
+  },
+  "wassmer-park": {
+   "hide": true
+  },
+  "wesley-foundation": {
+   "hide": true
+  },
+  "woodland-early-learning-center": {
+   "hide": true
+  }
+ },
+ "notes": {
+  "kirwan-blanding-hall": "Kirwan-Blanding Hall opens in fall 2026 and isn't in OpenStreetMap yet. Pinned at the centre of its footprint on UK's own campus map (maps.uky.edu building layer UK_MAP_IDENTIFIER_Campus_dy/MapServer/0: 'Kirwan-Blanding Residence Hall', building 0169, 1140 University Dr), on the site of the former Kirwan-Blanding Complex east of the Lancaster Aquatic Center.",
+  "hidden places": "Hidden because no classes meet there: the Greek chapter houses; shops, bars and restaurants on the edge of campus (Coffea/KY Korner, Off the Hookah, El Cid, The Fishtank, Royal Lexington) and non-UK organisations (Burley Tobacco Growers Cooperative, KET, the Kentucky Humanities Council, Hope Lodge and its office, Ronald McDonald House, Fire Station 6, the Professional Arts Building, which UK's map lists as an affiliated building); churches and campus ministries (CSF, Wesley Foundation, the Newman Center); hospitals and clinics (Good Samaritan, UK Hospital Pavilions A, H and HA, Kentucky Clinic, Markey Cancer Center, the Whitney-Hendrickson Cancer Facility, the Medical Office Building, University Health Services, Shriners Hospitals for Children, the VA Troy Bowling Campus); graduate and family housing (Buildings 100-400 at 625 S. Limestone, which UK's map lists as graduate housing, the Max Kade German House, the Greg Page food store and laundry), Maxwell Place (the president's home) and two childcare centres; heating and cooling plants, the Peterson Service Building, the Agricultural Distribution Center and Wassmer Park; and varsity athletics venues (football training facility, Kentucky Proud Park and its hitting pavilion, Nutter Training Center and Field House, Shively Sports Center, the soccer/softball offices, K Club, the indoor track, Boone Tennis Center, Memorial Coliseum). The Johnson Center, Lancaster Aquatic Center and Seaton Center stay as the student gyms.",
+  "the-90": "The 90 is UK's main Central Campus dining facility (Wildcat Living's Residence Halls page: 'The 90 \u2013 our popular campus dining facility'); OSM tags it a university building, so the override makes it the dining place.",
+  "gatton-student-center": "The Gatton Student Center holds Champions Kitchen, the North Campus dining hall, so it counts as dining.",
+  "blazer-dining": "Hidden: UK's dining halls are Champions Kitchen in the Gatton Student Center and Social House at The 90 ('both of our all-you-care-to-eat dining halls', wildcatliving.uky.edu/prospective-students/parents-and-families/family-faq-dining); the old Blazer Dining building (UK building 0012, 343 S. Martin Luther King Blvd.) isn't one of them."
+ },
+ "detours": [
+  {
+   "pairs": [
+    "blazer-hall -> patterson-hall",
+    "jewell-hall -> patterson-hall"
+   ],
+   "maxRatio": 3.2,
+   "why": "OSM maps no door on Patterson Hall. Its centroid snaps to the footway on its south-west side, which runs down to the Avenue of Champions sidewalk by Roselle Hall and isn't joined to the Martin Luther King Blvd sidewalk on Patterson's east side. OSM maps crossings of MLK Blvd here only at Avenue of Champions and at East Maxwell Street, so walks from Blazer and Jewell halls (east of MLK) cross at Avenue of Champions and come back north past Roselle Hall (rendered from the OSM walk network, 2026-12-14)."
+  },
+  {
+   "pairs": [
+    "donovan-hall -> dimock-animal-pathology",
+    "lewis-hall -> dimock-animal-pathology",
+    "lyman-t-johnson-hall -> dimock-animal-pathology",
+    "donovan-hall -> peter-b-bosomworth-health-sciences-research"
+   ],
+   "maxRatio": 3.4,
+   "why": "OSM maps no door on Dimock Animal Pathology or the Bosomworth Health Sciences Research Building, and no crossing of University Drive between Huguelet Drive and UK Complex Drive. Their centroids snap to medical-campus footways reached from the service drive that runs north-west from Huguelet Drive to the Thomas Poe Cooper Building, so walks from Donovan, Lewis and Lyman T. Johnson halls cross Huguelet Drive by Haggin Hall, go up that drive and come back south past the Markey Cancer Center (rendered from the OSM walk network, 2026-12-14)."
+  },
+  {
+   "pairs": [
+    "university-flats -> dimock-animal-pathology",
+    "university-flats -> peter-b-bosomworth-health-sciences-research",
+    "university-flats -> college-of-dentistry",
+    "university-flats -> william-r-willard-medical-science",
+    "university-flats -> dorothy-enslow-combs-cancer-research-building",
+    "university-flats -> seaton-center",
+    "university-flats -> lancaster-aquatic-center",
+    "university-flats -> environmental-quality-management"
+   ],
+   "maxRatio": 4.6,
+   "why": "OSM maps no door on University Flats. Its centroid snaps to the footway on its east side, which leads north-east to the Huguelet Drive walks and round the parking lot east of the building, and isn't joined to the University Drive sidewalk and service drive along the building's west side. OSM maps no crossing of University Drive between Huguelet Drive and UK Complex Drive, so walks to the medical-campus buildings west of the road (Dimock, Bosomworth, Combs, Dentistry, Willard) go north-east first and cross at Huguelet Drive or come back down the service drive to UK Complex Drive; walks to the Seaton Center, the Lancaster Aquatic Center and Environmental Quality Management go round the parking lot or up to Huguelet Drive before heading south (rendered from the OSM walk network, 2026-12-14)."
+  },
+  {
+   "pairs": [
+    "wildcat-coal-lodge -> commonwealth-house",
+    "wildcat-coal-lodge -> raymond-betts-house"
+   ],
+   "maxRatio": 3.1,
+   "why": "OSM maps no door on Wildcat Coal Lodge, Commonwealth House or Raymond Betts House, and no walk through the parking lot between the lodge and the backs of the East Maxwell Street houses. Walks go out along College View Avenue to Rose Street, north-east to the Maxwell Street corner and back north-west along East Maxwell Street (rendered from the OSM walk network, 2026-12-14)."
+  },
+  {
+   "pairs": [
+    "donovan-hall -> the-90"
+   ],
+   "maxRatio": 2.7,
+   "why": "OSM maps no door on The 90. Its centroid snaps to the service drive on its south side, which is reached only from Hilltop Avenue east of the building, so the walk from Donovan Hall goes round to Hilltop Avenue and comes back in along the drive (rendered from the OSM walk network, 2026-12-14)."
+  }
+ ]
+}

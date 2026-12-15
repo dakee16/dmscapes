@@ -1,0 +1,106 @@
+{
+  "collegeId": "kentucky",
+  "area": {
+    "osm": "relation/4815526",
+    "bbox": [
+      38.0097,
+      -84.51523,
+      38.0437,
+      -84.49539
+    ],
+    "also": [
+      "way/257471351"
+    ]
+  },
+  "areaNote": "OSM's University of Kentucky multipolygon, relation/4815526 (amenity=university; about 38.0097-38.0437, -84.5152 to -84.4954, 6.6 km2), takes in UK's main Lexington campus: North Campus up to East Maxwell Street and the Good Samaritan Hospital block, Central Campus round the William T. Young Library, the medical campus west of University Drive, and South Campus past Kroger Field to the Arboretum. The bbox is the outline's extent. Every 2026-27 hall stands inside it, from Ingels Hall (about 38.0285) in the south to Boyd Hall (about 38.0422) in the north. Downtown Lexington and the shops and churches along South Limestone, Euclid Avenue and East Maxwell Street are outside the outline, so the build leaves them off. area.also adds one building, the UK School of Art & Visual Studies on Bolivar Street (way/257471351, College of Fine Arts studios and classrooms), just outside the outline's north-west edge. The William S. Webb Museum of Anthropology (1020A Export Street) and UK's farms and research stations away from Lexington's main campus are not on this map.",
+  "walkMarginM": 400,
+  "walkingSpeed": 1.35,
+  "codes": null,
+  "noCodes": "UK publishes no building-code list: the campus map's building layer (maps.uky.edu, ugisserver UK_MAP_IDENTIFIER_Campus_dy/MapServer/0, QL_AllBuildings, 923 buildings) has a Code_RegristrarCode field that is empty for every building, its building numbers aren't what class schedules show, and the myUK Schedule of Classes is not public (checked 2026-12-14)",
+  "housing": {
+    "title": "UK Campus Housing (Wildcat Living): Residence Halls, Freshman and Sophomore and Above Room Types (halls marked + are primarily for sophomores and above; the rest also take first-year students)",
+    "url": "https://wildcatliving.uky.edu/residence-halls"
+  },
+  "years": {
+    "baldwin-hall": {
+      "year": "any",
+      "source": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types"
+    },
+    "ball-hall": {
+      "year": "any",
+      "source": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types"
+    },
+    "blazer-hall": {
+      "year": "any",
+      "source": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types"
+    },
+    "boyd-hall": {
+      "year": "upper",
+      "source": "https://wildcatliving.uky.edu/boyd-hall"
+    },
+    "chellgren-hall": {
+      "year": "any",
+      "source": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types"
+    },
+    "donovan-hall": {
+      "year": "any",
+      "source": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types"
+    },
+    "haggin-hall": {
+      "year": "any",
+      "source": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types"
+    },
+    "holmes-hall": {
+      "year": "any",
+      "source": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types"
+    },
+    "ingels-hall": {
+      "year": "any",
+      "source": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types"
+    },
+    "jewell-hall": {
+      "year": "any",
+      "source": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types"
+    },
+    "kirwan-blanding-hall": {
+      "year": "any",
+      "source": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types"
+    },
+    "lewis-hall": {
+      "year": "any",
+      "source": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types"
+    },
+    "lyman-t-johnson-hall": {
+      "year": "any",
+      "source": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types"
+    },
+    "pigman-hall": {
+      "year": "any",
+      "source": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types"
+    },
+    "roselle-hall": {
+      "year": "any",
+      "source": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types"
+    },
+    "smith-hall": {
+      "year": "any",
+      "source": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types"
+    },
+    "university-flats": {
+      "year": "upper",
+      "source": "https://wildcatliving.uky.edu/university-flats-undergraduate-wing"
+    },
+    "wildcat-coal-lodge": {
+      "year": "any",
+      "source": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types"
+    },
+    "woodland-glen-iv": {
+      "year": "any",
+      "source": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types"
+    },
+    "woodland-glen-v": {
+      "year": "any",
+      "source": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types"
+    }
+  }
+}

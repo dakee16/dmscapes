@@ -1471,6 +1471,48 @@
       }
     ]
   },
+  "kentucky": {
+    "halls": 20,
+    "places": [
+      {
+        "placeId": "mcvey-hall",
+        "days": 21
+      },
+      {
+        "placeId": "erikson-hall",
+        "days": 10
+      },
+      {
+        "placeId": "anderson-tower",
+        "days": 21
+      },
+      {
+        "placeId": "breckinridge-hall",
+        "days": 10
+      },
+      {
+        "placeId": "lafferty-hall",
+        "days": 5
+      }
+    ],
+    "top": [
+      {
+        "dormId": "haggin-hall",
+        "name": "Haggin Hall",
+        "weekly": 174.2
+      },
+      {
+        "dormId": "lyman-t-johnson-hall",
+        "name": "Lyman T. Johnson Hall",
+        "weekly": 191.4
+      },
+      {
+        "dormId": "jewell-hall",
+        "name": "Jewell Hall",
+        "weekly": 196.6
+      }
+    ]
+  },
   "lsu": {
     "halls": 26,
     "places": [
