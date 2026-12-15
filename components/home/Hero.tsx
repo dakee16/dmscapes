@@ -24,6 +24,10 @@ type RoomEngine = {
       maxDpr: number;
       reducedMotion: boolean;
       holiday: { day: string; night: string } | false;
+      /** v27: folder of the room's photo textures; the room starts drawn and swaps each photo in as it loads. */
+      assets?: string;
+      /** The window view outside the holidays; defaults to assets + view-day|night.webp. */
+      view?: { day: string; night: string };
       onProgress?: (v: number) => void;
     },
   ): RoomController;
@@ -45,7 +49,7 @@ function Poster() {
     <picture>
       <source media="(min-width: 901px)" srcSet={desk} />
       <source media="(max-width: 900px)" srcSet={phone} />
-      <img {...rest} className="dh-poster" alt="A planned dorm double in 3D: two beds with storage drawers, a mini fridge and microwave under the window, string lights and an orange rug." />
+      <img {...rest} className="dh-poster" alt="A planned dorm double in 3D: two beds layered with pillows and throws, linen curtains, a mini fridge and microwave under the window, a fiddle-leaf fig, framed prints and string lights." />
     </picture>
   );
 }
@@ -120,6 +124,7 @@ export default function Hero({ schools, halls, layouts }: { schools: number; hal
         maxDpr: 1.3,
         reducedMotion: still,
         holiday: seasonOn("holiday") ? HOLIDAY : false,
+        assets: "/hero/room/",
         onProgress: (v) => progressTo(Math.round(v * 100)),
       });
     } catch (err) {
