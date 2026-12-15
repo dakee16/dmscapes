@@ -24,6 +24,10 @@ type RoomEngine = {
       maxDpr: number;
       reducedMotion: boolean;
       holiday: { day: string; night: string } | false;
+      /** v27: folder of the room's photo textures; the room starts drawn and swaps each photo in as it loads. */
+      assets?: string;
+      /** The window view outside the holidays; defaults to assets + view-day|night.webp. */
+      view?: { day: string; night: string };
       onProgress?: (v: number) => void;
     },
   ): RoomController;
@@ -120,6 +124,7 @@ export default function Hero({ schools, halls, layouts }: { schools: number; hal
         maxDpr: 1.3,
         reducedMotion: still,
         holiday: seasonOn("holiday") ? HOLIDAY : false,
+        assets: "/hero/room/",
         onProgress: (v) => progressTo(Math.round(v * 100)),
       });
     } catch (err) {
