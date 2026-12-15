@@ -1,0 +1,1928 @@
+{
+ "college_id": "kentucky",
+ "college_name": "University of Kentucky",
+ "city": "Lexington",
+ "state": "KY",
+ "aliases": [
+  "kentucky",
+  "university of kentucky",
+  "uk",
+  "uky",
+  "kentucky wildcats",
+  "uk lexington"
+ ],
+ "housing_url": "https://wildcatliving.uky.edu/residence-halls",
+ "data_collected": "2026-12-14",
+ "campus_notes": "Compiled 2026-12-14 from University of Kentucky Campus Housing (Wildcat Living, wildcatliving.uky.edu): the Residence Halls page and its 20 hall pages, the Freshman and Sophomore and Above Room Types pages, the Rates page, UK's room measurement sheets (Two Bedroom Suite, Two-Bedroom Suite / TRI-IT, Four Bedroom Suite/Apartment, 4-Person Suite White and Blue, the older 4 Person Suite sheet linked for Haggin, and the Wildcat Coal Lodge sheet), the 2026 What to Bring list and the 2026-2027 University Housing Community Standards; plus the UK Fire Marshal's on-campus housing fire and life safety policy. UK's Residence Halls page lists 20 undergraduate halls on its Lexington campus for 2026-27, all included: on North Campus, Blazer, Boyd+, Holmes, Jewell and Roselle Halls and the Wildcat Coal Lodge; on Central Campus, Baldwin, Ball, Chellgren, Donovan, Haggin, Ingels, Kirwan-Blanding (new for fall 2026), Lewis, Lyman T. Johnson, Pigman and Smith Halls, the University Flats undergraduate wing+ and Woodland Glen IV and V. Halls marked + are primarily reserved for sophomores and above; first-year students choose among the rest. Every hall is suite or apartment style, air-conditioned, with 24/7 front desks. Rooms are recorded per bedroom: suite bedrooms are the sizes UK draws on its measurement sheets, and the rest of each suite (bathroom, common area, kitchenette) is in the room notes. Medium confidence: the 4-person suite bedrooms in Donovan, Lyman T. Johnson and Haggin (UK labels the parts of an irregular room, read as one rectangle), Kirwan-Blanding's bedrooms (UK links the 2023 Two Bedroom Suite sheet, which predates the hall) and University Flats' apartment bedrooms (UK's suite sheets name University Flats but draw the suite's kitchenette). The Wildcat Coal Lodge 2-Bedroom Suite is UK's whole-suite size, flagged as a whole unit. Two room types have no UK size and use the site's estimate: Boyd's 2-Bedroom Deluxe Suite and the Wildcat Coal Lodge 2-Person Suite. Beds: full XL in the 2-bedroom and 4-bedroom suites, Kirwan-Blanding, University Flats and Haggin's 4-person suites; twin XL in Baldwin, Donovan, Ingels, Lyman T. Johnson, Roselle and Smith, in the Wildcat Coal Lodge, and in the bunked second bedroom of each 3-person suite. Left out: graduate and family housing (Greg Page Stadium View, LTS 625 South Limestone, LTS 633 Maxwelton Court, Shawneetown and the graduate wing of University Flats), Greek chapter houses and private off-campus housing.",
+ "dorms": [
+  {
+   "dorm_id": "baldwin-hall",
+   "dorm_name": "Baldwin Hall",
+   "hall_url": "https://wildcatliving.uky.edu/baldwin-hall",
+   "address": "701 Sports Center Drive, Lexington, KY 40526",
+   "campus_area": "Central Campus",
+   "air_conditioning": true,
+   "building_type": "Suites (4-person: two shared bedrooms and a bathroom)",
+   "population": 180,
+   "gender": "Co-ed",
+   "year_built": 2005,
+   "notes": "Opened in 2005 and named after Dale E. Baldwin, a former UK cheerleader. Three floors, 180 residents, co-ed, 24/7 front desk and visitation. Study areas, laundry, a kitchen and a multi-purpose room on each floor. Near The 90, William T. Young Library and the Johnson Center. Not open during breaks.",
+   "rooms": [
+    {
+     "room_type": "double_suite",
+     "room_type_official": "4-Person Suite White, shared bedroom",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 16.83,
+      "width_ft": 12.75,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL: 78\" x 36\" mattress (hall page)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "movable": true,
+       "notes": "Wardrobe 84\" x 36\" x 24\" (UK's sheet), with two drawers."
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-06/4PersonMeasurementSheet_White_0.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-06/4PersonMeasurementSheet_White_0.pdf",
+     "data_confidence": "high",
+     "notes": "Published: UK's 4-Person Suite White measurement sheet (Baldwin, Ingels, Smith, Roselle) draws each shared bedroom 12'9\" wide by 16'10\" deep, plus a 4'0\" bay with the vanity sink and storage (21'4\" overall). Two bedrooms share the bathroom between them. Per student: desk 3'6\" x 1'10\", twin XL bed frame, wardrobe 84\" x 36\" x 24\", 3-drawer dresser; window 5'0\" x 5'5\". UK's photos show these beds bunked or side by side."
+    }
+   ]
+  },
+  {
+   "dorm_id": "ball-hall",
+   "dorm_name": "Ball Hall",
+   "hall_url": "https://wildcatliving.uky.edu/ball-hall",
+   "address": "650 Woodland Ave., Lexington, KY 40526",
+   "campus_area": "Central Campus",
+   "air_conditioning": true,
+   "building_type": "Suites (2-bedroom and 3-person, 2-bedroom)",
+   "population": 409,
+   "gender": "Co-ed",
+   "year_built": 2015,
+   "notes": "Opened in 2015 on the former Cooperstown site; home of the Interprofessional Healthcare Residential Community (IHRC). Four floors, 409 residents, co-ed, granite countertops, study rooms on each floor, recreation room, community kitchen, covered bike parking. Not open during breaks.",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "2-Bedroom Suite, individual bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 11.08,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full XL: frame 7'0\" x 4'8\" (UK's measurement sheet); Full extra-long 80\" x 52\" mattress (hall page)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-03/2%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-03/2%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_confidence": "high",
+     "notes": "Published: UK's Two Bedroom Suite measurement sheet (Wildcat Living) draws each private bedroom 11'1\" deep by 9'2\" wide, with a 2'0\" closet bay (closet shelf 5'0\" x 2'0\") on top of that. The two bedrooms share a bathroom (4'4\" wide) and a 13'11\" x 7'11\" common area with a kitchenette, cafe table and microfridge. Furniture per student: desk 3'6\" x 1'10\", full XL bed frame 7'0\" x 4'8\", two stackable dressers 2'8\" x 1'6\"; window 5'0\" x 5'5\" (UK: not every window is the same size). The same bedroom is Bed A of UK's 3-Person, 2-Bedroom Suite (TRI-IT sheet), where the second bedroom has bunk beds."
+    },
+    {
+     "room_type": "double_suite",
+     "room_type_official": "3-Person, 2-Bedroom Suite, shared bedroom (bunk beds)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 11.08,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL bunk beds (UK's room-type pages); the What to Bring list puts the bunked bed on twin XL sheets."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-06/TRI-IT%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-06/TRI-IT%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_confidence": "high",
+     "notes": "Published: UK's Two-Bedroom Suite / TRI-IT measurement sheet uses the 2-bedroom suite plan: Bedroom B, 11'1\" deep by 9'2\" wide plus a 2'0\" closet bay, set up with bunk beds, two desks and two stackable dressers for Beds B and C. Bedroom A (Bed A) is a private bedroom with a full XL bed, the same size as the 2-Bedroom Suite bedroom. All three students share the bathroom and common area. UK's room-type pages list twin XL bunk beds here (the sheet's frame line repeats the 7'0\" x 4'8\" full XL frame)."
+    }
+   ]
+  },
+  {
+   "dorm_id": "blazer-hall",
+   "dorm_name": "Blazer Hall",
+   "hall_url": "https://wildcatliving.uky.edu/blazer-hall",
+   "address": "326 S. Martin Luther King Blvd., Lexington, KY 40526",
+   "campus_area": "North Campus",
+   "air_conditioning": true,
+   "building_type": "Suites (2-bedroom and 3-person, 2-bedroom) and 4-bedroom suites",
+   "population": 427,
+   "gender": "Co-ed",
+   "year_built": 2014,
+   "notes": "Opened in 2014 and named for Georgia Monroe Blazer; home of the International Village and the Audre Lorde Living Learning Program. Five floors, 427 residents, co-ed. Open during breaks (a break housing fee applies). The 4-Bedroom Suite has a living room and kitchenette.",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "2-Bedroom Suite, individual bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 11.08,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full XL: frame 7'0\" x 4'8\" (UK's measurement sheet); Full extra-long 80\" x 52\" mattress (hall page)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-03/2%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-03/2%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_confidence": "high",
+     "notes": "Published: UK's Two Bedroom Suite measurement sheet (Wildcat Living) draws each private bedroom 11'1\" deep by 9'2\" wide, with a 2'0\" closet bay (closet shelf 5'0\" x 2'0\") on top of that. The two bedrooms share a bathroom (4'4\" wide) and a 13'11\" x 7'11\" common area with a kitchenette, cafe table and microfridge. Furniture per student: desk 3'6\" x 1'10\", full XL bed frame 7'0\" x 4'8\", two stackable dressers 2'8\" x 1'6\"; window 5'0\" x 5'5\" (UK: not every window is the same size). The same bedroom is Bed A of UK's 3-Person, 2-Bedroom Suite (TRI-IT sheet), where the second bedroom has bunk beds."
+    },
+    {
+     "room_type": "double_suite",
+     "room_type_official": "3-Person, 2-Bedroom Suite, shared bedroom (bunk beds)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 11.08,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL bunk beds (UK's room-type pages); the What to Bring list puts the bunked bed on twin XL sheets."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-06/TRI-IT%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-06/TRI-IT%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_confidence": "high",
+     "notes": "Published: UK's Two-Bedroom Suite / TRI-IT measurement sheet uses the 2-bedroom suite plan: Bedroom B, 11'1\" deep by 9'2\" wide plus a 2'0\" closet bay, set up with bunk beds, two desks and two stackable dressers for Beds B and C. Bedroom A (Bed A) is a private bedroom with a full XL bed, the same size as the 2-Bedroom Suite bedroom. All three students share the bathroom and common area. UK's room-type pages list twin XL bunk beds here (the sheet's frame line repeats the 7'0\" x 4'8\" full XL frame)."
+    },
+    {
+     "room_type": "single_suite",
+     "room_type_official": "4-Bedroom Suite, individual bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 11,
+      "width_ft": 9,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full XL: frame 7'0\" x 4'8\" (UK's measurement sheet); Full extra-long 80\" x 52\" mattress (hall page)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-03/4%20Bedroom%20Suite%20and%20Apartment%20MeasurementSheet.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-03/4%20Bedroom%20Suite%20and%20Apartment%20MeasurementSheet.pdf",
+     "data_confidence": "high",
+     "notes": "Published: UK's Four Bedroom Suite/Apartment measurement sheet (Blazer Hall, Boyd Hall, University Flats) draws four private bedrooms 9'0\" wide by 11'0\" deep, each with a 2'4\" closet bay (closet shelf 5'0\" x 2'0\"), around a 10'0\" x 11'0\" living area, a 14'3\" kitchenette wall and two shared bathrooms. Desk 3'6\" x 1'10\", full XL bed frame 7'0\" x 4'8\", two stackable dressers; windows 5'0\" x 5'4\" or 3'5\" x 5'4\"."
+    }
+   ]
+  },
+  {
+   "dorm_id": "boyd-hall",
+   "dorm_name": "Boyd Hall",
+   "hall_url": "https://wildcatliving.uky.edu/boyd-hall",
+   "address": "329 S. Martin Luther King Blvd., Lexington, KY 40526",
+   "campus_area": "North Campus",
+   "air_conditioning": true,
+   "building_type": "Suites (2-bedroom, 2-bedroom deluxe and 4-bedroom)",
+   "population": 496,
+   "gender": "Co-ed",
+   "year_built": 2016,
+   "notes": "Opened in 2016 and named after Cleona Belle Matthews Boyd. Primarily reserved for sophomores, juniors and seniors (UK marks it Boyd Hall+); home of the Transfer Year Experience. Seven floors, 496 residents, co-ed, open during all academic recesses.",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "2-Bedroom Suite, individual bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 11.08,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full XL: frame 7'0\" x 4'8\" (UK's measurement sheet); Full extra-long 80\" x 52\" mattress (hall page)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-03/2%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-03/2%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_confidence": "high",
+     "notes": "Published: UK's Two Bedroom Suite measurement sheet (Wildcat Living) draws each private bedroom 11'1\" deep by 9'2\" wide, with a 2'0\" closet bay (closet shelf 5'0\" x 2'0\") on top of that. The two bedrooms share a bathroom (4'4\" wide) and a 13'11\" x 7'11\" common area with a kitchenette, cafe table and microfridge. Furniture per student: desk 3'6\" x 1'10\", full XL bed frame 7'0\" x 4'8\", two stackable dressers 2'8\" x 1'6\"; window 5'0\" x 5'5\" (UK: not every window is the same size)."
+    },
+    {
+     "room_type": "single_suite",
+     "room_type_official": "2-Bedroom Deluxe Suite, individual bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full XL: frame 7'0\" x 4'8\" (UK's measurement sheet); Full extra-long 80\" x 52\" mattress (hall page)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://wildcatliving.uky.edu/residence-halls/undergraduate-room-types",
+     "data_confidence": "low",
+     "notes": "Individual bedroom with a full XL bed, semi-private bathroom, granite countertops and a kitchenette (UK's Sophomore and Above Room Types page; a limited number). UK publishes no measurement sheet for this room type, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "single_suite",
+     "room_type_official": "4-Bedroom Suite, individual bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 11,
+      "width_ft": 9,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full XL: frame 7'0\" x 4'8\" (UK's measurement sheet); Full extra-long 80\" x 52\" mattress (hall page)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-03/4%20Bedroom%20Suite%20and%20Apartment%20MeasurementSheet.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-03/4%20Bedroom%20Suite%20and%20Apartment%20MeasurementSheet.pdf",
+     "data_confidence": "high",
+     "notes": "Published: UK's Four Bedroom Suite/Apartment measurement sheet (Blazer Hall, Boyd Hall, University Flats) draws four private bedrooms 9'0\" wide by 11'0\" deep, each with a 2'4\" closet bay (closet shelf 5'0\" x 2'0\"), around a 10'0\" x 11'0\" living area, a 14'3\" kitchenette wall and two shared bathrooms. Desk 3'6\" x 1'10\", full XL bed frame 7'0\" x 4'8\", two stackable dressers; windows 5'0\" x 5'4\" or 3'5\" x 5'4\"."
+    }
+   ]
+  },
+  {
+   "dorm_id": "chellgren-hall",
+   "dorm_name": "Chellgren Hall",
+   "hall_url": "https://wildcatliving.uky.edu/chellgren-hall",
+   "address": "720 Woodland Ave., Lexington, KY 40526",
+   "campus_area": "Central Campus",
+   "air_conditioning": true,
+   "building_type": "Suites (2-bedroom and 3-person, 2-bedroom)",
+   "population": 409,
+   "gender": "Co-ed",
+   "year_built": 2015,
+   "notes": "Opened in 2015 on the former Cooperstown site; home of the First-Generation Living Learning Community. Four floors, 409 residents, co-ed, granite countertops, study rooms on each floor, recreation room, community kitchen. Not open during breaks.",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "2-Bedroom Suite, individual bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 11.08,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full XL: frame 7'0\" x 4'8\" (UK's measurement sheet); Full extra-long 80\" x 52\" mattress (hall page)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-03/2%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-03/2%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_confidence": "high",
+     "notes": "Published: UK's Two Bedroom Suite measurement sheet (Wildcat Living) draws each private bedroom 11'1\" deep by 9'2\" wide, with a 2'0\" closet bay (closet shelf 5'0\" x 2'0\") on top of that. The two bedrooms share a bathroom (4'4\" wide) and a 13'11\" x 7'11\" common area with a kitchenette, cafe table and microfridge. Furniture per student: desk 3'6\" x 1'10\", full XL bed frame 7'0\" x 4'8\", two stackable dressers 2'8\" x 1'6\"; window 5'0\" x 5'5\" (UK: not every window is the same size). The same bedroom is Bed A of UK's 3-Person, 2-Bedroom Suite (TRI-IT sheet), where the second bedroom has bunk beds."
+    },
+    {
+     "room_type": "double_suite",
+     "room_type_official": "3-Person, 2-Bedroom Suite, shared bedroom (bunk beds)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 11.08,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL bunk beds (UK's room-type pages); the What to Bring list puts the bunked bed on twin XL sheets."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-06/TRI-IT%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-06/TRI-IT%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_confidence": "high",
+     "notes": "Published: UK's Two-Bedroom Suite / TRI-IT measurement sheet uses the 2-bedroom suite plan: Bedroom B, 11'1\" deep by 9'2\" wide plus a 2'0\" closet bay, set up with bunk beds, two desks and two stackable dressers for Beds B and C. Bedroom A (Bed A) is a private bedroom with a full XL bed, the same size as the 2-Bedroom Suite bedroom. All three students share the bathroom and common area. UK's room-type pages list twin XL bunk beds here (the sheet's frame line repeats the 7'0\" x 4'8\" full XL frame)."
+    }
+   ]
+  },
+  {
+   "dorm_id": "donovan-hall",
+   "dorm_name": "Donovan Hall",
+   "hall_url": "https://wildcatliving.uky.edu/donovan-hall",
+   "address": "361 Huguelet Drive, Lexington, KY 40526",
+   "campus_area": "Central Campus",
+   "air_conditioning": true,
+   "building_type": "Suites (4-person: two shared bedrooms and a bathroom)",
+   "population": 300,
+   "gender": "Co-ed",
+   "year_built": 2013,
+   "notes": "Opened in 2013 and named for Herman Lee Donovan, UK's fourth president. Four floors, 300 residents, co-ed; recreation room, community kitchen, two study rooms per floor, laundry, covered bike parking. Same 4-Person Suite Blue as Lyman T. Johnson Hall. Not open during breaks.",
+   "rooms": [
+    {
+     "room_type": "double_suite",
+     "room_type_official": "4-Person Suite Blue, shared bedroom",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 13.33,
+      "width_ft": 11.58,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL: 78\" x 36\" mattress (hall page)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-06/4PersonMeasurementSheet_Blue.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-06/4PersonMeasurementSheet_Blue.pdf",
+     "data_confidence": "medium",
+     "notes": "From UK's 4-Person Suite Blue measurement sheet (Donovan, Lyman T. Johnson): the bed-and-desk area of each shared bedroom is 11'7\" deep and 6'8\" + 6'8\" wide (the inner half sits in a window bay), read here as 13'4\" x 11'7\". Below it is a 9'4\" x 10'4\" bay of its own with two 5'2\" closets and a two-sink vanity, and the 8'6\" bathroom between the two bedrooms is shared by all four. UK labels the parts, not one bedroom size, so this reading is kept at medium confidence. Per student: desk 3'6\" x 1'10\", twin XL bed frame, 4-drawer dresser; microfridge per room; window 5'0\" x 5'5\"."
+    }
+   ]
+  },
+  {
+   "dorm_id": "haggin-hall",
+   "dorm_name": "Haggin Hall",
+   "hall_url": "https://wildcatliving.uky.edu/haggin-hall",
+   "address": "325 Huguelet Drive, Lexington, KY 40526",
+   "campus_area": "Central Campus",
+   "air_conditioning": true,
+   "building_type": "Suites (2-bedroom and 3-person, 2-bedroom) and 4-person suites",
+   "population": 396,
+   "gender": "Co-ed",
+   "year_built": 2014,
+   "notes": "Opened in 2014; with Lewis Hall, home of the Honors Residential Experience (HRE). Five floors, 396 residents, co-ed, granite countertops, study and recreation rooms on each floor. Its 4-Person Suite has full XL beds. Not open during breaks.",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "2-Bedroom Suite, individual bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 11.08,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full XL: frame 7'0\" x 4'8\" (UK's measurement sheet); Full extra-long 80\" x 52\" mattress (hall page)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-03/2%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-03/2%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_confidence": "high",
+     "notes": "Published: UK's Two Bedroom Suite measurement sheet (Wildcat Living) draws each private bedroom 11'1\" deep by 9'2\" wide, with a 2'0\" closet bay (closet shelf 5'0\" x 2'0\") on top of that. The two bedrooms share a bathroom (4'4\" wide) and a 13'11\" x 7'11\" common area with a kitchenette, cafe table and microfridge. Furniture per student: desk 3'6\" x 1'10\", full XL bed frame 7'0\" x 4'8\", two stackable dressers 2'8\" x 1'6\"; window 5'0\" x 5'5\" (UK: not every window is the same size). The same bedroom is Bed A of UK's 3-Person, 2-Bedroom Suite (TRI-IT sheet), where the second bedroom has bunk beds."
+    },
+    {
+     "room_type": "double_suite",
+     "room_type_official": "3-Person, 2-Bedroom Suite, shared bedroom (bunk beds)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 11.08,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL bunk beds (UK's room-type pages); the What to Bring list puts the bunked bed on twin XL sheets."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-06/TRI-IT%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-06/TRI-IT%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_confidence": "high",
+     "notes": "Published: UK's Two-Bedroom Suite / TRI-IT measurement sheet uses the 2-bedroom suite plan: Bedroom B, 11'1\" deep by 9'2\" wide plus a 2'0\" closet bay, set up with bunk beds, two desks and two stackable dressers for Beds B and C. Bedroom A (Bed A) is a private bedroom with a full XL bed, the same size as the 2-Bedroom Suite bedroom. All three students share the bathroom and common area. UK's room-type pages list twin XL bunk beds here (the sheet's frame line repeats the 7'0\" x 4'8\" full XL frame)."
+    },
+    {
+     "room_type": "double_suite",
+     "room_type_official": "4-Person Suite (Haggin), shared bedroom",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 13.42,
+      "width_ft": 11.58,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Full XL: frame 7'0\" x 4'8\" (UK's measurement sheet); Full extra-long 80\" x 52\" mattress (hall page)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-03/4PersonMeasurementSheet.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-03/4PersonMeasurementSheet.pdf",
+     "data_confidence": "medium",
+     "notes": "From UK's 4 Person Suite measurement sheet, which UK links for Haggin's 4-Person Suite: the bed-and-desk area of each shared bedroom is 11'7\" deep and 6'9\" + 6'8\" wide (the inner half sits in a window bay), read here as 13'5\" x 11'7\". Below it is a 9'4\" x 10'4\" bay with two 5'2\" closets and a vanity, and the 8'6\" bathroom between the two bedrooms is shared by all four. UK labels the parts, not one bedroom size, so this reading is kept at medium confidence. The sheet notes Haggin has full XL bed frames (7'0\" x 4'8\"); desk 3'6\" x 1'10\", two stackable dressers per student."
+    }
+   ]
+  },
+  {
+   "dorm_id": "holmes-hall",
+   "dorm_name": "Holmes Hall",
+   "hall_url": "https://wildcatliving.uky.edu/holmes-hall",
+   "address": "111 Avenue of Champions, Lexington, KY 40526",
+   "campus_area": "North Campus",
+   "air_conditioning": true,
+   "building_type": "Suites (2-bedroom and 3-person, 2-bedroom)",
+   "population": 645,
+   "gender": "Co-ed",
+   "year_built": 2016,
+   "notes": "Opened in 2016 and named after Sarah Bennett Holmes; home of the Creative Arts and the Leadership and Service communities. Seven floors, 645 residents, co-ed. Near the Gatton Student Center and downtown Lexington. Not open during breaks.",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "2-Bedroom Suite, individual bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 11.08,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full XL: frame 7'0\" x 4'8\" (UK's measurement sheet); Full extra-long 80\" x 52\" mattress (hall page)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-03/2%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-03/2%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_confidence": "high",
+     "notes": "Published: UK's Two Bedroom Suite measurement sheet (Wildcat Living) draws each private bedroom 11'1\" deep by 9'2\" wide, with a 2'0\" closet bay (closet shelf 5'0\" x 2'0\") on top of that. The two bedrooms share a bathroom (4'4\" wide) and a 13'11\" x 7'11\" common area with a kitchenette, cafe table and microfridge. Furniture per student: desk 3'6\" x 1'10\", full XL bed frame 7'0\" x 4'8\", two stackable dressers 2'8\" x 1'6\"; window 5'0\" x 5'5\" (UK: not every window is the same size). The same bedroom is Bed A of UK's 3-Person, 2-Bedroom Suite (TRI-IT sheet), where the second bedroom has bunk beds."
+    },
+    {
+     "room_type": "double_suite",
+     "room_type_official": "3-Person, 2-Bedroom Suite, shared bedroom (bunk beds)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 11.08,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL bunk beds (UK's room-type pages); the What to Bring list puts the bunked bed on twin XL sheets."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-06/TRI-IT%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-06/TRI-IT%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_confidence": "high",
+     "notes": "Published: UK's Two-Bedroom Suite / TRI-IT measurement sheet uses the 2-bedroom suite plan: Bedroom B, 11'1\" deep by 9'2\" wide plus a 2'0\" closet bay, set up with bunk beds, two desks and two stackable dressers for Beds B and C. Bedroom A (Bed A) is a private bedroom with a full XL bed, the same size as the 2-Bedroom Suite bedroom. All three students share the bathroom and common area. UK's room-type pages list twin XL bunk beds here (the sheet's frame line repeats the 7'0\" x 4'8\" full XL frame)."
+    }
+   ]
+  },
+  {
+   "dorm_id": "ingels-hall",
+   "dorm_name": "Ingels Hall",
+   "hall_url": "https://wildcatliving.uky.edu/ingels-hall",
+   "address": "705 Sports Center Drive, Lexington, KY 40526",
+   "campus_area": "Central Campus",
+   "air_conditioning": true,
+   "building_type": "Suites (4-person: two shared bedrooms and a bathroom)",
+   "population": 174,
+   "gender": "Co-ed",
+   "year_built": 2005,
+   "notes": "Opened in 2005 and named after Margaret Ingels, the first woman in the US to earn a graduate degree in mechanical engineering. Three floors, 174 residents, co-ed; study areas, laundry, a kitchen and a multi-purpose room on each floor. Not open during breaks.",
+   "rooms": [
+    {
+     "room_type": "double_suite",
+     "room_type_official": "4-Person Suite White, shared bedroom",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 16.83,
+      "width_ft": 12.75,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL: 78\" x 36\" mattress (hall page)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "movable": true,
+       "notes": "Wardrobe 84\" x 36\" x 24\" (UK's sheet), with two drawers."
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-06/4PersonMeasurementSheet_White_0.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-06/4PersonMeasurementSheet_White_0.pdf",
+     "data_confidence": "high",
+     "notes": "Published: UK's 4-Person Suite White measurement sheet (Baldwin, Ingels, Smith, Roselle) draws each shared bedroom 12'9\" wide by 16'10\" deep, plus a 4'0\" bay with the vanity sink and storage (21'4\" overall). Two bedrooms share the bathroom between them. Per student: desk 3'6\" x 1'10\", twin XL bed frame, wardrobe 84\" x 36\" x 24\", 3-drawer dresser; window 5'0\" x 5'5\". UK's photos show these beds bunked or side by side."
+    }
+   ]
+  },
+  {
+   "dorm_id": "jewell-hall",
+   "dorm_name": "Jewell Hall",
+   "hall_url": "https://wildcatliving.uky.edu/jewell-hall",
+   "address": "344 S. Martin Luther King Blvd., Lexington, KY 40526",
+   "campus_area": "North Campus",
+   "air_conditioning": true,
+   "building_type": "Suites (2-bedroom and 3-person, 2-bedroom)",
+   "population": 740,
+   "gender": "Co-ed",
+   "year_built": 2014,
+   "notes": "Opened in 2014 and named for Frances Jewell McVey; the only UK hall with a rooftop terrace. Home of the CI Connect Community and the Public Policy and Law LLP. Eight floors, 740 residents, co-ed, three recreation rooms. Not open during breaks.",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "2-Bedroom Suite, individual bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 11.08,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full XL: frame 7'0\" x 4'8\" (UK's measurement sheet); Full extra-long 80\" x 52\" mattress (hall page)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-03/2%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-03/2%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_confidence": "high",
+     "notes": "Published: UK's Two Bedroom Suite measurement sheet (Wildcat Living) draws each private bedroom 11'1\" deep by 9'2\" wide, with a 2'0\" closet bay (closet shelf 5'0\" x 2'0\") on top of that. The two bedrooms share a bathroom (4'4\" wide) and a 13'11\" x 7'11\" common area with a kitchenette, cafe table and microfridge. Furniture per student: desk 3'6\" x 1'10\", full XL bed frame 7'0\" x 4'8\", two stackable dressers 2'8\" x 1'6\"; window 5'0\" x 5'5\" (UK: not every window is the same size). The same bedroom is Bed A of UK's 3-Person, 2-Bedroom Suite (TRI-IT sheet), where the second bedroom has bunk beds."
+    },
+    {
+     "room_type": "double_suite",
+     "room_type_official": "3-Person, 2-Bedroom Suite, shared bedroom (bunk beds)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 11.08,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL bunk beds (UK's room-type pages); the What to Bring list puts the bunked bed on twin XL sheets."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-06/TRI-IT%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-06/TRI-IT%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_confidence": "high",
+     "notes": "Published: UK's Two-Bedroom Suite / TRI-IT measurement sheet uses the 2-bedroom suite plan: Bedroom B, 11'1\" deep by 9'2\" wide plus a 2'0\" closet bay, set up with bunk beds, two desks and two stackable dressers for Beds B and C. Bedroom A (Bed A) is a private bedroom with a full XL bed, the same size as the 2-Bedroom Suite bedroom. All three students share the bathroom and common area. UK's room-type pages list twin XL bunk beds here (the sheet's frame line repeats the 7'0\" x 4'8\" full XL frame)."
+    }
+   ]
+  },
+  {
+   "dorm_id": "kirwan-blanding-hall",
+   "dorm_name": "Kirwan-Blanding Hall",
+   "hall_url": "https://wildcatliving.uky.edu/kirwan-blanding-hall",
+   "address": "1140 University Drive, Lexington, KY 40526",
+   "campus_area": "Central Campus",
+   "air_conditioning": true,
+   "building_type": "Suites (2-bedroom)",
+   "population": 649,
+   "gender": "Co-ed",
+   "year_built": 2026,
+   "notes": "UK's newest hall, opening in fall 2026 on the site of the former Kirwan-Blanding Complex. Four floors, 649 residents, co-ed; 2-bedroom suites with individual bedrooms, full XL beds (Sealy mattresses), a community kitchen, laundry and study rooms on each floor, package lockers. Not open during breaks.",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "2-Bedroom Suite (Kirwan-Blanding), individual bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 11.08,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full XL: frame 7'0\" x 4'8\" (UK's measurement sheet); Full extra-long 80\" x 52\" mattress (hall page)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-03/2%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-03/2%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_confidence": "medium",
+     "notes": "UK's Kirwan-Blanding room type links the standard Two Bedroom Suite measurement sheet (\"View Room Dimensions: 2-Bedroom Suite\"): each private bedroom 11'1\" deep by 9'2\" wide plus a 2'0\" closet bay, two bedrooms sharing a bathroom and a common area. That sheet dates from 2023 and doesn't name this new hall, so the size is kept at medium confidence until UK publishes the hall's own plan."
+    }
+   ]
+  },
+  {
+   "dorm_id": "lewis-hall",
+   "dorm_name": "Lewis Hall",
+   "hall_url": "https://wildcatliving.uky.edu/lewis-hall",
+   "address": "1120 University Drive, Lexington, KY 40526",
+   "campus_area": "Central Campus",
+   "air_conditioning": true,
+   "building_type": "Suites (2-bedroom and 3-person, 2-bedroom)",
+   "population": 346,
+   "gender": "Co-ed",
+   "year_built": 2017,
+   "notes": "Opened in 2017 and named after Tom Lewis; houses the Lewis Honors College offices and, with Haggin Hall, the Honors Residential Experience. Five floors, 346 residents, co-ed, three recreation rooms. Not open during breaks.",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "2-Bedroom Suite, individual bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 11.08,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full XL: frame 7'0\" x 4'8\" (UK's measurement sheet); Full extra-long 80\" x 52\" mattress (hall page)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-03/2%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-03/2%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_confidence": "high",
+     "notes": "Published: UK's Two Bedroom Suite measurement sheet (Wildcat Living) draws each private bedroom 11'1\" deep by 9'2\" wide, with a 2'0\" closet bay (closet shelf 5'0\" x 2'0\") on top of that. The two bedrooms share a bathroom (4'4\" wide) and a 13'11\" x 7'11\" common area with a kitchenette, cafe table and microfridge. Furniture per student: desk 3'6\" x 1'10\", full XL bed frame 7'0\" x 4'8\", two stackable dressers 2'8\" x 1'6\"; window 5'0\" x 5'5\" (UK: not every window is the same size). The same bedroom is Bed A of UK's 3-Person, 2-Bedroom Suite (TRI-IT sheet), where the second bedroom has bunk beds."
+    },
+    {
+     "room_type": "double_suite",
+     "room_type_official": "3-Person, 2-Bedroom Suite, shared bedroom (bunk beds)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 11.08,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL bunk beds (UK's room-type pages); the What to Bring list puts the bunked bed on twin XL sheets."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-06/TRI-IT%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-06/TRI-IT%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_confidence": "high",
+     "notes": "Published: UK's Two-Bedroom Suite / TRI-IT measurement sheet uses the 2-bedroom suite plan: Bedroom B, 11'1\" deep by 9'2\" wide plus a 2'0\" closet bay, set up with bunk beds, two desks and two stackable dressers for Beds B and C. Bedroom A (Bed A) is a private bedroom with a full XL bed, the same size as the 2-Bedroom Suite bedroom. All three students share the bathroom and common area. UK's room-type pages list twin XL bunk beds here (the sheet's frame line repeats the 7'0\" x 4'8\" full XL frame)."
+    }
+   ]
+  },
+  {
+   "dorm_id": "lyman-t-johnson-hall",
+   "dorm_name": "Lyman T. Johnson Hall",
+   "hall_url": "https://wildcatliving.uky.edu/lyman-t-johnson",
+   "address": "340 Hilltop Ave., Lexington, KY 40526",
+   "campus_area": "Central Campus",
+   "air_conditioning": true,
+   "building_type": "Suites (4-person: two shared bedrooms and a bathroom)",
+   "population": 301,
+   "gender": "Co-ed",
+   "year_built": 2013,
+   "notes": "Opened in 2013 and named after Lyman T. Johnson, the first African American student to attend UK (mail goes to \"Johnson Hall\"). Four floors, 301 residents, co-ed; recreation room, community kitchen, two study rooms per floor. Same 4-Person Suite Blue as Donovan Hall. Not open during breaks.",
+   "rooms": [
+    {
+     "room_type": "double_suite",
+     "room_type_official": "4-Person Suite Blue, shared bedroom",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 13.33,
+      "width_ft": 11.58,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL: 78\" x 36\" mattress (hall page)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-06/4PersonMeasurementSheet_Blue.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-06/4PersonMeasurementSheet_Blue.pdf",
+     "data_confidence": "medium",
+     "notes": "From UK's 4-Person Suite Blue measurement sheet (Donovan, Lyman T. Johnson): the bed-and-desk area of each shared bedroom is 11'7\" deep and 6'8\" + 6'8\" wide (the inner half sits in a window bay), read here as 13'4\" x 11'7\". Below it is a 9'4\" x 10'4\" bay of its own with two 5'2\" closets and a two-sink vanity, and the 8'6\" bathroom between the two bedrooms is shared by all four. UK labels the parts, not one bedroom size, so this reading is kept at medium confidence. Per student: desk 3'6\" x 1'10\", twin XL bed frame, 4-drawer dresser; microfridge per room; window 5'0\" x 5'5\"."
+    }
+   ]
+  },
+  {
+   "dorm_id": "pigman-hall",
+   "dorm_name": "Pigman Hall",
+   "hall_url": "https://wildcatliving.uky.edu/pigman-hall",
+   "address": "685 Sports Center Drive, Lexington, KY 40526",
+   "campus_area": "Central Campus",
+   "air_conditioning": true,
+   "building_type": "Suites (2-bedroom and 3-person, 2-bedroom)",
+   "population": 782,
+   "gender": "Co-ed",
+   "year_built": 2015,
+   "notes": "Opened in 2015 on the former Cooperstown site and renamed in 2022 for Stan and Karen Pigman; home of the Engineering Living Learning Program. Five floors, 782 residents, co-ed. Not open during breaks.",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "2-Bedroom Suite, individual bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 11.08,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full XL: frame 7'0\" x 4'8\" (UK's measurement sheet); Full extra-long 80\" x 52\" mattress (hall page)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-03/2%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-03/2%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_confidence": "high",
+     "notes": "Published: UK's Two Bedroom Suite measurement sheet (Wildcat Living) draws each private bedroom 11'1\" deep by 9'2\" wide, with a 2'0\" closet bay (closet shelf 5'0\" x 2'0\") on top of that. The two bedrooms share a bathroom (4'4\" wide) and a 13'11\" x 7'11\" common area with a kitchenette, cafe table and microfridge. Furniture per student: desk 3'6\" x 1'10\", full XL bed frame 7'0\" x 4'8\", two stackable dressers 2'8\" x 1'6\"; window 5'0\" x 5'5\" (UK: not every window is the same size). The same bedroom is Bed A of UK's 3-Person, 2-Bedroom Suite (TRI-IT sheet), where the second bedroom has bunk beds."
+    },
+    {
+     "room_type": "double_suite",
+     "room_type_official": "3-Person, 2-Bedroom Suite, shared bedroom (bunk beds)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 11.08,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL bunk beds (UK's room-type pages); the What to Bring list puts the bunked bed on twin XL sheets."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-06/TRI-IT%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-06/TRI-IT%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_confidence": "high",
+     "notes": "Published: UK's Two-Bedroom Suite / TRI-IT measurement sheet uses the 2-bedroom suite plan: Bedroom B, 11'1\" deep by 9'2\" wide plus a 2'0\" closet bay, set up with bunk beds, two desks and two stackable dressers for Beds B and C. Bedroom A (Bed A) is a private bedroom with a full XL bed, the same size as the 2-Bedroom Suite bedroom. All three students share the bathroom and common area. UK's room-type pages list twin XL bunk beds here (the sheet's frame line repeats the 7'0\" x 4'8\" full XL frame)."
+    }
+   ]
+  },
+  {
+   "dorm_id": "roselle-hall",
+   "dorm_name": "Roselle Hall",
+   "hall_url": "https://wildcatliving.uky.edu/roselle-hall",
+   "address": "125 Avenue of Champions, Lexington, KY 40526",
+   "campus_area": "North Campus",
+   "air_conditioning": true,
+   "building_type": "Suites (4-person: two shared bedrooms and a bathroom)",
+   "population": 151,
+   "gender": "Co-ed",
+   "year_built": 2005,
+   "notes": "Opened in 2005 and named for David P. Roselle, UK's ninth president. Four floors, 151 residents, co-ed; study areas, laundry, a kitchen and a multi-purpose room on each floor. Near the Gatton Student Center. Not open during breaks.",
+   "rooms": [
+    {
+     "room_type": "double_suite",
+     "room_type_official": "4-Person Suite White, shared bedroom",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 16.83,
+      "width_ft": 12.75,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL: 78\" x 36\" mattress (hall page)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "movable": true,
+       "notes": "Wardrobe 84\" x 36\" x 24\" (UK's sheet), with two drawers."
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-06/4PersonMeasurementSheet_White_0.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-06/4PersonMeasurementSheet_White_0.pdf",
+     "data_confidence": "high",
+     "notes": "Published: UK's 4-Person Suite White measurement sheet (Baldwin, Ingels, Smith, Roselle) draws each shared bedroom 12'9\" wide by 16'10\" deep, plus a 4'0\" bay with the vanity sink and storage (21'4\" overall). Two bedrooms share the bathroom between them. Per student: desk 3'6\" x 1'10\", twin XL bed frame, wardrobe 84\" x 36\" x 24\", 3-drawer dresser; window 5'0\" x 5'5\". UK's photos show these beds bunked or side by side."
+    }
+   ]
+  },
+  {
+   "dorm_id": "smith-hall",
+   "dorm_name": "Smith Hall",
+   "hall_url": "https://wildcatliving.uky.edu/smith-hall",
+   "address": "740 Woodland Ave., Lexington, KY 40526",
+   "campus_area": "Central Campus",
+   "air_conditioning": true,
+   "building_type": "Suites (4-person: two shared bedrooms and a bathroom)",
+   "population": 181,
+   "gender": "Co-ed",
+   "year_built": 2005,
+   "notes": "Opened in 2005 and named after John T. Smith, the first African American to earn a PhD from UK. Three floors, 181 residents, co-ed. Open during breaks (a break housing fee applies).",
+   "rooms": [
+    {
+     "room_type": "double_suite",
+     "room_type_official": "4-Person Suite White, shared bedroom",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 16.83,
+      "width_ft": 12.75,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL: 78\" x 36\" mattress (hall page)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "movable": true,
+       "notes": "Wardrobe 84\" x 36\" x 24\" (UK's sheet), with two drawers."
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-06/4PersonMeasurementSheet_White_0.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-06/4PersonMeasurementSheet_White_0.pdf",
+     "data_confidence": "high",
+     "notes": "Published: UK's 4-Person Suite White measurement sheet (Baldwin, Ingels, Smith, Roselle) draws each shared bedroom 12'9\" wide by 16'10\" deep, plus a 4'0\" bay with the vanity sink and storage (21'4\" overall). Two bedrooms share the bathroom between them. Per student: desk 3'6\" x 1'10\", twin XL bed frame, wardrobe 84\" x 36\" x 24\", 3-drawer dresser; window 5'0\" x 5'5\". UK's photos show these beds bunked or side by side."
+    }
+   ]
+  },
+  {
+   "dorm_id": "university-flats",
+   "dorm_name": "University Flats (Undergraduate Wing)",
+   "hall_url": "https://wildcatliving.uky.edu/university-flats-undergraduate-wing",
+   "address": "1160 University Drive, Lexington, KY 40526",
+   "campus_area": "Central Campus",
+   "air_conditioning": true,
+   "building_type": "Apartments (2-bedroom and 4-bedroom)",
+   "population": 771,
+   "gender": "Co-ed",
+   "year_built": 2017,
+   "notes": "Opened in 2017. University Flats has two wings; this is the undergraduate wing, primarily reserved for sophomores and above (UK marks it University Flats Undergraduate Wing+). Apartments with individual bedrooms, a full kitchen, a furnished living room and an in-unit washer and dryer; no meal plan required. Seven floors, 771 residents in the building, co-ed, open during all academic recesses. The graduate wing is left out.",
+   "rooms": [
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "2-Bedroom Apartment, individual bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 11.08,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full XL: frame 7'0\" x 4'8\" (UK's measurement sheet); Full extra-long 80\" x 52\" mattress (hall page)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-03/2%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-03/2%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_confidence": "medium",
+     "notes": "UK's Two Bedroom Suite/Apartment measurement sheet names University Flats among its halls: each bedroom 11'1\" deep by 9'2\" wide plus a 2'0\" closet bay. The sheet draws the suite's kitchenette, while UK lists a living room, full kitchen and washer/dryer in these apartments, so the bedroom size is kept at medium confidence. A limited number are available."
+    },
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "4-Bedroom Apartment, individual bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 11,
+      "width_ft": 9,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full XL: frame 7'0\" x 4'8\" (UK's measurement sheet); Full extra-long 80\" x 52\" mattress (hall page)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-03/4%20Bedroom%20Suite%20and%20Apartment%20MeasurementSheet2.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-03/4%20Bedroom%20Suite%20and%20Apartment%20MeasurementSheet2.pdf",
+     "data_confidence": "medium",
+     "notes": "UK links its Four Bedroom Suite/Apartment measurement sheet for this room type: four private bedrooms 9'0\" wide by 11'0\" deep, each with a 2'4\" closet bay, two bathrooms and a 10'0\" x 11'0\" living area. The sheet is shared with Blazer and Boyd's suites and marks University Flats with an asterisk, so the size is kept at medium confidence; UK lists a full kitchen and washer/dryer in these apartments."
+    }
+   ]
+  },
+  {
+   "dorm_id": "wildcat-coal-lodge",
+   "dorm_name": "Wildcat Coal Lodge",
+   "hall_url": "https://wildcatliving.uky.edu/wildcat-coal-lodge",
+   "address": "318 College View Avenue, Lexington, KY 40526",
+   "campus_area": "North Campus",
+   "air_conditioning": true,
+   "building_type": "Suites (2-bedroom and 2-person)",
+   "population": 32,
+   "gender": "Men",
+   "year_built": 2012,
+   "notes": "The residence hall for the men's basketball team, opened in 2012 (replacing the Joe B. Hall Wildcat Lodge); UK lists it among its undergraduate halls with its own room types and rates. Three floors, 32 residents, all male, limited visitation, open during breaks (a break housing fee applies).",
+   "rooms": [
+    {
+     "room_type": "double_suite",
+     "room_type_official": "2-Bedroom Suite WCL (whole suite)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 21.83,
+      "width_ft": 17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL: 78\" x 36\" mattress (hall page)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2025-02/wcl-dimensions.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2025-02/wcl-dimensions.pdf",
+     "data_confidence": "high",
+     "notes": "Published: UK's Wildcat Coal Lodge 2-Bedroom Suite sheet measures the whole suite 17'0\" wide by 21'10\" long (7'5\" + 7'0\" + 7'5\"): two private bedrooms with twin XL beds at either end and a central bathroom with two vanity sinks. UK gives no size for each bedroom, so this is the whole suite for two students. Desk 3'6\" x 1'10\" and 4-drawer dresser per student.",
+     "dims_whole_unit": true
+    },
+    {
+     "room_type": "double_suite",
+     "room_type_official": "2-Person Suite, shared bedroom",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL: 78\" x 36\" mattress (hall page)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://wildcatliving.uky.edu/residence-halls/undergraduate-room-types",
+     "data_confidence": "low",
+     "notes": "Semi-private bedroom and semi-private bathroom with twin XL beds (UK's room-type pages; a limited number). UK publishes no measurement sheet for this room type, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "woodland-glen-iv",
+   "dorm_name": "Woodland Glen IV",
+   "hall_url": "https://wildcatliving.uky.edu/woodland-glen-iv",
+   "address": "703 Sports Center Drive, Lexington, KY 40526",
+   "campus_area": "Central Campus",
+   "air_conditioning": true,
+   "building_type": "Suites (2-bedroom and 3-person, 2-bedroom)",
+   "population": 578,
+   "gender": "Co-ed",
+   "year_built": 2015,
+   "notes": "Opened in 2015 on the former Cooperstown site; home of the Martin-Gatton CAFE (agriculture) Living Learning Program and UK's summer housing building. Seven floors, 578 residents, co-ed. Open during breaks (a break housing fee applies).",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "2-Bedroom Suite, individual bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 11.08,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full XL: frame 7'0\" x 4'8\" (UK's measurement sheet); Full extra-long 80\" x 52\" mattress (hall page)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-03/2%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-03/2%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_confidence": "high",
+     "notes": "Published: UK's Two Bedroom Suite measurement sheet (Wildcat Living) draws each private bedroom 11'1\" deep by 9'2\" wide, with a 2'0\" closet bay (closet shelf 5'0\" x 2'0\") on top of that. The two bedrooms share a bathroom (4'4\" wide) and a 13'11\" x 7'11\" common area with a kitchenette, cafe table and microfridge. Furniture per student: desk 3'6\" x 1'10\", full XL bed frame 7'0\" x 4'8\", two stackable dressers 2'8\" x 1'6\"; window 5'0\" x 5'5\" (UK: not every window is the same size). The same bedroom is Bed A of UK's 3-Person, 2-Bedroom Suite (TRI-IT sheet), where the second bedroom has bunk beds."
+    },
+    {
+     "room_type": "double_suite",
+     "room_type_official": "3-Person, 2-Bedroom Suite, shared bedroom (bunk beds)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 11.08,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL bunk beds (UK's room-type pages); the What to Bring list puts the bunked bed on twin XL sheets."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-06/TRI-IT%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-06/TRI-IT%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_confidence": "high",
+     "notes": "Published: UK's Two-Bedroom Suite / TRI-IT measurement sheet uses the 2-bedroom suite plan: Bedroom B, 11'1\" deep by 9'2\" wide plus a 2'0\" closet bay, set up with bunk beds, two desks and two stackable dressers for Beds B and C. Bedroom A (Bed A) is a private bedroom with a full XL bed, the same size as the 2-Bedroom Suite bedroom. All three students share the bathroom and common area. UK's room-type pages list twin XL bunk beds here (the sheet's frame line repeats the 7'0\" x 4'8\" full XL frame)."
+    }
+   ]
+  },
+  {
+   "dorm_id": "woodland-glen-v",
+   "dorm_name": "Woodland Glen V",
+   "hall_url": "https://wildcatliving.uky.edu/woodland-glen-v",
+   "address": "693 Sports Center Drive, Lexington, KY 40526",
+   "campus_area": "Central Campus",
+   "air_conditioning": true,
+   "building_type": "Suites (2-bedroom and 3-person, 2-bedroom)",
+   "population": 250,
+   "gender": "Co-ed",
+   "year_built": 2015,
+   "notes": "Opened in 2015 on the former Cooperstown site; houses the Interprofessional Healthcare Residential College (IHRC) community. Five floors, 250 residents, co-ed. Not open during breaks.",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "2-Bedroom Suite, individual bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 11.08,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Full XL: frame 7'0\" x 4'8\" (UK's measurement sheet); Full extra-long 80\" x 52\" mattress (hall page)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-03/2%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-03/2%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_confidence": "high",
+     "notes": "Published: UK's Two Bedroom Suite measurement sheet (Wildcat Living) draws each private bedroom 11'1\" deep by 9'2\" wide, with a 2'0\" closet bay (closet shelf 5'0\" x 2'0\") on top of that. The two bedrooms share a bathroom (4'4\" wide) and a 13'11\" x 7'11\" common area with a kitchenette, cafe table and microfridge. Furniture per student: desk 3'6\" x 1'10\", full XL bed frame 7'0\" x 4'8\", two stackable dressers 2'8\" x 1'6\"; window 5'0\" x 5'5\" (UK: not every window is the same size). The same bedroom is Bed A of UK's 3-Person, 2-Bedroom Suite (TRI-IT sheet), where the second bedroom has bunk beds."
+    },
+    {
+     "room_type": "double_suite",
+     "room_type_official": "3-Person, 2-Bedroom Suite, shared bedroom (bunk beds)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 11.08,
+      "width_ft": 9.17,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Twin XL bunk beds (UK's room-type pages); the What to Bring list puts the bunked bed on twin XL sheets."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 1.83,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://wildcatliving.uky.edu/sites/default/files/2023-06/TRI-IT%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_source": "https://wildcatliving.uky.edu/sites/default/files/2023-06/TRI-IT%20Bedroom%20Suite%20and%20Apartment%20Measurement%20Sheet.pdf",
+     "data_confidence": "high",
+     "notes": "Published: UK's Two-Bedroom Suite / TRI-IT measurement sheet uses the 2-bedroom suite plan: Bedroom B, 11'1\" deep by 9'2\" wide plus a 2'0\" closet bay, set up with bunk beds, two desks and two stackable dressers for Beds B and C. Bedroom A (Bed A) is a private bedroom with a full XL bed, the same size as the 2-Bedroom Suite bedroom. All three students share the bathroom and common area. UK's room-type pages list twin XL bunk beds here (the sheet's frame line repeats the 7'0\" x 4'8\" full XL frame)."
+    }
+   ]
+  }
+ ]
+}

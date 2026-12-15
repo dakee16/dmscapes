@@ -763,6 +763,35 @@
     }
    ]
   },
+  "kentucky": {
+   "loft": "no",
+   "bunk": "some",
+   "how": "Lofts are not allowed: building or bringing bed lofts into UK housing breaks the 2026-2027 University Housing Community Standards, and items used to loft a bed are on the What Not to Bring list. Some beds come bunked, such as the second bedroom of each 3-person, 2-bedroom suite (twin XL bunk beds), and debunking beds without authorization counts as an unauthorized room alteration.",
+   "own_loft_kits": "no",
+   "risers": "unknown",
+   "riser_max_in": null,
+   "bed_height_in": null,
+   "deadline": null,
+   "notes": "UK's lists don't mention bed risers. The UK Fire Marshal's policy for all on-campus housing caps an elevated bed at 66 inches to the top of the upper mattress and allows only study items (desk, computer, books) beneath it. Beds are full XL in Ball, Blazer, Boyd, Chellgren, Haggin, Holmes, Jewell, Kirwan-Blanding, Lewis, Pigman, University Flats and Woodland Glen IV and V, and twin XL in Baldwin, Donovan, Ingels, Lyman T. Johnson, Roselle and Smith and in bunked beds (What to Bring).",
+   "sources": [
+    {
+     "url": "https://wildcatliving.uky.edu/sites/default/files/2026-08/2026-2027-uhcs-final.pdf",
+     "title": "2026-2027 University Housing Community Standards | University of Kentucky Campus Housing"
+    },
+    {
+     "url": "https://wildcatliving.uky.edu/sites/default/files/2026-05/what_whatnot_2026.pdf",
+     "title": "What to Bring / What Not to Bring (2026) | University of Kentucky Campus Housing"
+    },
+    {
+     "url": "https://wildcatliving.uky.edu/residence-halls/freshman-room-types",
+     "title": "Freshman Room Types | Wildcat Living"
+    },
+    {
+     "url": "https://fire.uky.edu/sites/default/files/2026-03/fire-and-life-safety-policy.pdf",
+     "title": "On-Campus Residential and Student Housing Fire & Life Safety Policy | UK Fire Marshal"
+    }
+   ]
+  },
   "lsu": {
    "loft": "some",
    "bunk": "some",
