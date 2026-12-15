@@ -45,8 +45,7 @@ export default function Steps() {
               </button>
               <div className="q-ac__b" id="step-1-b">
                 <p className="q-ac__kk q-ac__in">
-                  <b>01</b>
-                  <span>/ 06</span>Hall Finder <em>New</em>
+                  Hall Finder <em>New</em>
                 </p>
                 <h3 className="q-ac__t q-ac__in">
                   Pick the hall closest to class.
@@ -108,8 +107,7 @@ export default function Steps() {
               </button>
               <div className="q-ac__b" id="step-2-b">
                 <p className="q-ac__kk q-ac__in">
-                  <b>02</b>
-                  <span>/ 06</span>Your exact room
+                  Your exact room
                 </p>
                 <h3 className="q-ac__t q-ac__in">
                   Know your room to the inch.
@@ -170,8 +168,7 @@ export default function Steps() {
               </button>
               <div className="q-ac__b" id="step-3-b">
                 <p className="q-ac__kk q-ac__in">
-                  <b>03</b>
-                  <span>/ 06</span>Vibe
+                  Vibe
                 </p>
                 <h3 className="q-ac__t q-ac__in">
                   Pick a vibe. We make it fit.
@@ -208,8 +205,7 @@ export default function Steps() {
               </button>
               <div className="q-ac__b" id="step-4-b">
                 <p className="q-ac__kk q-ac__in">
-                  <b>04</b>
-                  <span>/ 06</span>Budget
+                  Budget
                 </p>
                 <h3 className="q-ac__t q-ac__in">
                   See the total before anyone swipes.
@@ -246,8 +242,7 @@ export default function Steps() {
               </button>
               <div className="q-ac__b" id="step-5-b">
                 <p className="q-ac__kk q-ac__in">
-                  <b>05</b>
-                  <span>/ 06</span>Roommates · My Room
+                  Roommates · My Room
                 </p>
                 <h3 className="q-ac__t q-ac__in">
                   Split the room, not the fridge.
@@ -289,8 +284,7 @@ export default function Steps() {
               </button>
               <div className="q-ac__b" id="step-6-b">
                 <p className="q-ac__kk q-ac__in">
-                  <b>06</b>
-                  <span>/ 06</span>Final fit check
+                  Final fit check
                 </p>
                 <h3 className="q-ac__t q-ac__in">Fit first. Buy second.</h3>
                 <p className="q-ac__d q-ac__in">
