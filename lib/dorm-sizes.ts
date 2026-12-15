@@ -62,7 +62,7 @@ export function quantile(sorted: number[], p: number): number {
 /** A school-published size for a dorm room (same "published" rule as lib/room-preview). */
 export function isDormRoom(r: RoomSummary, hallName: string): boolean {
   // Singles, doubles and triples: quads are mostly whole suites.
-  if (!r.length_ft || !r.width_ft || r.dims_estimated || !r.occupants || r.occupants > 3) return false;
+  if (!r.length_ft || !r.width_ft || r.dims_estimated || r.dims_whole_unit || !r.occupants || r.occupants > 3) return false;
   if (/graduate|family/i.test(hallName)) return false;
   if (/studio|efficiency/i.test(`${r.type} ${r.label ?? ""}`)) return false;
   const sqft = r.sqft ?? Math.round(r.length_ft * r.width_ft);

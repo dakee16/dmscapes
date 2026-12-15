@@ -52,10 +52,11 @@ export type Placed = { key: string; hall: string; type: string; l: number; w: nu
 /** Up to a dozen distinct sizes (published, unless `keep` says otherwise), from the biggest down, for the one-scale wall. */
 export function scaleWall(school: SchoolSummary, keep: (r: RoomSummary) => boolean = isPublished): Placed[] {
   const seen = new Set<string>();
+  const fits = (r: RoomSummary) => keep(r) && !r.dims_whole_unit; // a whole suite isn't a room size
   const all: Placed[] = [];
   for (const d of school.dorms)
     for (const r of d.rooms) {
-      if (!keep(r)) continue;
+      if (!fits(r)) continue;
       const l = Math.max(r.length_ft!, r.width_ft!);
       const w = Math.min(r.length_ft!, r.width_ft!);
       const key = `${l.toFixed(1)}x${w.toFixed(1)}`;

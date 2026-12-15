@@ -104,6 +104,8 @@ export interface RoomSummary {
    * published by the school (see scripts/build-schools-index.mjs). Absent = real.
    */
   dims_estimated?: boolean;
+  /** True when the published size is a whole suite (bedrooms plus common area), not one room. */
+  dims_whole_unit?: boolean;
   closet: { width_ft: number; depth_ft: number; wall: string | null } | null;
 }
 

@@ -134,6 +134,8 @@ for (const s of sources) {
         // Present only when the size is a same-type estimate, so the UI can be
         // honest about it. Absent for published (real) dimensions.
         ...(est ? { dims_estimated: true } : {}),
+        // A published size that covers a whole suite: shown on its hall, left out of size comparisons.
+        ...(r.dims_whole_unit ? { dims_whole_unit: true } : {}),
         closet:
           closet.width_ft && closet.depth_ft
             ? { width_ft: closet.width_ft, depth_ft: closet.depth_ft, wall: closet.wall ?? null }
