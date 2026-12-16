@@ -163,14 +163,14 @@ export default function Footer() {
         </div>
       </div>
 
-      {/* The photo's top fades into the footer blue, so it needs no edge. */}
+      {/* The photo's top fades into the footer grey, so it needs no edge. */}
       <Image
         className={s.hall}
-        src="/footer/dormscape-footer-hall.webp"
+        src="/footer/dormscape-footer-hall-grey.webp"
         width={2880}
         height={1080}
         sizes="100vw"
-        alt="A blue residence hall in fog with hundreds of dark windows; one window glows yellow."
+        alt="A grey residence hall in fog with hundreds of dark windows; one window glows yellow."
       />
     </footer>
   );

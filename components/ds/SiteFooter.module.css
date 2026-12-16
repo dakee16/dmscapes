@@ -1,13 +1,14 @@
-/* Site footer: the blue footer (owner brief, Dec 16 2026). No yellow anywhere: the lit window
-   in the hall photo is the only warm colour. */
+/* Site footer (owner brief, Dec 16 2026; grey instead of blue the same day). No yellow anywhere:
+   the lit window in the hall photo is the only warm colour. */
 
 .footer[class] {
   position: relative;
-  background: #2b45f0;
+  /* --ds-muted, written out: the hall photo's top edge is graded to exactly this grey. */
+  background: #3a3a46;
   color: #fff;
   font-family: var(--ds-sans);
 }
-/* The site's blue focus ring disappears on this blue. */
+/* The site's blue focus ring is hard to see on this grey. */
 .footer[class] :focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
 
 .inner {
@@ -29,7 +30,7 @@
 .cart { flex: none; }
 .lines { margin: 0; display: flex; flex-direction: column; font-size: 32px; line-height: 38px; letter-spacing: -0.02em; }
 .l1 { font-weight: 700; color: #fff; }
-.l2 { font-weight: 500; color: #c9d2ff; }
+.l2 { font-weight: 500; color: #c8c8d0; }
 .btns { display: flex; flex-wrap: wrap; gap: 12px; }
 .primary,
 .secondary {
@@ -48,8 +49,8 @@
   transition: background-color 0.15s, border-color 0.15s;
 }
 .primary { background: #fff; color: #2b45f0; font-weight: 700; }
-.primary:hover { background: #e1e6ff; text-decoration: none; }
-.secondary { background: #1b30c2; border: 1px solid rgba(255, 255, 255, 0.35); color: #fff; font-weight: 600; }
+.primary:hover { background: #e6e6ea; text-decoration: none; }
+.secondary { background: #2c2c36; border: 1px solid rgba(255, 255, 255, 0.35); color: #fff; font-weight: 600; }
 .secondary:hover { border-color: #fff; text-decoration: none; }
 
 /* 2) and 4) dividers */
@@ -59,7 +60,8 @@
    the smaller floor only bites at 1200-1243px, so the row never wraps there. */
 .util { display: flex; justify-content: space-between; gap: 32px; }
 @media (min-width: 1200px) { .util { column-gap: 8px; } }
-.group { display: flex; flex-direction: column; gap: 12px; }
+/* flex-start: a pill narrower than its label keeps its own width instead of stretching to the label's. */
+.group { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
 .label {
   margin: 0;
   font-size: 12px;
@@ -118,7 +120,7 @@
   color: #fff;
 }
 .col ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; }
-.col a { color: #e1e6ff; font-size: 14px; line-height: 20px; text-decoration: none; }
+.col a { color: #e4e4ea; font-size: 14px; line-height: 20px; text-decoration: none; }
 .col a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 /* 6) Bottom bar */
@@ -137,7 +139,7 @@
 .mark :global(.ds-wordmark__dot) { background: #afbdff; }
 .mark :global(.ds-wordmark__plus) { color: #afbdff; }
 .mark :global(.ds-wordmark__pro) { background: #fff; color: #2b45f0; }
-.copy { margin: 0; font-size: 13px; color: #e1e6ff; }
+.copy { margin: 0; font-size: 13px; color: #e4e4ea; }
 .data {
   display: inline-flex;
   align-items: center;
@@ -151,7 +153,7 @@
 }
 .data:hover { text-decoration: underline; text-underline-offset: 3px; }
 
-/* 7) The hall photo: the bottom bar overlaps its top, which fades into the footer blue. */
+/* 7) The hall photo: the bottom bar overlaps its top, which fades into the footer grey. */
 .hall { display: block; width: 100%; height: auto; margin-top: max(-96px, -6.667vw); }
 
 /* Desktop: all six columns stay on one row. */
