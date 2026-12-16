@@ -1,182 +1,183 @@
-/* Site footer (design-handoff/designs/site/SiteFooter.dc.html) */
+/* Site footer (owner brief, Dec 16 2026; grey instead of blue the same day). No yellow anywhere:
+   the lit window in the hall photo is the only warm colour. */
 
 .footer[class] {
   position: relative;
-  background: var(--ds-ink);
-  color: #edebe4;
+  /* The hall photo's top edge is graded to exactly this grey: change both together. */
+  background: #27272f;
+  color: #fff;
+  font-family: var(--ds-sans);
 }
-.tape {
-  height: 14px;
-  background-color: var(--ds-tape);
-  background-image:
-    repeating-linear-gradient(90deg, rgba(22, 22, 29, 0.6) 0 1.5px, transparent 1.5px 12px),
-    repeating-linear-gradient(90deg, var(--ds-ink) 0 2px, transparent 2px 60px);
-  background-size: 100% 6px, 100% 10px;
-  background-repeat: no-repeat;
-}
+/* The site's blue focus ring is hard to see on this grey. */
+.footer[class] :focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+
 .inner {
-  width: min(100% - 2 * var(--ds-gutter), var(--ds-max));
+  position: relative;
+  z-index: 1;
+  /* 1200px of content, padding outside it: the utility row needs 1100px plus its gaps in the site font. */
+  box-sizing: content-box;
+  max-width: 1200px;
   margin-inline: auto;
-  padding: 56px 0 36px;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 48px;
+  padding: 64px 40px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
 }
-/* Follow, ask-AI and Google sit in one row from the left (>=761px). */
-.top { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 32px 40px; }
-.side { display: flex; flex-direction: column; align-items: flex-end; gap: 12px; }
-.sideHead {
+
+/* 1) CTA row */
+.cta { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 28px; }
+.pitch { display: flex; align-items: center; gap: 20px; }
+.cart { flex: none; }
+.lines { margin: 0; display: flex; flex-direction: column; font-size: 32px; line-height: 38px; letter-spacing: -0.02em; }
+.l1 { font-weight: 700; color: #fff; }
+.l2 { font-weight: 500; color: #c8c8d0; }
+.btns { display: flex; flex-wrap: wrap; gap: 12px; }
+.primary,
+.secondary {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 48px;
+  padding: 0 22px;
+  border-radius: 999px;
+  font-size: 16px;
+  line-height: 1;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+.primary { background: #fff; color: #2b45f0; font-weight: 700; }
+.primary:hover { background: #e6e6ea; text-decoration: none; }
+.secondary { background: #1c1c22; border: 1px solid rgba(255, 255, 255, 0.35); color: #fff; font-weight: 600; }
+.secondary:hover { border-color: #fff; text-decoration: none; }
+
+/* 2) and 4) dividers */
+.rule { margin: 0; height: 1px; border: 0; background: rgba(255, 255, 255, 0.22); }
+
+/* 3) Utility row: one line from 1200px up. Space-between keeps the groups 32px+ apart from 1244px up;
+   the smaller floor only bites at 1200-1243px, so the row never wraps there. */
+.util { display: flex; justify-content: space-between; gap: 32px; }
+@media (min-width: 1200px) { .util { column-gap: 8px; } }
+/* flex-start: a pill narrower than its label keeps its own width instead of stretching to the label's. */
+.group { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.label {
   margin: 0;
-  font: 700 12.5px var(--ds-sans);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #9a98a6;
+  white-space: nowrap;
+  color: #fff;
 }
-.side .socials { margin: 0; }
-.side .sideHead:not(:first-child) { margin-top: 10px; }
-.socials { margin: 0; }
-.side .sideHead:not(:first-child) { margin-top: 10px; }
-.brand { display: flex; flex-direction: column; gap: 12px; }
-.motto {
-  margin: 0;
-  font-size: clamp(38px, 3.7vw, 52px);
-  line-height: 0.98;
-  font-weight: 850;
-  font-stretch: 88%;
-  letter-spacing: -0.035em;
-}
-.tagline {
-  margin: 0;
-  font-family: var(--ds-serif);
-  font-style: italic;
-  font-variation-settings: "opsz" 144, "SOFT" 30, "WONK" 1;
-  font-size: 22px;
-  color: #c9c6d4;
-}
-.socials {
-  margin: 12px 0 0;
-  padding: 0;
-  list-style: none;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
+.socials,
+.pills { margin: 0; padding: 0; list-style: none; display: flex; }
+.socials { gap: 8px; }
+.pills { gap: 6px; }
 .socials a {
   display: grid;
   place-items: center;
-  width: 40px;
-  height: 40px;
-  border: 1px solid rgba(255, 255, 255, 0.25);
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
   border-radius: 50%;
-  color: #edebe4;
-  transition: color 0.15s, border-color 0.15s;
+  color: #fff;
+  transition: background-color 0.15s, border-color 0.15s;
 }
-.socials a:hover { color: var(--ds-yellow); border-color: var(--ds-yellow); }
-.columns {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 40px 24px;
+.pill {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 44px;
+  padding: 0 13px 0 9px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+  color: #fff;
+  font-size: 13px;
+  line-height: 1;
+  font-weight: 600;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: background-color 0.15s, border-color 0.15s;
 }
-/* A column can stack two short groups */
-.col { display: flex; flex-direction: column; gap: 36px; }
+.pill svg { flex: none; }
+.socials a:hover,
+.pill:hover { border-color: #fff; background: rgba(255, 255, 255, 0.12); text-decoration: none; }
+
+/* 5) Link columns */
+.columns { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 36px 32px; }
+.col { flex: 1 1 150px; min-width: 0; }
 .colHead {
-  margin: 0 0 12px;
-  font: 700 12.5px var(--ds-sans);
+  margin: 0 0 16px;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #9a98a6;
+  color: #fff;
 }
-.col ul {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 9px;
-}
-.col a,
-.col button {
-  padding: 0;
-  border: 0;
-  background: none;
-  color: #edebe4;
-  font: 450 15px/1.4 var(--ds-sans);
-  text-decoration: none;
-  cursor: pointer;
-  text-align: left;
-}
-.col a:hover,
-.col button:hover { color: var(--ds-yellow); text-decoration: underline; text-underline-offset: 3px; }
-.bottom {
-  grid-column: 1 / -1;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 14px 24px;
-  padding-top: 22px;
-  border-top: 1px solid rgba(255, 255, 255, 0.14);
-}
-.mark { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
-.copy { margin: 0; font: 500 13px var(--ds-sans); letter-spacing: 0.08em; text-transform: uppercase; color: #9a98a6; }
-.data { display: inline-flex; align-items: center; min-height: 32px; font: 600 13px var(--ds-sans); letter-spacing: 0.08em; text-transform: uppercase; color: #c9c6d4; text-decoration: none; }
-.data:hover { color: var(--ds-yellow); }
+.col ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; }
+.col a { color: #e4e4ea; font-size: 14px; line-height: 20px; text-decoration: none; }
+.col a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
-@media (max-width: 1023px) {
-  .columns { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-}
-@media (max-width: 640px) {
-  .columns { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 20px; }
-  .side { align-items: flex-start; }
-}
-/* >=761px: follow, ask-AI and Google sit on the link columns' grid (owner, Dec 12): follow over the first
-   column, ask-AI over the third, Google over the fourth, or under follow while a column is too narrow for
-   the ask-AI title (below 1200px). Dense flow puts each title above its icons. */
-@media (min-width: 761px) {
-  .top { justify-content: flex-start; }
-  .side { width: 100%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-flow: row dense; align-items: start; justify-items: start; column-gap: 24px; row-gap: 12px; }
-  .side > :nth-child(-n + 2), .side > :nth-child(n + 5) { grid-column: 1 / 3; }
-  .side > :nth-child(3), .side > :nth-child(4) { grid-column: 3 / -1; }
-  .side .sideHead:not(:first-child) { margin-top: 0; }
-  .side > .sideHead:nth-child(5) { margin-top: 20px; }
-  .side .socials { margin: 0; }
-}
-@media (min-width: 1024px) {
-  .side { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-}
-@media (min-width: 1200px) {
-  .side > :nth-child(3), .side > :nth-child(4) { grid-column: 3 / 4; }
-  .side > :nth-child(n + 5) { grid-column: 4 / 6; }
-  .side > .sideHead:nth-child(5) { margin-top: 0; }
-  .side .sideHead { white-space: nowrap; }
-}
-/* Phones: one column; each title folds its list (FooterGroup). */
-.fold {
+/* 6) Bottom bar */
+.bottom {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  width: 100%;
-  min-height: 48px;
-  padding: 0;
-  border: 0;
-  background: none;
-  font: inherit;
-  color: inherit;
-  letter-spacing: inherit;
-  text-transform: inherit;
-  text-align: left;
-  cursor: pointer;
+  gap: 8px 24px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
 }
-.fold::after { content: "+"; font: 400 22px/1 var(--ds-sans); }
-.fold[aria-expanded="true"]::after { content: "–"; }
+.mark { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; }
+.mark :global(.ds-wordmark) { min-height: 44px; align-items: center; color: #fff; }
+.mark :global(.ds-wordmark__type) { font-size: 26px; font-weight: 800; letter-spacing: -0.045em; }
+.mark :global(.ds-wordmark__dot) { background: #afbdff; }
+.mark :global(.ds-wordmark__plus) { color: #afbdff; }
+.mark :global(.ds-wordmark__pro) { background: #fff; color: #2b45f0; }
+.copy { margin: 0; font-size: 13px; color: #e4e4ea; }
+.data {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #fff;
+  text-decoration: none;
+}
+.data:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+/* 7) The hall photo: the bottom bar overlaps its top, which fades into the footer grey. */
+.hall { display: block; width: 100%; height: auto; margin-top: max(-96px, -6.667vw); }
+
+/* Desktop: all six columns stay on one row. */
+@media (min-width: 1024px) {
+  .columns { flex-wrap: nowrap; }
+}
+@media (max-width: 1199px) {
+  .util { flex-wrap: wrap; justify-content: flex-start; gap: 28px 48px; }
+}
+@media (max-width: 1023px) {
+  .cta { flex-direction: column; align-items: flex-start; }
+  .col { flex: 0 1 calc((100% - 64px) / 3); }
+}
 @media (max-width: 640px) {
-  .inner { gap: 24px; padding: 36px 0 24px; }
-  .top { gap: 22px; padding-bottom: 20px; }
-  .side { gap: 10px; }
-  .columns { grid-template-columns: minmax(0, 1fr); gap: 0; }
-  .col { display: block; }
-  .colHead { margin: 0; border-bottom: 1px solid #ffffff1f; }
-  .col ul[data-fold]:not([data-open]) { display: none; }
-  .col ul a { display: flex; align-items: center; min-height: 44px; }
-  .bottom { padding-top: 16px; }
+  .inner { padding: 48px 20px 0; gap: 32px; }
+  .socials,
+  .pills { flex-wrap: wrap; }
+  /* 7 x 44px + 6px gaps = 344px: all seven fit a 390px phone instead of leaving Crunchbase on its own row. */
+  .socials { gap: 6px; }
+  .columns { column-gap: 20px; }
+  .col { flex: 0 1 calc((100% - 20px) / 2); }
+}
+/* Touch: every link at least 44px tall. */
+@media (any-pointer: coarse) {
+  .col ul { gap: 0; }
+  .col a { display: flex; align-items: center; min-height: 44px; }
 }

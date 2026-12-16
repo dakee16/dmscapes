@@ -2,7 +2,7 @@
 
 import { track } from "@/lib/analytics";
 import { SITE_URL } from "@/lib/seo";
-import css from "./AskAi.module.css";
+import s from "@/components/ds/SiteFooter.module.css";
 
 // The question each assistant opens with. It points at the site and /llms.txt
 // (prices and counts straight from the code) and doesn't ask for reviews,
@@ -39,23 +39,24 @@ const ENGINES = [
   },
 ] as const;
 
-/** "Ask AI about dormscape" in the footer: each logo opens that assistant with the question above. */
-export default function AskAi({ className = "" }: { className?: string }) {
+/** "Ask AI about dormscape" in the footer: each pill opens that assistant with the question above. */
+export default function AskAi() {
   return (
-    <ul className={`${css.icons} ${className}`}>
+    <ul className={s.pills}>
       {ENGINES.map((e) => (
         <li key={e.id}>
           <a
             href={e.href}
             target="_blank"
             rel="noopener noreferrer"
+            className={s.pill}
             aria-label={`Ask ${e.label} about dormscape (opens in a new tab)`}
-            title={`Ask ${e.label}`}
             onClick={() => track("ai_ask_clicked", { engine: e.id, placement: "footer" })}
           >
             <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor">
               <path d={e.d} />
             </svg>
+            {e.label}
           </a>
         </li>
       ))}
