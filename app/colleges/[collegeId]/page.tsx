@@ -97,7 +97,8 @@ export default async function CollegePage(props: {
   const maxL = Math.max(0, ...wall.map((p) => p.l));
   const ppf = maxL ? Math.min(7, 560 / maxL) : 7;
   const featured = wall.find((p) => /double/i.test(p.type)) ?? wall[0];
-  const doubles = wall.filter((p) => /double/i.test(p.type));
+  // An apartment or studio bedroom isn't "the same double" as a dorm double (same rule as the answer above it).
+  const doubles = wall.filter((p) => /double/i.test(p.type) && !/apartment|studio/i.test(p.type));
   const caption =
     doubles.length >= 2 && doubles[0].sqft !== doubles[doubles.length - 1].sqft
       ? <>
