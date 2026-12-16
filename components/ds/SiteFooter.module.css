@@ -3,8 +3,8 @@
 
 .footer[class] {
   position: relative;
-  /* --ds-muted, written out: the hall photo's top edge is graded to exactly this grey. */
-  background: #3a3a46;
+  /* The hall photo's top edge is graded to exactly this grey: change both together. */
+  background: #27272f;
   color: #fff;
   font-family: var(--ds-sans);
 }
@@ -50,7 +50,7 @@
 }
 .primary { background: #fff; color: #2b45f0; font-weight: 700; }
 .primary:hover { background: #e6e6ea; text-decoration: none; }
-.secondary { background: #2c2c36; border: 1px solid rgba(255, 255, 255, 0.35); color: #fff; font-weight: 600; }
+.secondary { background: #1c1c22; border: 1px solid rgba(255, 255, 255, 0.35); color: #fff; font-weight: 600; }
 .secondary:hover { border-color: #fff; text-decoration: none; }
 
 /* 2) and 4) dividers */

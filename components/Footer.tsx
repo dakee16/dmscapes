@@ -166,7 +166,7 @@ export default function Footer() {
       {/* The photo's top fades into the footer grey, so it needs no edge. */}
       <Image
         className={s.hall}
-        src="/footer/dormscape-footer-hall-grey.webp"
+        src="/footer/dormscape-footer-hall-dark.webp"
         width={2880}
         height={1080}
         sizes="100vw"
