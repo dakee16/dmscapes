@@ -1,0 +1,1199 @@
+{
+ "collegeId": "texas-tech",
+ "generatedAt": "2026-12-16T18:37:04.219Z",
+ "sources": [
+  {
+   "name": "© OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "license": "ODbL-1.0",
+   "use": "building names, footprints and entrances; the walking network",
+   "fetched": "2026-12-16"
+  },
+  {
+   "name": "Texas Tech Public Listing of Course Offerings (registration.texastech.edu class search), building codes and names on the Lubbock TTU campus from the Fall 2026 TTU and Spring 2027 TTU class schedules",
+   "url": "https://registration.texastech.edu/StudentRegistrationSsb/ssb/classSearch/classSearch",
+   "use": "building codes",
+   "read": "2026-12-16"
+  },
+  {
+   "name": "Texas Tech University Student Housing: Residence Hall Selection Guide and hall pages (Chitwood and Weymouth are for first-year students; West Village's floor plans are labelled Upperclass and Graduate)",
+   "url": "https://www.depts.ttu.edu/housing/halls/hallselectionguide.php",
+   "use": "first-year and upper-year tags (each hall's yearSource)"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.depts.ttu.edu/housing/halls/chitwood.php",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.depts.ttu.edu/housing/halls/westvillage.php",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.depts.ttu.edu/housing/documents/halls/hall2022/ChitwoodWeymouth_2022.pdf",
+   "use": "year tag"
+  },
+  {
+   "name": "Manual fixes from the dev review page",
+   "url": "data/campus/overrides/texas-tech.json",
+   "use": "manual pins, year tags, place codes and aliases"
+  }
+ ],
+ "bounds": [
+  -101.89,
+  33.57741,
+  -101.87006,
+  33.59041
+ ],
+ "halls": [
+  {
+   "dormId": "bledsoe-hall",
+   "name": "Bledsoe Hall",
+   "lng": -101.87173,
+   "lat": 33.586311,
+   "pin": "address",
+   "osm": "way/77688027",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "gym": {
+     "placeId": "student-recreation-center",
+     "minutes": 21.4
+    },
+    "library": {
+     "placeId": "texas-tech-university-library",
+     "minutes": 12.6
+    },
+    "dining": {
+     "placeId": "the-commons-food-court",
+     "minutes": 13
+    }
+   }
+  },
+  {
+   "dormId": "carpenter-wells",
+   "name": "Carpenter/Wells Hall",
+   "lng": -101.880023,
+   "lat": 33.585995,
+   "pin": "name",
+   "osm": "relation/10012648",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "gym": {
+     "placeId": "student-recreation-center",
+     "minutes": 11.1
+    },
+    "library": {
+     "placeId": "southwest-collection-special-collection-library",
+     "minutes": 10.4
+    },
+    "dining": {
+     "placeId": "the-commons-food-court",
+     "minutes": 15.4
+    }
+   }
+  },
+  {
+   "dormId": "chitwood-hall",
+   "name": "Chitwood Hall",
+   "lng": -101.882451,
+   "lat": 33.57975,
+   "pin": "address",
+   "osm": "way/177619519",
+   "year": "first",
+   "yearSource": "https://www.depts.ttu.edu/housing/halls/chitwood.php",
+   "near": {
+    "gym": {
+     "placeId": "student-recreation-center",
+     "minutes": 7
+    },
+    "library": {
+     "placeId": "southwest-collection-special-collection-library",
+     "minutes": 8.2
+    },
+    "dining": {
+     "placeId": "wiggins-complex-dining-hall",
+     "minutes": 6.1
+    }
+   }
+  },
+  {
+   "dormId": "clement-hall",
+   "name": "Clement Hall",
+   "lng": -101.879701,
+   "lat": 33.579003,
+   "pin": "address",
+   "osm": "relation/9403465",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "gym": {
+     "placeId": "student-recreation-center",
+     "minutes": 11.6
+    },
+    "library": {
+     "placeId": "southwest-collection-special-collection-library",
+     "minutes": 8.5
+    },
+    "dining": {
+     "placeId": "wiggins-complex-dining-hall",
+     "minutes": 7
+    }
+   }
+  },
+  {
+   "dormId": "coleman-hall",
+   "name": "Coleman Hall",
+   "lng": -101.882633,
+   "lat": 33.578862,
+   "pin": "address",
+   "osm": "way/337421261",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "gym": {
+     "placeId": "student-recreation-center",
+     "minutes": 10.1
+    },
+    "library": {
+     "placeId": "southwest-collection-special-collection-library",
+     "minutes": 9.9
+    },
+    "dining": {
+     "placeId": "wiggins-complex-dining-hall",
+     "minutes": 4.7
+    }
+   }
+  },
+  {
+   "dormId": "gates-hall",
+   "name": "Gates Hall",
+   "lng": -101.877034,
+   "lat": 33.579002,
+   "pin": "address",
+   "osm": "relation/9403464",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "gym": {
+     "placeId": "student-recreation-center",
+     "minutes": 12.8
+    },
+    "library": {
+     "placeId": "southwest-collection-special-collection-library",
+     "minutes": 4.4
+    },
+    "dining": {
+     "placeId": "the-commons-food-court",
+     "minutes": 3.7
+    }
+   }
+  },
+  {
+   "dormId": "gordon-hall",
+   "name": "Gordon Hall",
+   "lng": -101.87173,
+   "lat": 33.586311,
+   "pin": "address",
+   "osm": "way/77688027",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "gym": {
+     "placeId": "student-recreation-center",
+     "minutes": 21.4
+    },
+    "library": {
+     "placeId": "texas-tech-university-library",
+     "minutes": 12.6
+    },
+    "dining": {
+     "placeId": "the-commons-food-court",
+     "minutes": 13
+    }
+   }
+  },
+  {
+   "dormId": "honors-hall",
+   "name": "Honors Hall",
+   "lng": -101.879875,
+   "lat": 33.587035,
+   "pin": "address",
+   "osm": "way/531384578",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "gym": {
+     "placeId": "student-recreation-center",
+     "minutes": 12.5
+    },
+    "library": {
+     "placeId": "southwest-collection-special-collection-library",
+     "minutes": 11.4
+    },
+    "dining": {
+     "placeId": "the-commons-food-court",
+     "minutes": 16.4
+    }
+   }
+  },
+  {
+   "dormId": "horn-hall",
+   "name": "Horn Hall",
+   "lng": -101.872782,
+   "lat": 33.580529,
+   "pin": "address",
+   "osm": "way/77693451",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "gym": {
+     "placeId": "student-recreation-center",
+     "minutes": 18.2
+    },
+    "library": {
+     "placeId": "texas-tech-university-library",
+     "minutes": 6.8
+    },
+    "dining": {
+     "placeId": "the-commons-food-court",
+     "minutes": 4.5
+    }
+   }
+  },
+  {
+   "dormId": "hulen-hall",
+   "name": "Hulen Hall",
+   "lng": -101.879701,
+   "lat": 33.579003,
+   "pin": "address",
+   "osm": "relation/9403465",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "gym": {
+     "placeId": "student-recreation-center",
+     "minutes": 11.6
+    },
+    "library": {
+     "placeId": "southwest-collection-special-collection-library",
+     "minutes": 8.5
+    },
+    "dining": {
+     "placeId": "wiggins-complex-dining-hall",
+     "minutes": 7
+    }
+   }
+  },
+  {
+   "dormId": "knapp-hall",
+   "name": "Knapp Hall",
+   "lng": -101.872782,
+   "lat": 33.580529,
+   "pin": "address",
+   "osm": "way/77693451",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "gym": {
+     "placeId": "student-recreation-center",
+     "minutes": 18.2
+    },
+    "library": {
+     "placeId": "texas-tech-university-library",
+     "minutes": 6.8
+    },
+    "dining": {
+     "placeId": "the-commons-food-court",
+     "minutes": 4.5
+    }
+   }
+  },
+  {
+   "dormId": "murdough-hall",
+   "name": "Murdough Hall",
+   "lng": -101.881,
+   "lat": 33.58375,
+   "pin": "manual",
+   "osm": "way/77606345",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "gym": {
+     "placeId": "student-recreation-center",
+     "minutes": 9.2
+    },
+    "library": {
+     "placeId": "southwest-collection-special-collection-library",
+     "minutes": 8.7
+    },
+    "dining": {
+     "placeId": "wiggins-complex-dining-hall",
+     "minutes": 12
+    }
+   }
+  },
+  {
+   "dormId": "murray-hall",
+   "name": "Murray Hall",
+   "lng": -101.878727,
+   "lat": 33.586654,
+   "pin": "name",
+   "osm": "way/177618257",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "gym": {
+     "placeId": "student-recreation-center",
+     "minutes": 13.7
+    },
+    "library": {
+     "placeId": "southwest-collection-special-collection-library",
+     "minutes": 12.6
+    },
+    "dining": {
+     "placeId": "the-commons-food-court",
+     "minutes": 17.6
+    }
+   }
+  },
+  {
+   "dormId": "sneed-hall",
+   "name": "Sneed Hall",
+   "lng": -101.871424,
+   "lat": 33.585386,
+   "pin": "manual",
+   "osm": "way/77606347",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "gym": {
+     "placeId": "student-recreation-center",
+     "minutes": 21.3
+    },
+    "library": {
+     "placeId": "texas-tech-university-library",
+     "minutes": 10.7
+    },
+    "dining": {
+     "placeId": "the-commons-food-court",
+     "minutes": 10.9
+    }
+   }
+  },
+  {
+   "dormId": "stangel-hall",
+   "name": "Stangel Hall",
+   "lng": -101.8798,
+   "lat": 33.58352,
+   "pin": "manual",
+   "osm": "way/77606345",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "gym": {
+     "placeId": "student-recreation-center",
+     "minutes": 10.2
+    },
+    "library": {
+     "placeId": "southwest-collection-special-collection-library",
+     "minutes": 5.5
+    },
+    "dining": {
+     "placeId": "the-commons-food-court",
+     "minutes": 11.2
+    }
+   }
+  },
+  {
+   "dormId": "talkington-hall",
+   "name": "Talkington Hall",
+   "lng": -101.874729,
+   "lat": 33.57898,
+   "pin": "address",
+   "osm": "way/335654157",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "gym": {
+     "placeId": "student-recreation-center",
+     "minutes": 16
+    },
+    "library": {
+     "placeId": "southwest-collection-special-collection-library",
+     "minutes": 6.7
+    },
+    "dining": {
+     "placeId": "the-commons-food-court",
+     "minutes": 3.1
+    }
+   }
+  },
+  {
+   "dormId": "wall-hall",
+   "name": "Wall Hall",
+   "lng": -101.877034,
+   "lat": 33.579002,
+   "pin": "address",
+   "osm": "relation/9403464",
+   "year": null,
+   "yearSource": null,
+   "near": {
+    "gym": {
+     "placeId": "student-recreation-center",
+     "minutes": 12.8
+    },
+    "library": {
+     "placeId": "southwest-collection-special-collection-library",
+     "minutes": 4.4
+    },
+    "dining": {
+     "placeId": "the-commons-food-court",
+     "minutes": 3.7
+    }
+   }
+  },
+  {
+   "dormId": "west-village",
+   "name": "West Village",
+   "lng": -101.89,
+   "lat": 33.57838,
+   "pin": "manual",
+   "osm": "way/464136799",
+   "year": "upper",
+   "yearSource": "https://www.depts.ttu.edu/housing/halls/westvillage.php",
+   "near": {
+    "gym": {
+     "placeId": "student-recreation-center",
+     "minutes": 10.9
+    },
+    "library": {
+     "placeId": "southwest-collection-special-collection-library",
+     "minutes": 17.8
+    },
+    "dining": {
+     "placeId": "wiggins-complex-dining-hall",
+     "minutes": 13
+    }
+   }
+  },
+  {
+   "dormId": "weymouth-hall",
+   "name": "Weymouth Hall",
+   "lng": -101.882451,
+   "lat": 33.57975,
+   "pin": "address",
+   "osm": "way/177619519",
+   "year": "first",
+   "yearSource": "https://www.depts.ttu.edu/housing/documents/halls/hall2022/ChitwoodWeymouth_2022.pdf",
+   "near": {
+    "gym": {
+     "placeId": "student-recreation-center",
+     "minutes": 7
+    },
+    "library": {
+     "placeId": "southwest-collection-special-collection-library",
+     "minutes": 8.2
+    },
+    "dining": {
+     "placeId": "wiggins-complex-dining-hall",
+     "minutes": 6.1
+    }
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "student-recreation-center",
+   "name": "Student Recreation Center",
+   "short": "Student Recreation Center",
+   "kind": "gym",
+   "codes": [
+    "SRC"
+   ],
+   "aliases": [],
+   "lng": -101.884531,
+   "lat": 33.582801,
+   "osm": "way/78290252"
+  },
+  {
+   "id": "student-union",
+   "name": "Student Union",
+   "short": "Student Union",
+   "kind": "academic",
+   "codes": [
+    "SUB"
+   ],
+   "aliases": [
+    "University Center",
+    "Student Union Building"
+   ],
+   "lng": -101.874767,
+   "lat": 33.581523,
+   "osm": "way/75509106"
+  },
+  {
+   "id": "museum-of-texas-tech-university",
+   "name": "Museum of Texas Tech University",
+   "short": "Museum of Texas Tech University",
+   "kind": "academic",
+   "codes": [
+    "MUSEUM"
+   ],
+   "aliases": [
+    "Museum"
+   ],
+   "lng": -101.885915,
+   "lat": 33.590412,
+   "osm": "way/406115842"
+  },
+  {
+   "id": "texas-tech-university-library",
+   "name": "Texas Tech University Library",
+   "short": "TTU Library",
+   "kind": "library",
+   "codes": [
+    "LIBR"
+   ],
+   "aliases": [
+    "TTU Library",
+    "Library"
+   ],
+   "lng": -101.876275,
+   "lat": 33.581411,
+   "osm": "way/75508850"
+  },
+  {
+   "id": "texas-tech-school-of-law",
+   "name": "Texas Tech School of Law",
+   "short": "Texas Tech School of Law",
+   "kind": "academic",
+   "codes": [
+    "LAW"
+   ],
+   "aliases": [
+    "Law"
+   ],
+   "lng": -101.886865,
+   "lat": 33.578878,
+   "osm": "way/78290251"
+  },
+  {
+   "id": "holden-hall",
+   "name": "Holden Hall",
+   "short": "Holden Hall",
+   "kind": "academic",
+   "codes": [
+    "HOLDEN"
+   ],
+   "aliases": [],
+   "lng": -101.873681,
+   "lat": 33.58558,
+   "osm": "relation/4771132"
+  },
+  {
+   "id": "wiggins-complex-dining-hall",
+   "name": "Wiggins Complex/Dining Hall",
+   "short": "Wiggins Complex/Dining Hall",
+   "kind": "dining",
+   "codes": [],
+   "aliases": [],
+   "lng": -101.883692,
+   "lat": 33.579666,
+   "osm": "way/77712944"
+  },
+  {
+   "id": "mechnical-engineering-north",
+   "name": "Mechnical Engineering North",
+   "short": "Mechanical Engineering North",
+   "kind": "academic",
+   "codes": [
+    "MEN"
+   ],
+   "aliases": [
+    "MEN",
+    "Mechanical Engineering North"
+   ],
+   "lng": -101.874904,
+   "lat": 33.588368,
+   "osm": "way/1088962638"
+  },
+  {
+   "id": "human-sciences-building",
+   "name": "Human Sciences Building",
+   "short": "Human Sciences Building",
+   "kind": "academic",
+   "codes": [
+    "HUMSCI"
+   ],
+   "aliases": [
+    "Health and Human Sciences"
+   ],
+   "lng": -101.873066,
+   "lat": 33.583362,
+   "osm": "way/77692094"
+  },
+  {
+   "id": "rawls-college-of-business",
+   "name": "Rawls College of Business",
+   "short": "Rawls College of Business",
+   "kind": "academic",
+   "codes": [
+    "RCOBA"
+   ],
+   "aliases": [
+    "TTU Rawls College",
+    "Rawls College Of Business Admn"
+   ],
+   "lng": -101.879452,
+   "lat": 33.587747,
+   "osm": "way/177618256"
+  },
+  {
+   "id": "chemistry-building",
+   "name": "Chemistry Building",
+   "short": "Chemistry Building",
+   "kind": "academic",
+   "codes": [
+    "CHEM"
+   ],
+   "aliases": [
+    "Chemistry"
+   ],
+   "lng": -101.87627,
+   "lat": 33.583687,
+   "osm": "way/75509110"
+  },
+  {
+   "id": "livestock-arena-meat-lab",
+   "name": "Livestock Arena / Meat Lab",
+   "short": "Livestock Arena / Meat Lab",
+   "kind": "academic",
+   "codes": [
+    "MLAB"
+   ],
+   "aliases": [
+    "Meats Lab"
+   ],
+   "lng": -101.88929,
+   "lat": 33.583026,
+   "osm": "way/78064480"
+  },
+  {
+   "id": "music-building",
+   "name": "Music Building",
+   "short": "Music Building",
+   "kind": "academic",
+   "codes": [
+    "MUSIC"
+   ],
+   "aliases": [
+    "Music"
+   ],
+   "lng": -101.874538,
+   "lat": 33.580903,
+   "osm": "way/77692095"
+  },
+  {
+   "id": "college-of-media-and-communication",
+   "name": "College of Media and Communication",
+   "short": "College of Media and Communication",
+   "kind": "academic",
+   "codes": [
+    "MCOM"
+   ],
+   "aliases": [
+    "Media & Communication"
+   ],
+   "lng": -101.880475,
+   "lat": 33.581972,
+   "osm": "way/77698773"
+  },
+  {
+   "id": "southwest-collection-special-collection-library",
+   "name": "Southwest Collection/Special Collection Library",
+   "short": "Southwest Collection/Special Collection Library",
+   "kind": "library",
+   "codes": [],
+   "aliases": [],
+   "lng": -101.877171,
+   "lat": 33.581949,
+   "osm": "way/77697918"
+  },
+  {
+   "id": "industrial-mechanical-and-systems-engineering",
+   "name": "Industrial, Mechanical & Systems Engineering",
+   "short": "Industrial, Mechanical & Systems Engineering",
+   "kind": "academic",
+   "codes": [
+    "IMSE"
+   ],
+   "aliases": [
+    "IMSE",
+    "Indus. Manufac. and Sys. Engr"
+   ],
+   "lng": -101.876374,
+   "lat": 33.58718,
+   "osm": "way/78290525"
+  },
+  {
+   "id": "science-building",
+   "name": "Science Building",
+   "short": "Science Building",
+   "kind": "academic",
+   "codes": [
+    "SCIENC"
+   ],
+   "aliases": [
+    "Science"
+   ],
+   "lng": -101.87719,
+   "lat": 33.584381,
+   "osm": "way/77612519"
+  },
+  {
+   "id": "art-3d-annex",
+   "name": "Art 3D Annex",
+   "short": "Art 3D Annex",
+   "kind": "academic",
+   "codes": [
+    "ART3D"
+   ],
+   "aliases": [],
+   "lng": -101.885031,
+   "lat": 33.584836,
+   "osm": "way/77712986"
+  },
+  {
+   "id": "civil-engineering",
+   "name": "Civil Engineering",
+   "short": "Civil Engineering",
+   "kind": "academic",
+   "codes": [
+    "CIVILE"
+   ],
+   "aliases": [
+    "CE",
+    "Civil & Agricultural Engineering"
+   ],
+   "lng": -101.873914,
+   "lat": 33.586597,
+   "osm": "way/77688006"
+  },
+  {
+   "id": "animal-and-food-sciences",
+   "name": "Animal and Food Sciences",
+   "short": "Animal and Food Sciences",
+   "kind": "academic",
+   "codes": [
+    "AFS"
+   ],
+   "aliases": [
+    "Animal And Food Science"
+   ],
+   "lng": -101.888688,
+   "lat": 33.583131,
+   "osm": "way/177621743"
+  },
+  {
+   "id": "petroleum-engineering",
+   "name": "Petroleum Engineering",
+   "short": "Petroleum Engineering",
+   "kind": "academic",
+   "codes": [
+    "TFPETR"
+   ],
+   "aliases": [
+    "Terry Fuller Petroleum Engineering Research Building",
+    "PE",
+    "T Fuller Petr Eng Research"
+   ],
+   "lng": -101.873737,
+   "lat": 33.58782,
+   "osm": "way/270670719"
+  },
+  {
+   "id": "child-development-research-center",
+   "name": "Child Development Research Center",
+   "short": "Child Development Research Center",
+   "kind": "academic",
+   "codes": [
+    "CDRCAR"
+   ],
+   "aliases": [
+    "Child Dev Rsrch Cntr Study Add"
+   ],
+   "lng": -101.873341,
+   "lat": 33.582665,
+   "osm": "way/77692092"
+  },
+  {
+   "id": "education-building",
+   "name": "Education Building",
+   "short": "Education Building",
+   "kind": "academic",
+   "codes": [
+    "EDUC"
+   ],
+   "aliases": [
+    "Education"
+   ],
+   "lng": -101.879248,
+   "lat": 33.580274,
+   "osm": "way/77612539"
+  },
+  {
+   "id": "english-philosophy-building",
+   "name": "English/Philosophy Building",
+   "short": "English/Philosophy Building",
+   "kind": "academic",
+   "codes": [
+    "HUMA"
+   ],
+   "aliases": [
+    "Humanities"
+   ],
+   "lng": -101.879246,
+   "lat": 33.581462,
+   "osm": "way/77612541"
+  },
+  {
+   "id": "bayer-plant-science-building",
+   "name": "Bayer Plant Science Building",
+   "short": "Bayer Plant Science Building",
+   "kind": "academic",
+   "codes": [
+    "BAYERS",
+    "BAYERW"
+   ],
+   "aliases": [
+    "Bayer Plant Science",
+    "Bayer Plant Science (West)"
+   ],
+   "lng": -101.8786,
+   "lat": 33.58199,
+   "osm": "way/270670718"
+  },
+  {
+   "id": "engineering-and-materials-research-center",
+   "name": "Engineering and Materials Research Center",
+   "short": "Engineering and Materials Research Center",
+   "kind": "academic",
+   "codes": [
+    "EMRC"
+   ],
+   "aliases": [
+    "Mass Communications Building",
+    "Engineering&Materials Research"
+   ],
+   "lng": -101.875415,
+   "lat": 33.585471,
+   "osm": "way/75509109"
+  },
+  {
+   "id": "electrical-and-computer-engineering",
+   "name": "Electrical and Computer Engineering",
+   "short": "Electrical and Computer Engineering",
+   "kind": "academic",
+   "codes": [
+    "ELECE"
+   ],
+   "aliases": [
+    "ECE",
+    "Electrical & Computer Eng"
+   ],
+   "lng": -101.87546,
+   "lat": 33.58671,
+   "osm": "way/78290532"
+  },
+  {
+   "id": "foreign-language-building",
+   "name": "Foreign Language Building",
+   "short": "Foreign Language Building",
+   "kind": "academic",
+   "codes": [
+    "CMLL"
+   ],
+   "aliases": [
+    "Classical & Modern Lang & Lit"
+   ],
+   "lng": -101.878489,
+   "lat": 33.580866,
+   "osm": "relation/4771131"
+  },
+  {
+   "id": "doak-hall",
+   "name": "Doak Hall",
+   "short": "Doak Hall",
+   "kind": "academic",
+   "codes": [
+    "DOAK"
+   ],
+   "aliases": [],
+   "lng": -101.872436,
+   "lat": 33.582865,
+   "osm": "way/77692091"
+  },
+  {
+   "id": "mathematics-and-statistics",
+   "name": "Mathematics & Statistics",
+   "short": "Mathematics & Statistics",
+   "kind": "academic",
+   "codes": [
+    "MATH"
+   ],
+   "aliases": [
+    "Mathematics"
+   ],
+   "lng": -101.876212,
+   "lat": 33.584985,
+   "osm": "way/77612510"
+  },
+  {
+   "id": "university-theatre",
+   "name": "University Theatre",
+   "short": "University Theatre",
+   "kind": "academic",
+   "codes": [
+    "THEATR"
+   ],
+   "aliases": [],
+   "lng": -101.877829,
+   "lat": 33.580186,
+   "osm": "way/77697909"
+  },
+  {
+   "id": "engineering-center",
+   "name": "Engineering Center",
+   "short": "Engineering Center",
+   "kind": "academic",
+   "codes": [
+    "ENGCTR"
+   ],
+   "aliases": [],
+   "lng": -101.875597,
+   "lat": 33.587341,
+   "osm": "way/1088962635"
+  },
+  {
+   "id": "texas-tech-plaza-office-building",
+   "name": "Texas Tech Plaza Office Building",
+   "short": "Texas Tech Plaza Office Building",
+   "kind": "academic",
+   "codes": [
+    "TPLAZA"
+   ],
+   "aliases": [
+    "Texas Tech Plaza"
+   ],
+   "lng": -101.870058,
+   "lat": 33.577414,
+   "osm": "way/405039151"
+  },
+  {
+   "id": "art-building",
+   "name": "Art Building",
+   "short": "Art Building",
+   "kind": "academic",
+   "codes": [
+    "ART"
+   ],
+   "aliases": [
+    "Art"
+   ],
+   "lng": -101.880092,
+   "lat": 33.580718,
+   "osm": "way/77698775"
+  },
+  {
+   "id": "agricultural-education",
+   "name": "Agricultural Education",
+   "short": "Agricultural Education",
+   "kind": "academic",
+   "codes": [
+    "AGED"
+   ],
+   "aliases": [],
+   "lng": -101.877277,
+   "lat": 33.582696,
+   "osm": "way/77698786"
+  },
+  {
+   "id": "mechanical-engineering-south",
+   "name": "Mechanical Engineering South",
+   "short": "Mechanical Engineering South",
+   "kind": "academic",
+   "codes": [
+    "MES"
+   ],
+   "aliases": [
+    "MES"
+   ],
+   "lng": -101.874707,
+   "lat": 33.588001,
+   "osm": "way/1088962637"
+  },
+  {
+   "id": "marsha-sharp-center-for-student-athletics",
+   "name": "Marsha Sharp Center for Student Athletics",
+   "short": "Marsha Sharp Center for Student Athletics",
+   "kind": "academic",
+   "codes": [
+    "MSC"
+   ],
+   "aliases": [
+    "Marsha Sharp Cntr Stdnt Athltc"
+   ],
+   "lng": -101.874746,
+   "lat": 33.58899,
+   "osm": "way/177618620"
+  },
+  {
+   "id": "biology-building",
+   "name": "Biology Building",
+   "short": "Biology Building",
+   "kind": "academic",
+   "codes": [
+    "BIOL"
+   ],
+   "aliases": [
+    "Biology"
+   ],
+   "lng": -101.878107,
+   "lat": 33.585066,
+   "osm": "way/77612525"
+  },
+  {
+   "id": "architecture-building",
+   "name": "Architecture Building",
+   "short": "Architecture Building",
+   "kind": "academic",
+   "codes": [
+    "ARCH"
+   ],
+   "aliases": [
+    "Architecture"
+   ],
+   "lng": -101.880681,
+   "lat": 33.580668,
+   "osm": "way/77698778"
+  },
+  {
+   "id": "agricultural-sciences-building",
+   "name": "Agricultural Sciences Building",
+   "short": "Agricultural Sciences Building",
+   "kind": "academic",
+   "codes": [
+    "AGRI"
+   ],
+   "aliases": [
+    "Agriculture Sciences"
+   ],
+   "lng": -101.875987,
+   "lat": 33.582855,
+   "osm": "way/77698785"
+  },
+  {
+   "id": "livermore-center",
+   "name": "Livermore Center",
+   "short": "Livermore Center",
+   "kind": "academic",
+   "codes": [
+    "LVRMRC"
+   ],
+   "aliases": [],
+   "lng": -101.876096,
+   "lat": 33.587704,
+   "osm": "way/531605595"
+  },
+  {
+   "id": "the-commons-food-court",
+   "name": "The Commons Food Court",
+   "short": "The Commons Food Court",
+   "kind": "dining",
+   "codes": [],
+   "aliases": [],
+   "lng": -101.874177,
+   "lat": 33.579556,
+   "osm": "way/340313065"
+  },
+  {
+   "id": "psychology-building",
+   "name": "Psychology Building",
+   "short": "Psychology Building",
+   "kind": "academic",
+   "codes": [
+    "PSYC"
+   ],
+   "aliases": [
+    "Psychology"
+   ],
+   "lng": -101.877155,
+   "lat": 33.580528,
+   "osm": "way/77692097"
+  },
+  {
+   "id": "creative-motion-dance-studio",
+   "name": "Creative Motion Dance Studio",
+   "short": "Creative Motion Dance Studio",
+   "kind": "academic",
+   "codes": [
+    "CRMVST"
+   ],
+   "aliases": [
+    "Creative Movement Studio"
+   ],
+   "lng": -101.872712,
+   "lat": 33.588083,
+   "osm": "way/405803331"
+  },
+  {
+   "id": "goddard-range-and-wildlife-management-building",
+   "name": "Goddard Range and Wildlife Management Building",
+   "short": "Goddard Range and Wildlife Management Building",
+   "kind": "academic",
+   "codes": [
+    "GODDRD"
+   ],
+   "aliases": [
+    "Goddard"
+   ],
+   "lng": -101.878146,
+   "lat": 33.58211,
+   "osm": "relation/3618990"
+  },
+  {
+   "id": "chemical-engineering",
+   "name": "Chemical Engineering",
+   "short": "ChemE",
+   "kind": "academic",
+   "codes": [
+    "CHEME"
+   ],
+   "aliases": [
+    "ChemE"
+   ],
+   "lng": -101.87642,
+   "lat": 33.587611,
+   "osm": "way/531605594"
+  },
+  {
+   "id": "national-wind-institute",
+   "name": "National Wind Institute",
+   "short": "National Wind Institute",
+   "kind": "academic",
+   "codes": [
+    "NWI"
+   ],
+   "aliases": [
+    "Journalism Building"
+   ],
+   "lng": -101.876004,
+   "lat": 33.585617,
+   "osm": "way/77612530"
+  }
+ ]
+}

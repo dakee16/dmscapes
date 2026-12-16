@@ -1,0 +1,207 @@
+{
+ "name": "Texas Tech Public Listing of Course Offerings (registration.texastech.edu class search), building codes and names on the Lubbock TTU campus from the Fall 2026 TTU and Spring 2027 TTU class schedules",
+ "url": "https://registration.texastech.edu/StudentRegistrationSsb/ssb/classSearch/classSearch",
+ "read": "2026-12-16",
+ "buildings": [
+  {
+   "code": "AFS",
+   "name": "Animal And Food Science"
+  },
+  {
+   "code": "AGED",
+   "name": "Agricultural Education"
+  },
+  {
+   "code": "AGRI",
+   "name": "Agriculture Sciences"
+  },
+  {
+   "code": "ARCH",
+   "name": "Architecture"
+  },
+  {
+   "code": "ART",
+   "name": "Art"
+  },
+  {
+   "code": "ART3D",
+   "name": "Art 3D Annex"
+  },
+  {
+   "code": "ASB",
+   "name": "Academic Sciences"
+  },
+  {
+   "code": "BAYERS",
+   "name": "Bayer Plant Science"
+  },
+  {
+   "code": "BAYERW",
+   "name": "Bayer Plant Science (West)"
+  },
+  {
+   "code": "BIOL",
+   "name": "Biology"
+  },
+  {
+   "code": "CDRCAR",
+   "name": "Child Dev Rsrch Cntr Study Add"
+  },
+  {
+   "code": "CHEM",
+   "name": "Chemistry"
+  },
+  {
+   "code": "CHEME",
+   "name": "Chemical Engineering"
+  },
+  {
+   "code": "CIVILE",
+   "name": "Civil Engineering"
+  },
+  {
+   "code": "CMLL",
+   "name": "Classical & Modern Lang & Lit"
+  },
+  {
+   "code": "CRMVST",
+   "name": "Creative Movement Studio"
+  },
+  {
+   "code": "DOAK",
+   "name": "Doak Hall"
+  },
+  {
+   "code": "EDUC",
+   "name": "Education"
+  },
+  {
+   "code": "ELECE",
+   "name": "Electrical & Computer Eng"
+  },
+  {
+   "code": "EMRC",
+   "name": "Engineering&Materials Research"
+  },
+  {
+   "code": "ENGCTR",
+   "name": "Engineering Center"
+  },
+  {
+   "code": "GODDRD",
+   "name": "Goddard"
+  },
+  {
+   "code": "GOTT",
+   "name": "Preston F Gott Observatory"
+  },
+  {
+   "code": "GRNHSE",
+   "name": "Greenhouse"
+  },
+  {
+   "code": "HOLDEN",
+   "name": "Holden Hall"
+  },
+  {
+   "code": "HUMA",
+   "name": "Humanities"
+  },
+  {
+   "code": "HUMSCI",
+   "name": "Health and Human Sciences"
+  },
+  {
+   "code": "IMSE",
+   "name": "Indus. Manufac. and Sys. Engr"
+  },
+  {
+   "code": "KSM",
+   "name": "Kinesiology & Sport Management"
+  },
+  {
+   "code": "LAW",
+   "name": "Law"
+  },
+  {
+   "code": "LIBR",
+   "name": "Library"
+  },
+  {
+   "code": "LVRMRC",
+   "name": "Livermore Center"
+  },
+  {
+   "code": "MATH",
+   "name": "Mathematics"
+  },
+  {
+   "code": "MCOM",
+   "name": "Media & Communication"
+  },
+  {
+   "code": "MEN",
+   "name": "Mechanical Engineering North"
+  },
+  {
+   "code": "MES",
+   "name": "Mechanical Engineering South"
+  },
+  {
+   "code": "MLAB",
+   "name": "Meats Lab"
+  },
+  {
+   "code": "MSC",
+   "name": "Marsha Sharp Cntr Stdnt Athltc"
+  },
+  {
+   "code": "MUSEUM",
+   "name": "Museum"
+  },
+  {
+   "code": "MUSIC",
+   "name": "Music"
+  },
+  {
+   "code": "NWI",
+   "name": "National Wind Institute"
+  },
+  {
+   "code": "PAVILN",
+   "name": "Pavilion"
+  },
+  {
+   "code": "PSYC",
+   "name": "Psychology"
+  },
+  {
+   "code": "RCOBA",
+   "name": "Rawls College Of Business Admn"
+  },
+  {
+   "code": "SCIENC",
+   "name": "Science"
+  },
+  {
+   "code": "SRC",
+   "name": "Student Recreation Center"
+  },
+  {
+   "code": "SUB",
+   "name": "Student Union Building"
+  },
+  {
+   "code": "TFPETR",
+   "name": "T Fuller Petr Eng Research"
+  },
+  {
+   "code": "THEATR",
+   "name": "University Theatre"
+  },
+  {
+   "code": "TPLAZA",
+   "name": "Texas Tech Plaza"
+  }
+ ]
+}

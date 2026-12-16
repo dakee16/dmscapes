@@ -2980,6 +2980,48 @@
       }
     ]
   },
+  "texas-tech": {
+    "halls": 19,
+    "places": [
+      {
+        "placeId": "chemistry-building",
+        "days": 21
+      },
+      {
+        "placeId": "science-building",
+        "days": 10
+      },
+      {
+        "placeId": "biology-building",
+        "days": 21
+      },
+      {
+        "placeId": "student-union",
+        "days": 10
+      },
+      {
+        "placeId": "holden-hall",
+        "days": 5
+      }
+    ],
+    "top": [
+      {
+        "dormId": "stangel-hall",
+        "name": "Stangel Hall",
+        "weekly": 157
+      },
+      {
+        "dormId": "carpenter-wells",
+        "name": "Carpenter/Wells Hall",
+        "weekly": 183.6
+      },
+      {
+        "dormId": "sneed-hall",
+        "name": "Sneed Hall",
+        "weekly": 198.8
+      }
+    ]
+  },
   "tufts": {
     "halls": 10,
     "places": [

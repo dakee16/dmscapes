@@ -1,0 +1,124 @@
+{
+ "halls": {
+  "murdough-hall": {
+   "pin": [
+    -101.881,
+    33.58375
+   ]
+  },
+  "sneed-hall": {
+   "pin": [
+    -101.871424,
+    33.585386
+   ]
+  },
+  "stangel-hall": {
+   "pin": [
+    -101.8798,
+    33.58352
+   ]
+  },
+  "west-village": {
+   "pin": [
+    -101.89,
+    33.57838
+   ]
+  }
+ },
+ "places": {
+  "computer-science": {
+   "hide": true
+  },
+  "doak-hall": {
+   "include": true
+  },
+  "lubbock-va-clinic": {
+   "hide": true
+  },
+  "mcclellan-hall": {
+   "hide": true
+  },
+  "mechnical-engineering-north": {
+   "short": "Mechanical Engineering North"
+  },
+  "national-ranching-heritage-center": {
+   "hide": true
+  },
+  "preston-smith-library": {
+   "hide": true
+  },
+  "sports-performance-center": {
+   "hide": true
+  }
+ },
+ "codes": {
+  "AFS": "way/177621743",
+  "AGRI": "way/77698785",
+  "ASB": null,
+  "CDRCAR": "way/77692092",
+  "CMLL": "relation/4771131",
+  "CRMVST": "way/405803331",
+  "DOAK": "way/77692091",
+  "ELECE": "way/78290532",
+  "GODDRD": "relation/3618990",
+  "HUMA": "way/77612541",
+  "MLAB": "way/78064480",
+  "MSC": "way/177618620",
+  "TFPETR": "way/270670719",
+  "TPLAZA": "way/405039151"
+ },
+ "detours": [
+  {
+   "pairs": [
+    "bledsoe-hall -> electrical-and-computer-engineering",
+    "gordon-hall -> electrical-and-computer-engineering",
+    "sneed-hall -> electrical-and-computer-engineering",
+    "murray-hall -> electrical-and-computer-engineering"
+   ],
+   "maxRatio": 3.3,
+   "why": "OSM maps no door on Electrical and Computer Engineering; its centroid snaps to the footway inside the engineering quad, which OSM joins to the rest of the walk network only at its west end by Chemical Engineering and IMSE. The walks along ECE's east and south sides don't meet it, so walks from Bledsoe/Gordon and Sneed (east) and from Murray (west) go round the north of the engineering buildings."
+  },
+  {
+   "pairs": [
+    "murray-hall -> industrial-mechanical-and-systems-engineering",
+    "murray-hall -> engineering-center",
+    "murray-hall -> livermore-center",
+    "murray-hall -> chemical-engineering",
+    "murray-hall -> biology-building",
+    "honors-hall -> industrial-mechanical-and-systems-engineering"
+   ],
+   "maxRatio": 4.4,
+   "why": "OSM maps no door on Murray Hall (one H-shaped building); its centroid snaps into the north courtyard between the wings, whose mapped walk leaves only to the north-west, so Murray's walks start by going round the west side of the hall. The street west of the engineering buildings has mapped crossings only at its north end (by Chemical Engineering) and its south end, and IMSE's centroid snaps to the same inner engineering-quad footway as ECE, so walks to IMSE (also from Honors), the Engineering Center, Livermore Center and Chemical Engineering go up to the north crossing and back. Biology's centroid snaps to the walk on its south side."
+  },
+  {
+   "pairs": [
+    "clement-hall -> education-building",
+    "clement-hall -> foreign-language-building",
+    "clement-hall -> university-theatre",
+    "clement-hall -> architecture-building",
+    "hulen-hall -> education-building",
+    "hulen-hall -> foreign-language-building",
+    "hulen-hall -> university-theatre",
+    "hulen-hall -> architecture-building"
+   ],
+   "maxRatio": 3.5,
+   "why": "OSM maps Hulen and Clement as one building (relation/9403465) with no doors; the pin at its middle snaps to the courtyard footway on the south side, which joins only the 18th Street sidewalk, so walks north to the Education, Architecture and Foreign Language buildings and the University Theatre go round the west or east end of the building."
+  },
+  {
+   "pairs": [
+    "chitwood-hall -> wiggins-complex-dining-hall",
+    "weymouth-hall -> wiggins-complex-dining-hall",
+    "coleman-hall -> wiggins-complex-dining-hall"
+   ],
+   "maxRatio": 4.4,
+   "why": "Chitwood/Weymouth (one OSM building) snaps to the walk on its north side and Coleman to the courtyard path north of it, and OSM maps no walk across the service drive to the Wiggins Complex's east side, so walks to Ol' Red's at Wiggins go down to the 18th Street sidewalk and back up the diagonal path south-east of Wiggins. They stay short (381-494 m)."
+  },
+  {
+   "pairs": [
+    "sneed-hall -> doak-hall"
+   ],
+   "maxRatio": 2.8,
+   "why": "OSM maps no door on Doak Hall; its centroid snaps to the walk at its south-west corner, which OSM doesn't join to the walks north of it by Weeks Hall, so the walk from Sneed goes round the west side of the Human Sciences Building and comes up from the south."
+  }
+ ]
+}

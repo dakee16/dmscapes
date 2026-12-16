@@ -1,0 +1,36 @@
+{
+  "collegeId": "texas-tech",
+  "area": {
+    "osm": "way/460896580",
+    "bbox": [
+      33.57808,
+      -101.91126,
+      33.60897,
+      -101.87072
+    ]
+  },
+  "walkMarginM": 400,
+  "walkingSpeed": 1.35,
+  "codes": {
+    "file": "scripts/campus/config/texas-tech.codes.json"
+  },
+  "areaNote": "OSM's Texas Tech University outline, way/460896580 (amenity=university; about 33.5781-33.6090, -101.9113 to -101.8707, 12.9 km2), takes in TTU's main Lubbock campus: the academic buildings, the engineering quad, the athletics blocks, the Davis College animal and plant science buildings, the Law School and the residence halls. The bbox is the outline's extent. Every 2026-27 hall stands inside it, from West Village (about 33.5784) in the south to Honors Hall (about 33.5870) in the north, so area.also adds nothing. The outline also takes in the Texas Tech University Health Sciences Center and University Medical Center block (about 33.588-33.591, -101.889 to -101.894), a separate university where TTU undergraduates don't have classes: its academic buildings carry no TTU class-schedule code, so the build leaves them off, and the overrides hide the Preston Smith Library (TTUHSC's library) and the Lubbock VA Clinic. Texas Tech Plaza (1901 University Avenue, building code TPLAZA) is just outside the outline's east edge and stays as a class building through its code.",
+  "housing": {
+    "title": "Texas Tech University Student Housing: Residence Hall Selection Guide and hall pages (Chitwood and Weymouth are for first-year students; West Village's floor plans are labelled Upperclass and Graduate)",
+    "url": "https://www.depts.ttu.edu/housing/halls/hallselectionguide.php"
+  },
+  "years": {
+    "chitwood-hall": {
+      "year": "first",
+      "source": "https://www.depts.ttu.edu/housing/halls/chitwood.php"
+    },
+    "weymouth-hall": {
+      "year": "first",
+      "source": "https://www.depts.ttu.edu/housing/documents/halls/hall2022/ChitwoodWeymouth_2022.pdf"
+    },
+    "west-village": {
+      "year": "upper",
+      "source": "https://www.depts.ttu.edu/housing/halls/westvillage.php"
+    }
+  }
+}
