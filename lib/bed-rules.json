@@ -1548,6 +1548,31 @@
     }
    ]
   },
+  "texas-tech": {
+   "loft": "some",
+   "bunk": "some",
+   "how": "Beds in the movable-furniture halls are adjustable or bunkable (Bledsoe and Gordon bunkable, Murray and Talkington adjustable and bunkable, Sneed, Horn and Knapp adjustable), and Honors beds come lofted; rails and ladders are installed on request through a fixIT request. The built-in halls have fixed pull-out beds.",
+   "own_loft_kits": "unknown",
+   "risers": "unknown",
+   "riser_max_in": null,
+   "bed_height_in": null,
+   "deadline": null,
+   "notes": "A limited number of triple rooms in Bledsoe, Horn, Knapp and Sneed come with one bunk bed and one single bed. TTU's housing pages, the 2026-27 contract and the in-hall policies do not mention personal lofts or bed risers.",
+   "sources": [
+    {
+     "url": "https://www.depts.ttu.edu/housing/halls/furnishings.php",
+     "title": "Room Dimensions and Furnishings - University Student Housing - Texas Tech University"
+    },
+    {
+     "url": "https://www.depts.ttu.edu/housing/halls/bledsoe.php",
+     "title": "Bledsoe Hall - University Student Housing - Texas Tech University"
+    },
+    {
+     "url": "https://www.depts.ttu.edu/housing/financial/",
+     "title": "Housing Academic Year Rates - University Student Housing - Texas Tech University"
+    }
+   ]
+  },
   "tufts": {
    "loft": "some",
    "bunk": "unknown",

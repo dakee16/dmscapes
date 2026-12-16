@@ -48,6 +48,7 @@ const SHORT: Record<string, string> = {
   "stephen-f-austin": "SFA",
   tamucc: "Texas A&M-Corpus Christi",
   tennessee: "UT Knoxville",
+  "texas-tech": "Texas Tech",
   "uc-berkeley": "UC Berkeley",
   "uc-davis": "UC Davis",
   "uc-irvine": "UC Irvine",

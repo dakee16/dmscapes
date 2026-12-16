@@ -1,0 +1,1955 @@
+{
+ "college_id": "texas-tech",
+ "college_name": "Texas Tech University",
+ "city": "Lubbock",
+ "state": "TX",
+ "aliases": [
+  "texas tech",
+  "texas tech university",
+  "ttu",
+  "red raiders",
+  "texas tech lubbock",
+  "texas tech red raiders"
+ ],
+ "housing_url": "https://www.depts.ttu.edu/housing/halls/hallselectionguide.php",
+ "data_collected": "2026-12-16",
+ "campus_notes": "Compiled 2026-12-16 from Texas Tech University Student Housing (depts.ttu.edu/housing): the Residence Hall Selection Guide and its 19 hall pages, each hall's Room Diagram drawings (dimensioned and drawn to scale), the Room Dimensions and Furnishings page, the Fall 2026-Spring 2027 Housing Rates, the 2026-27 Academic Year Contract, the ResLife In-Hall Policies, the Tech-In packing guide and the hall quick guides. TTU groups its Lubbock halls in the selection guide as Traditional Halls (Bledsoe, Chitwood, Clement, Coleman, Gates, Horn, Hulen, Knapp, Murdough, Sneed, Stangel, Wall and Weymouth), Suites (Gordon, Murray and Talkington), Pods (Honors) and Apartments (Carpenter/Wells and West Village); all 19 are included, and all are air-conditioned. Bledsoe and Sneed are all-male and Horn and Knapp all-female; the rest are co-ed. Chitwood and Weymouth are for first-year students. Room sizes are the ones TTU draws on each hall's Room Diagram (TTU notes that all room dimensions are approximate and may vary): the nine built-in-furniture halls share one 15' x 12'-7\" double, with 25'-7\" x 20'-2\" quads in Chitwood, Weymouth and Coleman; Bledsoe, Sneed, Horn and Knapp's movable-furniture rooms are about 14'-2\" to 14'-8\" by 12'-5\" to 12'-6\" plus a closet bay, and the triple is the same room with a third bed. Suite and apartment rooms are recorded per bedroom, with the rest of each suite in the room notes. Medium confidence: Gordon's 2-bedroom studio bedroom (TTU labels the bays of the studio, not one bedroom). Four room types have no TTU size and use the site's estimate: Gordon's 1-bedroom studio (single and double), Murray's 3-bedroom suite and Carpenter/Wells' 2-bedroom unit. Beds are twin XL except the built-in pull-out beds in Clement, Gates, Hulen and Wall (standard twin, 39\" x 76\", not extra long) and West Village B (full size). TTU also sells a limited number of traditional-hall singles, XL doubles and deluxe rooms with a private bathroom in unnamed halls; those are not listed separately. Left out: Troubadour, TTU's new luxury apartments at 2413 14th St., which open to residents for 2027-28 (not a 2026-27 hall); Greek chapter houses; the private off-campus properties listed by TTU's Off-Campus Housing office; and Texas Tech's campuses and sites outside Lubbock's main campus (TTU at Costa Rica, the regional teaching sites and the separate Texas Tech University Health Sciences Center).",
+ "dorms": [
+  {
+   "dorm_id": "bledsoe-hall",
+   "dorm_name": "Bledsoe Hall",
+   "hall_url": "https://www.depts.ttu.edu/housing/halls/bledsoe.php",
+   "housing_area": "Traditional Halls",
+   "address": "2508 Broadway, Lubbock, TX 79406",
+   "air_conditioning": true,
+   "building_type": "Traditional hall with movable furniture (double and triple rooms, community bathrooms)",
+   "population": null,
+   "gender": "Male",
+   "year_built": null,
+   "notes": "An all-male hall with movable furniture, home of the Students of STEM Learning Community (Davis College majors). Connected to Gordon Hall and close to Sneed Hall on the northeast side of campus, near the engineering buildings and Holden Hall; 23 at Sneed dining sits between Bledsoe, Gordon and Sneed. Study room, large lobby, TV lounge and free laundry.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double room (movable furniture)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 14.58,
+      "width_ft": 12.5,
+      "ceiling_height_ft": 9.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.67,
+       "width_ft": 3.25,
+       "movable": true,
+       "notes": "Twin XL bed 39\" W x 80\" L (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 4.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 48\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Chest of drawers 30\" W x 24\" D x 30\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a183165/production/master/3ca47c38-0eaf-45ab-a7e7-d35e4562e440.png",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/bledsoe.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's Room Diagram for Bledsoe Hall draws the room 14'-7\" by 12'-6\", plus a 3'-9\" closet zone at the door. TTU's furnishings page gives the floor space as 12' x 14' and an area rug size of 10' x 12'. Each room has a sink, medicine cabinet with mirror, ceiling fan and individual temperature control; bathrooms are down the hall. Ceiling 9'. TTU's furnishings page lists the bed type as bunkable, and rails and ladders are installed on request through a fixIT request."
+    },
+    {
+     "room_type": "triple",
+     "room_type_official": "Triple room (standard-size room, limited number)",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": 14.58,
+      "width_ft": 12.5,
+      "ceiling_height_ft": 9.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "length_ft": 6.67,
+       "width_ft": 3.25,
+       "movable": true,
+       "notes": "Twin XL bed 39\" W x 80\" L (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "length_ft": 4.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 48\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Chest of drawers 30\" W x 24\" D x 30\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a183165/production/master/81254d24-161a-4783-9781-7651aa1f311d.png",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/bledsoe.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's Room Diagram for the Bledsoe Hall triple is the same room as the double, 14'-7\" by 12'-6\" plus the 3'-9\" closet zone. TTU's 2026-27 rates describe the triple as one bunk bed and one single bed in a standard-size traditional room (the diagram draws the beds lofted); a limited number are offered in Bledsoe, Horn, Knapp and Sneed."
+    }
+   ]
+  },
+  {
+   "dorm_id": "carpenter-wells",
+   "dorm_name": "Carpenter/Wells Hall",
+   "hall_url": "https://www.depts.ttu.edu/housing/halls/carpenterwells.php",
+   "housing_area": "Apartments",
+   "address": "903 Flint Ave., Lubbock, TX 79406",
+   "air_conditioning": true,
+   "building_type": "Apartment-style suites (four-bedroom flats, three-bedroom townhouses and a few two-bedroom units, with kitchenettes)",
+   "population": null,
+   "gender": "Co-ed (same-gender suites)",
+   "year_built": null,
+   "notes": "The Carpenter/Wells Complex is a co-ed, suite-style residence on the northwest side of campus near Murray Hall, close to Biological Sciences and the engineering buildings. It offers three-bedroom townhouses and four-bedroom flats, with a limited number of two-bedroom units; every suite has an outside entrance, a living room, a kitchenette (refrigerator, microwave and two-burner cooktop), a dining table, private bedrooms and two bathrooms. The Leadership Development Center, its commons building, has a computer lab and study lounges; meeting rooms and free laundry.",
+   "rooms": [
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "4-Bedroom Flat, single bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 11.17,
+      "width_ft": 9.75,
+      "ceiling_height_ft": 9.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.67,
+       "width_ft": 3.25,
+       "movable": true,
+       "notes": "Twin bed 39\" W x 80\" L (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 4.75,
+       "width_ft": 2.42,
+       "movable": true,
+       "notes": "Desk 29\" W x 57\" L x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.67,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Chest of drawers 24\" W x 32\" L x 30\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a75476/production/master/5fb46f29-1438-4eaa-b812-3b24d2feede6.jpg",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/carpenterwells.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's Carpenter Wells Four Bedroom Layout draws each bedroom 11'-2\" by 9'-9\". Twin bed 39\" x 80\"; closet 24\" D x 72\" W; ceiling 9'; area rug 8' x 10'; vinyl wood-plank floors (furnishings page)."
+    },
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "3-Bedroom Townhouse, single bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 13.5,
+      "width_ft": 9.75,
+      "ceiling_height_ft": 9.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.67,
+       "width_ft": 3.25,
+       "movable": true,
+       "notes": "Twin bed 39\" W x 80\" L (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 4.75,
+       "width_ft": 2.42,
+       "movable": true,
+       "notes": "Desk 29\" W x 57\" L x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.67,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Chest of drawers 24\" W x 32\" L x 30\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a75476/production/master/4adcf10e-3f38-4ffe-b5b7-b3af772a35ab.jpg",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/carpenterwells.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's Carpenter Wells Three Bedroom Layout draws each of the townhouse's three bedrooms 13'-6\" by 9'-9\". Twin bed 39\" x 80\"; closet 24\" D x 72\" W; ceiling 9'."
+    },
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "2-Bedroom Unit, single bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.67,
+       "width_ft": 3.25,
+       "movable": true,
+       "notes": "Twin bed 39\" W x 80\" L (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 4.75,
+       "width_ft": 2.42,
+       "movable": true,
+       "notes": "Desk 29\" W x 57\" L x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.67,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Chest of drawers 24\" W x 32\" L x 30\" H."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.depts.ttu.edu/housing/halls/carpenterwells.php",
+     "data_confidence": "low",
+     "notes": "A private bedroom in one of the limited two-bedroom units (TTU's 2026-27 rates). TTU draws only the three- and four-bedroom layouts, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "chitwood-hall",
+   "dorm_name": "Chitwood Hall",
+   "hall_url": "https://www.depts.ttu.edu/housing/halls/chitwood.php",
+   "housing_area": "Traditional Halls",
+   "address": "3115 18th St., Lubbock, TX 79406",
+   "air_conditioning": true,
+   "building_type": "Traditional hall with built-in furniture (double and quad rooms, community bathrooms)",
+   "population": null,
+   "gender": "Co-ed (men and women on alternating floors)",
+   "year_built": null,
+   "notes": "A co-ed hall with built-in furniture and the First Year Success Learning Community, open to incoming freshmen; TTU's Chitwood/Weymouth guide says both towers are for freshmen only, with men and women on alternating floors. Connected to Weymouth Hall and near Coleman Hall on the southwest side of campus, close to the Education, Media and Communication and Architecture buildings; Ol' Red's dining is in the nearby Wiggins Complex. TV lounge, the Chitwood/Weymouth Learning Center and free laundry.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double room (built-in furniture)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 15.0,
+      "width_ft": 12.58,
+      "ceiling_height_ft": 8.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.67,
+       "width_ft": 3.25,
+       "movable": false,
+       "notes": "Built-in pull-out bed, 39\" W x 80\" L, twin XL, with three 12\" under-bed drawers (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.42,
+       "width_ft": 2.92,
+       "movable": false,
+       "notes": "Built-in desk 41\" W x 35\" D, 28\" high, with a three-shelf bookcase above."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": false,
+       "notes": "Built-in chest of drawers (drawers vary in size)."
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a88439/production/master/8397da5d-7b56-45d4-869c-f7070736365d.jpg",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/chitwood.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's Room Diagram for Chitwood Hall gives the overall dimension as 15' x 12'-7\" (the drawing also marks a 14'-0\" length) and the clear floor space as 14' x 6'; TTU's furnishings page lists the floor space as 14' x 10'. Built-in pull-out beds (twin XL, 39\" x 80\"), desks with bookshelves, chests of drawers, closets 43\" W x 31\" D with overhead storage, a sink and a medicine cabinet; the furniture is fixed and can't be moved. Ceiling 8'; community bathrooms."
+    },
+    {
+     "room_type": "quad",
+     "room_type_official": "Quad room (four students sharing a larger room, limited number)",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": 25.58,
+      "width_ft": 20.17,
+      "ceiling_height_ft": 8.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "length_ft": 6.67,
+       "width_ft": 3.25,
+       "movable": true,
+       "notes": "Twin XL bed 39\" W x 80\" L; TTU's quad layout draws four beds, each with a chest and a wardrobe, and a built-in desk run along the window wall."
+      },
+      {
+       "type": "desk_chair",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 4,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a88439/production/master/d176a57c-0395-40bf-a135-4871fa508062.jpg",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/chitwood.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's Quad Room Layout for Chitwood Hall draws the room 25'-7\" by 20'-2\" overall, including the built-in desk run along the window wall (17'-8\" deep in front of it). TTU's 2026-27 rates offer a limited number of quad rooms in Chitwood, Weymouth and Coleman at the double-room rate."
+    }
+   ]
+  },
+  {
+   "dorm_id": "clement-hall",
+   "dorm_name": "Clement Hall",
+   "hall_url": "https://www.depts.ttu.edu/housing/halls/clement.php",
+   "housing_area": "Traditional Halls",
+   "address": "3003 18th St., Lubbock, TX 79406",
+   "air_conditioning": true,
+   "building_type": "Traditional hall with built-in furniture (double rooms, community bathrooms)",
+   "population": null,
+   "gender": "Co-ed (men and women on alternating floors)",
+   "year_built": null,
+   "notes": "A co-ed hall with built-in furniture and the Architecture and Design Learning Community (with studio lounges for it), men and women on alternating floors. Connected to Hulen Hall on the south side of campus, across the street from the Education building and close to English/Philosophy. Lounges, study rooms and free laundry.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double room (built-in furniture)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 15.0,
+      "width_ft": 12.58,
+      "ceiling_height_ft": 8.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.33,
+       "width_ft": 3.25,
+       "movable": false,
+       "notes": "Built-in pull-out bed, 39\" W x 76\" L, a standard twin, not extra long, with three 12\" under-bed drawers (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.42,
+       "width_ft": 2.92,
+       "movable": false,
+       "notes": "Built-in desk 41\" W x 35\" D, 28\" high, with a three-shelf bookcase above."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": false,
+       "notes": "Built-in chest of drawers (drawers vary in size)."
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a75487/production/master/07d112fc-161d-4892-874b-ca025a8ed130.jpg",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/clement.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's Room Diagram for Clement Hall gives the overall dimension as 15' x 12'-7\" (the drawing also marks a 14'-0\" length) and the clear floor space as 14' x 6'; TTU's furnishings page lists the floor space as 14' x 10'. Built-in pull-out beds (standard twin, 39\" x 76\", not extra long), desks with bookshelves, chests of drawers, closets 43\" W x 31\" D with overhead storage, a sink and a medicine cabinet; the furniture is fixed and can't be moved. Ceiling 8'; community bathrooms."
+    }
+   ]
+  },
+  {
+   "dorm_id": "coleman-hall",
+   "dorm_name": "Coleman Hall",
+   "hall_url": "https://www.depts.ttu.edu/housing/halls/coleman.php",
+   "housing_area": "Traditional Halls",
+   "address": "1802 Flint Ave., Lubbock, TX 79406",
+   "air_conditioning": true,
+   "building_type": "Traditional hall with built-in furniture (double and quad rooms, community bathrooms)",
+   "population": null,
+   "gender": "Co-ed (men and women on alternating floors)",
+   "year_built": null,
+   "notes": "A co-ed hall with built-in furniture, men and women on alternating floors, on the southwest side of campus near the English/Philosophy and Architecture buildings; Ol' Red's dining is in the nearby Wiggins Complex. TV lounge, computer lab and free laundry; every room has its own thermostat.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double room (built-in furniture)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 15.0,
+      "width_ft": 12.58,
+      "ceiling_height_ft": 8.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.67,
+       "width_ft": 3.25,
+       "movable": false,
+       "notes": "Built-in pull-out bed, 39\" W x 80\" L, twin XL, with three 12\" under-bed drawers (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.42,
+       "width_ft": 2.92,
+       "movable": false,
+       "notes": "Built-in desk 41\" W x 35\" D, 28\" high, with a three-shelf bookcase above."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": false,
+       "notes": "Built-in chest of drawers (drawers vary in size)."
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a345571/production/master/9be21e7e-e512-42e3-aa64-298cc83de99d.jpg",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/coleman.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's Room Diagram for Coleman Hall gives the overall dimension as 15' x 12'-7\" (the drawing also marks a 14'-0\" length) and the clear floor space as 14' x 6'; TTU's furnishings page lists the floor space as 14' x 10'. Built-in pull-out beds (twin XL, 39\" x 80\"), desks with bookshelves, chests of drawers, closets 43\" W x 31\" D with overhead storage, a sink and a medicine cabinet; the furniture is fixed and can't be moved. Ceiling 8'; community bathrooms."
+    },
+    {
+     "room_type": "quad",
+     "room_type_official": "Quad room (four students sharing a larger room, limited number)",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": 25.58,
+      "width_ft": 20.17,
+      "ceiling_height_ft": 8.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "length_ft": 6.67,
+       "width_ft": 3.25,
+       "movable": true,
+       "notes": "Twin XL bed 39\" W x 80\" L; TTU's quad layout draws four beds, each with a chest and a wardrobe, and a built-in desk run along the window wall."
+      },
+      {
+       "type": "desk_chair",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 4,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a345571/production/master/aeb2f594-047c-42b7-ab9d-1d0219143f76.jpg",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/coleman.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's Quad Room Layout for Coleman Hall draws the room 25'-7\" by 20'-2\" overall, including the built-in desk run along the window wall (17'-8\" deep in front of it). TTU's 2026-27 rates offer a limited number of quad rooms in Chitwood, Weymouth and Coleman at the double-room rate."
+    }
+   ]
+  },
+  {
+   "dorm_id": "gates-hall",
+   "dorm_name": "Gates Hall",
+   "hall_url": "https://www.depts.ttu.edu/housing/halls/gates.php",
+   "housing_area": "Traditional Halls",
+   "address": "2803 18th St., Lubbock, TX 79406",
+   "air_conditioning": true,
+   "building_type": "Traditional hall with built-in furniture (double rooms, community bathrooms)",
+   "population": null,
+   "gender": "Co-ed (men and women on alternating floors)",
+   "year_built": null,
+   "notes": "A co-ed hall with built-in furniture and the Arts and Sciences Humanities and Social Sciences Learning Communities, men and women on alternating floors. A large lobby connects it to Wall Hall on the southeast part of campus, close to the Library, the Student Union and the Maedgen Theatre; The Fresh Plate dining is between Wall and Gates. Study lounge, vending and free laundry.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double room (built-in furniture)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 15.0,
+      "width_ft": 12.58,
+      "ceiling_height_ft": 8.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.33,
+       "width_ft": 3.25,
+       "movable": false,
+       "notes": "Built-in pull-out bed, 39\" W x 76\" L, a standard twin, not extra long, with three 12\" under-bed drawers (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.42,
+       "width_ft": 2.92,
+       "movable": false,
+       "notes": "Built-in desk 41\" W x 35\" D, 28\" high, with a three-shelf bookcase above."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": false,
+       "notes": "Built-in chest of drawers (drawers vary in size)."
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a345573/production/master/7d098252-f1d0-419a-bdb1-a616e8f782d2.jpg",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/gates.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's Room Diagram for Gates Hall gives the overall dimension as 15' x 12'-7\" (the drawing also marks a 14'-0\" length) and the clear floor space as 14' x 6'; TTU's furnishings page lists the floor space as 14' x 10'. Built-in pull-out beds (standard twin, 39\" x 76\", not extra long), desks with bookshelves, chests of drawers, closets 43\" W x 31\" D with overhead storage, a sink and a medicine cabinet; the furniture is fixed and can't be moved. Ceiling 8'; community bathrooms."
+    }
+   ]
+  },
+  {
+   "dorm_id": "gordon-hall",
+   "dorm_name": "Gordon Hall",
+   "hall_url": "https://www.depts.ttu.edu/housing/halls/gordon.php",
+   "housing_area": "Suites",
+   "address": "2508 Broadway, Lubbock, TX 79406",
+   "air_conditioning": true,
+   "building_type": "Studio-style suites (a living room between bedroom units, each with its own bathroom)",
+   "population": null,
+   "gender": "Co-ed (same-gender studios)",
+   "year_built": null,
+   "notes": "A co-ed, studio-style hall on the northeast side of campus, connected to Bledsoe Hall and close to Sneed Hall, near the engineering buildings and Holden Hall; 23 at Sneed dining is next door. Students share a studio with students of the same gender: a furnished living room (loveseat, lounge chair) sits between two bedroom units, each for one or two students with a vanity area and private bathroom. TV lounge, study rooms, vending, a meeting and recreation room and free laundry. TTU's 2026-27 rates offer a 1-bedroom studio as a single or a double and a 2-bedroom studio as a double.",
+   "rooms": [
+    {
+     "room_type": "double_suite",
+     "room_type_official": "2-Bedroom Studio, shared bedroom",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 13.17,
+      "width_ft": 10.17,
+      "ceiling_height_ft": 9.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.67,
+       "width_ft": 3.25,
+       "movable": true,
+       "notes": "Twin XL bed 39\" W x 80\" L (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 4.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 48\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Chest of drawers 30\" W x 24\" D x 30\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a74679/production/master/f11c004f-ad64-48bd-a4b6-f59b9515ac82.jpg",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/gordon.php",
+     "data_confidence": "medium",
+     "notes": "From TTU's Gordon Room Layout, the 2-bedroom studio: each bedroom bay is 13'-2\" wide by 10'-2\" between the window bays, with its own bathroom; the 11'-2\" living room between the two bedrooms (18'-10\" across, with the sofa alcove) is where the drawing places the four desks. TTU labels the bays rather than giving one bedroom size, so this reading is kept at medium confidence. Bunkable twin XL beds; furnishings page: floor space varies, area rug 9' x 12', ceiling 9'."
+    },
+    {
+     "room_type": "double_suite",
+     "room_type_official": "1-Bedroom Studio, shared bedroom",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.67,
+       "width_ft": 3.25,
+       "movable": true,
+       "notes": "Twin XL bed 39\" W x 80\" L (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 4.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 48\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Chest of drawers 30\" W x 24\" D x 30\" H."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.depts.ttu.edu/housing/halls/gordon.php",
+     "data_confidence": "low",
+     "notes": "A double-occupancy bedroom with a semi-private bathroom and a living area (TTU's 2026-27 rates). TTU publishes a room diagram only for the 2-bedroom studio, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "single_suite",
+     "room_type_official": "1-Bedroom Studio, single",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.67,
+       "width_ft": 3.25,
+       "movable": true,
+       "notes": "Twin XL bed 39\" W x 80\" L (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 4.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 48\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Chest of drawers 30\" W x 24\" D x 30\" H."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.depts.ttu.edu/housing/halls/gordon.php",
+     "data_confidence": "low",
+     "notes": "TTU's rates describe the single studio as a single room with a living area. TTU publishes a room diagram only for the 2-bedroom studio, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "honors-hall",
+   "dorm_name": "Honors Hall",
+   "hall_url": "https://www.depts.ttu.edu/housing/halls/honors.php",
+   "housing_area": "Pods",
+   "address": "901 Flint Ave., Lubbock, TX 79406",
+   "air_conditioning": true,
+   "building_type": "Pod-style hall (double rooms around shared bathrooms)",
+   "population": null,
+   "gender": "Co-ed",
+   "year_built": null,
+   "notes": "A co-ed, pod-style hall for students in the Honors College (Honors Learning Community): rooms are clustered around a central community bathroom with an additional private bathroom nearby, and study lounges sit next to each pod. Movable furniture, a multi-purpose room, large lounges and a Starbucks that takes Dining Bucks. Near the Rawls College of Business on the northwest side of campus.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Pod double room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 11.46,
+      "width_ft": 10.29,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.67,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Lofted twin XL bed, 38\" W x 80\" L (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 4.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 48\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Chest of drawers 30\" W x 24\" D x 30\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a101651/production/master/4ed7eaa3-73b2-4745-b436-e922f1d45483.jpg",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/furnishings.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's furnishings page gives Honors' typical rooms as 11'-5.5\" x 10'-3.5\" and 10'-7\" x 11'-6.5\" (about 195 and 199 sq ft for the two most common layouts, counting the 5' x 7'-3\" entry vestibule and the 6' x 6'-10\" closet); TTU's Honors Room Layout draws the first, 11'-5\" by 10'-3\" plus a 6'-9\" closet and entry bay. Lofted twin XL beds; rails and ladders on request through fixIT. Ceilings 9'-10\" on the 2nd and 3rd floors (11'-10\" on the 1st, 10'-8\" on the 4th); windows sealed shut."
+    }
+   ]
+  },
+  {
+   "dorm_id": "horn-hall",
+   "dorm_name": "Horn Hall",
+   "hall_url": "https://www.depts.ttu.edu/housing/halls/horn.php",
+   "housing_area": "Traditional Halls",
+   "address": "2519 15th St., Lubbock, TX 79406",
+   "air_conditioning": true,
+   "building_type": "Traditional hall with movable furniture (double and triple rooms, community bathrooms)",
+   "population": null,
+   "gender": "Female",
+   "year_built": null,
+   "notes": "An all-female hall with movable furniture, connected to Knapp Hall on the southeast side of campus near the Student Union and the Music building; The Commons dining in Talkington Hall is nearby. Formal and informal lounges, study rooms, a TV lounge, vending and free laundry; each room has individual temperature control and walk-in closets.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double room (movable furniture)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 14.17,
+      "width_ft": 12.5,
+      "ceiling_height_ft": 9.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.67,
+       "width_ft": 3.25,
+       "movable": true,
+       "notes": "Twin XL bed 39\" W x 80\" L (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 4.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 48\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Chest of drawers 30\" W x 24\" D x 30\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a183172/production/master/4a8a50bd-16be-4a36-aba9-972463c1a0f1.jpg",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/horn.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's Room Diagram for Horn Hall draws the room 14'-2\" by 12'-6\", plus a 3'-7\" closet zone at the door. TTU's furnishings page gives the floor space as 10' x 17' and an area rug size of 9' x 12'; the 4'-4\" entry between the two walk-in closets is drawn on the diagram. Each room has a sink, medicine cabinet with mirror, ceiling fan and individual temperature control; bathrooms are down the hall. Ceiling 9'. TTU's furnishings page lists the bed type as adjustable, and rails and ladders are installed on request through a fixIT request."
+    },
+    {
+     "room_type": "triple",
+     "room_type_official": "Triple room (standard-size room, limited number)",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": 14.17,
+      "width_ft": 12.5,
+      "ceiling_height_ft": 9.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "length_ft": 6.67,
+       "width_ft": 3.25,
+       "movable": true,
+       "notes": "Twin XL bed 39\" W x 80\" L (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "length_ft": 4.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 48\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Chest of drawers 30\" W x 24\" D x 30\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a183172/production/master/1bba25b0-0775-443e-82ba-d197020b33d0.jpg",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/horn.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's Room Diagram for the Horn Hall triple is the same room as the double, 14'-2\" by 12'-6\" plus the 3'-7\" closet zone. TTU's 2026-27 rates describe the triple as one bunk bed and one single bed in a standard-size traditional room (the diagram draws the beds lofted); a limited number are offered in Bledsoe, Horn, Knapp and Sneed."
+    }
+   ]
+  },
+  {
+   "dorm_id": "hulen-hall",
+   "dorm_name": "Hulen Hall",
+   "hall_url": "https://www.depts.ttu.edu/housing/halls/hulen.php",
+   "housing_area": "Traditional Halls",
+   "address": "3003 18th St., Lubbock, TX 79406",
+   "air_conditioning": true,
+   "building_type": "Traditional hall with built-in furniture (double rooms, community bathrooms)",
+   "population": null,
+   "gender": "Co-ed (men and women on alternating floors)",
+   "year_built": null,
+   "notes": "A co-ed hall with built-in furniture and the Future Teachers Learning Community, men and women on alternating floors. Connected to Clement Hall on the south side of campus, across the street from the Education building. Lounges, study rooms and free laundry.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double room (built-in furniture)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 15.0,
+      "width_ft": 12.58,
+      "ceiling_height_ft": 8.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.33,
+       "width_ft": 3.25,
+       "movable": false,
+       "notes": "Built-in pull-out bed, 39\" W x 76\" L, a standard twin, not extra long, with three 12\" under-bed drawers (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.42,
+       "width_ft": 2.92,
+       "movable": false,
+       "notes": "Built-in desk 41\" W x 35\" D, 28\" high, with a three-shelf bookcase above."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": false,
+       "notes": "Built-in chest of drawers (drawers vary in size)."
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a345577/production/master/c3f4e0a1-53f4-4a25-8b31-14d01b148664.jpg",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/hulen.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's Room Diagram for Hulen Hall gives the overall dimension as 15' x 12'-7\" (the drawing also marks a 14'-0\" length) and the clear floor space as 14' x 6'; TTU's furnishings page lists the floor space as 14' x 10'. Built-in pull-out beds (standard twin, 39\" x 76\", not extra long), desks with bookshelves, chests of drawers, closets 43\" W x 31\" D with overhead storage, a sink and a medicine cabinet; the furniture is fixed and can't be moved. Ceiling 8'; community bathrooms."
+    }
+   ]
+  },
+  {
+   "dorm_id": "knapp-hall",
+   "dorm_name": "Knapp Hall",
+   "hall_url": "https://www.depts.ttu.edu/housing/halls/knapp.php",
+   "housing_area": "Traditional Halls",
+   "address": "2519 15th St., Lubbock, TX 79406",
+   "air_conditioning": true,
+   "building_type": "Traditional hall with movable furniture (double and triple rooms, community bathrooms)",
+   "population": null,
+   "gender": "Female",
+   "year_built": null,
+   "notes": "An all-female hall with movable furniture and the Women in Science and Engineering (WISE) Learning Community, connected to Horn Hall on the southeast side of campus near the Student Union and the Music building; The Commons in Talkington Hall is nearby. Formal and informal lounges, study rooms, a TV lounge, vending and free laundry; walk-in closets and individual temperature control in each room.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double room (movable furniture)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 14.17,
+      "width_ft": 12.5,
+      "ceiling_height_ft": 9.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.67,
+       "width_ft": 3.25,
+       "movable": true,
+       "notes": "Twin XL bed 39\" W x 80\" L (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 4.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 48\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Chest of drawers 30\" W x 24\" D x 30\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a183174/production/master/cbc2120c-a967-4424-8387-501b6759863b.jpg",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/knapp.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's Room Diagram for Knapp Hall draws the room 14'-2\" by 12'-6\", plus a 3'-7\" closet zone at the door. TTU's furnishings page gives the floor space as 10' x 17' and an area rug size of 9' x 12'; the 4'-4\" entry between the two walk-in closets is drawn on the diagram. Each room has a sink, medicine cabinet with mirror, ceiling fan and individual temperature control; bathrooms are down the hall. Ceiling 9'. TTU's furnishings page lists the bed type as adjustable, and rails and ladders are installed on request through a fixIT request."
+    },
+    {
+     "room_type": "triple",
+     "room_type_official": "Triple room (standard-size room, limited number)",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": 14.17,
+      "width_ft": 12.5,
+      "ceiling_height_ft": 9.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "length_ft": 6.67,
+       "width_ft": 3.25,
+       "movable": true,
+       "notes": "Twin XL bed 39\" W x 80\" L (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "length_ft": 4.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 48\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Chest of drawers 30\" W x 24\" D x 30\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a183174/production/master/4a1a78c2-0a6d-4e0d-bf06-39273ae40dbb.jpg",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/knapp.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's Room Diagram for the Knapp Hall triple is the same room as the double, 14'-2\" by 12'-6\" plus the 3'-7\" closet zone. TTU's 2026-27 rates describe the triple as one bunk bed and one single bed in a standard-size traditional room (the diagram draws the beds lofted); a limited number are offered in Bledsoe, Horn, Knapp and Sneed."
+    }
+   ]
+  },
+  {
+   "dorm_id": "murdough-hall",
+   "dorm_name": "Murdough Hall",
+   "hall_url": "https://www.depts.ttu.edu/housing/halls/murdough.php",
+   "housing_area": "Traditional Halls",
+   "address": "3211 Main St., Lubbock, TX 79406",
+   "air_conditioning": true,
+   "building_type": "Traditional hall with built-in furniture (double rooms, community bathrooms)",
+   "population": null,
+   "gender": "Co-ed (by wing)",
+   "year_built": null,
+   "notes": "A co-ed hall (by wing) with built-in furniture and the Media and Communication, Pre-Health, PreLaw and Davis College learning communities, on the central western edge of campus near Agriculture row, Biology and the Experimental Sciences building. Connected to Stangel Hall; The Market dining sits between them. TV and piano lounges, study lounges, sand volleyball courts and free laundry.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double room (built-in furniture)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 15.0,
+      "width_ft": 12.58,
+      "ceiling_height_ft": 8.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.67,
+       "width_ft": 3.25,
+       "movable": false,
+       "notes": "Built-in pull-out bed, 39\" W x 80\" L, twin XL, with three 12\" under-bed drawers (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.42,
+       "width_ft": 2.92,
+       "movable": false,
+       "notes": "Built-in desk 41\" W x 35\" D, 28\" high, with a three-shelf bookcase above."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": false,
+       "notes": "Built-in chest of drawers (drawers vary in size)."
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a345579/production/master/ddf5807e-89fd-462d-8656-70bf0707ddac.jpg",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/murdough.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's Room Diagram for Murdough Hall gives the overall dimension as 15' x 12'-7\" (the drawing also marks a 14'-0\" length) and the clear floor space as 14' x 6'; TTU's furnishings page lists the floor space as 14' x 10'. Built-in pull-out beds (twin XL, 39\" x 80\"), desks with bookshelves, chests of drawers, closets 43\" W x 31\" D with overhead storage, a sink and a medicine cabinet; the furniture is fixed and can't be moved. Ceiling 8'; community bathrooms."
+    }
+   ]
+  },
+  {
+   "dorm_id": "murray-hall",
+   "dorm_name": "Murray Hall",
+   "hall_url": "https://www.depts.ttu.edu/housing/halls/murray.php",
+   "housing_area": "Suites",
+   "address": "903 Flint Ave., Lubbock, TX 79406",
+   "air_conditioning": true,
+   "building_type": "Suites (four private bedrooms, a few with three, sharing bathrooms and a living area)",
+   "population": null,
+   "gender": "Co-ed (same-gender suites)",
+   "year_built": null,
+   "notes": "A co-ed, suite-style hall with the Business and Terry Scholars learning communities, near Carpenter/Wells on the northwest side of campus, close to Biological Sciences, the Rawls College of Business and the engineering buildings; GhostRider dining is in the building. Each suite has four private bedrooms (a limited number have three), semi-private bathrooms with separate sink and vanity areas, and a living area with a sofa, entertainment center, coffee table, full-size refrigerator and microwave. Lounges, meeting rooms and free laundry.",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "4-Bedroom Suite, single bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 10.83,
+      "width_ft": 9.17,
+      "ceiling_height_ft": 9.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.67,
+       "width_ft": 3.25,
+       "movable": true,
+       "notes": "Twin XL bed 39\" W x 80\" L (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 4.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 48\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Chest of drawers 30\" W x 24\" D x 30\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a187662/production/master/d8a60da0-d374-403e-8314-cd3ddfdfd1de.jpg",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/murray.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's Murray Four Bedroom Layout draws each bedroom 10'-10\" by 9'-2\", with a closet; the living area is 10'-5\" by 22'-4\". Adjustable, bunkable twin XL beds; closet 24\" D x 60\" W; ceiling 9'; area rug 10' x 12' (furnishings page)."
+    },
+    {
+     "room_type": "single_suite",
+     "room_type_official": "3-Bedroom Suite, single bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.67,
+       "width_ft": 3.25,
+       "movable": true,
+       "notes": "Twin XL bed 39\" W x 80\" L (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 4.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 48\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Chest of drawers 30\" W x 24\" D x 30\" H."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.depts.ttu.edu/housing/halls/murray.php",
+     "data_confidence": "low",
+     "notes": "A private bedroom in one of Murray's limited 3-bedroom suites (TTU's 2026-27 rates). TTU draws only the 4-bedroom suite, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "sneed-hall",
+   "dorm_name": "Sneed Hall",
+   "hall_url": "https://www.depts.ttu.edu/housing/halls/sneed.php",
+   "housing_area": "Traditional Halls",
+   "address": "2508 Broadway, Lubbock, TX 79406",
+   "air_conditioning": true,
+   "building_type": "Traditional hall with movable furniture (double and triple rooms, community bathrooms)",
+   "population": null,
+   "gender": "Male",
+   "year_built": null,
+   "notes": "An all-male hall with movable furniture and the Students of STEM Learning Community, close to the College of Engineering, West Hall and Holden Hall on the northeast side of campus; 23 at Sneed dining is next door. A large, recently remodeled lobby with an informal TV lounge, the ATLC East computer lab and free laundry. Sneed Hall has no elevator.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double room (movable furniture)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 14.67,
+      "width_ft": 12.42,
+      "ceiling_height_ft": 9.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.67,
+       "width_ft": 3.25,
+       "movable": true,
+       "notes": "Twin XL bed 39\" W x 80\" L (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 4.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 48\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Chest of drawers 30\" W x 24\" D x 30\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a183175/production/master/35beb599-9452-4bac-b4e3-1ce8f87bac77.jpg",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/sneed.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's Room Diagram for Sneed Hall draws the room 14'-8\" by 12'-5\", plus a 3'-7\" closet zone at the door. TTU's furnishings page gives the floor space as 12' x 14' and an area rug size of 10' x 12'. Each room has a sink, medicine cabinet with mirror, ceiling fan and individual temperature control; bathrooms are down the hall. Ceiling 9'. TTU's furnishings page lists the bed type as adjustable, and rails and ladders are installed on request through a fixIT request."
+    },
+    {
+     "room_type": "triple",
+     "room_type_official": "Triple room (standard-size room, limited number)",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": 14.67,
+      "width_ft": 12.42,
+      "ceiling_height_ft": 9.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "length_ft": 6.67,
+       "width_ft": 3.25,
+       "movable": true,
+       "notes": "Twin XL bed 39\" W x 80\" L (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "length_ft": 4.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 48\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Chest of drawers 30\" W x 24\" D x 30\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a183175/production/master/85402797-13df-436f-9959-5874f8cdf13f.jpg",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/sneed.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's Room Diagram for the Sneed Hall triple is the same room as the double, 14'-8\" by 12'-5\" plus the 3'-7\" closet zone. TTU's 2026-27 rates describe the triple as one bunk bed and one single bed in a standard-size traditional room (the diagram draws the beds lofted); a limited number are offered in Bledsoe, Horn, Knapp and Sneed."
+    }
+   ]
+  },
+  {
+   "dorm_id": "stangel-hall",
+   "dorm_name": "Stangel Hall",
+   "hall_url": "https://www.depts.ttu.edu/housing/halls/stangel.php",
+   "housing_area": "Traditional Halls",
+   "address": "3211 Main St., Lubbock, TX 79406",
+   "air_conditioning": true,
+   "building_type": "Traditional hall with built-in furniture (double rooms, community bathrooms)",
+   "population": null,
+   "gender": "Co-ed (by wing)",
+   "year_built": null,
+   "notes": "A co-ed hall (by wing) with built-in furniture on the central western edge of campus, close to the Media and Communication and Physics buildings. Connected to Murdough Hall; The Market dining sits between them. TV and piano lounges, study lounges, sand volleyball courts and free laundry.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double room (built-in furniture)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 15.0,
+      "width_ft": 12.58,
+      "ceiling_height_ft": 8.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.67,
+       "width_ft": 3.25,
+       "movable": false,
+       "notes": "Built-in pull-out bed, 39\" W x 80\" L, twin XL, with three 12\" under-bed drawers (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.42,
+       "width_ft": 2.92,
+       "movable": false,
+       "notes": "Built-in desk 41\" W x 35\" D, 28\" high, with a three-shelf bookcase above."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": false,
+       "notes": "Built-in chest of drawers (drawers vary in size)."
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a345581/production/master/6ff3fd09-9274-43d1-9443-1991c973e24e.jpg",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/stangel.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's Room Diagram for Stangel Hall gives the overall dimension as 15' x 12'-7\" (the drawing also marks a 14'-0\" length) and the clear floor space as 14' x 6'; TTU's furnishings page lists the floor space as 14' x 10'. Built-in pull-out beds (twin XL, 39\" x 80\"), desks with bookshelves, chests of drawers, closets 43\" W x 31\" D with overhead storage, a sink and a medicine cabinet; the furniture is fixed and can't be moved. Ceiling 8'; community bathrooms."
+    }
+   ]
+  },
+  {
+   "dorm_id": "talkington-hall",
+   "dorm_name": "Talkington Hall",
+   "hall_url": "https://www.depts.ttu.edu/housing/halls/talkington.php",
+   "housing_area": "Suites",
+   "address": "1803 Boston Ave., Lubbock, TX 79406",
+   "air_conditioning": true,
+   "building_type": "Suites (two or four private bedrooms sharing bathrooms and a living area)",
+   "population": null,
+   "gender": "Co-ed (same-gender suites)",
+   "year_built": null,
+   "notes": "A co-ed, suite-style hall on the southeast side of campus near Horn and Knapp Halls, the Student Union and the Music building. The complex holds The Commons, a two-story, 20,500-square-foot dining facility, plus an office, meeting rooms and free laundry. Each suite has two or four private bedrooms, semi-private bathrooms with separate vanities and a living area (sofa or lounge chairs, entertainment center, full-size refrigerator, microwave); laminated wood floors and ceiling fans throughout.",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "4-Bedroom Suite, single bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 10.17,
+      "width_ft": 9.42,
+      "ceiling_height_ft": 9.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.67,
+       "width_ft": 3.25,
+       "movable": true,
+       "notes": "Twin XL bed 39\" W x 80\" L (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 4.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 48\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Chest of drawers 30\" W x 24\" D x 30\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a75961/production/master/d5a6e48e-ef1c-4316-b86e-cbe0d5071a69.jpg",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/talkington.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's Talkington Four Bedroom Layout draws each bedroom 9'-5\" wide by 10'-2\" deep, with a closet and bookcase; the living area is 18'-1\" across. Adjustable, bunkable twin XL beds; closet 24\" D x 72\" W; ceiling 9'; windows don't open (furnishings page)."
+    },
+    {
+     "room_type": "single_suite",
+     "room_type_official": "2-Bedroom Suite, single bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 10.17,
+      "width_ft": 9.42,
+      "ceiling_height_ft": 9.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.67,
+       "width_ft": 3.25,
+       "movable": true,
+       "notes": "Twin XL bed 39\" W x 80\" L (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 4.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 48\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Chest of drawers 30\" W x 24\" D x 30\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a75961/production/master/f5a449bd-8a19-46d1-932a-2c517a914576.jpg",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/talkington.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's Talkington Two Bedroom Layout draws each bedroom 9'-5\" wide by 10'-2\" deep, next to a 12'-0\" living area. Adjustable, bunkable twin XL beds; closet 24\" D x 72\" W; ceiling 9'."
+    }
+   ]
+  },
+  {
+   "dorm_id": "wall-hall",
+   "dorm_name": "Wall Hall",
+   "hall_url": "https://www.depts.ttu.edu/housing/halls/wall.php",
+   "housing_area": "Traditional Halls",
+   "address": "2803 18th St., Lubbock, TX 79406",
+   "air_conditioning": true,
+   "building_type": "Traditional hall with built-in furniture (double rooms, community bathrooms)",
+   "population": null,
+   "gender": "Co-ed (men and women on alternating floors)",
+   "year_built": null,
+   "notes": "A co-ed hall with built-in furniture and the Fine Arts Learning Community, men and women on alternating floors. Connected to Gates Hall near the Maedgen Theatre, the Music building and the Library; The Fresh Plate dining is between Wall and Gates. Study lounge, vending and free laundry.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double room (built-in furniture)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 15.0,
+      "width_ft": 12.58,
+      "ceiling_height_ft": 8.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.33,
+       "width_ft": 3.25,
+       "movable": false,
+       "notes": "Built-in pull-out bed, 39\" W x 76\" L, a standard twin, not extra long, with three 12\" under-bed drawers (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.42,
+       "width_ft": 2.92,
+       "movable": false,
+       "notes": "Built-in desk 41\" W x 35\" D, 28\" high, with a three-shelf bookcase above."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": false,
+       "notes": "Built-in chest of drawers (drawers vary in size)."
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a345582/production/master/650311fc-3913-4a4c-9842-c9702b51ccf5.jpg",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/wall.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's Room Diagram for Wall Hall gives the overall dimension as 15' x 12'-7\" (the drawing also marks a 14'-0\" length) and the clear floor space as 14' x 6'; TTU's furnishings page lists the floor space as 14' x 10'. Built-in pull-out beds (standard twin, 39\" x 76\", not extra long), desks with bookshelves, chests of drawers, closets 43\" W x 31\" D with overhead storage, a sink and a medicine cabinet; the furniture is fixed and can't be moved. Ceiling 8'; community bathrooms."
+    }
+   ]
+  },
+  {
+   "dorm_id": "west-village",
+   "dorm_name": "West Village",
+   "hall_url": "https://www.depts.ttu.edu/housing/halls/westvillage.php",
+   "housing_area": "Apartments",
+   "address": "1825 Texas Tech Parkway, Lubbock, TX 79406",
+   "air_conditioning": true,
+   "building_type": "Apartments (West Village A: three shared bedrooms and a study room; West Village B: one- and two-bedroom apartments)",
+   "population": null,
+   "gender": "Co-ed",
+   "year_built": null,
+   "notes": "TTU's premium apartment complex on the southwest side of campus, close to the Law School and the United Supermarkets Arena; the Raider Exchange market is in the building. West Village A has four-room apartments for six: three double bedrooms, an in-unit study room, two bathrooms, a full kitchen and a living room. West Village B has one- and two-bedroom apartments with semi-private bathrooms, a full kitchen and a living room. TTU's floor plans label the two buildings Upperclass and Graduate.",
+   "rooms": [
+    {
+     "room_type": "apartment_double",
+     "room_type_official": "West Village A 4-Bedroom Apartment, shared bedroom",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 10.67,
+      "width_ft": 9.0,
+      "ceiling_height_ft": 12.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7.17,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "XL twin bed, 86\" L x 38\" W x 36\" H, with a 2-drawer chest under each bed."
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 3.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "3-drawer chest 36\" W x 24\" D x 30\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a75967/production/master/a1959f49-8a3c-456e-beb9-3ecaaf688266.jpg",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/furnishings.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's furnishings page gives West Village A's bedrooms (Spaces A-C) as 9' x 10'-8\", and its West Village Four Bedroom Layout draws three 10'-8\"-wide bedrooms, each with two twin beds and a closet (5'-5\" wide, 1'-11\" deep). The fourth space (Space D, 6'-6\" x 16'-5\") is the apartment's study room with the desks (48\" x 24\"); the living area is 14'-10\" x 14'-5\" with a 9'-wide kitchen peninsula. Bedroom ceilings 12'; windows don't open."
+    },
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "West Village B 1-Bedroom Apartment, bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 13.75,
+      "width_ft": 9.0,
+      "ceiling_height_ft": 13.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.67,
+       "width_ft": 4.42,
+       "movable": true,
+       "notes": "Full size bed, 53\" W x 80\" L (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 4.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 48\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.67,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Three-drawer chest 24\" W x 32\" L."
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a75967/production/master/6add8391-7661-43af-82be-feb3a24a6cd2.jpg",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/furnishings.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's furnishings page gives the West Village B one-bedroom apartment's bedroom as 13'-9\" x 9'-0\" and its living area as 7'-10\" x 12'-0\"; TTU's One Bedroom Layout draws the bedroom 13'-3\" wide and 8'-8\" from the closet to the window, next to a 12'-2\"-wide living room and kitchen (17'-4\" deep). TTU lists a full size bed, 53\" W x 80\" L The hall page describes West Village B's bedrooms as double occupancy; the diagram draws one bed. Ceiling 13'."
+    },
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "West Village B 2-Bedroom Apartment, bedroom",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 13.25,
+      "width_ft": 9.0,
+      "ceiling_height_ft": 13.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.67,
+       "width_ft": 4.83,
+       "movable": true,
+       "notes": "Full size bed, 58\" W x 80\" L (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 4.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 48\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.67,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Three-drawer chest 24\" W x 32\" L."
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a75967/production/master/b03545e9-6903-4c93-814f-988c8196a93d.jpg",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/furnishings.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's furnishings page gives each bedroom of the West Village B two-bedroom apartment as 9'-0\" x 13'-3\" and the living area as 11'-4\" x 10'-6\"; TTU's Two Bedroom Layout draws two 13'-3\"-wide bedrooms next to an 11'-6\"-wide living room and kitchen. TTU lists a full size bed, 58\" W x 80\" L The hall page describes West Village B's bedrooms as double occupancy; the diagram draws one bed per bedroom. Ceiling 13'."
+    }
+   ]
+  },
+  {
+   "dorm_id": "weymouth-hall",
+   "dorm_name": "Weymouth Hall",
+   "hall_url": "https://www.depts.ttu.edu/housing/halls/weymouth.php",
+   "housing_area": "Traditional Halls",
+   "address": "3115 18th St., Lubbock, TX 79406",
+   "air_conditioning": true,
+   "building_type": "Traditional hall with built-in furniture (double and quad rooms, community bathrooms)",
+   "population": null,
+   "gender": "Co-ed (men and women on alternating floors)",
+   "year_built": null,
+   "notes": "A co-ed hall with built-in furniture and the First Year Success and First Gen Learning Communities; TTU's Chitwood/Weymouth guide says both towers are for freshmen only, with men and women on alternating floors. Connected to Chitwood Hall and near Coleman Hall on the southwest side of campus; Ol' Red's dining is in the nearby Wiggins Complex. TV lounge, the Chitwood/Weymouth Learning Center and free laundry.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double room (built-in furniture)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 15.0,
+      "width_ft": 12.58,
+      "ceiling_height_ft": 8.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.67,
+       "width_ft": 3.25,
+       "movable": false,
+       "notes": "Built-in pull-out bed, 39\" W x 80\" L, twin XL, with three 12\" under-bed drawers (Room Dimensions and Furnishings)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.42,
+       "width_ft": 2.92,
+       "movable": false,
+       "notes": "Built-in desk 41\" W x 35\" D, 28\" high, with a three-shelf bookcase above."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": false,
+       "notes": "Built-in chest of drawers (drawers vary in size)."
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a345583/production/master/60b996c4-dbcd-4ec0-949b-ed1cd1e81026.jpg",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/weymouth.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's Room Diagram for Weymouth Hall gives the overall dimension as 15' x 12'-7\" (the drawing also marks a 14'-0\" length) and the clear floor space as 14' x 6'; TTU's furnishings page lists the floor space as 14' x 10'. Built-in pull-out beds (twin XL, 39\" x 80\"), desks with bookshelves, chests of drawers, closets 43\" W x 31\" D with overhead storage, a sink and a medicine cabinet; the furniture is fixed and can't be moved. Ceiling 8'; community bathrooms."
+    },
+    {
+     "room_type": "quad",
+     "room_type_official": "Quad room (four students sharing a larger room, limited number)",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": 25.58,
+      "width_ft": 20.17,
+      "ceiling_height_ft": 8.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "length_ft": 6.67,
+       "width_ft": 3.25,
+       "movable": true,
+       "notes": "Twin XL bed 39\" W x 80\" L; TTU's quad layout draws four beds, each with a chest and a wardrobe, and a built-in desk run along the window wall."
+      },
+      {
+       "type": "desk_chair",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 4,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": "https://www.depts.ttu.edu/housing/_resources/ldp/images/.private_ldp/a345583/production/master/114108b1-a91a-4a0d-89f5-dc75b2b12106.jpg",
+     "data_source": "https://www.depts.ttu.edu/housing/halls/weymouth.php",
+     "data_confidence": "high",
+     "notes": "Published: TTU's Quad Room Layout for Weymouth Hall draws the room 25'-7\" by 20'-2\" overall, including the built-in desk run along the window wall (17'-8\" deep in front of it). TTU's 2026-27 rates offer a limited number of quad rooms in Chitwood, Weymouth and Coleman at the double-room rate."
+    }
+   ]
+  }
+ ]
+}

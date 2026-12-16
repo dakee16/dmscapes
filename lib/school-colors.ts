@@ -76,6 +76,7 @@ export const SCHOOL_COLORS: Record<string, [string, string]> = {
   temple: ["#9D2235", "#FFFFFF"],
   tennessee: ["#FF8200", "#FFFFFF"],
   "texas-am": ["#500000", "#FFFFFF"],
+  "texas-tech": ["#E90802", "#000000"],
   tufts: ["#3E8EDE", "#512C1D"],
   ualbany: ["#46166B", "#EEB211"],
   "uc-berkeley": ["#003262", "#FDB515"],
