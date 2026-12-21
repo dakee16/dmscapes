@@ -1,0 +1,36 @@
+{
+ "halls": {
+  "riverwalk-apartments": {
+   "pin": [
+    -86.185594,
+    39.774086
+   ]
+  }
+ },
+ "places": {
+  "simon-cancer-center": {
+   "hide": true
+  },
+  "school-of-engineering-and-technology": {
+   "hide": true
+  },
+  "iupui-campus-center": {
+   "kind": "dining",
+   "short": "Campus Center"
+  }
+ },
+ "codes": {
+  "HE": null,
+  "NB": null,
+  "SL": "way/199990782"
+ },
+ "notes": {
+  "riverwalk-apartments": "Riverwalk's community office is at 1354 Hine St., which IU's Buildings by Building Code list (construction.iu.edu) puts in H1, Lohse & Thornbrough Houses. Pin at H1's point in IU's GIS building footprints layer (opsgis.eas.iu.edu, IUIndy/IUIGIS FeatureServer/9), inside OSM's Thornbrough House (way/689239955). OSM names each Riverwalk house separately, so nothing matched 'Riverwalk Apartments'.",
+  "simon-cancer-center": "IU Health's Melvin & Bren Simon Cancer Center is a hospital, not a class building: it is not on the Spring 2027 class-building list and has no IU building code.",
+  "HE": "Eskenazi Fine Arts Center (FAC 2) is at 1410 Indiana Ave. (IU's GIS building footprints layer (opsgis.eas.iu.edu, IUIndy/IUIGIS FeatureServer/9) point 39.78528, -86.18182), north of the campus outline and outside the area the build fetches, so the code is left off.",
+  "NB": "The Neurosciences Research Building is at 320 W. 15th St. (IU's GIS building footprints layer (opsgis.eas.iu.edu, IUIndy/IUIGIS FeatureServer/9) point 39.78809, -86.16375), north of the campus outline and outside the area the build fetches, so the code is left off.",
+  "SL": "Engineering Science & Technology (723 W. Michigan St.) and the Science Building (LD, 402 N. Blackford St.) are one unnamed OSM footprint, way/199990782, which both of IU's GIS building footprints layer (opsgis.eas.iu.edu, IUIndy/IUIGIS FeatureServer/9) points land in. The word rule had put SL on OSM's 'School of Engineering and Technology' at 799 W. Michigan St., which is IU's Engineering & Technology building (ET).",
+  "school-of-engineering-and-technology": "This is IU's Engineering & Technology building (ET, 799 W. Michigan St.). No Spring 2027 IU Indianapolis class meets there (IU Public Course Search), so it is not a class building on IU's list.",
+  "iupui-campus-center": "The Campus Center (420 University Blvd.) holds IU Indianapolis's food court and market (indy.iu.edu/campus-life/dining; life.indianapolis.iu.edu/campus-center). Tower Dining is inside University Tower, a hall, so the Campus Center is the dining place."
+ }
+}

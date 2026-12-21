@@ -1,0 +1,211 @@
+{
+ "name": "IU Indianapolis Public Course Search (sisjee.iu.edu iGPS), building codes where Spring 2027 IU Indianapolis classes meet, with full building names from IU's Buildings by Building Code list (construction.iu.edu, 7/24/2026); UL (University Library) and CE (Campus Center) are added from that list because no Spring 2027 class meets there; points from IU's GIS building footprints layer (opsgis.eas.iu.edu, IUIndy/IUIGIS FeatureServer/9, Latitude and Longitude by REGCODE, read 2026-12-21)",
+ "url": "https://sisjee.iu.edu/sisigps-prd/web/igps/course/search/",
+ "read": "2026-12-20",
+ "buildings": [
+  {
+   "code": "AD",
+   "name": "University Hall",
+   "lat": 39.772151,
+   "lng": -86.175131
+  },
+  {
+   "code": "BS",
+   "name": "Business/SPEA",
+   "lat": 39.773299,
+   "lng": -86.173245
+  },
+  {
+   "code": "CA",
+   "name": "Cavanaugh Hall",
+   "lat": 39.773693,
+   "lng": -86.175103
+  },
+  {
+   "code": "CE",
+   "name": "Campus Center",
+   "lat": 39.773892,
+   "lng": -86.176253
+  },
+  {
+   "code": "CF",
+   "name": "Coleman Hall",
+   "lat": 39.775374,
+   "lng": -86.180645
+  },
+  {
+   "code": "DS",
+   "name": "Dental (School of Dentistry)",
+   "lat": 39.774005,
+   "lng": -86.179859
+  },
+  {
+   "code": "EL",
+   "name": "Science and Engineering Laboratory Building",
+   "lat": 39.77252,
+   "lng": -86.170646
+  },
+  {
+   "code": "ES",
+   "name": "Education/Social Work",
+   "lat": 39.772247,
+   "lng": -86.173927
+  },
+  {
+   "code": "FH",
+   "name": "Fesler Hall",
+   "lat": 39.776052,
+   "lng": -86.180008
+  },
+  {
+   "code": "GK",
+   "name": "Glick Eye Institute",
+   "lat": 39.774991,
+   "lng": -86.180605
+  },
+  {
+   "code": "HE",
+   "name": "Eskenazi Fine Arts Center (FAC 2)",
+   "lat": 39.785281,
+   "lng": -86.18182
+  },
+  {
+   "code": "HR",
+   "name": "Eskenazi Hall",
+   "lat": 39.771041,
+   "lng": -86.171336
+  },
+  {
+   "code": "HS",
+   "name": "Health Information and Translational Sciences",
+   "lat": 39.781582,
+   "lng": -86.166982
+  },
+  {
+   "code": "IB",
+   "name": "Medical Research & Library",
+   "lat": 39.77679,
+   "lng": -86.176859
+  },
+  {
+   "code": "IF",
+   "name": "IU Indianapolis Athletic and Fitness Center",
+   "lat": 39.76903,
+   "lng": -86.174001
+  },
+  {
+   "code": "IH",
+   "name": "Inlow Hall",
+   "lat": 39.7721,
+   "lng": -86.167925
+  },
+  {
+   "code": "IO",
+   "name": "Innovation Hall",
+   "lat": 39.773987,
+   "lng": -86.169279
+  },
+  {
+   "code": "IP",
+   "name": "Hine Hall",
+   "lat": 39.775162,
+   "lng": -86.173802
+  },
+  {
+   "code": "IT",
+   "name": "Informatics and Communications Technology Complex (ICTC)",
+   "lat": 39.773822,
+   "lng": -86.167746
+  },
+  {
+   "code": "LD",
+   "name": "Science Building",
+   "lat": 39.773266,
+   "lng": -86.170637
+  },
+  {
+   "code": "LE",
+   "name": "Lecture Hall",
+   "lat": 39.772788,
+   "lng": -86.175036
+  },
+  {
+   "code": "LO",
+   "name": "Long Hall",
+   "lat": 39.775246,
+   "lng": -86.179333
+  },
+  {
+   "code": "MF",
+   "name": "Daly Student Center",
+   "lat": 39.776726,
+   "lng": -86.177686
+  },
+  {
+   "code": "MS",
+   "name": "VanNuys Medical Science Building",
+   "lat": 39.776649,
+   "lng": -86.178065
+  },
+  {
+   "code": "MT",
+   "name": "Madam Walker Legacy Center",
+   "lat": 39.776148,
+   "lng": -86.167201
+  },
+  {
+   "code": "NB",
+   "name": "Neurosciences Research Building",
+   "lat": 39.78809,
+   "lng": -86.163748
+  },
+  {
+   "code": "NU",
+   "name": "Nursing School",
+   "lat": 39.776105,
+   "lng": -86.179198
+  },
+  {
+   "code": "PE",
+   "name": "Natatorium",
+   "lat": 39.770812,
+   "lng": -86.174977
+  },
+  {
+   "code": "R3",
+   "name": "Walther Hall",
+   "lat": 39.777745,
+   "lng": -86.177366
+  },
+  {
+   "code": "R4",
+   "name": "Cancer Research Institute",
+   "lat": 39.777696,
+   "lng": -86.178202
+  },
+  {
+   "code": "RG",
+   "name": "Health Sciences Building",
+   "lat": 39.778603,
+   "lng": -86.178067
+  },
+  {
+   "code": "SL",
+   "name": "Engineering Science & Technology",
+   "lat": 39.773926,
+   "lng": -86.170784
+  },
+  {
+   "code": "UC",
+   "name": "Taylor Hall",
+   "lat": 39.773213,
+   "lng": -86.174064
+  },
+  {
+   "code": "UL",
+   "name": "University Library",
+   "lat": 39.772986,
+   "lng": -86.172171
+  }
+ ]
+}

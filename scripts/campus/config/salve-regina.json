@@ -1,0 +1,123 @@
+{
+  "collegeId": "salve-regina",
+  "area": {
+    "osm": "relation/11911772",
+    "bbox": [
+      41.46675,
+      -71.30721,
+      41.47663,
+      -71.29727
+    ]
+  },
+  "areaNote": "OSM's Salve Regina University multipolygon, relation/11911772 (amenity=university; about 41.4668-41.4766, -71.3072 to -71.2973, 0.9 km2), takes in Salve's Ochre Point campus in Newport: the academic mansions and buildings between Ochre Point Avenue, Shepard Avenue, Lawrence Avenue and Webster Street (Ochre Court, McAuley, Marian and Angelus halls, O'Hare, Antone, McKillop Library, Rodgers Recreation Center), the residence halls along Ruggles Avenue and Bellevue Avenue (Fairlawn, French Cottage, Stoneacre, Wallace, the Young Building) and a second piece on Ward Avenue for the Narragansett cottages. The bbox is the outline's extent. Every 2026-27 hall stands inside it. The privately owned Newport mansions next to campus (The Breakers, Rosecliff, The Elms, Chateau-sur-Mer, Beechwood, the Isaac Bell House, Chepstow and the National Museum of American Illustration) are outside the outline, so the build leaves them off; Salve does not use them.",
+  "walkMarginM": 400,
+  "walkingSpeed": 1.35,
+  "codes": null,
+  "noCodes": "Checked 2026-12-20: Salve's public Schedule of Classes (selfservice.salve.edu/Student/Courses, linked from the Registrar page) shows students each section's building by full name and room (e.g. 'Antone Center 220', 'McAuley Hall 103'). The page data behind it carries internal codes (OHAR, MCAU, ANTN, RODG, ANGE, MILE, THTR) that students never see, and the Registrar page, Maps and Directions, the printable campus map and the interactive map give no abbreviations, so places are kept by name. Every Fall 2026 and Spring 2027 section meets in O'Hare, McAuley, Antone, Rodgers or Angelus, except one in Miley Hall and one in the off-campus Casino Theatre; on-campus buildings where no class meets are hidden in the overrides.",
+  "housing": {
+    "title": "Salve Regina University Residence Life: Living and Dining, First-Year Residence Halls (Miley, Reefe, Walgreen) and Upper-Level Residence Halls (the other 22)",
+    "url": "https://salve.edu/salve-experience/living-and-dining"
+  },
+  "years": {
+    "miley-hall": {
+      "year": "first",
+      "source": "https://salve.edu/salve-experience/living-and-dining/first-year-residence-halls"
+    },
+    "reefe-hall": {
+      "year": "first",
+      "source": "https://salve.edu/salve-experience/living-and-dining/first-year-residence-halls"
+    },
+    "walgreen-hall": {
+      "year": "first",
+      "source": "https://salve.edu/salve-experience/living-and-dining/first-year-residence-halls"
+    },
+    "134-webster-st": {
+      "year": "upper",
+      "source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls"
+    },
+    "204-ruggles-ave": {
+      "year": "upper",
+      "source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls"
+    },
+    "87-victoria-ave": {
+      "year": "upper",
+      "source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls"
+    },
+    "carolyn-house": {
+      "year": "upper",
+      "source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls"
+    },
+    "fairlawn-apartments": {
+      "year": "upper",
+      "source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls"
+    },
+    "founders-hall": {
+      "year": "upper",
+      "source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls"
+    },
+    "french-cottage": {
+      "year": "upper",
+      "source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls"
+    },
+    "graystone-cottages": {
+      "year": "upper",
+      "source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls"
+    },
+    "hunt-hall": {
+      "year": "upper",
+      "source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls"
+    },
+    "moore-hall": {
+      "year": "upper",
+      "source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls"
+    },
+    "munroe-hall": {
+      "year": "upper",
+      "source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls"
+    },
+    "narragansett-i-and-ii": {
+      "year": "upper",
+      "source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls"
+    },
+    "narragansett-hall": {
+      "year": "upper",
+      "source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls"
+    },
+    "nethercliffe": {
+      "year": "upper",
+      "source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls"
+    },
+    "nethercliffe-carriage-house": {
+      "year": "upper",
+      "source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls"
+    },
+    "ochre-lodge": {
+      "year": "upper",
+      "source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls"
+    },
+    "shepard-avenue-hall": {
+      "year": "upper",
+      "source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls"
+    },
+    "stoneacre": {
+      "year": "upper",
+      "source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls"
+    },
+    "the-hedges": {
+      "year": "upper",
+      "source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls"
+    },
+    "wallace-hall": {
+      "year": "upper",
+      "source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls"
+    },
+    "william-watts-sherman-house": {
+      "year": "upper",
+      "source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls"
+    },
+    "young-building": {
+      "year": "upper",
+      "source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls"
+    }
+  }
+}

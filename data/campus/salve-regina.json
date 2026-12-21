@@ -1,0 +1,729 @@
+{
+ "collegeId": "salve-regina",
+ "generatedAt": "2026-12-21T05:06:42.830Z",
+ "sources": [
+  {
+   "name": "© OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "license": "ODbL-1.0",
+   "use": "building names, footprints and entrances; the walking network",
+   "fetched": "2026-12-20"
+  },
+  {
+   "name": "Salve Regina University Residence Life: Living and Dining, First-Year Residence Halls (Miley, Reefe, Walgreen) and Upper-Level Residence Halls (the other 22)",
+   "url": "https://salve.edu/salve-experience/living-and-dining",
+   "use": "first-year and upper-year tags (each hall's yearSource)"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://salve.edu/salve-experience/living-and-dining/first-year-residence-halls",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "use": "year tag"
+  },
+  {
+   "name": "Manual fixes from the dev review page",
+   "url": "data/campus/overrides/salve-regina.json",
+   "use": "manual pins, year tags, place codes and aliases"
+  }
+ ],
+ "bounds": [
+  -71.30593,
+  41.4677,
+  -71.29882,
+  41.4765
+ ],
+ "halls": [
+  {
+   "dormId": "miley-hall",
+   "name": "Miley Hall",
+   "lng": -71.300668,
+   "lat": 41.474818,
+   "pin": "manual",
+   "osm": null,
+   "year": "first",
+   "yearSource": "https://salve.edu/salve-experience/living-and-dining/first-year-residence-halls",
+   "near": {
+    "gym": {
+     "placeId": "rodgers-recreation-center",
+     "minutes": 2.8
+    },
+    "library": {
+     "placeId": "mckillop-library",
+     "minutes": 5.1
+    },
+    "dining": {
+     "placeId": "wakehurst",
+     "minutes": 4.5
+    }
+   }
+  },
+  {
+   "dormId": "reefe-hall",
+   "name": "Reefe Hall",
+   "lng": -71.300737,
+   "lat": 41.470182,
+   "pin": "manual",
+   "osm": "way/227363141",
+   "year": "first",
+   "yearSource": "https://salve.edu/salve-experience/living-and-dining/first-year-residence-halls",
+   "near": {
+    "gym": {
+     "placeId": "rodgers-recreation-center",
+     "minutes": 7.6
+    },
+    "library": {
+     "placeId": "mckillop-library",
+     "minutes": 4.6
+    },
+    "dining": {
+     "placeId": "wakehurst",
+     "minutes": 5.7
+    }
+   }
+  },
+  {
+   "dormId": "walgreen-hall",
+   "name": "Walgreen Hall",
+   "lng": -71.300819,
+   "lat": 41.475115,
+   "pin": "manual",
+   "osm": null,
+   "year": "first",
+   "yearSource": "https://salve.edu/salve-experience/living-and-dining/first-year-residence-halls",
+   "near": {
+    "gym": {
+     "placeId": "rodgers-recreation-center",
+     "minutes": 4.6
+    },
+    "library": {
+     "placeId": "mckillop-library",
+     "minutes": 6.9
+    },
+    "dining": {
+     "placeId": "wakehurst",
+     "minutes": 6.3
+    }
+   }
+  },
+  {
+   "dormId": "134-webster-st",
+   "name": "134 Webster St.",
+   "lng": -71.303353,
+   "lat": 41.474309,
+   "pin": "manual",
+   "osm": "way/547705434",
+   "year": "upper",
+   "yearSource": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "near": {
+    "gym": {
+     "placeId": "rodgers-recreation-center",
+     "minutes": 3
+    },
+    "library": {
+     "placeId": "mckillop-library",
+     "minutes": 5.7
+    },
+    "dining": {
+     "placeId": "wakehurst",
+     "minutes": 4.4
+    }
+   }
+  },
+  {
+   "dormId": "204-ruggles-ave",
+   "name": "204 Ruggles Ave.",
+   "lng": -71.304616,
+   "lat": 41.468498,
+   "pin": "manual",
+   "osm": null,
+   "year": "upper",
+   "yearSource": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "near": {
+    "gym": {
+     "placeId": "rodgers-recreation-center",
+     "minutes": 11.5
+    },
+    "library": {
+     "placeId": "mckillop-library",
+     "minutes": 9.3
+    },
+    "dining": {
+     "placeId": "wakehurst",
+     "minutes": 10.3
+    }
+   }
+  },
+  {
+   "dormId": "87-victoria-ave",
+   "name": "87 Victoria Ave.",
+   "lng": -71.301535,
+   "lat": 41.469726,
+   "pin": "manual",
+   "osm": null,
+   "year": "upper",
+   "yearSource": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "near": {
+    "gym": {
+     "placeId": "rodgers-recreation-center",
+     "minutes": 7.3
+    },
+    "library": {
+     "placeId": "mckillop-library",
+     "minutes": 5.1
+    },
+    "dining": {
+     "placeId": "wakehurst",
+     "minutes": 6
+    }
+   }
+  },
+  {
+   "dormId": "carolyn-house",
+   "name": "Carolyn House",
+   "lng": -71.300531,
+   "lat": 41.469077,
+   "pin": "manual",
+   "osm": null,
+   "year": "upper",
+   "yearSource": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "near": {
+    "gym": {
+     "placeId": "rodgers-recreation-center",
+     "minutes": 10.1
+    },
+    "library": {
+     "placeId": "mckillop-library",
+     "minutes": 7.5
+    },
+    "dining": {
+     "placeId": "wakehurst",
+     "minutes": 8.6
+    }
+   }
+  },
+  {
+   "dormId": "fairlawn-apartments",
+   "name": "Fairlawn Apartments",
+   "lng": -71.305659,
+   "lat": 41.467983,
+   "pin": "manual",
+   "osm": null,
+   "year": "upper",
+   "yearSource": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "near": {
+    "gym": {
+     "placeId": "rodgers-recreation-center",
+     "minutes": 13.1
+    },
+    "library": {
+     "placeId": "mckillop-library",
+     "minutes": 10.9
+    },
+    "dining": {
+     "placeId": "wakehurst",
+     "minutes": 11.8
+    }
+   }
+  },
+  {
+   "dormId": "founders-hall",
+   "name": "Founders Hall",
+   "lng": -71.302755,
+   "lat": 41.469286,
+   "pin": "name",
+   "osm": "way/742399866",
+   "year": "upper",
+   "yearSource": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "near": {
+    "gym": {
+     "placeId": "rodgers-recreation-center",
+     "minutes": 8.6
+    },
+    "library": {
+     "placeId": "mckillop-library",
+     "minutes": 6.4
+    },
+    "dining": {
+     "placeId": "wakehurst",
+     "minutes": 7.3
+    }
+   }
+  },
+  {
+   "dormId": "french-cottage",
+   "name": "French Cottage",
+   "lng": -71.305906,
+   "lat": 41.468089,
+   "pin": "manual",
+   "osm": null,
+   "year": "upper",
+   "yearSource": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "near": {
+    "gym": {
+     "placeId": "rodgers-recreation-center",
+     "minutes": 13
+    },
+    "library": {
+     "placeId": "mckillop-library",
+     "minutes": 10.9
+    },
+    "dining": {
+     "placeId": "wakehurst",
+     "minutes": 11.8
+    }
+   }
+  },
+  {
+   "dormId": "graystone-cottages",
+   "name": "Graystone Cottages",
+   "lng": -71.301387,
+   "lat": 41.469283,
+   "pin": "name",
+   "osm": "way/742399865",
+   "year": "upper",
+   "yearSource": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "near": {
+    "gym": {
+     "placeId": "rodgers-recreation-center",
+     "minutes": 9.4
+    },
+    "library": {
+     "placeId": "mckillop-library",
+     "minutes": 7.2
+    },
+    "dining": {
+     "placeId": "wakehurst",
+     "minutes": 8.2
+    }
+   }
+  },
+  {
+   "dormId": "hunt-hall",
+   "name": "Hunt Hall",
+   "lng": -71.300245,
+   "lat": 41.470285,
+   "pin": "manual",
+   "osm": "way/227363141",
+   "year": "upper",
+   "yearSource": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "near": {
+    "gym": {
+     "placeId": "rodgers-recreation-center",
+     "minutes": 6.6
+    },
+    "library": {
+     "placeId": "mckillop-library",
+     "minutes": 3.3
+    },
+    "dining": {
+     "placeId": "wakehurst",
+     "minutes": 4.5
+    }
+   }
+  },
+  {
+   "dormId": "moore-hall",
+   "name": "Moore Hall",
+   "lng": -71.300976,
+   "lat": 41.470528,
+   "pin": "name",
+   "osm": "way/227363142",
+   "year": "upper",
+   "yearSource": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "near": {
+    "gym": {
+     "placeId": "rodgers-recreation-center",
+     "minutes": 7.8
+    },
+    "library": {
+     "placeId": "mckillop-library",
+     "minutes": 4.8
+    },
+    "dining": {
+     "placeId": "wakehurst",
+     "minutes": 5.8
+    }
+   }
+  },
+  {
+   "dormId": "munroe-hall",
+   "name": "Munroe Hall",
+   "lng": -71.30093,
+   "lat": 41.470997,
+   "pin": "name",
+   "osm": "way/227360894",
+   "year": "upper",
+   "yearSource": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "near": {
+    "gym": {
+     "placeId": "rodgers-recreation-center",
+     "minutes": 5.8
+    },
+    "library": {
+     "placeId": "mckillop-library",
+     "minutes": 2.5
+    },
+    "dining": {
+     "placeId": "wakehurst",
+     "minutes": 3.7
+    }
+   }
+  },
+  {
+   "dormId": "narragansett-i-and-ii",
+   "name": "Narragansett I and II",
+   "lng": -71.303061,
+   "lat": 41.476498,
+   "pin": "manual",
+   "osm": null,
+   "year": "upper",
+   "yearSource": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "near": {
+    "gym": {
+     "placeId": "rodgers-recreation-center",
+     "minutes": 7.9
+    },
+    "library": {
+     "placeId": "mckillop-library",
+     "minutes": 10.2
+    },
+    "dining": {
+     "placeId": "wakehurst",
+     "minutes": 9.5
+    }
+   }
+  },
+  {
+   "dormId": "narragansett-hall",
+   "name": "Narragansett Hall",
+   "lng": -71.303088,
+   "lat": 41.475949,
+   "pin": "manual",
+   "osm": null,
+   "year": "upper",
+   "yearSource": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "near": {
+    "gym": {
+     "placeId": "rodgers-recreation-center",
+     "minutes": 7
+    },
+    "library": {
+     "placeId": "mckillop-library",
+     "minutes": 9.3
+    },
+    "dining": {
+     "placeId": "wakehurst",
+     "minutes": 8.7
+    }
+   }
+  },
+  {
+   "dormId": "nethercliffe",
+   "name": "Nethercliffe",
+   "lng": -71.300866,
+   "lat": 41.468969,
+   "pin": "name",
+   "osm": "way/742399864",
+   "year": "upper",
+   "yearSource": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "near": {
+    "gym": {
+     "placeId": "rodgers-recreation-center",
+     "minutes": 9.8
+    },
+    "library": {
+     "placeId": "mckillop-library",
+     "minutes": 7.6
+    },
+    "dining": {
+     "placeId": "wakehurst",
+     "minutes": 8.6
+    }
+   }
+  },
+  {
+   "dormId": "nethercliffe-carriage-house",
+   "name": "Nethercliffe Carriage House",
+   "lng": -71.301465,
+   "lat": 41.469097,
+   "pin": "manual",
+   "osm": null,
+   "year": "upper",
+   "yearSource": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "near": {
+    "gym": {
+     "placeId": "rodgers-recreation-center",
+     "minutes": 8.5
+    },
+    "library": {
+     "placeId": "mckillop-library",
+     "minutes": 6.3
+    },
+    "dining": {
+     "placeId": "wakehurst",
+     "minutes": 7.3
+    }
+   }
+  },
+  {
+   "dormId": "ochre-lodge",
+   "name": "Ochre Lodge",
+   "lng": -71.300148,
+   "lat": 41.468916,
+   "pin": "name",
+   "osm": "way/742399863",
+   "year": "upper",
+   "yearSource": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "near": {
+    "gym": {
+     "placeId": "rodgers-recreation-center",
+     "minutes": 10.2
+    },
+    "library": {
+     "placeId": "mckillop-library",
+     "minutes": 7.2
+    },
+    "dining": {
+     "placeId": "wakehurst",
+     "minutes": 8.3
+    }
+   }
+  },
+  {
+   "dormId": "shepard-avenue-hall",
+   "name": "Shepard Avenue Hall",
+   "lng": -71.30241,
+   "lat": 41.470475,
+   "pin": "manual",
+   "osm": null,
+   "year": "upper",
+   "yearSource": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "near": {
+    "gym": {
+     "placeId": "rodgers-recreation-center",
+     "minutes": 6.5
+    },
+    "library": {
+     "placeId": "mckillop-library",
+     "minutes": 4.3
+    },
+    "dining": {
+     "placeId": "wakehurst",
+     "minutes": 5.3
+    }
+   }
+  },
+  {
+   "dormId": "stoneacre",
+   "name": "Stoneacre",
+   "lng": -71.305633,
+   "lat": 41.468384,
+   "pin": "manual",
+   "osm": null,
+   "year": "upper",
+   "yearSource": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "near": {
+    "gym": {
+     "placeId": "rodgers-recreation-center",
+     "minutes": 12.9
+    },
+    "library": {
+     "placeId": "mckillop-library",
+     "minutes": 10.7
+    },
+    "dining": {
+     "placeId": "wakehurst",
+     "minutes": 11.7
+    }
+   }
+  },
+  {
+   "dormId": "the-hedges",
+   "name": "The Hedges",
+   "lng": -71.301829,
+   "lat": 41.469193,
+   "pin": "name",
+   "osm": "way/742399867",
+   "year": "upper",
+   "yearSource": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "near": {
+    "gym": {
+     "placeId": "rodgers-recreation-center",
+     "minutes": 8.6
+    },
+    "library": {
+     "placeId": "mckillop-library",
+     "minutes": 6.4
+    },
+    "dining": {
+     "placeId": "wakehurst",
+     "minutes": 7.3
+    }
+   }
+  },
+  {
+   "dormId": "wallace-hall",
+   "name": "Wallace Hall",
+   "lng": -71.304135,
+   "lat": 41.468598,
+   "pin": "manual",
+   "osm": null,
+   "year": "upper",
+   "yearSource": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "near": {
+    "gym": {
+     "placeId": "rodgers-recreation-center",
+     "minutes": 11.5
+    },
+    "library": {
+     "placeId": "mckillop-library",
+     "minutes": 9.3
+    },
+    "dining": {
+     "placeId": "wakehurst",
+     "minutes": 10.2
+    }
+   }
+  },
+  {
+   "dormId": "william-watts-sherman-house",
+   "name": "William Watts Sherman House",
+   "lng": -71.304096,
+   "lat": 41.470107,
+   "pin": "name",
+   "osm": "way/547705436",
+   "year": "upper",
+   "yearSource": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "near": {
+    "gym": {
+     "placeId": "rodgers-recreation-center",
+     "minutes": 9
+    },
+    "library": {
+     "placeId": "mckillop-library",
+     "minutes": 6.8
+    },
+    "dining": {
+     "placeId": "wakehurst",
+     "minutes": 7.7
+    }
+   }
+  },
+  {
+   "dormId": "young-building",
+   "name": "Young Building",
+   "lng": -71.305928,
+   "lat": 41.4677,
+   "pin": "manual",
+   "osm": null,
+   "year": "upper",
+   "yearSource": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "near": {
+    "gym": {
+     "placeId": "rodgers-recreation-center",
+     "minutes": 14.1
+    },
+    "library": {
+     "placeId": "mckillop-library",
+     "minutes": 11.9
+    },
+    "dining": {
+     "placeId": "wakehurst",
+     "minutes": 12.8
+    }
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "ohare-academic-center",
+   "name": "O'Hare Academic Center",
+   "short": "O'Hare",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [
+    "O'Hare Academic Building",
+    "O'Hare"
+   ],
+   "lng": -71.298821,
+   "lat": 41.471327,
+   "osm": "way/227360887"
+  },
+  {
+   "id": "rodgers-recreation-center",
+   "name": "Rodgers Recreation Center",
+   "short": "Rodgers Recreation Center",
+   "kind": "gym",
+   "codes": [],
+   "aliases": [],
+   "lng": -71.301793,
+   "lat": 41.473682,
+   "osm": "way/227360884"
+  },
+  {
+   "id": "mckillop-library",
+   "name": "McKillop Library",
+   "short": "McKillop Library",
+   "kind": "library",
+   "codes": [],
+   "aliases": [],
+   "lng": -71.301281,
+   "lat": 41.471614,
+   "osm": "way/227360888"
+  },
+  {
+   "id": "mcauley-hall",
+   "name": "McAuley Hall",
+   "short": "McAuley Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -71.298895,
+   "lat": 41.472239,
+   "osm": "way/227360893"
+  },
+  {
+   "id": "antone-academic-center",
+   "name": "Antone Academic Center",
+   "short": "Antone",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [
+    "Antone Center",
+    "Antone"
+   ],
+   "lng": -71.302718,
+   "lat": 41.472691,
+   "osm": "way/227360886"
+  },
+  {
+   "id": "wakehurst",
+   "name": "Wakehurst",
+   "short": "Gerety Hall",
+   "kind": "dining",
+   "codes": [],
+   "aliases": [
+    "Gerety Hall",
+    "Latitude 41"
+   ],
+   "lng": -71.301757,
+   "lat": 41.472504,
+   "osm": "way/227360885"
+  },
+  {
+   "id": "angelus-hall",
+   "name": "Angelus Hall",
+   "short": "Angelus Hall",
+   "kind": "academic",
+   "codes": [],
+   "aliases": [],
+   "lng": -71.298975,
+   "lat": 41.47288,
+   "osm": "way/227360879"
+  }
+ ]
+}

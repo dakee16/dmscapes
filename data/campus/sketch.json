@@ -1429,6 +1429,48 @@
       }
     ]
   },
+  "iu-indianapolis": {
+    "halls": 4,
+    "places": [
+      {
+        "placeId": "hine-hall",
+        "days": 21
+      },
+      {
+        "placeId": "cavanaugh-hall",
+        "days": 10
+      },
+      {
+        "placeId": "business-spea",
+        "days": 21
+      },
+      {
+        "placeId": "daly-student-center",
+        "days": 10
+      },
+      {
+        "placeId": "university-hall",
+        "days": 5
+      }
+    ],
+    "top": [
+      {
+        "dormId": "university-tower",
+        "name": "University Tower",
+        "weekly": 86.8
+      },
+      {
+        "dormId": "north-hall",
+        "name": "North Hall",
+        "weekly": 137
+      },
+      {
+        "dormId": "ball-hall",
+        "name": "Ball Hall",
+        "weekly": 267.6
+      }
+    ]
+  },
   "johns-hopkins": {
     "halls": 7,
     "places": [
@@ -2566,6 +2608,36 @@
         "dormId": "mccandless-hall",
         "name": "McCandless Hall",
         "weekly": 97
+      }
+    ]
+  },
+  "salve-regina": {
+    "halls": 25,
+    "places": [
+      {
+        "placeId": "mcauley-hall",
+        "days": 21
+      },
+      {
+        "placeId": "antone-academic-center",
+        "days": 10
+      }
+    ],
+    "top": [
+      {
+        "dormId": "munroe-hall",
+        "name": "Munroe Hall",
+        "weekly": 42.4
+      },
+      {
+        "dormId": "hunt-hall",
+        "name": "Hunt Hall",
+        "weekly": 51
+      },
+      {
+        "dormId": "shepard-avenue-hall",
+        "name": "Shepard Avenue Hall",
+        "weekly": 52
       }
     ]
   },

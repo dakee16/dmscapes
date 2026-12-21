@@ -1,0 +1,571 @@
+{
+ "collegeId": "iu-indianapolis",
+ "generatedAt": "2026-12-21T05:06:42.985Z",
+ "sources": [
+  {
+   "name": "© OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "license": "ODbL-1.0",
+   "use": "building names, footprints and entrances; the walking network",
+   "fetched": "2026-12-21"
+  },
+  {
+   "name": "IU Indianapolis Public Course Search (sisjee.iu.edu iGPS), building codes where Spring 2027 IU Indianapolis classes meet, with full building names from IU's Buildings by Building Code list (construction.iu.edu, 7/24/2026); UL (University Library) and CE (Campus Center) are added from that list because no Spring 2027 class meets there; points from IU's GIS building footprints layer (opsgis.eas.iu.edu, IUIndy/IUIGIS FeatureServer/9, Latitude and Longitude by REGCODE, read 2026-12-21)",
+   "url": "https://sisjee.iu.edu/sisigps-prd/web/igps/course/search/",
+   "use": "building codes",
+   "read": "2026-12-20"
+  },
+  {
+   "name": "IU Indianapolis Housing and Residence Life: Housing Options & Cost (University Tower offers first-year students its triples; Riverwalk Apartments are for students after their first year) and Preparing for Move-In (Ball Hall and North Hall take both first-year and upper-class students)",
+   "url": "https://studentaffairs.indianapolis.iu.edu/housing/housing-options-and-cost/index.html",
+   "use": "first-year and upper-year tags (each hall's yearSource)"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://studentaffairs.indianapolis.iu.edu/housing/preparing-for-move-in/index.html",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://studentaffairs.indianapolis.iu.edu/housing/housing-options-and-cost/index.html",
+   "use": "year tag"
+  },
+  {
+   "name": "Manual fixes from the dev review page",
+   "url": "data/campus/overrides/iu-indianapolis.json",
+   "use": "manual pins, year tags, place codes and aliases"
+  }
+ ],
+ "bounds": [
+  -86.18559,
+  39.76903,
+  -86.16699,
+  39.78158
+ ],
+ "halls": [
+  {
+   "dormId": "ball-hall",
+   "name": "Ball Hall",
+   "lng": -86.182343,
+   "lat": 39.775384,
+   "pin": "name",
+   "osm": "way/200423215",
+   "year": "any",
+   "yearSource": "https://studentaffairs.indianapolis.iu.edu/housing/preparing-for-move-in/index.html",
+   "near": {
+    "gym": {
+     "placeId": "physical-education-and-natatorium",
+     "minutes": 15
+    },
+    "dining": {
+     "placeId": "iupui-campus-center",
+     "minutes": 8.7
+    },
+    "library": {
+     "placeId": "ruth-lilly-medical-library",
+     "minutes": 10.9
+    }
+   }
+  },
+  {
+   "dormId": "north-hall",
+   "name": "North Hall",
+   "lng": -86.172457,
+   "lat": 39.776214,
+   "pin": "name",
+   "osm": "way/836121678",
+   "year": "any",
+   "yearSource": "https://studentaffairs.indianapolis.iu.edu/housing/preparing-for-move-in/index.html",
+   "near": {
+    "gym": {
+     "placeId": "physical-education-and-natatorium",
+     "minutes": 11.2
+    },
+    "dining": {
+     "placeId": "iupui-campus-center",
+     "minutes": 5.7
+    },
+    "library": {
+     "placeId": "university-library",
+     "minutes": 5.5
+    }
+   }
+  },
+  {
+   "dormId": "university-tower",
+   "name": "University Tower",
+   "lng": -86.174912,
+   "lat": 39.775213,
+   "pin": "name",
+   "osm": "way/1319392878",
+   "year": "first",
+   "yearSource": "https://studentaffairs.indianapolis.iu.edu/housing/housing-options-and-cost/index.html",
+   "near": {
+    "gym": {
+     "placeId": "physical-education-and-natatorium",
+     "minutes": 7.9
+    },
+    "dining": {
+     "placeId": "iupui-campus-center",
+     "minutes": 1.8
+    },
+    "library": {
+     "placeId": "university-library",
+     "minutes": 5.3
+    }
+   }
+  },
+  {
+   "dormId": "riverwalk-apartments",
+   "name": "Riverwalk Apartments",
+   "lng": -86.185594,
+   "lat": 39.774086,
+   "pin": "manual",
+   "osm": "way/689239955",
+   "year": "upper",
+   "yearSource": "https://studentaffairs.indianapolis.iu.edu/housing/housing-options-and-cost/index.html",
+   "near": {
+    "gym": {
+     "placeId": "physical-education-and-natatorium",
+     "minutes": 16.8
+    },
+    "dining": {
+     "placeId": "iupui-campus-center",
+     "minutes": 11.2
+    },
+    "library": {
+     "placeId": "ruth-lilly-medical-library",
+     "minutes": 15.8
+    }
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "physical-education-and-natatorium",
+   "name": "Physical Education & Natatorium",
+   "short": "Physical Education & Natatorium",
+   "kind": "gym",
+   "codes": [
+    "PE"
+   ],
+   "aliases": [
+    "Natatorium"
+   ],
+   "lng": -86.174953,
+   "lat": 39.770821,
+   "osm": "way/199991224"
+  },
+  {
+   "id": "sidney-and-lois-eskenazi-hall",
+   "name": "Sidney & Lois Eskenazi Hall",
+   "short": "Sidney & Lois Eskenazi Hall",
+   "kind": "academic",
+   "codes": [
+    "HR"
+   ],
+   "aliases": [
+    "Eskenazi Hall"
+   ],
+   "lng": -86.171351,
+   "lat": 39.771055,
+   "osm": "way/199990783"
+  },
+  {
+   "id": "national-institute-for-fitness-and-sport",
+   "name": "National Institute For Fitness & Sport",
+   "short": "National Institute For Fitness & Sport",
+   "kind": "gym",
+   "codes": [
+    "IF"
+   ],
+   "aliases": [
+    "NIFS",
+    "IU Indianapolis Athletic and Fitness Center"
+   ],
+   "lng": -86.17404,
+   "lat": 39.769034,
+   "osm": "way/113859308"
+  },
+  {
+   "id": "van-nuys-medical-science-building",
+   "name": "Van Nuys Medical Science Building",
+   "short": "Van Nuys Medical Science Building",
+   "kind": "academic",
+   "codes": [
+    "MS"
+   ],
+   "aliases": [
+    "VanNuys Medical Science Building"
+   ],
+   "lng": -86.178075,
+   "lat": 39.776615,
+   "osm": "way/200623140"
+  },
+  {
+   "id": "iupui-campus-center",
+   "name": "IUPUI Campus Center",
+   "short": "Campus Center",
+   "kind": "dining",
+   "codes": [
+    "CE"
+   ],
+   "aliases": [
+    "Campus Center"
+   ],
+   "lng": -86.176194,
+   "lat": 39.773879,
+   "osm": "way/200400839"
+  },
+  {
+   "id": "university-library",
+   "name": "University Library",
+   "short": "University Library",
+   "kind": "library",
+   "codes": [
+    "UL"
+   ],
+   "aliases": [],
+   "lng": -86.172131,
+   "lat": 39.772995,
+   "osm": "way/199990779"
+  },
+  {
+   "id": "mckinney-school-of-law",
+   "name": "McKinney School of Law",
+   "short": "McKinney School of Law",
+   "kind": "academic",
+   "codes": [
+    "IH"
+   ],
+   "aliases": [
+    "Inlow Hall"
+   ],
+   "lng": -86.167918,
+   "lat": 39.772098,
+   "osm": "way/199990242"
+  },
+  {
+   "id": "ruth-lilly-medical-library",
+   "name": "Ruth Lilly Medical Library",
+   "short": "Ruth Lilly Medical Library",
+   "kind": "library",
+   "codes": [
+    "IB"
+   ],
+   "aliases": [
+    "Medical Research & Library"
+   ],
+   "lng": -86.176865,
+   "lat": 39.776767,
+   "osm": "way/200623139"
+  },
+  {
+   "id": "school-of-informatics-and-communications-technology-complex",
+   "name": "School of Informatics & Communications Technology Complex",
+   "short": "School of Informatics & Communications Technology Complex",
+   "kind": "academic",
+   "codes": [
+    "IT"
+   ],
+   "aliases": [
+    "Informatics and Communications Technology Complex (ICTC)"
+   ],
+   "lng": -86.167748,
+   "lat": 39.773815,
+   "osm": "way/199990243"
+  },
+  {
+   "id": "indiana-university-school-of-dentistry",
+   "name": "Indiana University School of Dentistry",
+   "short": "Indiana University School of Dentistry",
+   "kind": "academic",
+   "codes": [
+    "DS"
+   ],
+   "aliases": [
+    "Dental (School of Dentistry)"
+   ],
+   "lng": -86.180016,
+   "lat": 39.774,
+   "osm": "way/200360849"
+  },
+  {
+   "id": "business-spea",
+   "name": "Business/SPEA",
+   "short": "Business/SPEA",
+   "kind": "academic",
+   "codes": [
+    "BS"
+   ],
+   "aliases": [],
+   "lng": -86.173171,
+   "lat": 39.77326,
+   "osm": "way/305486304"
+  },
+  {
+   "id": "health-information-and-translational-sciences",
+   "name": "Health Information and Translational Sciences",
+   "short": "Health Information and Translational Sciences",
+   "kind": "academic",
+   "codes": [
+    "HS"
+   ],
+   "aliases": [],
+   "lng": -86.166991,
+   "lat": 39.781581,
+   "osm": "way/201382974"
+  },
+  {
+   "id": "hine-hall",
+   "name": "Hine Hall",
+   "short": "Hine Hall",
+   "kind": "academic",
+   "codes": [
+    "IP"
+   ],
+   "aliases": [
+    "Maynard K. Hine Hall"
+   ],
+   "lng": -86.173782,
+   "lat": 39.77515,
+   "osm": "way/1319392879"
+  },
+  {
+   "id": "lecture-hall",
+   "name": "Lecture Hall",
+   "short": "Lecture Hall",
+   "kind": "academic",
+   "codes": [
+    "LE"
+   ],
+   "aliases": [],
+   "lng": -86.175038,
+   "lat": 39.772793,
+   "osm": "way/199990781"
+  },
+  {
+   "id": "education-and-social-work",
+   "name": "Education & Social Work",
+   "short": "Education & Social Work",
+   "kind": "academic",
+   "codes": [
+    "ES"
+   ],
+   "aliases": [
+    "Education/Social Work"
+   ],
+   "lng": -86.17393,
+   "lat": 39.772251,
+   "osm": "way/305799665"
+  },
+  {
+   "id": "cavanaugh-hall",
+   "name": "Cavanaugh Hall",
+   "short": "Cavanaugh Hall",
+   "kind": "academic",
+   "codes": [
+    "CA"
+   ],
+   "aliases": [],
+   "lng": -86.175105,
+   "lat": 39.773699,
+   "osm": "way/199990780"
+  },
+  {
+   "id": "innovation-hall",
+   "name": "Innovation Hall",
+   "short": "Innovation Hall",
+   "kind": "academic",
+   "codes": [
+    "IO"
+   ],
+   "aliases": [],
+   "lng": -86.169285,
+   "lat": 39.77399,
+   "osm": "way/848507155"
+  },
+  {
+   "id": "nursing-school",
+   "name": "Nursing School",
+   "short": "Nursing School",
+   "kind": "academic",
+   "codes": [
+    "NU"
+   ],
+   "aliases": [],
+   "lng": -86.179188,
+   "lat": 39.776106,
+   "osm": "way/200440462"
+  },
+  {
+   "id": "joseph-t-taylor-hall",
+   "name": "Joseph T. Taylor Hall",
+   "short": "Joseph T. Taylor Hall",
+   "kind": "academic",
+   "codes": [
+    "UC"
+   ],
+   "aliases": [
+    "Taylor Hall"
+   ],
+   "lng": -86.17407,
+   "lat": 39.773219,
+   "osm": "way/200425861"
+  },
+  {
+   "id": "university-hall",
+   "name": "University Hall",
+   "short": "University Hall",
+   "kind": "academic",
+   "codes": [
+    "AD"
+   ],
+   "aliases": [],
+   "lng": -86.175104,
+   "lat": 39.772182,
+   "osm": "way/200359595"
+  },
+  {
+   "id": "science-engineering-lab-building-purdue-in-indianapolis",
+   "name": "Science Engineering Lab Building - Purdue in Indianapolis",
+   "short": "Science Engineering Lab Building - Purdue in Indianapolis",
+   "kind": "academic",
+   "codes": [
+    "EL"
+   ],
+   "aliases": [
+    "Science and Engineering Laboratory Building"
+   ],
+   "lng": -86.170629,
+   "lat": 39.772519,
+   "osm": "way/305159144"
+  },
+  {
+   "id": "glick-eye-institute",
+   "name": "Glick Eye Institute",
+   "short": "Glick Eye Institute",
+   "kind": "academic",
+   "codes": [
+    "GK"
+   ],
+   "aliases": [],
+   "lng": -86.180621,
+   "lat": 39.77499,
+   "osm": "way/200440464"
+  },
+  {
+   "id": "fesler-hall",
+   "name": "Fesler Hall",
+   "short": "Fesler Hall",
+   "kind": "academic",
+   "codes": [
+    "FH"
+   ],
+   "aliases": [],
+   "lng": -86.180005,
+   "lat": 39.776055,
+   "osm": "way/200440458"
+  },
+  {
+   "id": "madam-c-j-walker-building",
+   "name": "Madam C. J. Walker Building",
+   "short": "Walker Building",
+   "kind": "academic",
+   "codes": [
+    "MT"
+   ],
+   "aliases": [
+    "Walker Building",
+    "Madam Walker Legacy Center"
+   ],
+   "lng": -86.16722,
+   "lat": 39.776156,
+   "osm": "way/200813905"
+  },
+  {
+   "id": "long-hall",
+   "name": "Long Hall",
+   "short": "Long Hall",
+   "kind": "academic",
+   "codes": [
+    "LO"
+   ],
+   "aliases": [],
+   "lng": -86.179331,
+   "lat": 39.775252,
+   "osm": "way/200440467"
+  },
+  {
+   "id": "coleman-hall",
+   "name": "Coleman Hall",
+   "short": "Coleman Hall",
+   "kind": "academic",
+   "codes": [
+    "CF"
+   ],
+   "aliases": [],
+   "lng": -86.180659,
+   "lat": 39.775379,
+   "osm": "way/200440453"
+  },
+  {
+   "id": "daly-student-center",
+   "name": "Daly Student Center",
+   "short": "Daly Student Center",
+   "kind": "academic",
+   "codes": [
+    "MF"
+   ],
+   "aliases": [],
+   "lng": -86.177683,
+   "lat": 39.776723,
+   "osm": "way/200623141"
+  },
+  {
+   "id": "engineering-science-and-technology",
+   "name": "Engineering Science & Technology",
+   "short": "Engineering Science & Technology",
+   "kind": "academic",
+   "codes": [
+    "SL",
+    "LD"
+   ],
+   "aliases": [
+    "Science Building"
+   ],
+   "lng": -86.170717,
+   "lat": 39.77362,
+   "osm": "way/199990782"
+  },
+  {
+   "id": "walther-hall",
+   "name": "Walther Hall",
+   "short": "Walther Hall",
+   "kind": "academic",
+   "codes": [
+    "R3",
+    "R4"
+   ],
+   "aliases": [
+    "Cancer Research Institute"
+   ],
+   "lng": -86.177368,
+   "lat": 39.777742,
+   "osm": "way/200624770"
+  },
+  {
+   "id": "health-sciences-building",
+   "name": "Health Sciences Building",
+   "short": "Health Sciences Building",
+   "kind": "academic",
+   "codes": [
+    "RG"
+   ],
+   "aliases": [],
+   "lng": -86.17778,
+   "lat": 39.778712,
+   "osm": "way/873166223"
+  }
+ ]
+}

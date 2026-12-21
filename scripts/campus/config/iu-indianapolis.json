@@ -1,0 +1,40 @@
+{
+  "collegeId": "iu-indianapolis",
+  "area": {
+    "osm": "relation/21386893",
+    "bbox": [
+      39.76827,
+      -86.1886,
+      39.78081,
+      -86.16693
+    ]
+  },
+  "areaNote": "OSM's Indiana University Indianapolis multipolygon, relation/21386893 (amenity=university; about 39.7683-39.7808, -86.1886 to -86.1669), takes in the downtown campus from the Riverwalk Apartments by the White River east to the Informatics complex and Inlow Hall, and from the Natatorium and the Athletic and Fitness Center (NIFS) in the south to the medical campus in the north. The bbox is the outline's extent. All four 2026-27 halls are inside it. The hospitals inside the outline (Riley Hospital for Children, Sidney & Lois Eskenazi Hospital, the Roudebush VA Medical Center, IU Health's Simon Cancer Center) and other buildings with no IU class code are left off. Two class buildings on IU's list sit just outside the outline, Health Information and Translational Sciences (HS, 410 W. 10th St.) and the Madam Walker Legacy Center (MT, 617 Indiana Ave.); the build keeps them because their codes join them. Eskenazi Fine Arts Center (HE) and the Neurosciences Research Building (NB) are further north and left off (reasons in the overrides).",
+  "walkMarginM": 400,
+  "walkingSpeed": 1.35,
+  "codes": {
+    "file": "scripts/campus/config/iu-indianapolis.codes.json"
+  },
+  "housing": {
+    "title": "IU Indianapolis Housing and Residence Life: Housing Options & Cost (University Tower offers first-year students its triples; Riverwalk Apartments are for students after their first year) and Preparing for Move-In (Ball Hall and North Hall take both first-year and upper-class students)",
+    "url": "https://studentaffairs.indianapolis.iu.edu/housing/housing-options-and-cost/index.html"
+  },
+  "years": {
+    "ball-hall": {
+      "year": "any",
+      "source": "https://studentaffairs.indianapolis.iu.edu/housing/preparing-for-move-in/index.html"
+    },
+    "north-hall": {
+      "year": "any",
+      "source": "https://studentaffairs.indianapolis.iu.edu/housing/preparing-for-move-in/index.html"
+    },
+    "riverwalk-apartments": {
+      "year": "upper",
+      "source": "https://studentaffairs.indianapolis.iu.edu/housing/housing-options-and-cost/index.html"
+    },
+    "university-tower": {
+      "year": "first",
+      "source": "https://studentaffairs.indianapolis.iu.edu/housing/housing-options-and-cost/index.html"
+    }
+  }
+}

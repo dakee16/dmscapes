@@ -1,0 +1,189 @@
+{
+ "halls": {
+  "134-webster-st": {
+   "pin": [
+    -71.303353,
+    41.474309
+   ]
+  },
+  "204-ruggles-ave": {
+   "pin": [
+    -71.304616,
+    41.468498
+   ]
+  },
+  "87-victoria-ave": {
+   "pin": [
+    -71.301535,
+    41.469726
+   ]
+  },
+  "carolyn-house": {
+   "pin": [
+    -71.300531,
+    41.469077
+   ]
+  },
+  "fairlawn-apartments": {
+   "pin": [
+    -71.305659,
+    41.467983
+   ]
+  },
+  "french-cottage": {
+   "pin": [
+    -71.305906,
+    41.468089
+   ]
+  },
+  "hunt-hall": {
+   "pin": [
+    -71.300245,
+    41.470285
+   ]
+  },
+  "miley-hall": {
+   "pin": [
+    -71.300668,
+    41.474818
+   ]
+  },
+  "narragansett-hall": {
+   "pin": [
+    -71.303088,
+    41.475949
+   ]
+  },
+  "narragansett-i-and-ii": {
+   "pin": [
+    -71.303061,
+    41.476498
+   ]
+  },
+  "nethercliffe-carriage-house": {
+   "pin": [
+    -71.301465,
+    41.469097
+   ]
+  },
+  "reefe-hall": {
+   "pin": [
+    -71.300737,
+    41.470182
+   ]
+  },
+  "shepard-avenue-hall": {
+   "pin": [
+    -71.30241,
+    41.470475
+   ]
+  },
+  "stoneacre": {
+   "pin": [
+    -71.305633,
+    41.468384
+   ]
+  },
+  "walgreen-hall": {
+   "pin": [
+    -71.300819,
+    41.475115
+   ]
+  },
+  "wallace-hall": {
+   "pin": [
+    -71.304135,
+    41.468598
+   ]
+  },
+  "young-building": {
+   "pin": [
+    -71.305928,
+    41.4677
+   ]
+  }
+ },
+ "places": {
+  "ohare-academic-center": {
+   "short": "O'Hare",
+   "aliases": [
+    "O'Hare Academic Building",
+    "O'Hare"
+   ]
+  },
+  "antone-academic-center": {
+   "short": "Antone",
+   "aliases": [
+    "Antone Center",
+    "Antone"
+   ]
+  },
+  "antone-academic-center-1472486724": {
+   "hide": true
+  },
+  "antone-academic-center-1472486725": {
+   "hide": true
+  },
+  "antone-academic-center-1472486727": {
+   "hide": true
+  },
+  "wakehurst": {
+   "kind": "dining",
+   "short": "Gerety Hall",
+   "aliases": [
+    "Gerety Hall",
+    "Latitude 41"
+   ]
+  },
+  "ochre-court": {
+   "hide": true
+  },
+  "our-lady-of-mercy-chapel-and-spiritual-life-center": {
+   "hide": true
+  },
+  "drexel-and-stonor-halls": {
+   "hide": true
+  },
+  "marian-hall": {
+   "hide": true
+  }
+ },
+ "detours": [
+  {
+   "pairs": [
+    "moore-hall -> mckillop-library"
+   ],
+   "maxRatio": 3.3,
+   "why": "OSM maps no door on Moore Hall; its centroid snaps to the drive loop on the hall's south side, which joins only Ochre Point Avenue, and the short footway north of Moore toward Shepard Avenue stops before it reaches the hall. McKillop Library's centroid snaps to the footway on its north side, so the walk goes out to Ochre Point Avenue, along Shepard Avenue and up the library path instead of straight across the lawn."
+  }
+ ],
+ "notes": {
+  "134-webster-st": "Pin from Salve's interactive campus map (the Google My Maps linked from salve.edu Maps and Directions). It lands in OSM way/547705434, which OSM addresses 162 Webster Street; Salve's map puts 162 Webster St. about 140 m east, so Salve's pin is kept.",
+  "204-ruggles-ave": "Pin from Salve's interactive campus map (the Google My Maps linked from salve.edu Maps and Directions), which matches the building's footprint in OSM.",
+  "87-victoria-ave": "Pin from Salve's interactive campus map (the Google My Maps linked from salve.edu Maps and Directions). The address match had picked OSM way/742399865, which OSM tags 87 Victoria Avenue but is Graystone Cottages' footprint on Salve's map.",
+  "carolyn-house": "Pin from Salve's interactive campus map (the Google My Maps linked from salve.edu Maps and Directions), which matches the building's footprint in OSM.",
+  "fairlawn-apartments": "Pin from Salve's interactive campus map (the Google My Maps linked from salve.edu Maps and Directions), which matches the building's footprint in OSM.",
+  "french-cottage": "Pin from Salve's interactive campus map (the Google My Maps linked from salve.edu Maps and Directions), which matches the building's footprint in OSM.",
+  "hunt-hall": "Pin from Salve's interactive campus map (the Google My Maps linked from salve.edu Maps and Directions), which matches the building's footprint in OSM.",
+  "miley-hall": "Pin from Salve's interactive campus map (the Google My Maps linked from salve.edu Maps and Directions). Miley and Walgreen share one unnamed OSM footprint (way/227360882), so each gets Salve's own pin.",
+  "narragansett-hall": "Pin from Salve's interactive campus map (the Google My Maps linked from salve.edu Maps and Directions), which matches the building's footprint in OSM.",
+  "narragansett-i-and-ii": "Pin from Salve's interactive campus map (the Google My Maps linked from salve.edu Maps and Directions), at Narragansett I (Narragansett II is next to it).",
+  "nethercliffe-carriage-house": "Pin from Salve's interactive campus map (the Google My Maps linked from salve.edu Maps and Directions), which matches the building's footprint in OSM.",
+  "reefe-hall": "Pin from Salve's interactive campus map (the Google My Maps linked from salve.edu Maps and Directions), which matches the building's footprint in OSM.",
+  "shepard-avenue-hall": "Pin from Salve's interactive campus map (the Google My Maps linked from salve.edu Maps and Directions). Shepard Avenue Hall is new for fall 2026 and has no OSM footprint yet.",
+  "stoneacre": "Pin from Salve's interactive campus map (the Google My Maps linked from salve.edu Maps and Directions), which matches the building's footprint in OSM.",
+  "walgreen-hall": "Pin from Salve's interactive campus map (the Google My Maps linked from salve.edu Maps and Directions). Miley and Walgreen share one unnamed OSM footprint (way/227360882), so each gets Salve's own pin.",
+  "wallace-hall": "Pin from Salve's interactive campus map (the Google My Maps linked from salve.edu Maps and Directions), which matches the building's footprint in OSM.",
+  "young-building": "Pin from Salve's interactive campus map (the Google My Maps linked from salve.edu Maps and Directions), which matches the building's footprint in OSM.",
+  "ohare-academic-center": "Salve's schedule calls it O'Hare Academic Building; 411 Fall 2026 and Spring 2027 sections meet here (Salve's Schedule of Classes (selfservice.salve.edu/Student/Courses)).",
+  "antone-academic-center": "Salve's schedule calls it Antone Center; 132 sections meet here (Salve's Schedule of Classes (selfservice.salve.edu/Student/Courses)).",
+  "antone-academic-center-1472486724": "A second OSM footprint named Antone Academic Center; the building is already a place.",
+  "antone-academic-center-1472486725": "A second OSM footprint named Antone Academic Center; the building is already a place.",
+  "antone-academic-center-1472486727": "A second OSM footprint named Antone Academic Center; the building is already a place.",
+  "wakehurst": "Wakehurst is the mansion Salve calls Gerety Hall, its student center, with the Latitude 41 eatery (salveregina.sodexomyway.com). Miley Café, the main dining hall, is inside Miley Hall, and a hall's building can't also be a place, so Gerety Hall is Salve's dining place.",
+  "ochre-court": "No class meets here: none of the 1,301 undergraduate sections for Fall 2026 and Spring 2027 on Salve's Schedule of Classes (selfservice.salve.edu/Student/Courses) lists it. It holds administrative offices.",
+  "our-lady-of-mercy-chapel-and-spiritual-life-center": "No class meets here: none of the 1,301 undergraduate sections for Fall 2026 and Spring 2027 on Salve's Schedule of Classes (selfservice.salve.edu/Student/Courses) lists it. It is the chapel.",
+  "drexel-and-stonor-halls": "No class meets here: none of the 1,301 undergraduate sections for Fall 2026 and Spring 2027 on Salve's Schedule of Classes (selfservice.salve.edu/Student/Courses) lists it.",
+  "marian-hall": "No class meets here: none of the 1,301 undergraduate sections for Fall 2026 and Spring 2027 on Salve's Schedule of Classes (selfservice.salve.edu/Student/Courses) lists it. It holds faculty offices."
+ }
+}
