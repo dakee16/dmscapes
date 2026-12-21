@@ -1,0 +1,743 @@
+{
+ "college_id": "iu-indianapolis",
+ "college_name": "Indiana University Indianapolis",
+ "city": "Indianapolis",
+ "state": "IN",
+ "aliases": [
+  "iu indianapolis",
+  "indiana university indianapolis",
+  "iui",
+  "iupui",
+  "iu indy",
+  "jaguars"
+ ],
+ "housing_url": "https://studentaffairs.indianapolis.iu.edu/housing/housing-options-and-cost/index.html",
+ "data_collected": "2026-12-20",
+ "campus_notes": "Compiled 2026-12-20 from IU Indianapolis Housing and Residence Life (housing.indianapolis.iu.edu, now served at studentaffairs.indianapolis.iu.edu/housing): the Housing Options & Cost page (hall descriptions and histories, 2026-27 room rates), the Ball Hall, North Hall and University Tower room aerial PDFs, the Preparing for Move-In page (furniture dimensions table, bed lofting, packing lists), Applying to Live on Campus, Living Learning Communities, New/Current Resident Information (community office addresses), Residential Policies and Overflow Housing Information; plus archived IUPUI housing pages on the Internet Archive (housing.iupui.edu, 2019-2024) for air conditioning in North Hall, University Tower and Riverwalk. IU Indianapolis has four residence halls. Its move-in page groups them as the residence halls (Ball Hall, North Hall and University Tower: twin XL lofting beds, an automatic meal plan) and the Riverwalk Apartments (full-size beds, full kitchens, no meal plan), and that is the grouping used here. University Tower is for first-year students and is all triples with a private bathroom in each room; Riverwalk is for students after their first year; Ball Hall and North Hall house both first-year and upper-class students. First-year students are not given single rooms or Riverwalk unless they have an approved accommodation. Sizes are the ones IU publishes: the Ball Hall single (8.3' x 13.6') and double (10.4' x 15.8') from the Ball Hall aerials (IU notes exact dimensions vary by room), the North Hall double (12.6' x 17') and University Tower triple (12.7' x 26.6', including the room's bathroom) from the move-in furniture table and aerials, and the Riverwalk bedroom (approximately 12' x 13') from the move-in furniture table, used for every Riverwalk apartment type because IU gives one bedroom size for all of them. Five room types have no IU size and use the site's estimate: Ball Hall's single with bath, shared with bath and triple, and North Hall's single and single with bath. Beds are twin XL in the three residence halls and full size in Riverwalk. Purdue University in Indianapolis students also live in North Hall (Purdue University Residences lists it as its Indianapolis residence hall); the school here is IU Indianapolis. Left out: the Hampton Inn Downtown IUPUI (414 W. Vermont St.) and University Tower lounges, which are temporary overflow housing, not hall assignments; LUX on Capitol, the apartment building leased by Purdue University Residences for Purdue students; former IUPUI options no longer offered for 2026-27 (Riverwalk Shared Suites, the Townhomes and Park Place); IU Indianapolis lists no Fall Creek hall (Fall Creek Place is a nearby neighborhood, not university housing); graduate, family and Greek housing (IU Indianapolis Housing and Residence Life lists none); and private off-campus apartments on IU's Off-campus Living page.",
+ "dorms": [
+  {
+   "dorm_id": "ball-hall",
+   "dorm_name": "Ball Hall",
+   "hall_url": "https://studentaffairs.indianapolis.iu.edu/housing/housing-options-and-cost/index.html",
+   "housing_area": "Residence Halls",
+   "address": "1226 W. Michigan St., Indianapolis, IN 46202",
+   "air_conditioning": true,
+   "building_type": "Traditional residence hall (single, double and triple rooms; community bathrooms, some rooms with a private bath)",
+   "population": null,
+   "gender": "Co-ed",
+   "year_built": 1928,
+   "notes": "IU Indianapolis's most historic residence hall, built in 1928 with a gift from the Ball brothers of Muncie; Ball Annex was added for student nurses in 1945 (first two floors) and 1957 (third and fourth floors). A $16.7 million renovation added air conditioning to the resident rooms, new bathrooms and infrastructure updates. Home to the Groups Scholars, Health Careers, Herron (first-year), Nursing and School of Science communities. Residents are assigned the All-Access 7-Day meal plan (Tower Dining) and can buy the Campus Housing Student parking permit. Lofting beds; free laundry; elevators.",
+   "rooms": [
+    {
+     "room_type": "single",
+     "room_type_official": "Single",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 13.6,
+      "width_ft": 8.3,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.67,
+       "width_ft": 3.0,
+       "movable": true,
+       "notes": "Twin XL lofting bed, 80\" x 36\" (Preparing for Move-In furniture dimensions); variable height, can be lofted or lowered."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 36\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 3.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "3-drawer dresser 36\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 1,
+       "movable": false,
+       "notes": "Each resident has a closet or a wardrobe; IU lists the wardrobe (for rooms with one) as 71\" x 35.5\"."
+      }
+     ],
+     "floor_plan_url": "https://studentaffairs.indianapolis.iu.edu/images/housing/doc/ball-aerials.pdf",
+     "data_source": "https://studentaffairs.indianapolis.iu.edu/images/housing/doc/ball-aerials.pdf",
+     "data_confidence": "high",
+     "notes": "Published: IU Indianapolis's Ball Hall room aerial (page 1, one twin XL bed) gives 8.3' x 13.6'. IU notes on the drawing: \"Exact dimensions of each Ball Hall room will vary. Rooms have either a closet or a wardrobe.\" The Preparing for Move-In furniture table gives Ball Hall's room size as \"Varies by room.\" Community bathrooms on the floor. 2026-27 rate $3,872 per semester. First-year students are not given single rooms unless they have an approved accommodation (Applying to Live on Campus)."
+    },
+    {
+     "room_type": "single_private_bath",
+     "room_type_official": "Single with bath",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.67,
+       "width_ft": 3.0,
+       "movable": true,
+       "notes": "Twin XL lofting bed, 80\" x 36\" (Preparing for Move-In furniture dimensions); variable height, can be lofted or lowered."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 36\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 3.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "3-drawer dresser 36\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 1,
+       "movable": false,
+       "notes": "Each resident has a closet or a wardrobe; IU lists the wardrobe (for rooms with one) as 71\" x 35.5\"."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://studentaffairs.indianapolis.iu.edu/housing/housing-options-and-cost/index.html",
+     "data_confidence": "low",
+     "notes": "A single room with its own bathroom (2026-27 rate: Single with bath, $4,217 per semester). Not open to first-year students without an approved accommodation. IU Indianapolis's Ball Hall aerials draw only a single and a double without a bathroom, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "double",
+     "room_type_official": "Shared",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 15.8,
+      "width_ft": 10.4,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.67,
+       "width_ft": 3.0,
+       "movable": true,
+       "notes": "Twin XL lofting bed, 80\" x 36\" (Preparing for Move-In furniture dimensions); variable height, can be lofted or lowered."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 36\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 3.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "3-drawer dresser 36\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 2,
+       "movable": false,
+       "notes": "Each resident has a closet or a wardrobe; IU lists the wardrobe (for rooms with one) as 71\" x 35.5\"."
+      }
+     ],
+     "floor_plan_url": "https://studentaffairs.indianapolis.iu.edu/images/housing/doc/ball-aerials.pdf",
+     "data_source": "https://studentaffairs.indianapolis.iu.edu/images/housing/doc/ball-aerials.pdf",
+     "data_confidence": "high",
+     "notes": "Published: IU Indianapolis's Ball Hall room aerial (page 2, labelled \"Ball Hall*\", two twin XL beds) gives 10.4' x 15.8'. IU notes on the drawing: \"Exact dimensions of each Ball Hall room will vary. Rooms have either a closet or a wardrobe.\" The Preparing for Move-In furniture table gives Ball Hall's room size as \"Varies by room.\" The page does not explain the asterisk. Community bathrooms on the floor. 2026-27 rate: Shared, $3,476 per semester."
+    },
+    {
+     "room_type": "double_private_bath",
+     "room_type_official": "Shared with bath",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.67,
+       "width_ft": 3.0,
+       "movable": true,
+       "notes": "Twin XL lofting bed, 80\" x 36\" (Preparing for Move-In furniture dimensions); variable height, can be lofted or lowered."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 36\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 3.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "3-drawer dresser 36\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 2,
+       "movable": false,
+       "notes": "Each resident has a closet or a wardrobe; IU lists the wardrobe (for rooms with one) as 71\" x 35.5\"."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://studentaffairs.indianapolis.iu.edu/housing/housing-options-and-cost/index.html",
+     "data_confidence": "low",
+     "notes": "A shared room with its own bathroom (2026-27 rate: Shared with bath, $3,998 per semester). IU Indianapolis's Ball Hall aerials draw only a single and a double without a bathroom, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "triple",
+     "room_type_official": "Triple (shared room)",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "length_ft": 6.67,
+       "width_ft": 3.0,
+       "movable": true,
+       "notes": "Twin XL lofting bed, 80\" x 36\" (Preparing for Move-In furniture dimensions); variable height, can be lofted or lowered."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "length_ft": 3.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 36\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "length_ft": 3.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "3-drawer dresser 36\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 3,
+       "movable": false,
+       "notes": "Each resident has a closet or a wardrobe; IU lists the wardrobe (for rooms with one) as 71\" x 35.5\"."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://studentaffairs.indianapolis.iu.edu/housing/housing-options-and-cost/index.html",
+     "data_confidence": "low",
+     "notes": "IU Indianapolis says Ball Hall students \"can choose from single, double, and triple rooms\"; its 2026-27 rate table lists Ball Hall's shared rooms only as Shared and Shared with bath. IU publishes no triple drawing or size, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "north-hall",
+   "dorm_name": "North Hall",
+   "hall_url": "https://studentaffairs.indianapolis.iu.edu/housing/housing-options-and-cost/index.html",
+   "housing_area": "Residence Halls",
+   "address": "820 W. North St., Indianapolis, IN 46202",
+   "air_conditioning": true,
+   "building_type": "Traditional residence hall (double rooms and some singles, community bathrooms, singles with a private bath)",
+   "population": null,
+   "gender": "Co-ed",
+   "year_built": 2016,
+   "notes": "Opened in 2016 next to University Tower and the Campus Recreation Outdoor Facility; houses over 600 students and was designed with many common spaces for studying and socializing. Home to the DEAP House, Luddy School and Unity communities. Residents are assigned the All-Access 7-Day meal plan and can buy the Blackford Garage Student parking permit. Purdue University in Indianapolis's University Residences also lists North Hall as its residence hall for Purdue students. Air conditioning is from an archived IUPUI housing page (2019).",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 17.0,
+      "width_ft": 12.6,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 6.67,
+       "width_ft": 3.0,
+       "movable": true,
+       "notes": "Twin XL lofting bed, 80\" x 36\" (Preparing for Move-In furniture dimensions); variable height, can be lofted or lowered."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 36\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 3.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "3-drawer dresser 36\" W x 24\" D x 30\" H."
+      }
+     ],
+     "floor_plan_url": "https://studentaffairs.indianapolis.iu.edu/images/housing/doc/north-aerials.pdf",
+     "data_source": "https://studentaffairs.indianapolis.iu.edu/housing/preparing-for-move-in/index.html",
+     "data_confidence": "high",
+     "notes": "Published: the Preparing for Move-In furniture table gives North Hall's room size as 12.6' x 17', and IU's North Hall room aerial draws the same room (12.6' wide, 17' long) with two twin XL beds by the window and two closet bays by the door (marked 3.2' and 2.3'). Community bathrooms on each floor. 2026-27 rate $4,344 per semester."
+    },
+    {
+     "room_type": "single",
+     "room_type_official": "Single",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.67,
+       "width_ft": 3.0,
+       "movable": true,
+       "notes": "Twin XL lofting bed, 80\" x 36\" (Preparing for Move-In furniture dimensions); variable height, can be lofted or lowered."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 36\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 3.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "3-drawer dresser 36\" W x 24\" D x 30\" H."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://studentaffairs.indianapolis.iu.edu/housing/housing-options-and-cost/index.html",
+     "data_confidence": "low",
+     "notes": "A single room (2026-27 rate $4,456 per semester); not open to first-year students without an approved accommodation. IU Indianapolis publishes a size and drawing only for North Hall's double, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "single_private_bath",
+     "room_type_official": "Single with bath",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.67,
+       "width_ft": 3.0,
+       "movable": true,
+       "notes": "Twin XL lofting bed, 80\" x 36\" (Preparing for Move-In furniture dimensions); variable height, can be lofted or lowered."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 36\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 3.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "3-drawer dresser 36\" W x 24\" D x 30\" H."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://studentaffairs.indianapolis.iu.edu/housing/housing-options-and-cost/index.html",
+     "data_confidence": "low",
+     "notes": "A single room with its own bathroom (2026-27 rate $4,630 per semester); not open to first-year students without an approved accommodation. IU Indianapolis publishes a size and drawing only for North Hall's double, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "university-tower",
+   "dorm_name": "University Tower",
+   "hall_url": "https://studentaffairs.indianapolis.iu.edu/housing/housing-options-and-cost/index.html",
+   "housing_area": "Residence Halls",
+   "address": "911 W. North St., Indianapolis, IN 46202",
+   "air_conditioning": true,
+   "building_type": "Traditional residence hall in a converted hotel (triple rooms, each with a private bathroom)",
+   "population": null,
+   "gender": "Co-ed",
+   "year_built": null,
+   "notes": "The former University Place Hotel, a four-diamond hotel and conference center, converted to first-year housing, classrooms and a dining hall; its first class of residents moved in in fall 2013. Every room is a triple with a private bathroom shared only within the room, and many have city skyline views. Tower Dining is in the building. Home to the Health and Human Sciences, Honors (first-year), Jags Live & LEAD and Kelley School of Business communities. Residents are assigned the All-Access 7-Day meal plan and can buy the Tower Garage Student parking permit; residents bring a shower curtain and toilet paper. IU also uses Tower lounges as temporary overflow rooms. Air conditioning is from an archived IUPUI housing page (2019).",
+   "rooms": [
+    {
+     "room_type": "triple_private_bath",
+     "room_type_official": "Triple with bath",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": 26.6,
+      "width_ft": 12.7,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "length_ft": 6.67,
+       "width_ft": 3.0,
+       "movable": true,
+       "notes": "Twin XL lofting bed, 80\" x 36\" (Preparing for Move-In furniture dimensions); variable height, can be lofted or lowered."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "length_ft": 3.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 36\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "length_ft": 3.0,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "3-drawer dresser 36\" W x 24\" D x 30\" H."
+      }
+     ],
+     "floor_plan_url": "https://studentaffairs.indianapolis.iu.edu/images/housing/doc/tower-aerials.pdf",
+     "data_source": "https://studentaffairs.indianapolis.iu.edu/housing/preparing-for-move-in/index.html",
+     "data_confidence": "high",
+     "notes": "Published: the Preparing for Move-In furniture table gives University Tower's room size as 12.7' x 26.6', and IU's University Tower room aerial draws the same room: 12.7' wide and 26.6' long, three twin XL beds, and the room's private bathroom (5.0' x 8.1') and a closet beside the entry, so the 26.6' length includes the bathroom. Closet 60\" x 85\"; storage under the bathroom sink 59.5\" W x 24\" L x 19.2\" H; floor lamps are part of the room's furnishings. Every Tower room is a triple. 2026-27 rate $4,341 per semester."
+    }
+   ]
+  },
+  {
+   "dorm_id": "riverwalk-apartments",
+   "dorm_name": "Riverwalk Apartments",
+   "hall_url": "https://studentaffairs.indianapolis.iu.edu/housing/housing-options-and-cost/index.html",
+   "housing_area": "Apartments",
+   "address": "1354 Hine St., Suite 144, Indianapolis, IN 46202",
+   "air_conditioning": true,
+   "building_type": "Apartments (one-, two- and four-bedroom units with private bedrooms, full kitchen and in-unit washer and dryer)",
+   "population": null,
+   "gender": "Co-ed",
+   "year_built": 2003,
+   "notes": "Opened in phases in 2003 and 2004 as Campus Apartments on the River Walk, on the former site of Warthin Apartments; each building is named for a past campus community leader. For students after their first year (first-year students are placed here only with an approved accommodation). Each apartment has a full kitchen (4-burner electric stove, fridge, dishwasher, microwave), living and dining furniture and an in-unit washer and dryer; each resident gets a full-size bed. No elevators. Direct access to the White River Trail and close parking (Campus Housing Student permit); no meal plan is assigned. Home to the Honors House (upper-class) and International House. Approved cats and dogs are allowed only here (with Accessible Educational Services approval). The address is the community office; each apartment has its own street address. Air conditioning is from an archived IUPUI housing page (2019).",
+   "rooms": [
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "One bedroom, one bath",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 13.0,
+      "width_ft": 12.0,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.04,
+       "width_ft": 4.5,
+       "movable": true,
+       "notes": "Full-size bed with raised frame, 72.5\" x 54\" (Preparing for Move-In furniture dimensions)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true,
+       "notes": "Desk 48\" x 29.5\"."
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "4-drawer dresser, 34\" x 39.5\"."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://studentaffairs.indianapolis.iu.edu/housing/preparing-for-move-in/index.html",
+     "data_confidence": "high",
+     "notes": "Published: the Preparing for Move-In furniture table gives the Riverwalk Apartments bedroom size as \"Approximately 12' x 13',\" with a closet of approximately 47.5\" x 81\" (mirrored sliding doors) and a window of approximately 25.5\" x 71.5\". The one-bedroom apartment has a kitchen, living area and one bathroom. 2026-27 rate $6,153 per semester."
+    },
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "Two bedrooms, one bath (bedroom)",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 13.0,
+      "width_ft": 12.0,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.04,
+       "width_ft": 4.5,
+       "movable": true,
+       "notes": "Full-size bed with raised frame, 72.5\" x 54\" (Preparing for Move-In furniture dimensions)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true,
+       "notes": "Desk 48\" x 29.5\"."
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "4-drawer dresser, 34\" x 39.5\"."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://studentaffairs.indianapolis.iu.edu/housing/preparing-for-move-in/index.html",
+     "data_confidence": "high",
+     "notes": "Published: the Preparing for Move-In furniture table gives the Riverwalk Apartments bedroom size as \"Approximately 12' x 13',\" with a closet of approximately 47.5\" x 81\" (mirrored sliding doors) and a window of approximately 25.5\" x 71.5\". Two private bedrooms share a kitchen, living area and one bathroom. 2026-27 rate $5,130 per semester."
+    },
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "Two bedrooms, two baths (bedroom)",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 13.0,
+      "width_ft": 12.0,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.04,
+       "width_ft": 4.5,
+       "movable": true,
+       "notes": "Full-size bed with raised frame, 72.5\" x 54\" (Preparing for Move-In furniture dimensions)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true,
+       "notes": "Desk 48\" x 29.5\"."
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "4-drawer dresser, 34\" x 39.5\"."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://studentaffairs.indianapolis.iu.edu/housing/preparing-for-move-in/index.html",
+     "data_confidence": "high",
+     "notes": "Published: the Preparing for Move-In furniture table gives the Riverwalk Apartments bedroom size as \"Approximately 12' x 13',\" with a closet of approximately 47.5\" x 81\" (mirrored sliding doors) and a window of approximately 25.5\" x 71.5\". Two private bedrooms, each with a bathroom, share a kitchen and living area. 2026-27 rate $5,422 per semester."
+    },
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "Four bedrooms, two baths (bedroom)",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 13.0,
+      "width_ft": 12.0,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.04,
+       "width_ft": 4.5,
+       "movable": true,
+       "notes": "Full-size bed with raised frame, 72.5\" x 54\" (Preparing for Move-In furniture dimensions)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true,
+       "notes": "Desk 48\" x 29.5\"."
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "4-drawer dresser, 34\" x 39.5\"."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://studentaffairs.indianapolis.iu.edu/housing/preparing-for-move-in/index.html",
+     "data_confidence": "high",
+     "notes": "Published: the Preparing for Move-In furniture table gives the Riverwalk Apartments bedroom size as \"Approximately 12' x 13',\" with a closet of approximately 47.5\" x 81\" (mirrored sliding doors) and a window of approximately 25.5\" x 71.5\". Four private bedrooms share a kitchen, living area and two bathrooms. 2026-27 rate $4,759 per semester."
+    }
+   ]
+  }
+ ]
+}

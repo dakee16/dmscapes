@@ -746,6 +746,27 @@
     }
    ]
   },
+  "iu-indianapolis": {
+   "loft": "some",
+   "bunk": "unknown",
+   "how": "Beds in Ball Hall, North Hall and University Tower can be lofted or lowered. On move-in days a professional company lofts or lowers beds on request in the building lobby; after move-in, residents loft or lower their own beds with instructions and mallets from the community desk. All bed pieces must stay in the room, and bed rails are available at the desks.",
+   "own_loft_kits": "no",
+   "risers": "no",
+   "riser_max_in": null,
+   "bed_height_in": null,
+   "deadline": null,
+   "notes": "Personal loft systems and loft kits not provided by the university are prohibited, and bed risers are on the move-in prohibited-items list. Riverwalk Apartments have full-size beds with a raised frame, and IU Indianapolis doesn't say they can be lofted. IU's housing pages don't mention bunking.",
+   "sources": [
+    {
+     "url": "https://studentaffairs.indianapolis.iu.edu/housing/preparing-for-move-in/index.html",
+     "title": "Preparing for Move-In: Housing: Division of Student Affairs: Indiana University Indianapolis"
+    },
+    {
+     "url": "https://studentaffairs.indianapolis.iu.edu/housing/current-resident/residential-policies.html",
+     "title": "Residential Policies: New/Current Resident Information: Housing: Division of Student Affairs: Indiana University Indianapolis"
+    }
+   ]
+  },
   "johns-hopkins": {
    "loft": "yes",
    "bunk": "unknown",
