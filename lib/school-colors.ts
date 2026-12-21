@@ -38,7 +38,7 @@ export const SCHOOL_COLORS: Record<string, [string, string]> = {
   "harvey-mudd": ["#000000", "#FDB913"],
   indiana: ["#990000", "#EEEDEB"],
   iowa: ["#000000", "#FFCD00"],
-  "iu-indianapolis": ["#990000", "#FFFFFF"],
+  "iu-indianapolis": ["#990000", "#EEEDEB"],
   "johns-hopkins": ["#002D72", "#68ACE5"],
   kentucky: ["#0033A0", "#FFFFFF"],
   lsu: ["#461D7C", "#FDD023"],

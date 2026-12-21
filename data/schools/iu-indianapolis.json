@@ -497,6 +497,7 @@
       "width_ft": 12.7,
       "ceiling_height_ft": null
      },
+     "dims_whole_unit": true,
      "floor_area_sqft": null,
      "bed_size": "twin_xl",
      "door": null,
