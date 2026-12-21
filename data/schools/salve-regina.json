@@ -1,0 +1,4020 @@
+{
+ "college_id": "salve-regina",
+ "college_name": "Salve Regina University",
+ "city": "Newport",
+ "state": "RI",
+ "aliases": [
+  "salve",
+  "salve regina",
+  "salve regina university",
+  "sru",
+  "salve newport",
+  "seahawks"
+ ],
+ "housing_url": "https://salve.edu/salve-experience/living-and-dining",
+ "data_collected": "2026-12-20",
+ "campus_notes": "Compiled 2026-12-20 from Salve Regina University Residence Life (salve.edu): the Living and Dining page, the First-Year Residence Halls page and the Miley, Reefe and Walgreen hall pages with their Sample Room Layout drawings, the First Year Residence Halls sheet (salve.edu/documents/first-year-residence-halls), the Upper-Level Residence Halls page, Living at Salve, the Residence Life FAQ, the 2026-2027 Tuition and Fees page, the 2026-27 Student Handbook, the Campus Improvements page and the 'Sneak peek at Salve's new residence hall' news story (August 2026), the printable campus map (July 2026) and Salve's interactive campus map, plus Internet Archive copies of Salve's 2019 Founders, Moore, Narragansett and Hunt hall pages for bathroom types and building dates. Salve groups its halls in two lists: First-Year Residence Halls (Miley, Reefe and Walgreen) and Upper-Level Residence Halls (134 Webster St., 204 Ruggles Ave., 87 Victoria Ave., Carolyn House, Fairlawn Apartments, Founders Hall, French Cottage, Graystone Cottages, Hunt Hall, Moore Hall, Munroe Hall, Narragansett I and II, Narragansett Hall, Nethercliffe, Nethercliffe Carriage House, Ochre Lodge, Shepard Avenue Hall, Stoneacre, The Hedges, Wallace Hall, William Watts Sherman House and Young Building); all 25 are included. Shepard Avenue Hall opened in fall 2026. Students accepted for 2024-25 or later must live on campus for three years unless commuting from their permanent residence. The 2026-27 rates bill Miley, Reefe and Walgreen at the traditional residence hall rate (required for first-year residents); upper-level halls are billed as historic homes (primarily sophomores), apartments or houses (primarily juniors and seniors), and Salve does not list which hall falls in which rate group. Founders Hall is all-female; Miley is co-ed by floor, Reefe by room and Walgreen by suite, and most other halls are co-ed. Gender-inclusive housing is offered in Walgreen (first-year), William Watts Sherman House (sophomores) and Fairlawn Apartments (juniors and seniors). Salve does not state air conditioning for any hall, except that it cools the first floor of William Watts Sherman House. Sizes are the ones Salve draws on each first-year hall's Sample Room Layout: Miley's double 18' x 11'; Reefe's triple 15' x 12' and quad 18' x 12', each past an 8'4.5\" entry with the room's private bathroom and closets (the drawing doesn't caption the rooms, so they are matched by their beds); and Walgreen's examples, double 10'6\" x 16'6\", triple 11'5\" x 15'6\" and quad 15'3\" x 17'6\" (Salve says Walgreen room and suite sizes vary). No room is medium confidence. Every other room type has no Salve size and uses the site's estimate: Miley's triple and quint, Reefe's quint, Walgreen's single, and every room type in the 22 upper-level halls (Salve publishes no upper-level floor plans or room sizes). Walgreen's quint has no size at all, because no five-person suite room on dormscape has a published size to estimate from. Beds are extra-long twin, one per student, with a closet or wardrobe, bureau, desk and chair (Living at Salve); the first-year key draws the bed frame 7'1\" x 3'4\". Two one-off rooms are not listed as room types: Moore Hall's eight-person room and the six-person room in one Nethercliffe apartment. Left out: Residence Life lists no graduate, family or Greek-letter housing; summer intern housing run by University Events and Conference Services and the MFA creative writing residency room and board (graduate, short-term); private off-campus rentals (Living Off Campus page); and 162 Webster St., which the July 2026 printable map stars as a student residence but Salve's interactive map describes as faculty offices and a graduate student gathering space, and which is not on either Residence Life hall list. The President's House, a former student residence, is the president's home.",
+ "dorms": [
+  {
+   "dorm_id": "miley-hall",
+   "dorm_name": "Miley Hall",
+   "hall_url": "https://salve.edu/salve-experience/living-and-dining/first-year-residence-halls/miley-hall",
+   "housing_area": "First-Year Residence Halls",
+   "address": "2 Ochre Point Ave., Newport, RI 02840",
+   "air_conditioning": null,
+   "building_type": "Traditional corridor-style hall (community bathrooms)",
+   "population": null,
+   "gender": "Co-ed by floor (men on the first floor, women on the second and third)",
+   "year_built": null,
+   "notes": "One of Salve's three first-year halls, connected to Walgreen Hall near Ochre Point Avenue. Rooms are mostly doubles on corridors, with a few triples and quints (five-person rooms); each floor has two communal bathrooms with shower stalls, cleaned daily by housekeeping. Miley also holds the dining hall, Miley Mart/Starbucks, the campus bookstore and the Counseling Services, Health Services and Residence Life offices. Laundry, lounge area, Wi-Fi. Charged the traditional residence hall rate; first-year residents take the unlimited meal plan. Named for Salve's second president, Sister M. Hilda Miley.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 18.0,
+      "width_ft": 11.0,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 4.5,
+      "height_ft": 6.0
+     },
+     "closet": {
+      "type": "built_in",
+      "wall": null,
+      "width_ft": 2.33,
+      "depth_ft": null,
+      "notes": "Two built-in closets, each 2'4\" wide x 7'4\" high (sample layout)."
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7.08,
+       "width_ft": 3.33,
+       "movable": true,
+       "notes": "Single bed frame 7'1\" L x 3'4\" W, bed end height 3' (Salve's sample layout key)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 2.42,
+       "movable": true,
+       "notes": "Desk 3'6\" L x 2'5\" W x 3' H (sample layout key)."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Dresser 2' wide x 2'6\" high (sample layout key)."
+      }
+     ],
+     "floor_plan_url": "https://salve.edu/sites/default/files/2025-11/campus-miley-sample-floorplan.jpg",
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/first-year-residence-halls/miley-hall",
+     "data_confidence": "high",
+     "notes": "Published: Salve's Miley Hall Sample Room Layout draws the room 18' x 11', with two built-in closets (2'4\" wide x 7'4\" high) beside the door and a window 4'6\" wide x 6' high on the far wall. Furnished with a desk, dresser and built-in closet per student; bathrooms are down the hall."
+    },
+    {
+     "room_type": "triple",
+     "room_type_official": "Triple room",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "length_ft": 7.08,
+       "width_ft": 3.33,
+       "movable": true,
+       "notes": "Single bed frame 7'1\" L x 3'4\" W, bed end height 3' (Salve's sample layout key)."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "length_ft": 3.5,
+       "width_ft": 2.42,
+       "movable": true,
+       "notes": "Desk 3'6\" L x 2'5\" W x 3' H (sample layout key)."
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Dresser 2' wide x 2'6\" high (sample layout key)."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/first-year-residence-halls/miley-hall",
+     "data_confidence": "low",
+     "notes": "Miley has a few triples (hall page). Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "quint",
+     "room_type_official": "Quint (five-person room)",
+     "occupants": 5,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 5,
+       "length_ft": 7.08,
+       "width_ft": 3.33,
+       "movable": true,
+       "notes": "Single bed frame 7'1\" L x 3'4\" W, bed end height 3' (Salve's sample layout key)."
+      },
+      {
+       "type": "desk",
+       "count": 5,
+       "length_ft": 3.5,
+       "width_ft": 2.42,
+       "movable": true,
+       "notes": "Desk 3'6\" L x 2'5\" W x 3' H (sample layout key)."
+      },
+      {
+       "type": "desk_chair",
+       "count": 5,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Dresser 2' wide x 2'6\" high (sample layout key)."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/first-year-residence-halls/miley-hall",
+     "data_confidence": "low",
+     "notes": "Miley has a few quints, five-person rooms (hall page). Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "reefe-hall",
+   "dorm_name": "Reefe Hall",
+   "hall_url": "https://salve.edu/salve-experience/living-and-dining/first-year-residence-halls/reefe-hall",
+   "housing_area": "First-Year Residence Halls",
+   "address": "41 Ochre Point Ave., Newport, RI 02840",
+   "air_conditioning": null,
+   "building_type": "Modern hall with rooms that each have a private bathroom",
+   "population": null,
+   "gender": "Co-ed by room",
+   "year_built": null,
+   "notes": "A modern first-year hall near the main academic buildings, sharing the building at 41 Ochre Point Ave. with Hunt Hall. Triples, quads and quints, all with a private bathroom (tub/shower) that residents clean themselves. First-floor lounge with seating, TV and pool table; laundry, Wi-Fi and an elevator. Charged the traditional residence hall rate; first-year residents take the unlimited meal plan.",
+   "rooms": [
+    {
+     "room_type": "triple_private_bath",
+     "room_type_official": "Triple room with private bathroom",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": 15.0,
+      "width_ft": 12.0,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 5.42,
+      "height_ft": 5.0
+     },
+     "closet": {
+      "type": "built_in",
+      "wall": null,
+      "width_ft": 3.67,
+      "depth_ft": 2.0,
+      "notes": "Built-in closets 3'8\" wide x 2' deep, 6'8\" to the shelf plus 8\" above the shelf (sample layout)."
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "length_ft": 7.08,
+       "width_ft": 3.33,
+       "movable": true,
+       "notes": "Single bed frame 7'1\" L x 3'4\" W, bed end height 3' (Salve's sample layout key)."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "length_ft": 3.5,
+       "width_ft": 2.42,
+       "movable": true,
+       "notes": "Desk 3'6\" L x 2'5\" W x 3' H (sample layout key)."
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Dresser 2' wide x 2'6\" high (sample layout key)."
+      },
+      {
+       "type": "wardrobe",
+       "count": 1,
+       "length_ft": 2.08,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Free-standing wardrobe 2' x 2'1\", 6' high (sample layout key)."
+      }
+     ],
+     "floor_plan_url": "https://salve.edu/sites/default/files/2025-12/campus-reefe-sample-layout.jpg",
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/first-year-residence-halls/reefe-hall",
+     "data_confidence": "high",
+     "notes": "Published: Salve's Reefe Hall Sample Room Layout draws the bedroom 15' x 12', past an 8'4.5\" entry zone that holds the private bathroom (tub/shower) and the built-in closets; the whole room is 23'4.5\" x 12'. Three single beds, three desks, dressers and a free-standing wardrobe; window 5'5\" wide x 5' high. Salve's drawing doesn't caption the two rooms; this one is recorded by its beds."
+    },
+    {
+     "room_type": "quad_private_bath",
+     "room_type_official": "Quad room with private bathroom",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": 18.0,
+      "width_ft": 12.0,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 5.42,
+      "height_ft": 5.0
+     },
+     "closet": {
+      "type": "built_in",
+      "wall": null,
+      "width_ft": 3.67,
+      "depth_ft": 2.0,
+      "notes": "Built-in closets 3'8\" wide x 2' deep, 6'8\" to the shelf plus 8\" above the shelf (sample layout)."
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "length_ft": 7.08,
+       "width_ft": 3.33,
+       "movable": true,
+       "notes": "Single bed frame 7'1\" L x 3'4\" W, bed end height 3' (Salve's sample layout key). Drawn as bunk beds in the sample quad."
+      },
+      {
+       "type": "desk",
+       "count": 4,
+       "length_ft": 3.5,
+       "width_ft": 2.42,
+       "movable": true,
+       "notes": "Desk 3'6\" L x 2'5\" W x 3' H (sample layout key)."
+      },
+      {
+       "type": "desk_chair",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Dresser 2' wide x 2'6\" high (sample layout key)."
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "length_ft": 2.08,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Free-standing wardrobe 2' x 2'1\", 6' high (sample layout key)."
+      }
+     ],
+     "floor_plan_url": "https://salve.edu/sites/default/files/2025-12/campus-reefe-sample-layout.jpg",
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/first-year-residence-halls/reefe-hall",
+     "data_confidence": "high",
+     "notes": "Published: Salve's Reefe Hall Sample Room Layout draws the bedroom 18' x 12', past an 8'4.5\" entry zone that holds the private bathroom (tub/shower) and the built-in closets; the whole room is 26'4.5\" x 12'. Two sets of bunk beds, four desks, dressers and two free-standing wardrobes; window 5'5\" wide x 5' high. Salve's drawing doesn't caption the two rooms; this one is recorded by its beds."
+    },
+    {
+     "room_type": "quint_private_bath",
+     "room_type_official": "Quint (five-person room) with private bathroom",
+     "occupants": 5,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 5,
+       "length_ft": 7.08,
+       "width_ft": 3.33,
+       "movable": true,
+       "notes": "Single bed frame 7'1\" L x 3'4\" W, bed end height 3' (Salve's sample layout key)."
+      },
+      {
+       "type": "desk",
+       "count": 5,
+       "length_ft": 3.5,
+       "width_ft": 2.42,
+       "movable": true,
+       "notes": "Desk 3'6\" L x 2'5\" W x 3' H (sample layout key)."
+      },
+      {
+       "type": "desk_chair",
+       "count": 5,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Dresser 2' wide x 2'6\" high (sample layout key)."
+      },
+      {
+       "type": "wardrobe",
+       "count": 1,
+       "length_ft": 2.08,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Free-standing wardrobe 2' x 2'1\", 6' high (sample layout key)."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/first-year-residence-halls/reefe-hall",
+     "data_confidence": "low",
+     "notes": "Reefe has five-person rooms with a private bathroom (hall page). Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "walgreen-hall",
+   "dorm_name": "Walgreen Hall",
+   "hall_url": "https://salve.edu/salve-experience/living-and-dining/first-year-residence-halls/walgreen-hall",
+   "housing_area": "First-Year Residence Halls",
+   "address": "2 Ochre Point Ave., Newport, RI 02840",
+   "air_conditioning": null,
+   "building_type": "Suite-style hall (four-room suites sharing a bathroom)",
+   "population": null,
+   "gender": "Co-ed by suite",
+   "year_built": null,
+   "notes": "A first-year hall connected to Miley Hall. Suites hold 8 to 11 students in singles, doubles, triples, quads and quints; each four-room suite shares a private bathroom with an extra sink outside it, cleaned weekly by housekeeping. Lounges and study spaces, and Miley's garden-level lounge; laundry is in Miley Hall. Charged the traditional residence hall rate; first-year residents take the unlimited meal plan. Walgreen is Salve's gender-inclusive housing option for first-year students.",
+   "rooms": [
+    {
+     "room_type": "single_suite",
+     "room_type_official": "Single room in a suite",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 7.08,
+       "width_ft": 3.33,
+       "movable": true,
+       "notes": "Single bed frame 7'1\" L x 3'4\" W, bed end height 3' (Salve's sample layout key)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.5,
+       "width_ft": 2.42,
+       "movable": true,
+       "notes": "Desk 3'6\" L x 2'5\" W x 3' H (sample layout key)."
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Dresser 2' wide x 2'6\" high (sample layout key)."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/first-year-residence-halls/walgreen-hall",
+     "data_confidence": "low",
+     "notes": "A one-person room in a four-room suite with a shared private bathroom. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "double_suite",
+     "room_type_official": "Double room in a suite",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 16.5,
+      "width_ft": 10.5,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 4.17,
+      "height_ft": 4.92
+     },
+     "closet": {
+      "type": "built_in",
+      "wall": null,
+      "width_ft": 3.0,
+      "depth_ft": null,
+      "notes": "Built-in closet 3' wide, floor to ceiling (sample layout); some rooms have free-standing wardrobes instead."
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7.08,
+       "width_ft": 3.33,
+       "movable": true,
+       "notes": "Single bed frame 7'1\" L x 3'4\" W, bed end height 3' (Salve's sample layout key)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 2.42,
+       "movable": true,
+       "notes": "Desk 3'6\" L x 2'5\" W x 3' H (sample layout key)."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Dresser 2' wide x 2'6\" high (sample layout key)."
+      }
+     ],
+     "floor_plan_url": "https://salve.edu/sites/default/files/2025-12/campus-walgreen-sample-layout.jpg",
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/first-year-residence-halls/walgreen-hall",
+     "data_confidence": "high",
+     "notes": "Published: Salve's Walgreen Hall Sample Room Layout gives the room dimension example: Double 10'6\" x 16'6\". Salve notes that, due to the design of Walgreen Hall, room and suite sizes vary and its dimensions are examples that may not represent all rooms. Window 4'2\" wide x 4'11\" high; built-in closets 3' wide, floor to ceiling. The suite bathroom is shared by four rooms."
+    },
+    {
+     "room_type": "triple_suite",
+     "room_type_official": "Triple room in a suite",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": 15.5,
+      "width_ft": 11.42,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 4.17,
+      "height_ft": 4.92
+     },
+     "closet": {
+      "type": "built_in",
+      "wall": null,
+      "width_ft": 3.0,
+      "depth_ft": null,
+      "notes": "Built-in closet 3' wide, floor to ceiling (sample layout); some rooms have free-standing wardrobes instead."
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "length_ft": 7.08,
+       "width_ft": 3.33,
+       "movable": true,
+       "notes": "Single bed frame 7'1\" L x 3'4\" W, bed end height 3' (Salve's sample layout key)."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "length_ft": 3.5,
+       "width_ft": 2.42,
+       "movable": true,
+       "notes": "Desk 3'6\" L x 2'5\" W x 3' H (sample layout key)."
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Dresser 2' wide x 2'6\" high (sample layout key)."
+      }
+     ],
+     "floor_plan_url": "https://salve.edu/sites/default/files/2025-12/campus-walgreen-sample-layout.jpg",
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/first-year-residence-halls/walgreen-hall",
+     "data_confidence": "high",
+     "notes": "Published: Salve's Walgreen Hall Sample Room Layout gives the room dimension example: Triple 11'5\" x 15'6\". Salve notes that, due to the design of Walgreen Hall, room and suite sizes vary and its dimensions are examples that may not represent all rooms. Window 4'2\" wide x 4'11\" high. The suite bathroom is shared by four rooms."
+    },
+    {
+     "room_type": "quad_suite",
+     "room_type_official": "Quad room in a suite",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": 17.5,
+      "width_ft": 15.25,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 4.17,
+      "height_ft": 4.92
+     },
+     "closet": {
+      "type": "built_in",
+      "wall": null,
+      "width_ft": 3.0,
+      "depth_ft": null,
+      "notes": "Built-in closet 3' wide, floor to ceiling (sample layout); some rooms have free-standing wardrobes instead."
+     },
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "length_ft": 7.08,
+       "width_ft": 3.33,
+       "movable": true,
+       "notes": "Single bed frame 7'1\" L x 3'4\" W, bed end height 3' (Salve's sample layout key). Drawn as bunk beds in the sample quad."
+      },
+      {
+       "type": "desk",
+       "count": 4,
+       "length_ft": 3.5,
+       "width_ft": 2.42,
+       "movable": true,
+       "notes": "Desk 3'6\" L x 2'5\" W x 3' H (sample layout key)."
+      },
+      {
+       "type": "desk_chair",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Dresser 2' wide x 2'6\" high (sample layout key)."
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "length_ft": 2.08,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Free-standing wardrobe 2' x 2'1\", 6' high (sample layout key)."
+      }
+     ],
+     "floor_plan_url": "https://salve.edu/sites/default/files/2025-12/campus-walgreen-sample-layout.jpg",
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/first-year-residence-halls/walgreen-hall",
+     "data_confidence": "high",
+     "notes": "Published: Salve's Walgreen Hall Sample Room Layout gives the room dimension example: Quad 15'3\" x 17'6\", drawn with two sets of bunk beds, four desks, dressers, two built-in closets and two free-standing wardrobes. Salve notes that, due to the design of Walgreen Hall, room and suite sizes vary and its dimensions are examples that may not represent all rooms. Window 4'2\" wide x 4'11\" high."
+    },
+    {
+     "room_type": "quint_suite",
+     "room_type_official": "Quint (five-person room) in a suite",
+     "occupants": 5,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 5,
+       "length_ft": 7.08,
+       "width_ft": 3.33,
+       "movable": true,
+       "notes": "Single bed frame 7'1\" L x 3'4\" W, bed end height 3' (Salve's sample layout key)."
+      },
+      {
+       "type": "desk",
+       "count": 5,
+       "length_ft": 3.5,
+       "width_ft": 2.42,
+       "movable": true,
+       "notes": "Desk 3'6\" L x 2'5\" W x 3' H (sample layout key)."
+      },
+      {
+       "type": "desk_chair",
+       "count": 5,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Dresser 2' wide x 2'6\" high (sample layout key)."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/first-year-residence-halls/walgreen-hall",
+     "data_confidence": "low",
+     "notes": "A five-person room in a four-room suite with a shared private bathroom. Salve publishes no size for this room, and no five-person suite room on dormscape has a published size to estimate from, so no size is shown and the planner asks for the room's measurements."
+    }
+   ]
+  },
+  {
+   "dorm_id": "134-webster-st",
+   "dorm_name": "134 Webster St.",
+   "hall_url": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "housing_area": "Upper-Level Residence Halls",
+   "address": "134 Webster St., Newport, RI 02840",
+   "air_conditioning": null,
+   "building_type": "Former carriage house with three apartments",
+   "population": null,
+   "gender": "Co-ed",
+   "year_built": null,
+   "notes": "Apartment-style housing for upper-level students on the edge of campus near Miley Hall, in the former carriage house and stables of several Ochre Point estates. Three apartments, each with its own common room and kitchen; bedrooms vary in shape and size, with singles, doubles and quads, some with a private bathroom.",
+   "rooms": [
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "Single bedroom in an apartment",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 1,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A single bedroom in one of 134 Webster St.'s apartments, which share a common room and kitchen. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "apartment_double",
+     "room_type_official": "Double bedroom in an apartment",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 2,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A double bedroom in one of 134 Webster St.'s apartments, which share a common room and kitchen. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "apartment_quad",
+     "room_type_official": "Quad bedroom in an apartment",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 4,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A quad bedroom in one of 134 Webster St.'s apartments; bedrooms vary in shape and size. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "204-ruggles-ave",
+   "dorm_name": "204 Ruggles Ave.",
+   "hall_url": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "housing_area": "Upper-Level Residence Halls",
+   "address": "204 Ruggles Ave., Newport, RI 02840",
+   "air_conditioning": null,
+   "building_type": "Historic house",
+   "population": 8,
+   "gender": null,
+   "year_built": 1890,
+   "notes": "A historic home built in 1890 between Stoneacre and Wallace Hall on the outskirts of campus, for junior and senior students. Eight students in singles and doubles share a common room and kitchen.",
+   "rooms": [
+    {
+     "room_type": "single",
+     "room_type_official": "Single room",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 1,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A single room in 204 Ruggles Ave.. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "double",
+     "room_type_official": "Double room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 2,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A double room in 204 Ruggles Ave.. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "87-victoria-ave",
+   "dorm_name": "87 Victoria Ave.",
+   "hall_url": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "housing_area": "Upper-Level Residence Halls",
+   "address": "87 Victoria Ave., Newport, RI 02840",
+   "air_conditioning": null,
+   "building_type": "House (1890s ranch home)",
+   "population": 9,
+   "gender": null,
+   "year_built": null,
+   "notes": "An 1890s ranch home in a residential area of campus for upper-level students. Nine students in singles, doubles and quads share a common room and kitchen.",
+   "rooms": [
+    {
+     "room_type": "single",
+     "room_type_official": "Single room",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 1,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A single room in 87 Victoria Ave.. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "double",
+     "room_type_official": "Double room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 2,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A double room in 87 Victoria Ave.. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "quad",
+     "room_type_official": "Quad room",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 4,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A quad room in 87 Victoria Ave.. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "carolyn-house",
+   "dorm_name": "Carolyn House",
+   "hall_url": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "housing_area": "Upper-Level Residence Halls",
+   "address": "234 Ruggles Ave., Newport, RI 02840",
+   "air_conditioning": null,
+   "building_type": "House (fully renovated in 2013)",
+   "population": 14,
+   "gender": null,
+   "year_built": null,
+   "notes": "On Ruggles Avenue beside Ochre Lodge, fully renovated in 2013. Fourteen upper-level students in modern double rooms share a kitchen and common room. With Ochre Lodge, home to the Multicultural House living learning community.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 2,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A double room in Carolyn House. Carolyn House has double rooms only. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "fairlawn-apartments",
+   "dorm_name": "Fairlawn Apartments",
+   "hall_url": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "housing_area": "Upper-Level Residence Halls",
+   "address": "514 Bellevue Ave., Newport, RI 02840",
+   "air_conditioning": null,
+   "building_type": "1850s carriage house with five apartments",
+   "population": 22,
+   "gender": "Co-ed",
+   "year_built": null,
+   "notes": "An 1850s carriage house on the outskirts of campus along Ruggles Avenue, for junior and senior students. Twenty-two students in five apartments, each with singles, doubles and triples and a shared common room and kitchen. Salve's gender-inclusive housing option for juniors and seniors.",
+   "rooms": [
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "Single bedroom in an apartment",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 1,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A single bedroom in one of Fairlawn's apartments, which share a common room and kitchen. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "apartment_double",
+     "room_type_official": "Double bedroom in an apartment",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 2,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A double bedroom in one of Fairlawn's apartments, which share a common room and kitchen. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "apartment_triple",
+     "room_type_official": "Triple bedroom in an apartment",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 3,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A triple bedroom in one of Fairlawn's apartments, which share a common room and kitchen. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "founders-hall",
+   "dorm_name": "Founders Hall",
+   "hall_url": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "housing_area": "Upper-Level Residence Halls",
+   "address": "218 Ruggles Ave., Newport, RI 02840",
+   "air_conditioning": null,
+   "building_type": "Historic house (Colonial Revival, completed 1890)",
+   "population": null,
+   "gender": "All-female",
+   "year_built": 1890,
+   "notes": "Salve's largest all-female hall, on Ruggles Avenue near several other residences, for upper-level students. Generously sized bedrooms with period details, most with built-in closets, in singles, doubles, triples and quads; wraparound porch, large yard, common room and a kitchen. Salve's 2019 Founders Hall page (Internet Archive) dates it to 1890, built for Philadelphia lawyer John Thompson Spencer, and lists a mix of common, adjoining and private bathrooms.",
+   "rooms": [
+    {
+     "room_type": "single",
+     "room_type_official": "Single room",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 1,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A single room in Founders Hall. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "double",
+     "room_type_official": "Double room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 2,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A double room in Founders Hall. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "triple",
+     "room_type_official": "Triple room",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 3,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A triple room in Founders Hall. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "quad",
+     "room_type_official": "Quad room",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 4,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A quad room in Founders Hall. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "french-cottage",
+   "dorm_name": "French Cottage",
+   "hall_url": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "housing_area": "Upper-Level Residence Halls",
+   "address": "514 Bellevue Ave., Newport, RI 02840",
+   "air_conditioning": null,
+   "building_type": "Cottage",
+   "population": 8,
+   "gender": null,
+   "year_built": null,
+   "notes": "On the outskirts of campus along Ruggles Avenue, for upper-level students. Eight students in doubles and quads share a common room and kitchen.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 2,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A double room in French Cottage. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "quad",
+     "room_type_official": "Quad room",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 4,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A quad room in French Cottage. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "graystone-cottages",
+   "dorm_name": "Graystone Cottages",
+   "hall_url": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "housing_area": "Upper-Level Residence Halls",
+   "address": "117 Lawrence Ave., Newport, RI 02840",
+   "air_conditioning": null,
+   "building_type": "Apartment building (seven apartments, built 2008)",
+   "population": 36,
+   "gender": "Co-ed",
+   "year_built": 2008,
+   "notes": "Built in 2008 in a residential area of campus, for upper-level students. Thirty-six students in seven apartments, each with singles, doubles and triples and a shared common room and kitchen.",
+   "rooms": [
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "Single bedroom in an apartment",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 1,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A single bedroom in one of Graystone Cottages's apartments, which share a common room and kitchen. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "apartment_double",
+     "room_type_official": "Double bedroom in an apartment",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 2,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A double bedroom in one of Graystone Cottages's apartments, which share a common room and kitchen. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "apartment_triple",
+     "room_type_official": "Triple bedroom in an apartment",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 3,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A triple bedroom in one of Graystone Cottages's apartments, which share a common room and kitchen. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "hunt-hall",
+   "dorm_name": "Hunt Hall",
+   "hall_url": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "housing_area": "Upper-Level Residence Halls",
+   "address": "41 Ochre Point Ave., Newport, RI 02840",
+   "air_conditioning": null,
+   "building_type": "Modern hall with rooms that each have a private bathroom",
+   "population": null,
+   "gender": "Co-ed (male and female suites on each floor)",
+   "year_built": null,
+   "notes": "A modern hall close to the academic buildings, sharing the building at 41 Ochre Point Ave. with first-year Reefe Hall. Upper-level students live in triples, quads and quints with private bathrooms; rooms take up to five students, some have ocean views, and the floor plans let residents arrange the room. Residents clean their own bathrooms. First-floor common room with seating, TV and pool table.",
+   "rooms": [
+    {
+     "room_type": "triple_private_bath",
+     "room_type_official": "Triple room with private bathroom",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 3,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A three-person room with its own bathroom. Salve's sample layout for the connected Reefe Hall is not stated to apply to Hunt. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "quad_private_bath",
+     "room_type_official": "Quad room with private bathroom",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 4,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A four-person room with its own bathroom. Salve's sample layout for the connected Reefe Hall is not stated to apply to Hunt. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "quint_private_bath",
+     "room_type_official": "Quint (five-person room) with private bathroom",
+     "occupants": 5,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 5,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 5,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 5,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 5,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 5,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A five-person room with its own bathroom. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "moore-hall",
+   "dorm_name": "Moore Hall",
+   "hall_url": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "housing_area": "Upper-Level Residence Halls",
+   "address": "37 Ochre Point Ave., Newport, RI 02840",
+   "air_conditioning": null,
+   "building_type": "Historic house (late 1800s, Queen Anne style)",
+   "population": null,
+   "gender": "Co-ed (male and female rooms on each floor)",
+   "year_built": null,
+   "notes": "A historic late-1800s residence close to the academic buildings, for upper-level students. Spacious doubles, triples and quads, plus one eight-person room (not listed separately here); a connected common room and kitchen on the first floor. Salve's 2019 Moore Hall page (Internet Archive) lists private or adjoining bathrooms.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 2,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A double room in Moore Hall. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "triple",
+     "room_type_official": "Triple room",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 3,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A triple room in Moore Hall. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "quad",
+     "room_type_official": "Quad room",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 4,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A quad room in Moore Hall. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "munroe-hall",
+   "dorm_name": "Munroe Hall",
+   "hall_url": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "housing_area": "Upper-Level Residence Halls",
+   "address": "70 Shepard Ave., Newport, RI 02840",
+   "air_conditioning": null,
+   "building_type": "Former carriage house with eight apartments",
+   "population": 24,
+   "gender": "Co-ed",
+   "year_built": null,
+   "notes": "In the center of campus on Shepard Avenue, apartment-style housing for junior and senior students. Built as the carriage house of the Wakehurst estate and given to Salve in 1972 by former board member Martin J. Munroe. Twenty-four students in eight apartments, each with singles and doubles and a shared common room and kitchen.",
+   "rooms": [
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "Single bedroom in an apartment",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 1,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A single bedroom in one of Munroe Hall's apartments, which share a common room and kitchen. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "apartment_double",
+     "room_type_official": "Double bedroom in an apartment",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 2,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A double bedroom in one of Munroe Hall's apartments, which share a common room and kitchen. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "narragansett-i-and-ii",
+   "dorm_name": "Narragansett I and II",
+   "hall_url": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "housing_area": "Upper-Level Residence Halls",
+   "address": "31 and 33 Ward Ave., Newport, RI 02840",
+   "air_conditioning": null,
+   "building_type": "Two cottages (late 1800s)",
+   "population": 10,
+   "gender": null,
+   "year_built": null,
+   "notes": "Two late-1800s cottages near campus on Ward Avenue, for upper-level students. Ten students in double rooms; each cottage has a shared kitchen, and Narragansett II also has living and dining rooms.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 2,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A double room in Narragansett I and II. The cottages have double rooms only. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "narragansett-hall",
+   "dorm_name": "Narragansett Hall",
+   "hall_url": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "housing_area": "Upper-Level Residence Halls",
+   "address": "140 Narragansett Ave., Newport, RI 02840",
+   "air_conditioning": null,
+   "building_type": "Historic house",
+   "population": null,
+   "gender": "Co-ed (male and female rooms throughout)",
+   "year_built": null,
+   "notes": "A historic residence near campus on Narragansett Avenue, for upper-level students. Singles, doubles, triples and quads, each bedroom different (window seats, built-in shoe storage); a large common room with a pool table, an adjoining kitchen and a deck. Salve's 2019 page (Internet Archive) says it was built around 1860 to a design by George Champlin Mason and lists private or adjoining bathrooms.",
+   "rooms": [
+    {
+     "room_type": "single",
+     "room_type_official": "Single room",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 1,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A single room in Narragansett Hall. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "double",
+     "room_type_official": "Double room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 2,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A double room in Narragansett Hall. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "triple",
+     "room_type_official": "Triple room",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 3,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A triple room in Narragansett Hall. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "quad",
+     "room_type_official": "Quad room",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 4,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A quad room in Narragansett Hall. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "nethercliffe",
+   "dorm_name": "Nethercliffe",
+   "hall_url": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "housing_area": "Upper-Level Residence Halls",
+   "address": "228 Ruggles Ave., Newport, RI 02840",
+   "air_conditioning": null,
+   "building_type": "Historic house with nine apartments",
+   "population": 38,
+   "gender": null,
+   "year_built": null,
+   "notes": "On Ruggles Avenue in a residential area of campus, for upper-level students. Thirty-eight students in nine apartments, each with singles, doubles and triples and a shared common room and kitchen; one apartment has a six-person room (not listed separately here).",
+   "rooms": [
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "Single bedroom in an apartment",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 1,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A single bedroom in one of Nethercliffe's apartments, which share a common room and kitchen. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "apartment_double",
+     "room_type_official": "Double bedroom in an apartment",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 2,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A double bedroom in one of Nethercliffe's apartments, which share a common room and kitchen. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "apartment_triple",
+     "room_type_official": "Triple bedroom in an apartment",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 3,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A triple bedroom in one of Nethercliffe's apartments, which share a common room and kitchen. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "nethercliffe-carriage-house",
+   "dorm_name": "Nethercliffe Carriage House",
+   "hall_url": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "housing_area": "Upper-Level Residence Halls",
+   "address": "228 Ruggles Ave., Newport, RI 02840",
+   "air_conditioning": null,
+   "building_type": "1880s carriage house with three apartments",
+   "population": 13,
+   "gender": null,
+   "year_built": null,
+   "notes": "An 1880s carriage house on Ruggles Avenue beside Nethercliffe, for upper-level students. Thirteen students in three apartments, each with singles, doubles and triples and a shared common room and kitchen.",
+   "rooms": [
+    {
+     "room_type": "apartment_single",
+     "room_type_official": "Single bedroom in an apartment",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 1,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A single bedroom in one of Nethercliffe Carriage House's apartments, which share a common room and kitchen. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "apartment_double",
+     "room_type_official": "Double bedroom in an apartment",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 2,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A double bedroom in one of Nethercliffe Carriage House's apartments, which share a common room and kitchen. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "apartment_triple",
+     "room_type_official": "Triple bedroom in an apartment",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 3,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A triple bedroom in one of Nethercliffe Carriage House's apartments, which share a common room and kitchen. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "ochre-lodge",
+   "dorm_name": "Ochre Lodge",
+   "hall_url": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "housing_area": "Upper-Level Residence Halls",
+   "address": "234 Ruggles Ave., Newport, RI 02840",
+   "air_conditioning": null,
+   "building_type": "Historic house",
+   "population": null,
+   "gender": "Co-ed",
+   "year_built": null,
+   "notes": "On the corner of Ochre Point and Ruggles avenues across from The Breakers, with ocean views, for upper-level students. Singles, doubles, triples and quads; two common rooms and a kitchen. With Carolyn House, home to the Multicultural House living learning community.",
+   "rooms": [
+    {
+     "room_type": "single",
+     "room_type_official": "Single room",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 1,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A single room in Ochre Lodge. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "double",
+     "room_type_official": "Double room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 2,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A double room in Ochre Lodge. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "triple",
+     "room_type_official": "Triple room",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 3,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A triple room in Ochre Lodge. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "quad",
+     "room_type_official": "Quad room",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 4,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A quad room in Ochre Lodge. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "shepard-avenue-hall",
+   "dorm_name": "Shepard Avenue Hall",
+   "hall_url": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "housing_area": "Upper-Level Residence Halls",
+   "address": "Corner of Shepard and Lawrence avenues, Newport, RI 02840",
+   "air_conditioning": null,
+   "building_type": "New residence hall with apartments and traditional rooms (opened fall 2026)",
+   "population": 203,
+   "gender": "Co-ed (male and female apartments and rooms on each floor)",
+   "year_built": 2026,
+   "notes": "Salve's newest hall, opened in fall 2026 on the corner of Shepard and Lawrence avenues near the William Watts Sherman House and The Breakers, a few minutes' walk from the academic buildings. Apartment-style and traditional rooms with private or semi-private bathrooms: apartments take up to six students in singles and doubles, with a handful of triples, and traditional-room residents share a first-floor community kitchen; lounges throughout and an elevator. Salve's fast facts: 136 rooms (71 singles, 63 doubles, two triples), 203 beds, 73 bathrooms, 55,000 square feet. Salve does not say how the singles and doubles split between apartments and traditional rooms.",
+   "rooms": [
+    {
+     "room_type": "single",
+     "room_type_official": "Single room (apartment or traditional)",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 1,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "One of the hall's 71 singles, in an apartment or a traditional room with a private or semi-private bathroom. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "double",
+     "room_type_official": "Double room (apartment or traditional)",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 2,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "One of the hall's 63 doubles, in an apartment or a traditional room with a private or semi-private bathroom. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "triple",
+     "room_type_official": "Triple room",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 3,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "One of the hall's two triples. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "stoneacre",
+   "dorm_name": "Stoneacre",
+   "hall_url": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "housing_area": "Upper-Level Residence Halls",
+   "address": "196 Ruggles Ave., Newport, RI 02840",
+   "air_conditioning": null,
+   "building_type": "1880s carriage house with six apartments",
+   "population": 24,
+   "gender": "Co-ed",
+   "year_built": null,
+   "notes": "An 1880s carriage house on the edge of campus along Ruggles Avenue, for upper-level students. Twenty-four students in six newly furnished apartments, all with double rooms, each with a shared common room and kitchen.",
+   "rooms": [
+    {
+     "room_type": "apartment_double",
+     "room_type_official": "Double bedroom in an apartment",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 2,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A double bedroom in one of Stoneacre's apartments, which share a common room and kitchen. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "the-hedges",
+   "dorm_name": "The Hedges",
+   "hall_url": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "housing_area": "Upper-Level Residence Halls",
+   "address": "108 Lawrence Ave., Newport, RI 02840",
+   "air_conditioning": null,
+   "building_type": "Former carriage house and stables (late 1800s)",
+   "population": 16,
+   "gender": null,
+   "year_built": null,
+   "notes": "A late-1800s former carriage house and stables in a residential area of campus, for upper-level students. Sixteen students in doubles, triples and quads share a common room and kitchen.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 2,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A double room in The Hedges. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "triple",
+     "room_type_official": "Triple room",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 3,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A triple room in The Hedges. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "quad",
+     "room_type_official": "Quad room",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 4,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A quad room in The Hedges. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "wallace-hall",
+   "dorm_name": "Wallace Hall",
+   "hall_url": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "housing_area": "Upper-Level Residence Halls",
+   "address": "206 Ruggles Ave., Newport, RI 02840",
+   "air_conditioning": null,
+   "building_type": "Former carriage house and stables",
+   "population": null,
+   "gender": "Co-ed (male and female rooms throughout)",
+   "year_built": null,
+   "notes": "On the edge of campus along Ruggles Avenue, the former carriage house and stables of a nearby estate, for upper-level students and home to many Pell Honors Program students. Doubles, triples and quads in individually shaped bedrooms; a common room and adjoining kitchen.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 2,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A double room in Wallace Hall. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "triple",
+     "room_type_official": "Triple room",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 3,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A triple room in Wallace Hall. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "quad",
+     "room_type_official": "Quad room",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 4,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A quad room in Wallace Hall. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "william-watts-sherman-house",
+   "dorm_name": "William Watts Sherman House",
+   "hall_url": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "housing_area": "Upper-Level Residence Halls",
+   "address": "35 Shepard Ave., Newport, RI 02840",
+   "air_conditioning": null,
+   "building_type": "Gilded Age mansion",
+   "population": null,
+   "gender": "Co-ed (male and female rooms throughout)",
+   "year_built": null,
+   "notes": "A Gilded Age cottage of major historical significance next to the president's house on Shepard Avenue, for upper-level students. Singles, doubles, triples and quads ranging from extravagant to minimalist; two large common rooms with pool and foosball tables. Air conditioning cools the first floor in warmer months. Salve's gender-inclusive housing option for sophomores.",
+   "rooms": [
+    {
+     "room_type": "single",
+     "room_type_official": "Single room",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 1,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A single room in William Watts Sherman House. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "double",
+     "room_type_official": "Double room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 2,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A double room in William Watts Sherman House. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "triple",
+     "room_type_official": "Triple room",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 3,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A triple room in William Watts Sherman House. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "quad",
+     "room_type_official": "Quad room",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 4,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A quad room in William Watts Sherman House. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "young-building",
+   "dorm_name": "Young Building",
+   "hall_url": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+   "housing_area": "Upper-Level Residence Halls",
+   "address": "518 Bellevue Ave., Newport, RI 02840",
+   "air_conditioning": null,
+   "building_type": "Historic mansion (1850s, Queen Anne style)",
+   "population": null,
+   "gender": "Co-ed (male and female rooms throughout)",
+   "year_built": null,
+   "notes": "An 1850s Queen Anne-style mansion on the edge of campus along Bellevue Avenue, for upper-level students. Doubles, triples and quads; two common rooms and a kitchen. The first floor hosts events and lectures, and the building is also home to Salve's Pell Center for International Relations and Public Policy.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Double room",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 2,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A double room in Young Building. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "triple",
+     "room_type_official": "Triple room",
+     "occupants": 3,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 3,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 3,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 3,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 3,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A triple room in Young Building. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    },
+    {
+     "room_type": "quad",
+     "room_type_official": "Quad room",
+     "occupants": 4,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 4,
+       "movable": true,
+       "notes": "Extra-long twin bed, one per student (Living at Salve)."
+      },
+      {
+       "type": "desk",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "desk_chair",
+       "count": 4,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 4,
+       "movable": true,
+       "notes": "Bureau, one per student."
+      },
+      {
+       "type": "closet_or_wardrobe",
+       "count": 4,
+       "movable": null,
+       "notes": "Closet or wardrobe, one per student."
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://salve.edu/salve-experience/living-and-dining/upper-level-residence-halls",
+     "data_confidence": "low",
+     "notes": "A quad room in Young Building. Salve publishes no size for this room, so its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  }
+ ]
+}

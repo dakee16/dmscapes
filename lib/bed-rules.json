@@ -1356,6 +1356,31 @@
     }
    ]
   },
+  "salve-regina": {
+   "loft": "some",
+   "bunk": "some",
+   "how": "Beds are bunked, debunked, lofted or lowered only by Facilities: file a \"Request Building Repair\" request. Some rooms come with loft units because of the room's size (they stay in that room), and a limited number of loft kits are available on request; beds may not be lofted without the lofting materials Residence Life approves and Facilities provides.",
+   "own_loft_kits": "no",
+   "risers": "no",
+   "riser_max_in": null,
+   "bed_height_in": null,
+   "deadline": null,
+   "notes": "The 2026-27 Student Handbook prohibits plastic bed risers and cinder blocks in all residence facilities and says the beds themselves rise to about three feet above the ground. Every student gets an extra-long twin bed (Living at Salve); the first-year sample layouts draw the bed frame 7'1\" x 3'4\" with a 3' bed end height and show bunk beds in the Reefe and Walgreen quads. Removing beds or other University furniture is not allowed.",
+   "sources": [
+    {
+     "url": "https://salve.edu/documents/dean-students-student-handbook",
+     "title": "2026-27 Student Handbook | Salve Regina University"
+    },
+    {
+     "url": "https://salve.edu/salve-experience/living-and-dining/living-salve",
+     "title": "Living at Salve | Salve Regina University"
+    },
+    {
+     "url": "https://salve.edu/documents/first-year-residence-halls",
+     "title": "First Year Residence Halls | Salve Regina University"
+    }
+   ]
+  },
   "seattleu": {
    "loft": "yes",
    "bunk": "yes",

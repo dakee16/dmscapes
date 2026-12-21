@@ -44,6 +44,7 @@ const SHORT: Record<string, string> = {
   "north-georgia": "UNG",
   "oklahoma-state": "Oklahoma State",
   "saint-marys-indiana": "Saint Mary's",
+  "salve-regina": "Salve Regina",
   snhu: "SNHU",
   "stephen-f-austin": "SFA",
   tamucc: "Texas A&M-Corpus Christi",

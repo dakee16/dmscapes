@@ -66,6 +66,7 @@ export const SCHOOL_COLORS: Record<string, [string, string]> = {
   rutgers: ["#CC0033", "#FFFFFF"],
   "saint-anselm": ["#00338D", "#FFFFFF"],
   "saint-marys-indiana": ["#004B8D", "#FFFFFF"],
+  "salve-regina": ["#002D58", "#009457"],
   seattleu: ["#AA0000", "#FFFFFF"],
   snhu: ["#0A3370", "#FDB913"],
   stanford: ["#8C1515", "#FFFFFF"],
