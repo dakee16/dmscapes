@@ -29,7 +29,7 @@ export const doubleRug = rugText(double.lengthFt, double.widthFt, 2);
 const singleRug = rugText(single.lengthFt, single.widthFt, 1);
 
 export const rows = [
-  ...S.byType.map((t) => ({ room: `Typical ${NAME[t.occupants]}`, l: t.lengthFt, w: t.widthFt, o: t.occupants, note: "median published size" })),
+  ...S.byType.map((t) => ({ room: `Typical ${NAME[t.occupants]}`, l: t.lengthFt, w: t.widthFt, o: t.occupants, note: "typical published size" })),
   ...S.commonSizes.map((c) => ({ room: `${ft(c.lengthFt)} × ${ft(c.widthFt)} ft ${NAME[c.occupants]}`, l: c.lengthFt, w: c.widthFt, o: c.occupants, note: `${c.rooms} published rooms` })),
 ];
 

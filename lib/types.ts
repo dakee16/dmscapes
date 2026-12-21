@@ -186,7 +186,7 @@ export interface SelectedRoom {
   bedSize: BedSize;
   /**
    * "catalog" = school data, "manual" = typed dims, "drawn" = hand-drawn outline,
-   * "typical" = the median published single/double/triple, for "No room yet?".
+   * "typical" = the typical published single/double/triple (lib/dorm-sizes), for "No room yet?".
    */
   source: "catalog" | "manual" | "drawn" | "typical";
   /**

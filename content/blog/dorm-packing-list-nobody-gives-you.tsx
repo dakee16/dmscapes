@@ -47,7 +47,7 @@ function Body() {
 
       <H2>Pack for the room you’re actually getting</H2>
       <P>
-        {`Every item below has to fit somewhere. The typical double that colleges publish is ${DOUBLE_DIMS}, about ${DOUBLE_SQFT} square feet. Once two beds, desks and dressers are in, roughly ${OPEN_FLOOR} square feet of open floor is left to share, about ${Math.round(OPEN_FLOOR / 2)} each. A typical single is about ${Math.round(SINGLE.median)} square feet.`}
+        {`Every item below has to fit somewhere. The typical double that colleges publish is ${DOUBLE_DIMS}, about ${DOUBLE_SQFT} square feet. Once two beds, desks and dressers are in, roughly ${OPEN_FLOOR} square feet of open floor is left to share, about ${Math.round(OPEN_FLOOR / 2)} each. A typical single is about ${SINGLE.sqft} square feet.`}
       </P>
       <Ul>
         <Li>
@@ -297,7 +297,7 @@ const post: BlogPost = {
   faqs: [
     {
       q: "How much space will I have in a dorm room?",
-      a: `Less than you think. The typical double is ${DOUBLE_DIMS}, about ${DOUBLE_SQFT} square feet, and once two beds, desks and dressers are in, about ${OPEN_FLOOR} square feet of open floor is left, roughly ${Math.round(OPEN_FLOOR / 2)} each. A typical single is about ${Math.round(SINGLE.median)} square feet. Pack for that, not for your bedroom at home.`,
+      a: `Less than you think. The typical double is ${DOUBLE_DIMS}, about ${DOUBLE_SQFT} square feet, and once two beds, desks and dressers are in, about ${OPEN_FLOOR} square feet of open floor is left, roughly ${Math.round(OPEN_FLOOR / 2)} each. A typical single is about ${SINGLE.sqft} square feet. Pack for that, not for your bedroom at home.`,
     },
     {
       q: "What do freshmen forget to pack for a dorm most often?",

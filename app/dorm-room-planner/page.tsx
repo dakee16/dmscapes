@@ -168,7 +168,7 @@ export default async function DormRoomPlannerPage() {
           <>{SCHOOL_COUNT} schools</>,
           <>{fmt(HALL_COUNT)} residence halls</>,
           <>{fmt(LAYOUT_COUNT)} room types</>,
-          <>Typical double · {fmt(double.median)} sq ft</>,
+          <>Typical double · {fmt(double.sqft)} sq ft</>,
         ]}
       />
 
@@ -262,7 +262,7 @@ export default async function DormRoomPlannerPage() {
                   <tr key={t.occupants}>
                     <th scope="row">{t.occupants === 1 ? "Single" : t.occupants === 2 ? "Double" : "Triple"}</th>
                     <td>{dims(t)}</td>
-                    <td>{fmt(t.median)} sq ft</td>
+                    <td>{fmt(t.sqft)} sq ft</td>
                     <td>
                       {fmt(t.p25)}–{fmt(t.p75)} sq ft
                     </td>

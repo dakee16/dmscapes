@@ -28,17 +28,21 @@ export interface TypeStats {
   rooms: number;
   schools: number;
   /**
-   * A real published size whose area is closest to the median (within 3%,
-   * at two or more schools), so length x width matches the area shown.
-   * Falls back to the median length and width.
+   * The typical size: the published size, to the nearest foot, that the most
+   * schools use among sizes within 3% of the median area (two schools at
+   * least; closest to the median breaks a tie). Falls back to the median
+   * length and width.
    */
   lengthFt: number;
   widthFt: number;
+  /** the typical size's own floor area, lengthFt x widthFt: the sq ft to show beside it */
+  sqft: number;
   median: number;
   mean: number;
   /** the middle half of rooms falls between these */
   p25: number;
   p75: number;
+  /** the typical size's floor area per person */
   perPerson: number;
 }
 
@@ -98,27 +102,35 @@ export function dormSizeStats(schools: SchoolSummary[]) {
       const median = quantile(sq, 0.5);
       const near = new Map<string, { lengthFt: number; widthFt: number; rooms: number; schools: Set<string> }>();
       for (const r of g) {
-        if (Math.abs(r.lengthFt * r.widthFt - median) > median * 0.03) continue;
-        const key = `${r.lengthFt}x${r.widthFt}`;
-        const c = near.get(key) ?? { lengthFt: r.lengthFt, widthFt: r.widthFt, rooms: 0, schools: new Set<string>() };
+        // To the nearest foot, so 11.5 x 10 and 12 x 9.5 count as the 12 x 10 they are.
+        const l = Math.round(r.lengthFt);
+        const w = Math.round(r.widthFt);
+        if (Math.abs(l * w - median) > median * 0.03) continue;
+        const key = `${l}x${w}`;
+        const c = near.get(key) ?? { lengthFt: l, widthFt: w, rooms: 0, schools: new Set<string>() };
         c.rooms++;
         c.schools.add(r.schoolId);
         near.set(key, c);
       }
+      // The size the most schools publish, not just the one whose area lands nearest the median.
+      const gap = (c: { lengthFt: number; widthFt: number }) => Math.abs(c.lengthFt * c.widthFt - median);
       const size = [...near.values()]
         .filter((c) => c.schools.size >= 2)
-        .sort((a, b) => Math.abs(a.lengthFt * a.widthFt - median) - Math.abs(b.lengthFt * b.widthFt - median) || b.rooms - a.rooms)[0];
+        .sort((a, b) => b.schools.size - a.schools.size || gap(a) - gap(b) || b.rooms - a.rooms)[0];
+      const lengthFt = size?.lengthFt ?? quantile(sortNum(g.map((r) => r.lengthFt)), 0.5);
+      const widthFt = size?.widthFt ?? quantile(sortNum(g.map((r) => r.widthFt)), 0.5);
       return {
         occupants,
         rooms: g.length,
         schools: new Set(g.map((r) => r.schoolId)).size,
-        lengthFt: size?.lengthFt ?? quantile(sortNum(g.map((r) => r.lengthFt)), 0.5),
-        widthFt: size?.widthFt ?? quantile(sortNum(g.map((r) => r.widthFt)), 0.5),
+        lengthFt,
+        widthFt,
+        sqft: Math.round(lengthFt * widthFt),
         median,
         mean: sq.reduce((a, b) => a + b, 0) / sq.length,
         p25: quantile(sq, 0.25),
         p75: quantile(sq, 0.75),
-        perPerson: median / occupants,
+        perPerson: Math.round(lengthFt * widthFt) / occupants,
       };
     })
     .filter((t): t is TypeStats => t !== null);

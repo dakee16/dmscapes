@@ -64,8 +64,8 @@ const PATH = "/dorm-room-size";
 // carries all three and leads with the answer (from the same data as the page), without the brand
 // suffix so the whole thing shows; the H1 keeps the question people ask.
 const TITLE = [
-  `Average Dorm Room Size & Dimensions: ${fmt(double.median)} sq ft (${dims(double).replace(/\u00a0/g, " ")})`,
-  `Average Dorm Room Size & Dimensions: ${fmt(double.median)} sq ft`,
+  `Average Dorm Room Size & Dimensions: ${fmt(double.sqft)} sq ft (${dims(double).replace(/\u00a0/g, " ")})`,
+  `Average Dorm Room Size & Dimensions: ${fmt(double.sqft)} sq ft`,
 ].find((t) => t.length <= 60) ?? "Average Dorm Room Size & Dimensions";
 // The newest room data behind the figures (the sitemap dates the page the same way).
 const UPDATED = Object.values(SCHOOL_DATES as Record<string, string>).sort().at(-1)!;
@@ -74,9 +74,9 @@ export const metadata: Metadata = pageMetadata({
   title: TITLE,
   absoluteTitle: true,
   description: fitDescription(
-    `Average college dorm room size and square footage: a double is ${fmt(double.median)} sq ft (${dims(double)}), a single ${fmt(single.median)} and a triple ${fmt(triple.median)}, from ${fmt(S.rooms)} rooms at ${S.schools} colleges.`,
-    `Average dorm room size and square footage: a double is ${fmt(double.median)} sq ft (${dims(double)}), a single ${fmt(single.median)}, from ${fmt(S.rooms)} rooms at ${S.schools} colleges.`,
-    `The average double dorm room is ${fmt(double.median)} sq ft (${dims(double)}), from ${fmt(S.rooms)} room sizes published by ${S.schools} colleges.`
+    `Average college dorm room size and square footage: a double is ${fmt(double.sqft)} sq ft (${dims(double)}), a single ${fmt(single.sqft)} and a triple ${fmt(triple.sqft)}, from ${fmt(S.rooms)} rooms at ${S.schools} colleges.`,
+    `Average dorm room size and square footage: a double is ${fmt(double.sqft)} sq ft (${dims(double)}), a single ${fmt(single.sqft)}, from ${fmt(S.rooms)} rooms at ${S.schools} colleges.`,
+    `The average double dorm room is ${fmt(double.sqft)} sq ft (${dims(double)}), from ${fmt(S.rooms)} room sizes published by ${S.schools} colleges.`
   ),
   path: PATH,
 });
@@ -89,19 +89,19 @@ const crumbs = [
 const answers = [
   {
     q: "What is the average dorm room size?",
-    a: `The typical double dorm room is ${dims(double)}, about ${fmt(double.median)} square feet. Averaged the other way (the mean), doubles come to ${fmt(double.mean)} sq ft, pulled up by a few unusually large rooms. A typical single is ${fmt(single.median)} sq ft and a triple ${fmt(triple.median)} sq ft.`,
+    a: `The typical double dorm room is ${dims(double)}, about ${fmt(double.sqft)} square feet. Averaged the other way (the mean), doubles come to ${fmt(double.mean)} sq ft, pulled up by a few unusually large rooms. A typical single is ${fmt(single.sqft)} sq ft and a triple ${fmt(triple.sqft)} sq ft.`,
   },
   {
     q: "How big is a single dorm room?",
-    a: `A typical single is ${dims(single)}, about ${fmt(single.median)} sq ft. Half of all published singles fall between ${fmt(single.p25)} and ${fmt(single.p75)} sq ft.`,
+    a: `A typical single is ${dims(single)}, about ${fmt(single.sqft)} sq ft. Half of all published singles fall between ${fmt(single.p25)} and ${fmt(single.p75)} sq ft.`,
   },
   {
     q: "How big is a double dorm room?",
-    a: `A typical double is ${dims(double)}, about ${fmt(double.median)} sq ft, or ${fmt(double.perPerson)} sq ft per person. Most doubles fall between ${fmt(double.p25)} and ${fmt(double.p75)} sq ft.`,
+    a: `A typical double is ${dims(double)}, about ${fmt(double.sqft)} sq ft, or ${fmt(double.perPerson)} sq ft per person. Most doubles fall between ${fmt(double.p25)} and ${fmt(double.p75)} sq ft.`,
   },
   {
     q: "How big is a triple dorm room?",
-    a: `A typical triple is ${dims(triple)}, about ${fmt(triple.median)} sq ft, or ${fmt(triple.perPerson)} sq ft per person, the least floor per person of any room type.`,
+    a: `A typical triple is ${dims(triple)}, about ${fmt(triple.sqft)} sq ft, or ${fmt(triple.perPerson)} sq ft per person, the least floor per person of any room type.`,
   },
   {
     q: "Which college has the biggest dorm rooms?",
@@ -168,8 +168,8 @@ export default function DormRoomSizePage() {
         lede={
           <p>
             {`A typical double dorm room is ${dims(double)}, `}
-            <mark className="ds-marker" data-mark="load">{`about ${fmt(double.median)} square feet`}</mark>
-            {`. A single is about ${fmt(single.median)} sq ft and a triple about ${fmt(triple.median)}. These are the middle values of ${fmt(S.rooms)} room sizes that ${S.schools} colleges publish, so you know what's normal before you find your own room.`}
+            <mark className="ds-marker" data-mark="load">{`about ${fmt(double.sqft)} square feet`}</mark>
+            {`. A single is about ${fmt(single.sqft)} sq ft and a triple about ${fmt(triple.sqft)}. They come from the ${fmt(S.rooms)} room sizes that ${S.schools} colleges publish, so you know what's normal before you find your own room.`}
           </p>
         }
         visual={
@@ -182,7 +182,7 @@ export default function DormRoomSizePage() {
               className={css.plan}
             />
             <figcaption>
-              <span>Typical double · {fmt(double.median)} sq ft</span>
+              <span>Typical double · {fmt(double.sqft)} sq ft</span>
               <span className="ds-mono">1 square = 1 ft</span>
             </figcaption>
           </figure>
@@ -197,9 +197,9 @@ export default function DormRoomSizePage() {
       <TapeStats
         label="Typical dorm room sizes"
         items={[
-          <>Single · {fmt(single.median)} sq ft</>,
-          <>Double · {fmt(double.median)} sq ft</>,
-          <>Triple · {fmt(triple.median)} sq ft</>,
+          <>Single · {fmt(single.sqft)} sq ft</>,
+          <>Double · {fmt(double.sqft)} sq ft</>,
+          <>Triple · {fmt(triple.sqft)} sq ft</>,
           <>{twinXl}% Twin XL beds</>,
         ]}
       />
@@ -222,7 +222,7 @@ export default function DormRoomSizePage() {
                 </p>
                 <h3 className={css.dims}>{dims(t)}</h3>
                 <p className={css.meta}>
-                  <strong>{fmt(t.median)} sq ft</strong> typical · most between {fmt(t.p25)} and {fmt(t.p75)}
+                  <strong>{fmt(t.sqft)} sq ft</strong> typical · most between {fmt(t.p25)} and {fmt(t.p75)}
                 </p>
                 <div className={css.planWrap}>
                   <ScalePlan
@@ -285,7 +285,7 @@ export default function DormRoomSizePage() {
             </table>
           </div>
           <p className={css.caption}>
-            {`Typical size is a published room size whose floor area matches the median. "Most rooms" is the middle half: a quarter of rooms are smaller, a quarter larger.`}
+            {`Typical size is the size the most colleges publish, to the nearest foot, among sizes within 3% of the median floor area. "Most rooms" is the middle half: a quarter of rooms are smaller, a quarter larger.`}
           </p>
           <ul className={css.common} aria-label="The most common published dorm room sizes">
             {S.commonSizes.map((c) => (
@@ -383,7 +383,7 @@ export default function DormRoomSizePage() {
               Singles, doubles and triples only. Graduate and family housing, studios, quads and any listing over{" "}
               {MAX_SQFT_PER_PERSON} sq ft per person are left out: those describe a whole apartment, not a room.
             </li>
-            <li>Typical means the median, the middle room, so a handful of big suites can&apos;t skew it. The average (mean) is shown too.</li>
+            <li>Typical is the size the most colleges publish near the median, the middle room, so a handful of big suites can&apos;t skew it. The median and the average (mean) are shown too.</li>
             <li>
               Every college&apos;s page links the housing site its sizes come from, with the date we collected them.
               The figures here are free to reuse under{" "}

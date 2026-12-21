@@ -70,7 +70,7 @@ export const PLANNER_FAQS = [
   },
   {
     q: "How big is a dorm room?",
-    a: `A typical double is ${dims(double)}, about ${fmt(double.median)} square feet. A typical single is about ${fmt(single.median)} sq ft and a triple about ${fmt(triple.median)} sq ft. Once two beds, desks and dressers are in a typical double, about ${fmt(doubleOpen)} sq ft of floor is left.`,
+    a: `A typical double is ${dims(double)}, about ${fmt(double.sqft)} square feet. A typical single is about ${fmt(single.sqft)} sq ft and a triple about ${fmt(triple.sqft)} sq ft. Once two beds, desks and dressers are in a typical double, about ${fmt(doubleOpen)} sq ft of floor is left.`,
   },
   {
     q: "What size bed is in a dorm room?",

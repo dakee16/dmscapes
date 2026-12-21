@@ -35,15 +35,15 @@ export function dormSizeChart(): Chart {
   const rows = S.byType.map((t) => ({
     label: NAME[t.occupants],
     dims: `${dims(t.lengthFt, t.widthFt)} · most ${fmt(t.p25)}–${fmt(t.p75)} sq ft`,
-    sqft: t.median,
-    value: `${fmt(t.median)} sq ft`,
+    sqft: t.sqft,
+    value: `${fmt(t.sqft)} sq ft`,
   }));
   return {
     page: "/dorm-room-size",
     image: "/embed/dorm-room-size.png",
     eyebrow: `Typical size · ${fmt(S.rooms)} published rooms · ${S.schools} colleges`,
     lines: ["How big is a", "dorm room?"],
-    note: "Median of the sizes colleges publish",
+    note: "The size most colleges publish, near the median",
     rows,
     alt: `Bar chart of typical dorm room sizes: ${rows.map((r) => `${r.label.toLowerCase()} ${r.value}`).join(", ")}, from ${fmt(S.rooms)} room sizes published by ${S.schools} colleges.`,
   };
