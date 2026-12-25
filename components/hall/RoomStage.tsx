@@ -43,7 +43,8 @@ const Shapes = memo(function Shapes({ first }: { first: Drawing }) {
   );
 });
 
-const place = ([x, y]: [number, number]) => ({ left: `${x / 10}%`, top: `${y / 7.6}%` });
+// A transform, so a label following the room never counts as the page shifting. The drawing is 1000 units wide.
+const place = ([x, y]: [number, number]) => ({ transform: `translate(${x / 10}cqw, ${y / 10}cqw)` });
 
 /** A hall's rooms standing up in 3D: drag or use the slider to turn one, pick another to raise it. `switchId` is the
  *  page's "Show standard furniture" checkbox, which empties this room and the flat plans together. */
