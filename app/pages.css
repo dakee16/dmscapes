@@ -160,7 +160,6 @@
   .pg-flt button { flex: none; }
   .pg-tools:not([data-end]) { display: grid; justify-items: stretch; }
   .pg-tools:not([data-end]) > * { min-width: 0; }
-  .pg-tools:not([data-end]) .pg-fs { max-width: none; }
   .pg-tools[data-end] { justify-content: stretch; }
   /* a table becomes one labelled block per row */
   .pg-st, .pg-st tbody { display: block; }
