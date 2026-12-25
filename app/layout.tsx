@@ -8,7 +8,7 @@ import GoogleAnalytics from "@/components/site/GoogleAnalytics";
 import PageViews from "@/components/site/PageViews";
 import RevealObserver from "@/components/ds/RevealObserver";
 import JsonLd from "@/components/site/JsonLd";
-import { organizationJsonLd, webSiteJsonLd } from "@/lib/seo";
+import { organizationJsonLd, siteIcons, webSiteJsonLd } from "@/lib/seo";
 import { SEASON_ENABLED, SEASON_SCRIPT } from "@/lib/season";
 import { SALE_ENABLED, SALE_SCRIPT } from "@/lib/sale";
 import "./globals.css";
@@ -66,6 +66,7 @@ export const metadata: Metadata = {
   // the lowercase brand rides along so tabs and results still read dormscape.
   title: { default: "dormscape", template: "%s | dormscape" },
   applicationName: "dormscape",
+  icons: siteIcons(),
   description: DESCRIPTION,
   openGraph: {
     title: "dormscape: your dorm room, planned before move-in day",
@@ -76,7 +77,7 @@ export const metadata: Metadata = {
     url: "/",
     images: [
       {
-        url: "/og.png?v=christmas",
+        url: "/og.png?v=room-mark",
         width: 1200,
         height: 630,
         alt: "dormscape, the free AI dorm room planner",
@@ -87,7 +88,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "dormscape: your dorm room, planned before move-in day",
     description: DESCRIPTION,
-    images: ["/og.png?v=christmas"],
+    images: ["/og.png?v=room-mark"],
   },
 };
 

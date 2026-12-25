@@ -26,11 +26,20 @@ export function absoluteUrl(path = "/"): string {
 export const RSS_FEED = { "application/rss+xml": "/blog/rss.xml" };
 
 const OG_IMAGE = {
-  url: "/og.png?v=christmas",
+  url: "/og.png?v=room-mark",
   width: 1200,
   height: 630,
   alt: "dormscape, the free dorm room planner",
 };
+
+/** The browser tab and home-screen icons. In metadata, not app/icon.png, so the homepage can wear its own. */
+export const siteIcons = (dir = "", v = "room-mark"): NonNullable<Metadata["icons"]> => ({
+  icon: [
+    { url: `${dir}/favicon.ico?v=${v}`, sizes: "48x48", type: "image/x-icon" },
+    { url: `${dir}/icon.png?v=${v}`, sizes: "256x256", type: "image/png" },
+  ],
+  apple: { url: `${dir}/apple-icon.png?v=${v}`, sizes: "180x180", type: "image/png" },
+});
 
 /** Room left for a page title before the layout's " | dormscape" takes it past ~60 characters. */
 const TITLE_ROOM = 60 - ` | ${SITE_NAME}`.length;
@@ -169,7 +178,7 @@ const organization = {
   ...(SOCIAL_PROFILES.length ? { sameAs: SOCIAL_PROFILES } : {}),
   logo: {
     "@type": "ImageObject",
-    url: `${SITE_URL}/icons/icon-512.png?v=christmas`,
+    url: `${SITE_URL}/icons/icon-512.png?v=room-mark`,
     width: 512,
     height: 512,
   },

@@ -8,7 +8,7 @@ const source = "public/brand/dormscape-source.png";
 const artwork = await sharp(source).toBuffer();
 await mkdir("public/brand", {recursive:true});
 await mkdir("public/icons", {recursive:true});
-for (const [file,size] of [["public/icons/icon-192.png",192],["public/icons/icon-512.png",512],["app/icon.png",256],["app/apple-icon.png",180]]) {
+for (const [file,size] of [["public/icons/icon-192.png",192],["public/icons/icon-512.png",512],["public/icon.png",256],["public/apple-icon.png",180]]) {
   await sharp(artwork).resize(size,size).png({compressionLevel:9}).toFile(file);
 }
 // PNG and PDF exports draw this one as is, so it gets the rounded corners of the Logo board (124 / 560).
@@ -18,7 +18,7 @@ const sizes=[16,32,48],images=await Promise.all(sizes.map(size=>sharp(artwork).r
 const header=Buffer.alloc(6+16*sizes.length);header.writeUInt16LE(1,2);header.writeUInt16LE(sizes.length,4);
 let offset=header.length;
 images.forEach((buffer,i)=>{const at=6+16*i;header[at]=header[at+1]=sizes[i];header.writeUInt16LE(1,at+4);header.writeUInt16LE(32,at+6);header.writeUInt32LE(buffer.length,at+8);header.writeUInt32LE(offset,at+12);offset+=buffer.length;});
-await writeFile("app/favicon.ico",Buffer.concat([header,...images]));
+await writeFile("public/favicon.ico",Buffer.concat([header,...images]));
 const mark=(await readFile("public/icons/icon-512.png")).toString("base64");
 // A code-authored share card keeps the approved logo and copy sharp and exact.
 const share=`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">

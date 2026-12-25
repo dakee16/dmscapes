@@ -17,24 +17,6 @@ export function OrnamentMark({ size, className }: { size?: number; className?: s
   );
 }
 
-/** The holiday 404's tree: three tiers, a gold star, red and gold baubles. */
-export function TreeMark({ className }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 40 48" aria-hidden="true" className={className}>
-      <rect x="17.5" y="37" width="5" height="7" fill="#8e6a43" stroke="var(--ds-ink)" strokeWidth="1.8" />
-      <g fill="#2f7d4a" stroke="var(--ds-ink)" strokeWidth="2" strokeLinejoin="round">
-        <path d="M20 19 35 38H5z" />
-        <path d="M20 12 31 28H9z" />
-        <path d="M20 6 28 18H12z" />
-      </g>
-      <path d="M20 .6l1.6 3.3 3.6.5-2.6 2.5.6 3.6-3.2-1.7-3.2 1.7.6-3.6-2.6-2.5 3.6-.5z" fill="var(--ds-tape)" stroke="var(--ds-ink)" strokeWidth="1.2" strokeLinejoin="round" />
-      {[[16, 24, "var(--ds-red)"], [24.5, 31, "var(--ds-tape)"], [13, 34, "var(--ds-tape)"], [25, 21, "var(--ds-red)"], [19, 33.5, "var(--ds-red)"]].map(([x, y, c]) => (
-        <circle key={`${x}-${y}`} cx={x} cy={y} r="1.9" fill={c as string} />
-      ))}
-    </svg>
-  );
-}
-
 /** The pumpkin: three lobes and a stem (green on the hero chip, ink elsewhere). */
 export function PumpkinMark({ size, stem = "ink" }: { size: number; stem?: "green" | "ink" }) {
   const w = stem === "green" ? 1.6 : 1.8;

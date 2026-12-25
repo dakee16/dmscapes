@@ -55,7 +55,7 @@ export async function generateMetadata(props: {
       authors: [FOUNDER.name],
       images: [
         {
-          url: "/og.png?v=christmas",
+          url: "/og.png?v=room-mark",
           width: 1200,
           height: 630,
           alt: "dormscape, the free AI dorm room planner",
@@ -66,7 +66,7 @@ export async function generateMetadata(props: {
       card: "summary_large_image",
       title: post.metaTitle ?? post.title,
       description: post.description,
-      images: ["/og.png?v=christmas"],
+      images: ["/og.png?v=room-mark"],
     },
   };
 }

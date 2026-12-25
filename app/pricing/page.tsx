@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     url: "/pricing",
     images: [
       {
-        url: "/og.png?v=christmas",
+        url: "/og.png?v=room-mark",
         width: 1200,
         height: 630,
         alt: "dormscape, the free AI dorm room planner",
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Pricing",
     description: DESCRIPTION,
-    images: ["/og.png?v=christmas"],
+    images: ["/og.png?v=room-mark"],
   },
 };
 
