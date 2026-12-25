@@ -20,11 +20,14 @@
 <path d="M490 521l1 25 7 0 0-12 11 0 0 12 8-1-1-24-15 0-11 0z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M575 756l-20 0 0-3-7 0 0-8 3 0 5-3 7 3 9-2 5 1 0 4 3 11-5 0 0-3z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M564 750l2-14 10 2 38 43 6-1-51-377-37 8-2-4-13 8-18 0-16-6-7-9-8-13-5-18-25 5" stroke="#fff" stroke-width="13"/><path d="M564 750l2-14 10 2 38 43 6-1-16-136-15-93-53 1-1-26 4 0 4-12 8-31-3-21-29-4-18-7-14-3-11 19" stroke="#fff" stroke-width="13"/><path d="M564 750l2-14 10 2 38 43 6-1-64-470-95 4 0-86-7 0-18 22" stroke="#fff" stroke-width="13"/><path d="M564 750l2-14 10 2 38 43 6-1-51-377-37 8-2-4-13 8-18 0-16-6-7-9-8-13-5-18-25 5" stroke="#2449FF" stroke-width="6"/><path d="M564 750l2-14 10 2 38 43 6-1-16-136-15-93-53 1-1-26 4 0 4-12 8-31-3-21-29-4-18-7-14-3-11 19" stroke="#2449FF" stroke-width="6"/><path d="M564 750l2-14 10 2 38 43 6-1-64-470-95 4 0-86-7 0-18 22" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="489" y="683" width="152" height="34" rx="17" fill="#16161D"/><text x="565" y="708" font-size="22" fill="#FFD83D" text-anchor="middle">Ochre Lodge</text>
-<rect x="463" y="355" width="131" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="473" y="381" font-size="22" fill="#16161D">Wakehurst</text><circle cx="438" cy="374" r="21" fill="#16161D"/><text x="438" y="382" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="500" y="448" width="218" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="510" y="474" font-size="22" fill="#16161D">McKillop Library</text><circle cx="476" cy="467" r="21" fill="#16161D"/><text x="476" y="475" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="460" y="231" width="329" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="470" y="257" font-size="22" fill="#16161D">Rodgers Recreation Center</text><circle cx="435" cy="250" r="21" fill="#16161D"/><text x="435" y="258" font-size="22" fill="#fff" text-anchor="middle">3</text>
-<rect x="460" y="398" width="78" height="34" rx="17" fill="#16161D"/><text x="499" y="423" font-size="22" fill="#FFD83D" text-anchor="middle">8 min</text>
-<rect x="504" y="497" width="78" height="34" rx="17" fill="#16161D"/><text x="543" y="521" font-size="22" fill="#FFD83D" text-anchor="middle">7 min</text>
-<rect x="416" y="297" width="90" height="34" rx="17" fill="#16161D"/><text x="461" y="322" font-size="22" fill="#FFD83D" text-anchor="middle">10 min</text>
+<rect x="408" y="682" width="165" height="39" rx="19.5" fill="#16161D"/><text x="490" y="709" font-size="22" fill="#FFD83D" text-anchor="middle">Ochre Lodge</text>
+<rect x="281" y="355" width="133" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="347" y="382" font-size="22" fill="#16161D" text-anchor="middle">Wakehurst</text>
+<rect x="258" y="448" width="193" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="355" y="475" font-size="22" fill="#16161D" text-anchor="middle">McKillop Library</text>
+<rect x="105" y="231" width="305" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="258" y="258" font-size="22" fill="#16161D" text-anchor="middle">Rodgers Recreation Center</text>
+<circle cx="438" cy="374" r="21" fill="#16161D"/><text x="438" y="382" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="476" cy="467" r="21" fill="#16161D"/><text x="476" y="475" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<circle cx="435" cy="250" r="21" fill="#16161D"/><text x="435" y="258" font-size="22" fill="#fff" text-anchor="middle">3</text>
+<rect x="503" y="389" width="84" height="39" rx="19.5" fill="#16161D"/><text x="545" y="416" font-size="22" fill="#FFD83D" text-anchor="middle">8 min</text>
+<rect x="534" y="532" width="84" height="39" rx="19.5" fill="#16161D"/><text x="576" y="559" font-size="22" fill="#FFD83D" text-anchor="middle">7 min</text>
+<rect x="511" y="314" width="96" height="39" rx="19.5" fill="#16161D"/><text x="559" y="341" font-size="22" fill="#FFD83D" text-anchor="middle">10 min</text>
 </svg>

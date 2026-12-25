@@ -13,11 +13,14 @@
 <path d="M362 449l109 0 0-34-109 1 0 33z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M435 613l0 108 30 0 19-2 0 66 26 0 0-60 37 0 0 7 25 0 0-8 33 0 0 59 23 0 0-81-64 0 0-52 3 0 0-9-22 0 0 9 3 0 0 51-65 0 0 4-19 0-1-92-28 0z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M522 708l20 32-13 7-6 9 0 36-61 2-16-8-28-37-2-135-26-21-10 0-19-40" stroke="#fff" stroke-width="13"/><path d="M522 708l20 32 33 0 12 7 5 13 0 32 57 0 0-79 24 0-1-217-35 2 2 45" stroke="#fff" stroke-width="13"/><path d="M522 708l20 32 33 0 12 7 5 13 0 32 57 0-1-137-22-29 0-17-11 0 0-22-60-55 44-39 15-30 0-112 4-31-56-28" stroke="#fff" stroke-width="13"/><path d="M522 708l20 32-13 7-6 9 0 36-61 2-16-8-28-37-2-135-26-21-10 0-19-40" stroke="#2449FF" stroke-width="6"/><path d="M522 708l20 32 33 0 12 7 5 13 0 32 57 0 0-79 24 0-1-217-35 2 2 45" stroke="#2449FF" stroke-width="6"/><path d="M522 708l20 32 33 0 12 7 5 13 0 32 57 0-1-137-22-29 0-17-11 0 0-22-60-55 44-39 15-30 0-112 4-31-56-28" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="441" y="640" width="164" height="34" rx="17" fill="#16161D"/><text x="522" y="665" font-size="22" fill="#FFD83D" text-anchor="middle">Le Mans Hall</text>
-<rect x="385" y="535" width="193" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="396" y="561" font-size="22" fill="#16161D">Student Center</text><circle cx="361" cy="554" r="21" fill="#16161D"/><text x="361" y="562" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="664" y="524" width="304" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="674" y="551" font-size="22" fill="#16161D">Cushwa-Leighton Library</text><circle cx="639" cy="543" r="21" fill="#16161D"/><text x="639" y="551" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="586" y="274" width="316" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="596" y="300" font-size="22" fill="#16161D">Angela Athletic Facility</text><circle cx="562" cy="293" r="21" fill="#16161D"/><text x="562" y="301" font-size="22" fill="#fff" text-anchor="middle">3</text>
-<rect x="380" y="732" width="78" height="34" rx="17" fill="#16161D"/><text x="418" y="757" font-size="22" fill="#FFD83D" text-anchor="middle">4 min</text>
-<rect x="611" y="696" width="78" height="34" rx="17" fill="#16161D"/><text x="649" y="721" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
-<rect x="576" y="592" width="78" height="34" rx="17" fill="#16161D"/><text x="615" y="616" font-size="22" fill="#FFD83D" text-anchor="middle">6 min</text>
+<rect x="441" y="639" width="164" height="39" rx="19.5" fill="#16161D"/><text x="522" y="667" font-size="22" fill="#FFD83D" text-anchor="middle">Le Mans Hall</text>
+<rect x="385" y="535" width="178" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="474" y="562" font-size="22" fill="#16161D" text-anchor="middle">Student Center</text>
+<rect x="631" y="568" width="286" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="774" y="595" font-size="22" fill="#16161D" text-anchor="middle">Cushwa-Leighton Library</text>
+<rect x="586" y="274" width="263" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="717" y="301" font-size="22" fill="#16161D" text-anchor="middle">Angela Athletic Facility</text>
+<circle cx="361" cy="554" r="21" fill="#16161D"/><text x="361" y="562" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="639" cy="543" r="21" fill="#16161D"/><text x="639" y="551" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<circle cx="562" cy="293" r="21" fill="#16161D"/><text x="562" y="301" font-size="22" fill="#fff" text-anchor="middle">3</text>
+<rect x="376" y="705" width="84" height="39" rx="19.5" fill="#16161D"/><text x="418" y="732" font-size="22" fill="#FFD83D" text-anchor="middle">4 min</text>
+<rect x="631" y="634" width="84" height="39" rx="19.5" fill="#16161D"/><text x="673" y="661" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
+<rect x="557" y="474" width="84" height="39" rx="19.5" fill="#16161D"/><text x="599" y="501" font-size="22" fill="#FFD83D" text-anchor="middle">6 min</text>
 </svg>

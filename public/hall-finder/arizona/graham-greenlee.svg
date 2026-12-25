@@ -19,10 +19,13 @@
 <path d="M651 554l17 0 37 0 16 0 0 88-17 0 0-71-10 0 0 66 0 5-19 0 0-5 3 0 0-66-10 0 0 71-17 0 0-88z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M55 509l0 60 17-1 1-39 21 0 1 39 11 0 6 0 0-59-16 0-12-2-13 0-7 2-9 0z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M586 598l-43 43-15 0-3-3-2-114-9 0-1-23-100 0 0-16-7 1 0-41-29 2 0-9" stroke="#fff" stroke-width="13"/><path d="M586 598l-43 43-18-3-2-114 17-2 7-20 53-30 9-16 0-16-18 0" stroke="#fff" stroke-width="13"/><path d="M586 598l-43 43-18-3-2-114 17-2 7-20 53-30 10-21-1-48 15 0" stroke="#fff" stroke-width="13"/><path d="M586 598l-43 43-15 0-3-3-2-114-9 0-1-23-100 0 0-16-7 1 0-41-29 2 0-9" stroke="#2449FF" stroke-width="6"/><path d="M586 598l-43 43-18-3-2-114 17-2 7-20 53-30 9-16 0-16-18 0" stroke="#2449FF" stroke-width="6"/><path d="M586 598l-43 43-18-3-2-114 17-2 7-20 53-30 10-21-1-48 15 0" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="485" y="532" width="201" height="34" rx="17" fill="#16161D"/><text x="586" y="556" font-size="22" fill="#FFD83D" text-anchor="middle">Graham-Greenlee</text>
-<rect x="371" y="402" width="156" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="381" y="428" font-size="22" fill="#16161D">The Commons</text><circle cx="347" cy="421" r="21" fill="#16161D"/><text x="347" y="429" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="591" y="387" width="292" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="601" y="413" font-size="22" fill="#16161D">Science - Eng. Library</text><circle cx="566" cy="406" r="21" fill="#16161D"/><text x="566" y="414" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="678" y="383" width="255" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="688" y="409" font-size="22" fill="#16161D">Bear Down Gymnasium</text><circle cx="653" cy="402" r="21" fill="#16161D"/><text x="653" y="410" font-size="22" fill="#fff" text-anchor="middle">3</text>
-<rect x="374" y="484" width="78" height="34" rx="17" fill="#16161D"/><text x="413" y="508" font-size="22" fill="#FFD83D" text-anchor="middle">3 min</text>
-<rect x="561" y="455" width="78" height="34" rx="17" fill="#16161D"/><text x="600" y="480" font-size="22" fill="#FFD83D" text-anchor="middle">3 min</text>
+<rect x="578" y="530" width="214" height="39" rx="19.5" fill="#16161D"/><text x="685" y="558" font-size="22" fill="#FFD83D" text-anchor="middle">Graham-Greenlee</text>
+<rect x="149" y="402" width="173" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="235" y="429" font-size="22" fill="#16161D" text-anchor="middle">The Commons</text>
+<rect x="440" y="431" width="252" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="566" y="458" font-size="22" fill="#16161D" text-anchor="middle">Science - Eng. Library</text>
+<rect x="520" y="339" width="267" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="653" y="366" font-size="22" fill="#16161D" text-anchor="middle">Bear Down Gymnasium</text>
+<circle cx="347" cy="421" r="21" fill="#16161D"/><text x="347" y="429" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="566" cy="406" r="21" fill="#16161D"/><text x="566" y="414" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<circle cx="653" cy="402" r="21" fill="#16161D"/><text x="653" y="410" font-size="22" fill="#fff" text-anchor="middle">3</text>
+<rect x="446" y="481" width="84" height="39" rx="19.5" fill="#16161D"/><text x="488" y="508" font-size="22" fill="#FFD83D" text-anchor="middle">3 min</text>
+<rect x="482" y="542" width="84" height="39" rx="19.5" fill="#16161D"/><text x="524" y="570" font-size="22" fill="#FFD83D" text-anchor="middle">3 min</text>
 </svg>

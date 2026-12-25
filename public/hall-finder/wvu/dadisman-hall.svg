@@ -14,7 +14,8 @@
 <path d="M620 605l76 50-11 17-23-15-8 11 24 16-10 14-78-51 8-12 30 20 11-16-29-19 10-15z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M706 402l-26 9-18-49-6-4-7-13 2-3-21-53-3-2-5-13 0-4-14-62-62-41 10-16 69 39 11 12 18 76 52 124z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M639 277l-38 16 68 157 7 41-133 208-99-60-28 48-26-15-28 52" stroke="#fff" stroke-width="13"/><path d="M639 277l-38 16 68 157 7 41-133 208-99-60-28 48-26-15-28 52" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="550" y="210" width="176" height="34" rx="17" fill="#16161D"/><text x="638" y="235" font-size="22" fill="#FFD83D" text-anchor="middle">Dadisman Hall</text>
-<rect x="386" y="704" width="168" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="396" y="731" font-size="22" fill="#16161D">Wise Library</text><circle cx="362" cy="723" r="21" fill="#16161D"/><text x="362" y="731" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="406" y="622" width="78" height="34" rx="17" fill="#16161D"/><text x="444" y="647" font-size="22" fill="#FFD83D" text-anchor="middle">6 min</text>
+<rect x="548" y="209" width="181" height="39" rx="19.5" fill="#16161D"/><text x="638" y="236" font-size="22" fill="#FFD83D" text-anchor="middle">Dadisman Hall</text>
+<rect x="386" y="704" width="153" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="462" y="731" font-size="22" fill="#16161D" text-anchor="middle">Wise Library</text>
+<circle cx="362" cy="723" r="21" fill="#16161D"/><text x="362" y="731" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<rect x="526" y="640" width="84" height="39" rx="19.5" fill="#16161D"/><text x="568" y="667" font-size="22" fill="#FFD83D" text-anchor="middle">6 min</text>
 </svg>

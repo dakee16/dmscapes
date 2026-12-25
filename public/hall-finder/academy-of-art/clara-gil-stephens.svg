@@ -13,7 +13,8 @@
 <path d="M61 383l2 15 2 4-7 1-2-19 5-1z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M245 427l-2-7 0-7-1-6 7-2 5 0 3 14 2 6-14 2z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M250 416l6 15 165-26 5 26 61-9 3 19 70-10 9 1 2 6 63-10 1 6-2 7 2 13 42 39 89 92-12 13-4-14" stroke="#fff" stroke-width="13"/><path d="M250 416l6 15 165-26 5 26 61-9 3 19 70-10 9 1 2 6 63-10 1 6-2 7 2 13 42 39 89 92-12 13-4-14" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="51" y="349" width="398" height="34" rx="17" fill="#16161D"/><text x="250" y="374" font-size="22" fill="#FFD83D" text-anchor="middle">Clara Gil Stephens (620 Sutter)</text>
-<rect x="775" y="565" width="242" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="785" y="591" font-size="22" fill="#16161D">180 New Montgomery</text><circle cx="750" cy="584" r="21" fill="#16161D"/><text x="750" y="592" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="590" y="417" width="90" height="34" rx="17" fill="#16161D"/><text x="635" y="441" font-size="22" fill="#FFD83D" text-anchor="middle">17 min</text>
+<rect x="138" y="348" width="225" height="39" rx="19.5" fill="#16161D"/><text x="250" y="375" font-size="22" fill="#FFD83D" text-anchor="middle">Clara Gil Stephens</text>
+<rect x="479" y="565" width="247" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="602" y="592" font-size="22" fill="#16161D" text-anchor="middle">180 New Montgomery</text>
+<circle cx="750" cy="584" r="21" fill="#16161D"/><text x="750" y="592" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<rect x="560" y="413" width="96" height="39" rx="19.5" fill="#16161D"/><text x="608" y="440" font-size="22" fill="#FFD83D" text-anchor="middle">17 min</text>
 </svg>

@@ -12,9 +12,11 @@
 <path d="M734 658l5-32 18 3-5 32-18-3zm105-16l15 3-5 32-15-3 5-32zm-100-16l-5 32-35-6 5-31 35 5zm36 39l-23-4 5-32 23 4-5 32zm0 0l5-32 18 3-5 32-18-3zm41 6l6-31 17 2-5 32-18-3zm0 0l-23-3 5-32 24 4-6 31z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M546 757l-46-7 1-7 47 7-2 7z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M524 750l26 10 5-47 3-3 18-113-6-2 2-20 10-18-109-18 5-31-8-1-3 12-8-1" stroke="#fff" stroke-width="13"/><path d="M524 750l26 10 5-47-127-20-18-8-13-15-8-19-5-56-1-27 5 0 0-14-9-4-5-7 3-19-95-19-9-9-3-11 25-258 5-14 14-6 105 26 76 3-1 14" stroke="#fff" stroke-width="13"/><path d="M524 750l26 10 5-47 3-3 18-113-6-2 2-20 10-18-109-18 5-31-8-1-3 12-8-1" stroke="#2449FF" stroke-width="6"/><path d="M524 750l26 10 5-47-127-20-18-8-13-15-8-19-5-56-1-27 5 0 0-14-9-4-5-7 3-19-95-19-9-9-3-11 25-258 5-14 14-6 105 26 76 3-1 14" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="374" y="683" width="299" height="34" rx="17" fill="#16161D"/><text x="524" y="708" font-size="22" fill="#FFD83D" text-anchor="middle">South Campus Apartments</text>
-<rect x="501" y="457" width="292" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="511" y="483" font-size="22" fill="#16161D">Mugar Memorial Library</text><circle cx="476" cy="476" r="21" fill="#16161D"/><text x="476" y="484" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="519" y="231" width="230" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="529" y="257" font-size="22" fill="#16161D">DeWolfe Boathouse</text><circle cx="494" cy="250" r="21" fill="#16161D"/><text x="494" y="258" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="543" y="540" width="78" height="34" rx="17" fill="#16161D"/><text x="582" y="565" font-size="22" fill="#FFD83D" text-anchor="middle">6 min</text>
-<rect x="332" y="507" width="90" height="34" rx="17" fill="#16161D"/><text x="377" y="532" font-size="22" fill="#FFD83D" text-anchor="middle">14 min</text>
+<rect x="367" y="779" width="313" height="39" rx="19.5" fill="#16161D"/><text x="524" y="807" font-size="22" fill="#FFD83D" text-anchor="middle">South Campus Apartments</text>
+<rect x="501" y="457" width="270" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="636" y="484" font-size="22" fill="#16161D" text-anchor="middle">Mugar Memorial Library</text>
+<rect x="519" y="231" width="228" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="633" y="258" font-size="22" fill="#16161D" text-anchor="middle">DeWolfe Boathouse</text>
+<circle cx="476" cy="476" r="21" fill="#16161D"/><text x="476" y="484" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="494" cy="250" r="21" fill="#16161D"/><text x="494" y="258" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<rect x="540" y="538" width="84" height="39" rx="19.5" fill="#16161D"/><text x="582" y="565" font-size="22" fill="#FFD83D" text-anchor="middle">6 min</text>
+<rect x="227" y="407" width="96" height="39" rx="19.5" fill="#16161D"/><text x="275" y="434" font-size="22" fill="#FFD83D" text-anchor="middle">14 min</text>
 </svg>

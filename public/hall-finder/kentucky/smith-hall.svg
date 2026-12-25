@@ -23,10 +23,13 @@
 <path d="M626 569l6 22-15 53 14 4 16-58-6-25-15 4z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M591 484l39 39-4 21 14 2 5-24-4-1-4-4 3-3-38-40-11 10z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M622 510l-7 9-20-22-15-21-3-17 13-11-26-29-25 23-27-16" stroke="#fff" stroke-width="13"/><path d="M622 510l-7 9-20-22-15-21-3-17 24-21-30-30 5-8-6-15 13-9-29-33 4-8-1-8-5-9 0-14 18-15-3-2" stroke="#fff" stroke-width="13"/><path d="M622 510l-7 9 4 8 3 28-7 2-54 52-9 4-7 8-2 8-21 11-64 59-6-5-17 3-20 10-9-1-9 5 1 4" stroke="#fff" stroke-width="13"/><path d="M622 510l-7 9-20-22-15-21-3-17 13-11-26-29-25 23-27-16" stroke="#2449FF" stroke-width="6"/><path d="M622 510l-7 9-20-22-15-21-3-17 24-21-30-30 5-8-6-15 13-9-29-33 4-8-1-8-5-9 0-14 18-15-3-2" stroke="#2449FF" stroke-width="6"/><path d="M622 510l-7 9 4 8 3 28-7 2-54 52-9 4-7 8-2 8-21 11-64 59-6-5-17 3-20 10-9-1-9 5 1 4" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="552" y="443" width="139" height="34" rx="17" fill="#16161D"/><text x="622" y="468" font-size="22" fill="#FFD83D" text-anchor="middle">Smith Hall</text>
-<rect x="393" y="407" width="94" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="403" y="433" font-size="22" fill="#16161D">The 90</text><circle cx="512" cy="426" r="21" fill="#16161D"/><text x="512" y="434" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="571" y="231" width="316" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="581" y="257" font-size="22" fill="#16161D">William T. Young Library</text><circle cx="546" cy="250" r="21" fill="#16161D"/><text x="546" y="258" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="403" y="731" width="193" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="413" y="757" font-size="22" fill="#16161D">Johnson Center</text><circle cx="378" cy="750" r="21" fill="#16161D"/><text x="378" y="758" font-size="22" fill="#fff" text-anchor="middle">3</text>
-<rect x="515" y="326" width="78" height="34" rx="17" fill="#16161D"/><text x="554" y="351" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
-<rect x="420" y="682" width="78" height="34" rx="17" fill="#16161D"/><text x="458" y="706" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
+<rect x="614" y="442" width="137" height="39" rx="19.5" fill="#16161D"/><text x="682" y="469" font-size="22" fill="#FFD83D" text-anchor="middle">Smith Hall</text>
+<rect x="397" y="407" width="90" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="442" y="434" font-size="22" fill="#16161D" text-anchor="middle">The 90</text>
+<rect x="571" y="231" width="278" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="710" y="258" font-size="22" fill="#16161D" text-anchor="middle">William T. Young Library</text>
+<rect x="403" y="731" width="188" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="497" y="758" font-size="22" fill="#16161D" text-anchor="middle">Johnson Center</text>
+<circle cx="512" cy="426" r="21" fill="#16161D"/><text x="512" y="434" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="546" cy="250" r="21" fill="#16161D"/><text x="546" y="258" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<circle cx="378" cy="750" r="21" fill="#16161D"/><text x="378" y="758" font-size="22" fill="#fff" text-anchor="middle">3</text>
+<rect x="534" y="349" width="84" height="39" rx="19.5" fill="#16161D"/><text x="576" y="376" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
+<rect x="462" y="637" width="84" height="39" rx="19.5" fill="#16161D"/><text x="504" y="665" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
 </svg>

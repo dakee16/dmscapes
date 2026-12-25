@@ -13,10 +13,14 @@
 <path d="M509 771l0-31 3 0 0-12-7 0-1-8-17 0 0 20 6-1 0 20-4 0 0 4 8-1 0 10 12-1z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M456 715l14 0-3-54-13 1 1 31-6 0 0 13 7-1 0 10z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M426 750l16-18 2 47-18 2-4 6-12 1-13-269 25-1-2-38 6-30" stroke="#fff" stroke-width="13"/><path d="M426 750l16-18 2 47 25-1 1 7 13 0-4-67 5-1 7-17 1-19 5-7 15-9 9-10 7-5 2-4 20-1-6-132 61-3-29 28" stroke="#fff" stroke-width="13"/><path d="M426 750l16-18 2 47 25-1 1 7 13 0-24-518-39 2 4-19" stroke="#fff" stroke-width="13"/><path d="M426 750l16-18 2 47-18 2-4 6-12 1-13-269 25-1-2-38 6-30" stroke="#2449FF" stroke-width="6"/><path d="M426 750l16-18 2 47 25-1 1 7 13 0-4-67 5-1 7-17 1-19 5-7 15-9 9-10 7-5 2-4 20-1-6-132 61-3-29 28" stroke="#2449FF" stroke-width="6"/><path d="M426 750l16-18 2 47 25-1 1 7 13 0-24-518-39 2 4-19" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="277" y="683" width="299" height="34" rx="17" fill="#16161D"/><text x="426" y="708" font-size="22" fill="#FFD83D" text-anchor="middle">Saint John Paul II Hall</text>
-<rect x="450" y="431" width="316" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="460" y="457" font-size="22" fill="#16161D">Bob Thomas Student Union</text><circle cx="426" cy="450" r="21" fill="#16161D"/><text x="426" y="458" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="601" y="519" width="218" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="611" y="545" font-size="22" fill="#16161D">Canizaro Library</text><circle cx="576" cy="538" r="21" fill="#16161D"/><text x="576" y="546" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="448" y="231" width="316" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="459" y="257" font-size="22" fill="#16161D">Tom Golisano Field House</text><circle cx="424" cy="250" r="21" fill="#16161D"/><text x="424" y="258" font-size="22" fill="#fff" text-anchor="middle">3</text>
-<rect x="358" y="502" width="78" height="34" rx="17" fill="#16161D"/><text x="397" y="527" font-size="22" fill="#FFD83D" text-anchor="middle">9 min</text>
-<rect x="438" y="768" width="90" height="34" rx="17" fill="#16161D"/><text x="483" y="792" font-size="22" fill="#FFD83D" text-anchor="middle">12 min</text>
+<rect x="175" y="682" width="259" height="39" rx="19.5" fill="#16161D"/><text x="305" y="709" font-size="22" fill="#FFD83D" text-anchor="middle">Saint John Paul II Hall</text>
+<rect x="91" y="431" width="310" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="246" y="458" font-size="22" fill="#16161D" text-anchor="middle">Bob Thomas Student Union</text>
+<rect x="601" y="519" width="194" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="698" y="546" font-size="22" fill="#16161D" text-anchor="middle">Canizaro Library</text>
+<rect x="448" y="231" width="298" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="597" y="258" font-size="22" fill="#16161D" text-anchor="middle">Tom Golisano Field House</text>
+<circle cx="426" cy="450" r="21" fill="#16161D"/><text x="426" y="458" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="576" cy="538" r="21" fill="#16161D"/><text x="576" y="546" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<circle cx="424" cy="250" r="21" fill="#16161D"/><text x="424" y="258" font-size="22" fill="#fff" text-anchor="middle">3</text>
+<rect x="360" y="597" width="84" height="39" rx="19.5" fill="#16161D"/><text x="402" y="625" font-size="22" fill="#FFD83D" text-anchor="middle">9 min</text>
+<rect x="492" y="626" width="96" height="39" rx="19.5" fill="#16161D"/><text x="540" y="653" font-size="22" fill="#FFD83D" text-anchor="middle">10 min</text>
+<rect x="422" y="476" width="96" height="39" rx="19.5" fill="#16161D"/><text x="470" y="504" font-size="22" fill="#FFD83D" text-anchor="middle">12 min</text>
 </svg>

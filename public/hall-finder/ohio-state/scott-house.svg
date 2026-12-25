@@ -40,10 +40,12 @@
 <path d="M122 566l-4-3-3-3-4-3 2-15 6-2 7-3 12 9-1 8-1 7-14 5z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M499 270l4 1 6-3 2 6-2 3-1 8-2 7 3 22-1 7-26-1 1-11 2-6 3 0 0-3 0-3 3 0 7-2 1-14 0-8 0-3z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M509 314l2 17 5 18 3 5 4 25-4 87-1 9-1 11 8 63-28 31-30 37 4 21 3 0 6 7 2 4 0 4 9 2 0 9-7 5-2 6 2 5 4 3-2 10-2 2 2 23-1 27" stroke="#fff" stroke-width="13"/><path d="M509 314l2 17 5 18 3 5 4 25-3 67-18 3 0 1" stroke="#fff" stroke-width="13"/><path d="M510 269l3-1 0-6 25 1 0-6-6 0" stroke="#fff" stroke-width="13"/><path d="M509 314l2 17 5 18 3 5 4 25-4 87-1 9-1 11 8 63-28 31-30 37 4 21 3 0 6 7 2 4 0 4 9 2 0 9-7 5-2 6 2 5 4 3-2 10-2 2 2 23-1 27" stroke="#2449FF" stroke-width="6"/><path d="M509 314l2 17 5 18 3 5 4 25-3 67-18 3 0 1" stroke="#2449FF" stroke-width="6"/><path d="M510 269l3-1 0-6 25 1 0-6-6 0" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="423" y="234" width="152" height="34" rx="17" fill="#16161D"/><text x="499" y="259" font-size="22" fill="#FFD83D" text-anchor="middle">Scott House</text>
-<rect x="499" y="731" width="205" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="509" y="757" font-size="22" fill="#16161D">Kennedy Commons</text><circle cx="474" cy="750" r="21" fill="#16161D"/><text x="474" y="758" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="526" y="440" width="255" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="536" y="467" font-size="22" fill="#16161D">18th Avenue Library</text><circle cx="501" cy="460" r="21" fill="#16161D"/><text x="501" y="468" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="551" y="231" width="304" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="561" y="257" font-size="22" fill="#16161D">North Recreation Center</text><circle cx="526" cy="250" r="21" fill="#16161D"/><text x="526" y="258" font-size="22" fill="#fff" text-anchor="middle">3</text>
-<rect x="438" y="632" width="90" height="34" rx="17" fill="#16161D"/><text x="482" y="657" font-size="22" fill="#FFD83D" text-anchor="middle">12 min</text>
-<rect x="484" y="362" width="78" height="34" rx="17" fill="#16161D"/><text x="523" y="387" font-size="22" fill="#FFD83D" text-anchor="middle">4 min</text>
+<rect x="350" y="330" width="158" height="39" rx="19.5" fill="#16161D"/><text x="428" y="357" font-size="22" fill="#FFD83D" text-anchor="middle">Scott House</text>
+<rect x="499" y="731" width="227" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="612" y="758" font-size="22" fill="#16161D" text-anchor="middle">Kennedy Commons</text>
+<rect x="526" y="441" width="232" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="642" y="467" font-size="22" fill="#16161D" text-anchor="middle">18th Avenue Library</text>
+<rect x="551" y="231" width="275" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="688" y="258" font-size="22" fill="#16161D" text-anchor="middle">North Recreation Center</text>
+<circle cx="474" cy="750" r="21" fill="#16161D"/><text x="474" y="758" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="501" cy="460" r="21" fill="#16161D"/><text x="501" y="467" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<circle cx="526" cy="250" r="21" fill="#16161D"/><text x="526" y="258" font-size="22" fill="#fff" text-anchor="middle">3</text>
+<rect x="427" y="588" width="96" height="39" rx="19.5" fill="#16161D"/><text x="475" y="616" font-size="22" fill="#FFD83D" text-anchor="middle">12 min</text>
 </svg>

@@ -22,11 +22,14 @@
 <path d="M706 447l-5-3-3 4-15-11 4-5-8-7 3-4-9-7 4-5-5-3-1-8-5-4-6-9 9-11-8-7 5-8 6 5 9-12 4 3 10-12-53-40 9-12 8-7 61 47-1 2 9 7-31 42 38 28 4-6 12 9-13 17-8 9-8-6-8 12-5-3-3 5z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M559 281l14-3 0 3 8-2-2-6 12-3 0-4 12-3 3 14 5 16-4 1 13 56-15 4-2-6-6 1-11-49-11 2-10 5-1-5-3 1-4-16 3 0-1-6z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M594 304l-15 14-84 19-20-34-91 43 7 14-21 9-9 13 33 44" stroke="#fff" stroke-width="13"/><path d="M594 304l-15 14-84 19-20-34-140 69-20 16-15 35 1 27 6 23 12 13-6 8 21 27 9 29 3 12-7 6 4 24 20 72-80 20" stroke="#fff" stroke-width="13"/><path d="M594 304l-15 14 10 40 29 2 30 15 39 86 87-30 37 114-61-6" stroke="#fff" stroke-width="13"/><path d="M594 304l-15 14-84 19-20-34-91 43 7 14-21 9-9 13 33 44" stroke="#2449FF" stroke-width="6"/><path d="M594 304l-15 14-84 19-20-34-140 69-20 16-15 35 1 27 6 23 12 13-6 8 21 27 9 29 3 12-7 6 4 24 20 72-80 20" stroke="#2449FF" stroke-width="6"/><path d="M594 304l-15 14 10 40 29 2 30 15 39 86 87-30 37 114-61-6" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="549" y="238" width="90" height="34" rx="17" fill="#16161D"/><text x="594" y="263" font-size="22" fill="#FFD83D" text-anchor="middle">Stayer</text>
-<rect x="419" y="407" width="218" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="430" y="433" font-size="22" fill="#16161D">Corcoran Commons</text><circle cx="395" cy="426" r="21" fill="#16161D"/><text x="395" y="434" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="275" y="676" width="205" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="285" y="703" font-size="22" fill="#16161D">O'Neill Library</text><circle cx="250" cy="696" r="21" fill="#16161D"/><text x="250" y="704" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="775" y="520" width="329" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="785" y="546" font-size="22" fill="#16161D">Connell Recreation Center</text><circle cx="750" cy="539" r="21" fill="#16161D"/><text x="750" y="547" font-size="22" fill="#fff" text-anchor="middle">3</text>
-<rect x="352" y="343" width="78" height="34" rx="17" fill="#16161D"/><text x="391" y="368" font-size="22" fill="#FFD83D" text-anchor="middle">3 min</text>
-<rect x="274" y="477" width="78" height="34" rx="17" fill="#16161D"/><text x="313" y="502" font-size="22" fill="#FFD83D" text-anchor="middle">7 min</text>
-<rect x="649" y="444" width="78" height="34" rx="17" fill="#16161D"/><text x="687" y="469" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
+<rect x="545" y="237" width="97" height="39" rx="19.5" fill="#16161D"/><text x="594" y="264" font-size="22" fill="#FFD83D" text-anchor="middle">Stayer</text>
+<rect x="419" y="407" width="232" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="535" y="434" font-size="22" fill="#16161D" text-anchor="middle">Corcoran Commons</text>
+<rect x="165" y="720" width="170" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="250" y="747" font-size="22" fill="#16161D" text-anchor="middle">O'Neill Library</text>
+<rect x="429" y="520" width="297" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="577" y="547" font-size="22" fill="#16161D" text-anchor="middle">Connell Recreation Center</text>
+<circle cx="395" cy="426" r="21" fill="#16161D"/><text x="395" y="434" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="250" cy="696" r="21" fill="#16161D"/><text x="250" y="703" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<circle cx="750" cy="539" r="21" fill="#16161D"/><text x="750" y="547" font-size="22" fill="#fff" text-anchor="middle">3</text>
+<rect x="349" y="341" width="84" height="39" rx="19.5" fill="#16161D"/><text x="391" y="368" font-size="22" fill="#FFD83D" text-anchor="middle">3 min</text>
+<rect x="265" y="454" width="84" height="39" rx="19.5" fill="#16161D"/><text x="307" y="481" font-size="22" fill="#FFD83D" text-anchor="middle">7 min</text>
+<rect x="711" y="419" width="84" height="39" rx="19.5" fill="#16161D"/><text x="753" y="446" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
 </svg>

@@ -52,10 +52,14 @@
 <path d="M593 638l32-8 9 35-11 3-6-24 1 13-8 2-3-12-10 3-4-12z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M236 457l11 0 17-1 0 3 0 3 0 4-28 1 0-4 0-6z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M250 462l-4-6 0-9 50-2 1 18 19 16-9 1 0 4-6 5 4 97-7 16" stroke="#fff" stroke-width="13"/><path d="M250 462l-4-6 0-9 80-4 17-18 10-6 0-3 4 0 19-15 4 1-1-49 13-11 44 5 9 22" stroke="#fff" stroke-width="13"/><path d="M250 462l-4-6 0-9 50-2 1 18 19 16 15-1 0 5 33-1 20 21 0 13 13 0 6-3 90 60 0 4 40-3 1 13 71 3 12 6 10 9 7-3 6 13 56-7 20 3 23-6 11 26" stroke="#fff" stroke-width="13"/><path d="M250 462l-4-6 0-9 50-2 1 18 19 16-9 1 0 4-6 5 4 97-7 16" stroke="#2449FF" stroke-width="6"/><path d="M250 462l-4-6 0-9 80-4 17-18 10-6 0-3 4 0 19-15 4 1-1-49 13-11 44 5 9 22" stroke="#2449FF" stroke-width="6"/><path d="M250 462l-4-6 0-9 50-2 1 18 19 16 15-1 0 5 33-1 20 21 0 13 13 0 6-3 90 60 0 4 40-3 1 13 71 3 12 6 10 9 7-3 6 13 56-7 20 3 23-6 11 26" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="193" y="395" width="115" height="34" rx="17" fill="#16161D"/><text x="250" y="420" font-size="22" fill="#FFD83D" text-anchor="middle">Streeter</text>
-<rect x="322" y="584" width="279" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="332" y="610" font-size="22" fill="#16161D">Class of 1953 Commons</text><circle cx="297" cy="603" r="21" fill="#16161D"/><text x="297" y="611" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="469" y="349" width="181" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="480" y="376" font-size="22" fill="#16161D">Berry Library</text><circle cx="445" cy="369" r="21" fill="#16161D"/><text x="445" y="377" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="775" y="612" width="218" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="785" y="639" font-size="22" fill="#16161D">Alumni Gymnasium</text><circle cx="750" cy="631" r="21" fill="#16161D"/><text x="750" y="640" font-size="22" fill="#fff" text-anchor="middle">3</text>
-<rect x="269" y="463" width="78" height="34" rx="17" fill="#16161D"/><text x="307" y="488" font-size="22" fill="#FFD83D" text-anchor="middle">4 min</text>
-<rect x="337" y="384" width="78" height="34" rx="17" fill="#16161D"/><text x="376" y="409" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
+<rect x="194" y="394" width="112" height="39" rx="19.5" fill="#16161D"/><text x="250" y="421" font-size="22" fill="#FFD83D" text-anchor="middle">Streeter</text>
+<rect x="160" y="627" width="275" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="297" y="654" font-size="22" fill="#16161D" text-anchor="middle">Class of 1953 Commons</text>
+<rect x="469" y="350" width="159" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="549" y="376" font-size="22" fill="#16161D" text-anchor="middle">Berry Library</text>
+<rect x="636" y="656" width="227" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="750" y="683" font-size="22" fill="#16161D" text-anchor="middle">Alumni Gymnasium</text>
+<circle cx="297" cy="603" r="21" fill="#16161D"/><text x="297" y="611" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="445" cy="369" r="21" fill="#16161D"/><text x="445" y="376" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<circle cx="750" cy="631" r="21" fill="#16161D"/><text x="750" y="639" font-size="22" fill="#fff" text-anchor="middle">3</text>
+<rect x="259" y="482" width="84" height="39" rx="19.5" fill="#16161D"/><text x="301" y="509" font-size="22" fill="#FFD83D" text-anchor="middle">4 min</text>
+<rect x="334" y="382" width="84" height="39" rx="19.5" fill="#16161D"/><text x="376" y="409" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
+<rect x="485" y="555" width="96" height="39" rx="19.5" fill="#16161D"/><text x="533" y="582" font-size="22" fill="#FFD83D" text-anchor="middle">10 min</text>
 </svg>

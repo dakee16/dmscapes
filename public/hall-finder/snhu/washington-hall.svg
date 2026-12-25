@@ -14,11 +14,14 @@
 <path d="M970 430l0 46-14 1 0 14 16 0 0 45 24 0-4-105-22-1z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M527 221l9 24-80 34-10-24 81-34z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M491 250l8 25 106 89-14 48 101 55-28 68 11 23-12 22 37 19" stroke="#fff" stroke-width="13"/><path d="M491 250l8 25 106 89-22 86 5 3 18 115 50 25-2 10 17 10 20 21 5 17-16 27-1 13" stroke="#fff" stroke-width="13"/><path d="M491 250l8 25-29 13-21 4-24-3-4-12-32 12-21 33-93 83-46 55-37 19-68 88 9 17-5 9-4 29 6 35 38 30 20 38 55 55 30-29" stroke="#fff" stroke-width="13"/><path d="M491 250l8 25 106 89-14 48 101 55-28 68 11 23-12 22 37 19" stroke="#2449FF" stroke-width="6"/><path d="M491 250l8 25 106 89-22 86 5 3 18 115 50 25-2 10 17 10 20 21 5 17-16 27-1 13" stroke="#2449FF" stroke-width="6"/><path d="M491 250l8 25-29 13-21 4-24-3-4-12-32 12-21 33-93 83-46 55-37 19-68 88 9 17-5 9-4 29 6 35 38 30 20 38 55 55 30-29" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="391" y="183" width="201" height="34" rx="17" fill="#16161D"/><text x="491" y="208" font-size="22" fill="#FFD83D" text-anchor="middle">Washington Hall</text>
-<rect x="752" y="564" width="181" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="762" y="590" font-size="22" fill="#16161D">Dining Center</text><circle cx="727" cy="583" r="21" fill="#16161D"/><text x="727" y="591" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="704" y="673" width="513" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="714" y="699" font-size="22" fill="#16161D">Edward S. Wolak Library Learning Commons</text><circle cx="679" cy="692" r="21" fill="#16161D"/><text x="679" y="700" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="297" y="731" width="218" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="308" y="757" font-size="22" fill="#16161D">Athletic Complex</text><circle cx="273" cy="750" r="21" fill="#16161D"/><text x="273" y="758" font-size="22" fill="#fff" text-anchor="middle">3</text>
-<rect x="625" y="518" width="78" height="34" rx="17" fill="#16161D"/><text x="664" y="543" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
-<rect x="615" y="586" width="78" height="34" rx="17" fill="#16161D"/><text x="654" y="611" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
-<rect x="94" y="567" width="78" height="34" rx="17" fill="#16161D"/><text x="133" y="592" font-size="22" fill="#FFD83D" text-anchor="middle">8 min</text>
+<rect x="390" y="182" width="202" height="39" rx="19.5" fill="#16161D"/><text x="491" y="209" font-size="22" fill="#FFD83D" text-anchor="middle">Washington Hall</text>
+<rect x="752" y="564" width="165" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="834" y="591" font-size="22" fill="#16161D" text-anchor="middle">Dining Center</text>
+<rect x="376" y="661" width="279" height="63" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="515" y="687" font-size="22" fill="#16161D" text-anchor="middle">Edward S. Wolak Library</text><text x="515" y="713" font-size="22" fill="#16161D" text-anchor="middle">Learning Commons</text>
+<rect x="297" y="731" width="200" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="398" y="758" font-size="22" fill="#16161D" text-anchor="middle">Athletic Complex</text>
+<circle cx="727" cy="583" r="21" fill="#16161D"/><text x="727" y="591" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="679" cy="692" r="21" fill="#16161D"/><text x="679" y="700" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<circle cx="273" cy="750" r="21" fill="#16161D"/><text x="273" y="758" font-size="22" fill="#fff" text-anchor="middle">3</text>
+<rect x="610" y="426" width="84" height="39" rx="19.5" fill="#16161D"/><text x="652" y="453" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
+<rect x="557" y="503" width="84" height="39" rx="19.5" fill="#16161D"/><text x="599" y="530" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
+<rect x="105" y="518" width="84" height="39" rx="19.5" fill="#16161D"/><text x="147" y="545" font-size="22" fill="#FFD83D" text-anchor="middle">8 min</text>
 </svg>

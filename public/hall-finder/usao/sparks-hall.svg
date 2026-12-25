@@ -13,9 +13,11 @@
 <path d="M703 631l0 19 0 3 0 13 22 1 0-18 3 0 25 0-1-19-49 1z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M355 237l0 26 75 1-1-9 11 0 0 15-6-1 1 21 28-1 1-21-7 0 0-37 7 0 0-18-29 0 0 19 6 0 0 12-12 0 0-6-74-1z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M419 250l8 37 38 22 36-32 38-16 42-7 69 1 1 219 20 16 53 2 0 16 22-9" stroke="#fff" stroke-width="13"/><path d="M419 250l8 37 38 22-41 74-28 89 0 52 13 55 26 62 35 43 31 18 29 12 80 9 2 103-360 0 3-76" stroke="#fff" stroke-width="13"/><path d="M419 250l8 37 38 22 36-32 38-16 42-7 69 1 1 219 20 16 53 2 0 16 22-9" stroke="#2449FF" stroke-width="6"/><path d="M419 250l8 37 38 22-41 74-28 89 0 52 13 55 26 62 35 43 31 18 29 12 80 9 2 103-360 0 3-76" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="344" y="184" width="152" height="34" rx="17" fill="#16161D"/><text x="420" y="209" font-size="22" fill="#FFD83D" text-anchor="middle">Sparks Hall</text>
-<rect x="770" y="480" width="168" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="780" y="507" font-size="22" fill="#16161D">Nash Library</text><circle cx="745" cy="499" r="21" fill="#16161D"/><text x="745" y="508" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="279" y="730" width="242" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="289" y="757" font-size="22" fill="#16161D">Original Gymnasium</text><circle cx="255" cy="749" r="21" fill="#16161D"/><text x="255" y="757" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="612" y="457" width="78" height="34" rx="17" fill="#16161D"/><text x="651" y="482" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
-<rect x="462" y="685" width="78" height="34" rx="17" fill="#16161D"/><text x="501" y="710" font-size="22" fill="#FFD83D" text-anchor="middle">9 min</text>
+<rect x="345" y="183" width="149" height="39" rx="19.5" fill="#16161D"/><text x="420" y="210" font-size="22" fill="#FFD83D" text-anchor="middle">Sparks Hall</text>
+<rect x="770" y="480" width="155" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="848" y="507" font-size="22" fill="#16161D" text-anchor="middle">Nash Library</text>
+<rect x="279" y="730" width="236" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="397" y="757" font-size="22" fill="#16161D" text-anchor="middle">Original Gymnasium</text>
+<circle cx="745" cy="499" r="21" fill="#16161D"/><text x="745" y="507" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="255" cy="749" r="21" fill="#16161D"/><text x="255" y="757" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<rect x="608" y="309" width="84" height="39" rx="19.5" fill="#16161D"/><text x="650" y="336" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
+<rect x="569" y="761" width="84" height="39" rx="19.5" fill="#16161D"/><text x="611" y="789" font-size="22" fill="#FFD83D" text-anchor="middle">9 min</text>
 </svg>

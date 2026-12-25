@@ -10,9 +10,11 @@
 <path fill="#fff" stroke="#16161D" stroke-width="2.5" d="M319 221l4 20-11 2 5 27 10-2 3 20 30-5 28-4-11-68-58 10zm295 151l-2-9-2-16 6-1-2-7 56-10 1 8 8-2 1 6 6-2 4 23-5 1 1 6-8 2 1 6-56 11-1-6-6 1-2-11z"/>
 <path d="M273 511l-8-19 38-17-9-27-11 3-3-9 10-4-11-31-30 11-10-22 39-15 4 8 8-2 5 10 10-3 10 27 7-1 7 18-6 3 12 29-17 7 4 8-13 5 2 5-38 16z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M437 750l50-8-32-189-24-19-62-7-18-62-33-75 7-19-9-68 8-11 36-3-9-39" stroke="#fff" stroke-width="13"/><path d="M437 750l50-8-13-73 39-43 0-8 7-2 36-39-3-16 12-11 8-34 9-18 36-35 34-24-4-7 9-5 1-22 23-20 0-11-33-16" stroke="#fff" stroke-width="13"/><path d="M437 750l50-8-32-189-24-19-62-7-18-62-33-75 7-19-9-68 8-11 36-3-9-39" stroke="#2449FF" stroke-width="6"/><path d="M437 750l50-8-13-73 39-43 0-8 7-2 36-39-3-16 12-11 8-34 9-18 36-35 34-24-4-7 9-5 1-22 23-20 0-11-33-16" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="330" y="683" width="213" height="34" rx="17" fill="#16161D"/><text x="437" y="708" font-size="22" fill="#FFD83D" text-anchor="middle">Joan of Arc Hall</text>
-<rect x="376" y="231" width="193" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="386" y="257" font-size="22" fill="#16161D">Geisel Library</text><circle cx="351" cy="250" r="21" fill="#16161D"/><text x="351" y="258" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="673" y="339" width="292" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="684" y="365" font-size="22" fill="#16161D">Stoutenburgh Gymnasium</text><circle cx="649" cy="358" r="21" fill="#16161D"/><text x="649" y="366" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="286" y="354" width="78" height="34" rx="17" fill="#16161D"/><text x="325" y="379" font-size="22" fill="#FFD83D" text-anchor="middle">6 min</text>
-<rect x="579" y="446" width="78" height="34" rx="17" fill="#16161D"/><text x="618" y="471" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
+<rect x="339" y="779" width="197" height="39" rx="19.5" fill="#16161D"/><text x="437" y="807" font-size="22" fill="#FFD83D" text-anchor="middle">Joan of Arc Hall</text>
+<rect x="376" y="231" width="167" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="459" y="258" font-size="22" fill="#16161D" text-anchor="middle">Geisel Library</text>
+<rect x="327" y="339" width="297" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="476" y="366" font-size="22" fill="#16161D" text-anchor="middle">Stoutenburgh Gymnasium</text>
+<circle cx="351" cy="250" r="21" fill="#16161D"/><text x="351" y="258" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="649" cy="358" r="21" fill="#16161D"/><text x="649" y="366" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<rect x="309" y="445" width="84" height="39" rx="19.5" fill="#16161D"/><text x="351" y="472" font-size="22" fill="#FFD83D" text-anchor="middle">6 min</text>
+<rect x="536" y="488" width="84" height="39" rx="19.5" fill="#16161D"/><text x="578" y="515" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
 </svg>

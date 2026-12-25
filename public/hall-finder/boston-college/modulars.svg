@@ -22,10 +22,14 @@
 <path d="M706 386l-5-3-3 5-15-11 4-6-8-6 3-5-9-6 4-6-5-3-1-7-5-5-6-8 9-12-8-6 5-8 6 4 9-11 4 3 10-13-53-39 9-13 8-6 61 46-1 2 9 7-31 42 38 28 4-6 12 9-13 17-8 9-8-6-8 12-5-3-3 5z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M543 385l22-5 3 11-22 5-3-11z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M556 388l-38 74-152 35-3-14-13 2-16-44-27-29-7-37 7 3 20-3 34-53 33 44" stroke="#fff" stroke-width="13"/><path d="M556 388l-38 74-152 35 4 16-11 3 21 83-97 24" stroke="#fff" stroke-width="13"/><path d="M556 388l-38 74-9 3 5 26 14 15 21 89 7 3 14-2 4 14 99-20 11 0-3 11 116-71 27-11-13-34-61-6" stroke="#fff" stroke-width="13"/><path d="M556 388l-38 74-152 35-3-14-13 2-16-44-27-29-7-37 7 3 20-3 34-53 33 44" stroke="#2449FF" stroke-width="6"/><path d="M556 388l-38 74-152 35 4 16-11 3 21 83-97 24" stroke="#2449FF" stroke-width="6"/><path d="M556 388l-38 74-9 3 5 26 14 15 21 89 7 3 14-2 4 14 99-20 11 0-3 11 116-71 27-11-13-34-61-6" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="498" y="321" width="115" height="34" rx="17" fill="#16161D"/><text x="556" y="346" font-size="22" fill="#FFD83D" text-anchor="middle">Modulars</text>
-<rect x="153" y="346" width="218" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="163" y="372" font-size="22" fill="#16161D">Corcoran Commons</text><circle cx="395" cy="365" r="21" fill="#16161D"/><text x="395" y="373" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="275" y="616" width="205" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="285" y="642" font-size="22" fill="#16161D">O'Neill Library</text><circle cx="250" cy="635" r="21" fill="#16161D"/><text x="250" y="643" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="775" y="459" width="329" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="785" y="486" font-size="22" fill="#16161D">Connell Recreation Center</text><circle cx="750" cy="478" r="21" fill="#16161D"/><text x="750" y="486" font-size="22" fill="#fff" text-anchor="middle">3</text>
-<rect x="320" y="499" width="78" height="34" rx="17" fill="#16161D"/><text x="359" y="524" font-size="22" fill="#FFD83D" text-anchor="middle">4 min</text>
-<rect x="634" y="573" width="78" height="34" rx="17" fill="#16161D"/><text x="673" y="598" font-size="22" fill="#FFD83D" text-anchor="middle">6 min</text>
+<rect x="492" y="320" width="127" height="39" rx="19.5" fill="#16161D"/><text x="556" y="347" font-size="22" fill="#FFD83D" text-anchor="middle">Modulars</text>
+<rect x="279" y="390" width="232" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="395" y="417" font-size="22" fill="#16161D" text-anchor="middle">Corcoran Commons</text>
+<rect x="165" y="659" width="170" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="250" y="686" font-size="22" fill="#16161D" text-anchor="middle">O'Neill Library</text>
+<rect x="602" y="416" width="297" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="750" y="443" font-size="22" fill="#16161D" text-anchor="middle">Connell Recreation Center</text>
+<circle cx="395" cy="365" r="21" fill="#16161D"/><text x="395" y="373" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="250" cy="635" r="21" fill="#16161D"/><text x="250" y="643" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<circle cx="750" cy="478" r="21" fill="#16161D"/><text x="750" y="486" font-size="22" fill="#fff" text-anchor="middle">3</text>
+<rect x="300" y="443" width="84" height="39" rx="19.5" fill="#16161D"/><text x="342" y="471" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
+<rect x="317" y="497" width="84" height="39" rx="19.5" fill="#16161D"/><text x="359" y="524" font-size="22" fill="#FFD83D" text-anchor="middle">4 min</text>
+<rect x="642" y="571" width="84" height="39" rx="19.5" fill="#16161D"/><text x="684" y="598" font-size="22" fill="#FFD83D" text-anchor="middle">6 min</text>
 </svg>

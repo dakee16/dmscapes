@@ -11,8 +11,11 @@
 <path d="M427 337l-15 0 0 17 0 6-9 2 0 5-1 4 1 6 9 0 0 9 6 0 9 0 0-9 4 0 3 0 15 0 1 4 6 0 2-2 14-2 5 0 2 0 0 9 6 0 9 0 0-10 13 0 0-4 2-4-2-6-8 0-5 0 0-3 0-15-15 0 0 18-6 0-4 0 0-14-9 0-12-1 0-6-17 0 0 7 2 12-6 0 0-23z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M392 212l2 6 5 15 6 12 4 13-5 2-3 3-6 0-3-11-20 5-4 2-4 1-4 2-17 5-2 1 1 3 3 9-4 2-3 3-6 0-4-12-3-5-3-9-6-20 4-2 4-2 6-1 6 18 4 1 15-5 4-2 8-3 15-5 4-1-7-20 4-2 4-2 5-1z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M341 268l4 3 19-5 4 1 20 55 9 113 49 118 2 25 7 29 10 3-6 22 78 71 8 55 12 19 37 8 45 25 12-20 0-10" stroke="#fff" stroke-width="13"/><path d="M341 268l4 3 19-5 4 1 23 66 7 120-4 47-9 35-40 18-2 25 25 4 39 26 2 4-22 36" stroke="#fff" stroke-width="13"/><path d="M341 268l4 3 19-5 4 1 20 55 9 113 49 118 2 25 7 29 10 3-6 22 78 71 8 55 12 19 37 8 45 25 12-20 0-10" stroke="#2449FF" stroke-width="6"/><path d="M341 268l4 3 19-5 4 1 23 66 7 120-4 47-9 35-40 18-2 25 25 4 39 26 2 4-22 36" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="299" y="183" width="127" height="34" rx="17" fill="#16161D"/><text x="363" y="208" font-size="22" fill="#FFD83D" text-anchor="middle">Mayo Hall</text>
-<rect x="662" y="731" width="107" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="672" y="757" font-size="22" fill="#16161D">Library</text><circle cx="637" cy="750" r="21" fill="#16161D"/><text x="637" y="758" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="412" y="629" width="218" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="422" y="655" font-size="22" fill="#16161D">IM Sports Circle</text><circle cx="387" cy="648" r="21" fill="#16161D"/><text x="387" y="656" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="307" y="536" width="78" height="34" rx="17" fill="#16161D"/><text x="345" y="561" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
+<rect x="297" y="182" width="132" height="39" rx="19.5" fill="#16161D"/><text x="363" y="209" font-size="22" fill="#FFD83D" text-anchor="middle">Mayo Hall</text>
+<rect x="662" y="731" width="95" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="709" y="758" font-size="22" fill="#16161D" text-anchor="middle">Library</text>
+<rect x="174" y="629" width="188" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="268" y="656" font-size="22" fill="#16161D" text-anchor="middle">IM Sports Circle</text>
+<circle cx="637" cy="750" r="21" fill="#16161D"/><text x="637" y="758" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="387" cy="648" r="21" fill="#16161D"/><text x="387" y="656" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<rect x="426" y="621" width="84" height="39" rx="19.5" fill="#16161D"/><text x="468" y="648" font-size="22" fill="#FFD83D" text-anchor="middle">8 min</text>
+<rect x="346" y="504" width="84" height="39" rx="19.5" fill="#16161D"/><text x="388" y="531" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
 </svg>

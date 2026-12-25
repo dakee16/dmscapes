@@ -22,8 +22,10 @@
 <path d="M470 488l-22-3 1-4 22 4-1 3z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M526 756l-7-6 6-6 7 7-2 2-3-3 2 4-3 2z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M525 750l-6-5 16-14 8-3 10-3 1 8" stroke="#fff" stroke-width="13"/><path d="M525 750l-6-5 13-12 10-5 7-2 8-1 12 2 2-5 4-6-5-8 0-6 2-6-6-3-6-6 5-7 1-5 2-20-28-74-3-4-6-15 2-2-13-30-3-12 0-6-9-25-3-2-25-7 1-8-65-12-11-4-5-7-4-9-3-30 0-9 3-6-5-2-2-3 2-9-45-9-4-3-2-5 12-123 2-7 7-2 49 12 36 1 0 7" stroke="#fff" stroke-width="13"/><path d="M525 750l-6-5 16-14 8-3 10-3 1 8" stroke="#2449FF" stroke-width="6"/><path d="M525 750l-6-5 13-12 10-5 7-2 8-1 12 2 2-5 4-6-5-8 0-6 2-6-6-3-6-6 5-7 1-5 2-20-28-74-3-4-6-15 2-2-13-30-3-12 0-6-9-25-3-2-25-7 1-8-65-12-11-4-5-7-4-9-3-30 0-9 3-6-5-2-2-3 2-9-45-9-4-3-2-5 12-123 2-7 7-2 49 12 36 1 0 7" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="431" y="683" width="188" height="34" rx="17" fill="#16161D"/><text x="525" y="708" font-size="22" fill="#FFD83D" text-anchor="middle">Longwood House</text>
-<rect x="579" y="715" width="316" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="589" y="741" font-size="22" fill="#16161D">Wheelock College Library</text><circle cx="554" cy="734" r="21" fill="#16161D"/><text x="554" y="742" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="470" y="231" width="230" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="480" y="257" font-size="22" fill="#16161D">DeWolfe Boathouse</text><circle cx="446" cy="250" r="21" fill="#16161D"/><text x="446" y="258" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="371" y="441" width="90" height="34" rx="17" fill="#16161D"/><text x="416" y="466" font-size="22" fill="#FFD83D" text-anchor="middle">24 min</text>
+<rect x="418" y="779" width="214" height="39" rx="19.5" fill="#16161D"/><text x="525" y="807" font-size="22" fill="#FFD83D" text-anchor="middle">Longwood House</text>
+<rect x="579" y="715" width="290" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="724" y="742" font-size="22" fill="#16161D" text-anchor="middle">Wheelock College Library</text>
+<rect x="470" y="231" width="228" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="584" y="258" font-size="22" fill="#16161D" text-anchor="middle">DeWolfe Boathouse</text>
+<circle cx="554" cy="734" r="21" fill="#16161D"/><text x="554" y="742" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="446" cy="250" r="21" fill="#16161D"/><text x="446" y="258" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<rect x="347" y="409" width="96" height="39" rx="19.5" fill="#16161D"/><text x="395" y="436" font-size="22" fill="#FFD83D" text-anchor="middle">24 min</text>
 </svg>

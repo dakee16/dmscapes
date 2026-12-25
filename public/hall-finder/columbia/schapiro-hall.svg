@@ -21,7 +21,8 @@
 <path d="M441 722l-53-30 24-42 41 23 24-42 5 2 6 4-6 12-2 2-5 9-28 51-6 11z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M394 391l-12-7-11-6-4 8-36-19 5-8 8-15 12 7 9-18 24 13-10 19 23 12-5 8-3 6z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M366 363l-72 2-5 9 205 115 2-5 105 53-10 22 66 35-4 7" stroke="#fff" stroke-width="13"/><path d="M366 363l-72 2-5 9 205 115 2-5 105 53-10 22 66 35-4 7" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="278" y="296" width="176" height="34" rx="17" fill="#16161D"/><text x="366" y="321" font-size="22" fill="#FFD83D" text-anchor="middle">Schapiro Hall</text>
-<rect x="658" y="618" width="193" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="669" y="644" font-size="22" fill="#16161D">Butler Library</text><circle cx="634" cy="637" r="21" fill="#16161D"/><text x="634" y="645" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="563" y="520" width="78" height="34" rx="17" fill="#16161D"/><text x="601" y="545" font-size="22" fill="#FFD83D" text-anchor="middle">4 min</text>
+<rect x="281" y="295" width="170" height="39" rx="19.5" fill="#16161D"/><text x="366" y="322" font-size="22" fill="#FFD83D" text-anchor="middle">Schapiro Hall</text>
+<rect x="658" y="618" width="165" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="741" y="645" font-size="22" fill="#16161D" text-anchor="middle">Butler Library</text>
+<circle cx="634" cy="637" r="21" fill="#16161D"/><text x="634" y="645" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<rect x="454" y="465" width="84" height="39" rx="19.5" fill="#16161D"/><text x="496" y="492" font-size="22" fill="#FFD83D" text-anchor="middle">4 min</text>
 </svg>
