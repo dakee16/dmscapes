@@ -10,8 +10,8 @@ export interface HeadlineLine {
 }
 
 /**
- * The two-voice headline: sans display lines and Fraunces italic lines,
- * each in its own mask so the motion system can raise it into view.
+ * The two-voice headline: sans display lines and Fraunces italic lines.
+ * It rises and sharpens into view as one piece.
  * `load` plays the reveal on first paint (heroes); otherwise it plays when
  * the headline scrolls into view.
  */
@@ -42,7 +42,7 @@ export default function Headline({
         // engines ("Plan your dorm in…", not "dormin"); lines are blocks or flex items, so it never shows.
         <Fragment key={i}>
           {i > 0 && " "}
-          <span className={`ds-line ${line.className ?? ""}`} style={{ "--l": i } as React.CSSProperties}>
+          <span className={`ds-line ${line.className ?? ""}`}>
             <span
               className={[
                 line.serif && Tag === "h1" ? "ds-serif ds-serif--blue" : "ds-display",

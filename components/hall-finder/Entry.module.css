@@ -117,7 +117,8 @@
 }
 .homeCopy { flex: 1 1 460px; max-width: 580px; min-width: 0; }
 .homeH { margin: 18px 0 0; line-height: 0.95; }
-.homeH :global(.ds-display) { display: block; font-size: clamp(56px, 6.4vw, 92px); font-weight: 850; font-stretch: 88%; letter-spacing: -0.04em; }
+.homeH:global(.ds-h) { font-size: clamp(56px, 6.4vw, 92px); }
+.homeH :global(.ds-display) { display: block; font-weight: 850; font-stretch: 88%; letter-spacing: -0.04em; }
 .homeH :global(.ds-serif) { display: block; font-size: clamp(52px, 6vw, 86px); }
 .homeLede { margin: 26px 0 0; max-width: 520px; font-size: 20px; line-height: 1.55; color: var(--ds-body); }
 .steps {
@@ -158,7 +159,8 @@
   .homeInner { display: block; }
   .homeMap { display: none; }
   .homeH { margin-top: 12px; line-height: 1; }
-  .homeH :global(.ds-display) { font-size: 52px; text-shadow: var(--ds-riso-sm); }
+  .homeH:global(.ds-h) { font-size: 52px; }
+  .homeH :global(.ds-display) { text-shadow: var(--ds-riso-sm); }
   .homeH :global(.ds-serif) { font-size: 46px; }
   .homeLede { margin-top: 16px; font-size: 17px; }
   .homeMapPhone { display: block; margin-top: 22px; }
@@ -210,7 +212,8 @@
 .bandCopy { flex: 1 1 420px; min-width: 0; }
 .band .bandEyebrow { color: var(--ds-yellow); }
 .bandH { margin: 14px 0 0; line-height: 1; }
-.bandH :global(.ds-display) { display: block; font-size: clamp(40px, 4vw, 58px); font-weight: 850; font-stretch: 88%; letter-spacing: -0.04em; color: var(--ds-paper); }
+.bandH:global(.ds-h) { font-size: clamp(40px, 4vw, 58px); }
+.bandH :global(.ds-display) { display: block; font-weight: 850; font-stretch: 88%; letter-spacing: -0.04em; color: var(--ds-paper); }
 .bandH :global(.ds-serif) { display: block; font-size: clamp(38px, 3.8vw, 54px); color: #8ea2ff; }
 .bandLede { margin: 18px 0 0; max-width: 500px; font-size: 18px; line-height: 1.55; color: #d6d5de; }
 .facts { margin: 18px 0 0; padding: 0; max-width: 500px; list-style: none; border-bottom: 1.5px solid rgba(244, 243, 238, 0.16); }
@@ -328,7 +331,8 @@
 .hallInner { max-width: 1296px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: stretch; gap: 48px; }
 .hallCopy { flex: 1 1 440px; max-width: 560px; min-width: 0; display: flex; flex-direction: column; }
 .hallH { margin: 14px 0 0; line-height: 1; }
-.hallH :global(.ds-display) { font-size: clamp(44px, 4.4vw, 60px); font-weight: 850; font-stretch: 88%; letter-spacing: -0.04em; }
+.hallH:global(.ds-h) { font-size: clamp(44px, 4.4vw, 60px); }
+.hallH :global(.ds-display) { font-weight: 850; font-stretch: 88%; letter-spacing: -0.04em; }
 .hallH :global(.ds-serif) { display: block; font-size: clamp(42px, 4.1vw, 56px); }
 .hallList { margin: 26px 0 0; padding: 0; list-style: none; border-bottom: 1.5px solid rgba(22, 22, 29, 0.1); }
 .hallList li { display: flex; align-items: center; gap: 14px; padding: 16px 0; border-top: 1.5px solid rgba(22, 22, 29, 0.1); }

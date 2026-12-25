@@ -1,6 +1,6 @@
 /* /thank-you: short hero with a check badge, then share + feedback cards */
 
-.hero :global(.ds-h1 .ds-display) { font-size: clamp(46px, 5.6vw, 84px); line-height: 0.96; }
+.hero :global(.ds-h1) { font-size: clamp(46px, 5.6vw, 84px); line-height: 0.96; }
 .hero :global(.ds-h1 .ds-serif) { font-size: clamp(50px, 6vw, 92px); line-height: 1.04; }
 
 .badgeWrap {

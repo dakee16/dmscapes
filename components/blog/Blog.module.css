@@ -11,12 +11,9 @@
   align-items: start;
 }
 .eyebrow { margin-bottom: 18px; }
-.title :global(.ds-display),
-.title :global(.ds-serif) {
-  font-size: clamp(56px, 7.8vw, 112px);
-}
-.title :global(.ds-display) { line-height: 0.95; letter-spacing: -0.045em; }
-.title :global(.ds-serif) { line-height: 1.05; }
+.title:global(.ds-h) { font-size: clamp(56px, 7.8vw, 112px); line-height: 0.95; }
+.title :global(.ds-display) { letter-spacing: -0.045em; }
+.title :global(.ds-serif) { font-size: inherit; line-height: 1.05; }
 .heroAside { padding-top: 36px; }
 .heroAside :global(.ds-lede) { font-size: clamp(17px, 1.35vw, 19px); }
 .motto {

@@ -1,6 +1,6 @@
 /* Pricing (design-handoff/designs/site/Pricing.dc.html) */
 
-.hero :global(.ds-h1 .ds-display) { font-size: clamp(56px, 7vw, 104px); }
+.hero :global(.ds-h1) { font-size: clamp(56px, 7vw, 104px); }
 .hero :global(.ds-h1 .ds-serif) { font-size: clamp(40px, 4.6vw, 66px); line-height: 1.04; }
 
 /* ---------- Hero ruler ---------- */

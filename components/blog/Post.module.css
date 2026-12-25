@@ -49,13 +49,14 @@
 .crumbs a:hover { color: var(--ds-blue); text-decoration: underline; }
 .crumbs li:last-child a { color: var(--ds-blue); }
 .title { margin-top: 22px; }
-.title :global(.ds-display) { line-height: 0.95; font-stretch: 86%; letter-spacing: -0.045em; }
+.title:global(.ds-h) { line-height: 0.95; }
+.title :global(.ds-display) { font-stretch: 86%; letter-spacing: -0.045em; }
 .title :global(.ds-serif) { line-height: 1.08; }
-.titleL :global(.ds-display) { font-size: clamp(46px, 6.7vw, 96px); }
+.titleL:global(.ds-h) { font-size: clamp(46px, 6.7vw, 96px); }
 .titleL :global(.ds-serif) { font-size: clamp(42px, 5.85vw, 84px); }
-.titleM :global(.ds-display) { font-size: clamp(42px, 5.4vw, 78px); }
+.titleM:global(.ds-h) { font-size: clamp(42px, 5.4vw, 78px); }
 .titleM :global(.ds-serif) { font-size: clamp(38px, 4.8vw, 70px); }
-.titleS :global(.ds-display) { font-size: clamp(38px, 4.6vw, 66px); }
+.titleS:global(.ds-h) { font-size: clamp(38px, 4.6vw, 66px); }
 .titleS :global(.ds-serif) { font-size: clamp(36px, 4.2vw, 60px); }
 
 .byline {
@@ -502,7 +503,8 @@ li[data-state="on"] .clNum { background: var(--ds-blue); border-color: var(--ds-
   gap: 16px 32px;
   margin-bottom: 32px;
 }
-.moreHead :global(.ds-display) { font-size: clamp(36px, 3.4vw, 50px); line-height: 1; font-weight: 900; }
+.moreHead :global(.ds-h) { font-size: clamp(36px, 3.4vw, 50px); line-height: 1; }
+.moreHead :global(.ds-display) { font-weight: 900; }
 .moreHead :global(.ds-serif) { font-size: clamp(36px, 3.4vw, 50px); line-height: 1; }
 .moreAll {
   display: inline-flex;

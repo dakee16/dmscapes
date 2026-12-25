@@ -1,7 +1,7 @@
 /* College page (design-handoff/designs/site/College.dc.html) */
 
 /* 13vw floor: the longest one-word names (13 letters) still fit a 360px phone */
-.hero :global(.ds-h1 .ds-display) { font-size: clamp(min(56px, 13vw), 7vw, 104px); }
+.hero :global(.ds-h1) { font-size: clamp(min(56px, 13vw), 7vw, 104px); }
 .hero :global(.ds-h1 .ds-serif) { font-size: clamp(36px, 3.6vw, 52px); }
 
 /* ---------- One-scale wall (hero visual) ---------- */

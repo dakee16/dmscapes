@@ -1,12 +1,8 @@
 /* Contact (design-handoff/designs/site/Contact.dc.html): the form is a postcard */
 
 /* ---------- Hero ---------- */
-.hero :global(.ds-h1 .ds-display) {
-  font-size: clamp(64px, 8.3vw, 120px);
-  line-height: 0.9;
-  font-stretch: 86%;
-  letter-spacing: -0.045em;
-}
+.hero :global(.ds-h1) { font-size: clamp(64px, 8.3vw, 120px); line-height: 0.9; }
+.hero :global(.ds-h1 .ds-display) { font-stretch: 86%; letter-spacing: -0.045em; }
 .hero :global(.ds-h1 .ds-serif) { font-size: clamp(64px, 8.9vw, 128px); line-height: 1; }
 .hero :global(.ds-lede) { font-size: clamp(17px, 1.4vw, 20px); }
 .hero[data-art] > div:last-child {

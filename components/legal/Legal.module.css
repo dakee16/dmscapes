@@ -13,12 +13,8 @@
   padding-top: 72px;
 }
 .eyebrow { margin-bottom: 18px; }
-.headline :global(.ds-display) {
-  font-size: clamp(58px, 7.5vw, 108px);
-  line-height: 0.95;
-  font-stretch: 86%;
-  letter-spacing: -0.045em;
-}
+.headline:global(.ds-h) { font-size: clamp(58px, 7.5vw, 108px); line-height: 0.95; }
+.headline :global(.ds-display) { font-stretch: 86%; letter-spacing: -0.045em; }
 .headline :global(.ds-serif) {
   font-size: clamp(54px, 7.2vw, 104px);
   line-height: 1.05;
