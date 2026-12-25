@@ -3,11 +3,16 @@
 // stays inside the picture, clear of the other labels and off the numbered markers.
 
 const INK = "#16161D";
-// The map is a 1000-unit square. Pages crop it to anything from 5:6 to 3:2, so labels keep to the
-// part every crop shows where they can, and always stay off the very edge.
+// The map is a 1000-unit square and every page crops it, so labels keep to the part that still
+// shows, and always stay off the very edge. SAFE is [sides, top and bottom].
 const FRAME = 1000;
 const EDGE = 14;
-const SAFE = 84;
+// Hall pages crop to anything from 5:6 to 3:2, which hides 167 units at the top and the bottom.
+export const HALL_SAFE = [84, 170];
+// The college band is tall and narrow on laptops and short and wide on tablets, where it can hide
+// the markers themselves. Cards lean to the part most screens show, as far as the map allows.
+export const CARD_SAFE = [84, 84];
+export const CARD_LEAN = [196, 225];
 const LINE = 26; // characters before a name wraps
 
 // Advance widths of Arial Bold, in thousandths of an em, for " " to "~". An SVG shown as an image
@@ -38,8 +43,8 @@ export function wrap(name, max = LINE) {
 }
 
 const overlap = (a, b, pad = 0) => Math.max(0, Math.min(a.x + a.w, b.x + b.w) + pad - Math.max(a.x, b.x)) * Math.max(0, Math.min(a.y + a.h, b.y + b.h) + pad - Math.max(a.y, b.y));
-/** How far a box reaches past the frame less `inset` on each side. */
-const past = (b, inset) => Math.max(0, inset - b.x) + Math.max(0, b.x + b.w - (FRAME - inset)) + Math.max(0, inset - b.y) + Math.max(0, b.y + b.h - (FRAME - inset));
+/** How far a box reaches past the frame less the inset on its sides and on its top and bottom. */
+const past = (b, [ix, iy]) => Math.max(0, ix - b.x) + Math.max(0, b.x + b.w - (FRAME - ix)) + Math.max(0, iy - b.y) + Math.max(0, b.y + b.h - (FRAME - iy));
 
 /** Two markers on top of each other are eased apart, each by the same amount. */
 function spread(points, gap) {
@@ -70,8 +75,9 @@ const dense = (line) => line.flatMap((p, i) => {
  *   hall   [x, y] of the hall            hallLabel  its name
  *   stops  { at: [x, y], label, minutes, route: [[x, y], …] }
  *   size   type size (15 on the cards, 22 on hall pages); everything scales with it
+ *   safe   [sides, top and bottom] every page leaves showing    lean  the same, where it can be had
  */
-export function drawLabels({ hall, hallLabel, stops, size }) {
+export function drawLabels({ hall, hallLabel, stops, size, safe, lean = safe }) {
   const u = size / 15;
   const R = 14 * u;
   const at = spread(stops.map((s) => s.at), 2 * R + 3);
@@ -100,9 +106,9 @@ export function drawLabels({ hall, hallLabel, stops, size }) {
   ];
   for (const it of items) {
     for (const b of it.spots) {
-      b.cost += past(b, EDGE) * 60 + past(b, SAFE) * 0.6;
+      b.cost += past(b, [EDGE, EDGE]) * 60 + past(b, safe) * 30 + past(b, lean) * 0.6;
       markers.forEach((m, i) => { if (i !== it.own) b.cost += overlap(b, m, 2) * 2; });
-      b.cost += overlap(b, building) * 0.5;
+      b.cost += overlap(b, building);
       b.cost += routePoints.filter(([x, y]) => x > b.x && x < b.x + b.w && y > b.y && y < b.y + b.h).length * 2.2;
     }
     it.spots.sort((a, b) => a.cost - b.cost);
@@ -143,8 +149,8 @@ export function drawLabels({ hall, hallLabel, stops, size }) {
       const [x, y] = lines[i][Math.floor((lines[i].length - 1) * t)];
       const along = stops.filter((_, j) => j !== i && lines[j].some((p) => Math.hypot(p[0] - x, p[1] - y) < 14));
       return { x: x - tag.w / 2, y: y - tag.h / 2, ...tag, alone: !along.length, same: along.every((o) => r0(o.minutes) === r0(s.minutes)) };
-    }).filter((b) => b.same && !past(b, SAFE) && !taken.some((o) => overlap(b, o, 3)));
-    const spot = spots.find((b) => b.alone) ?? (shared.has(minutes) ? undefined : spots[0]);
+    }).filter((b) => b.same && !past(b, safe) && !taken.some((o) => overlap(b, o, 3)));
+    const spot = spots.find((b) => b.alone && !past(b, lean)) ?? spots.find((b) => b.alone) ?? (shared.has(minutes) ? undefined : spots[0]);
     if (!spot) return;
     if (!spot.alone) shared.add(minutes);
     taken.push(spot);

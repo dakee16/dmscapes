@@ -1,7 +1,7 @@
 // Checks the labels on every saved Hall Finder map, reading only the SVG files:
 //   node scripts/campus/check-labels.mjs [folder]      default: public/hall-finder
-// Fails when a label runs off the picture, its text is wider than its box, or it covers another
-// label or a numbered marker. Add --list to name every map with a fault.
+// Fails when a label runs off the picture, its text is wider than its box, it covers another label
+// or a numbered marker, or a hall page's crop would cut it. Add --list to name every map with a fault.
 import fs from "node:fs";
 import path from "node:path";
 import { textWidth } from "./labels.mjs";
@@ -18,6 +18,7 @@ const FAULTS = {
   labels: "two labels overlap",
   marker: "a label covers a numbered marker",
   markers: "two markers overlap",
+  crop: "a hall page's 3:2 crop cuts a label",
   bare: "text sits outside every box",
 };
 const found = Object.fromEntries(Object.keys(FAULTS).map((k) => [k, new Set()]));
@@ -33,6 +34,8 @@ for (const file of files) {
   }).filter((t) => !/^\d$/.test(t.s)); // the markers' own numbers
 
   for (const b of boxes) if (b.x < 0 || b.y < 0 || b.x + b.w > 1000 || b.y + b.h > 1000) found.edge.add(file);
+  // The cards sit in the folder itself; each school's hall maps are one folder down.
+  if (file.includes(path.sep)) for (const b of boxes) if (b.y < 166 || b.y + b.h > 834) found.crop.add(file);
   for (const t of words) {
     // The box this line was drawn in: the one whose middle is nearest.
     const own = boxes.filter((b) => t.y > b.y && t.y < b.y + b.h && t.x + t.w / 2 > b.x - 20 && t.x + t.w / 2 < b.x + b.w + 20)

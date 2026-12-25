@@ -13,7 +13,7 @@
 //                                          with their weekly minutes, so the card matches the finder
 // Every SVG goes through svg-slim.mjs on the way out: the same pixels in about half the bytes.
 import fs from "node:fs";
-import { drawLabels } from "./labels.mjs";
+import { CARD_LEAN, CARD_SAFE, HALL_SAFE, drawLabels } from "./labels.mjs";
 import { slimSvg } from "./svg-slim.mjs";
 
 const read = (p) => JSON.parse(fs.readFileSync(p, "utf8"));
@@ -155,6 +155,7 @@ for (const id of ids) {
       hallLabel,
       stops: stops.map((s) => ({ at: v(s.at), label: s.label, minutes: s.minutes, route: s.route.map(v) })),
       size,
+      ...(lean ? { safe: HALL_SAFE } : { safe: CARD_SAFE, lean: CARD_LEAN }),
     }).join("\n")}\n</svg>\n`;
 
     const route = (color, width) => stops.filter((s) => s.route.length > 1).map((s) => `<path d="${d(s.route.map(v))}" stroke="${color}" stroke-width="${width}"/>`).join("");
