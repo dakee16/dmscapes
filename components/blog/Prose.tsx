@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import PlanCta from "@/components/site/PlanCta";
 import { BlueClose } from "@/components/pages/Parts";
-import p from "@/components/pages/Pages.module.css";
+import p from "@/components/pages/styles";
 import css from "./Post.module.css";
 
 // Long-form primitives for blog posts. A post is almost pure content: import

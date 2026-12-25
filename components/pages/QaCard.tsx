@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import css from "./Pages.module.css";
+import css from "./styles";
 
 /** Straight quotes from the data, set as curly ones on the page (JSON-LD keeps the original text). */
 export const curly = (s: string) =>

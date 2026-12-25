@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import PostCard from "./PostCard";
 import type { PostSummary } from "./topics";
-import p from "@/components/pages/Pages.module.css";
+import p from "@/components/pages/styles";
 import css from "./Blog.module.css";
 
 /** Column widths for n cards: rows of 7 + 5, then three 4s, then 5 + 7. The last rows shift so none is left half empty. */

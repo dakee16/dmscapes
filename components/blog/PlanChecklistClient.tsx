@@ -2,7 +2,7 @@
 
 import { useEffect, useState, type ReactNode } from "react";
 import { FIGURES, type Spot } from "./figures";
-import p from "@/components/pages/Pages.module.css";
+import p from "@/components/pages/styles";
 import css from "./Post.module.css";
 
 const KEY = "dormscape-measured";

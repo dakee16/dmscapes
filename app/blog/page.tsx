@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { preload } from "react-dom";
 import PageShell from "@/components/ds/PageShell";
 import PlanCta from "@/components/site/PlanCta";
 import JsonLd from "@/components/site/JsonLd";
@@ -13,7 +14,7 @@ import { curly } from "@/components/pages/Parts";
 import { POSTS } from "@/content/blog";
 import { BLOG_BASE, BLOG_DESCRIPTION as DESCRIPTION, isoDateTime } from "@/lib/blog";
 import { FOUNDER_AUTHOR, RSS_FEED, SITE_URL } from "@/lib/seo";
-import p from "@/components/pages/Pages.module.css";
+import p from "@/components/pages/styles";
 import css from "@/components/blog/Blog.module.css";
 
 /** The guide whose cover is the live map of walks. */
@@ -77,6 +78,8 @@ export default function BlogIndexPage() {
   const topics = TOPICS.filter((t) => posts.some((p) => p.topic === t.id)).map(({ id, label }) => ({ id, label }));
 
   const newest = posts[0];
+  // An SVG's <image> loads at low priority, and this one opens the page.
+  if (newest.slug === MAPPED) preload("/pages/penn-state-walks.svg", { as: "image", fetchPriority: "high" });
 
   return (
     <PageShell navOverlay navBare navTone="dark" className={`${p.page} ${css.page}`}>

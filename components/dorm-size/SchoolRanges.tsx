@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import css from "./Sizes.module.css";
-import p from "@/components/pages/Pages.module.css";
+import p from "@/components/pages/styles";
 
 export interface RangeRow { id: string; name: string; typical: number; min: number; max: number; rooms: number }
 const FIRST = 12;

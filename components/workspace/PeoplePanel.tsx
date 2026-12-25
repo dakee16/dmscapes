@@ -12,7 +12,7 @@ import s from "./Room.module.css";
 import p from "./People.module.css";
 
 // The name cards are written in marker (Apache 2.0, licence beside the file).
-const marker = localFont({ src: "./fonts/permanent-marker.woff2", variable: "--font-marker", display: "swap" });
+const marker = localFont({ src: "./fonts/permanent-marker.woff2", variable: "--font-marker", display: "swap", preload: false });
 
 type Invite = WorkspaceDetail["invitations"][number];
 type Seat =

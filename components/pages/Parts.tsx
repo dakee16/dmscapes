@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import Image from "next/image";
 import SchoolSearch from "@/components/ds/SchoolSearch";
-import css from "./Pages.module.css";
+import css from "./styles";
 
 export { QaCard, curly } from "./QaCard";
 

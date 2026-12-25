@@ -14,7 +14,7 @@ import { PILOT_SCHOOLS } from "@/lib/hall-finder";
 import { fitRoom, furnitureSqFt } from "@/lib/room-preview";
 import { SCHOOLS } from "@/lib/schools";
 import { FOUNDER_AUTHOR, SITE_URL, absoluteUrl } from "@/lib/seo";
-import p from "@/components/pages/Pages.module.css";
+import p from "@/components/pages/styles";
 import css from "@/components/faq/Faq.module.css";
 
 const DESCRIPTION =

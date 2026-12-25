@@ -2,7 +2,7 @@ import Link from "next/link";
 import { footprint } from "@/components/canvas/geometry";
 import { ft } from "@/lib/room-preview";
 import { TYPICAL_DOUBLE } from "@/lib/typical-room";
-import p from "@/components/pages/Pages.module.css";
+import p from "@/components/pages/styles";
 import css from "./Post.module.css";
 
 const U = 40; // drawing units per foot

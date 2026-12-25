@@ -2,7 +2,7 @@
 
 import { useRef, useState, type KeyboardEvent, type PointerEvent } from "react";
 import type { BoardKind, BoardPiece } from "./geary";
-import p from "@/components/pages/Pages.module.css";
+import p from "@/components/pages/styles";
 import css from "./About.module.css";
 
 const FT = 40, STEP = FT / 4; // an arrow key moves the rug 3 inches

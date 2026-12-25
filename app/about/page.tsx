@@ -12,7 +12,7 @@ import Magnetic from "@/components/pages/Magnetic";
 import { PhotoEnd } from "@/components/pages/Parts";
 import { FOUNDER, SITE_URL, absoluteUrl, founderJsonLd } from "@/lib/seo";
 import { SCHOOLS } from "@/lib/schools";
-import p from "@/components/pages/Pages.module.css";
+import p from "@/components/pages/styles";
 import css from "@/components/about/About.module.css";
 
 export const metadata: Metadata = {
@@ -65,7 +65,7 @@ export default function AboutPage() {
         ]}
       />
       <section className={`${css.hero} ${p.dark}`} aria-labelledby="page-title">
-        <Image className={css.photo} src="/pages/about-arms.webp" alt="Seen from the doorway: a student stands in an empty dorm double with both arms stretched out, trying to judge how wide the room is." fill loading="eager" fetchPriority="high" sizes="(max-width: 767px) 175vw, 100vw" />
+        <Image className={css.photo} src="/pages/about-arms.webp" alt="Seen from the doorway: a student stands in an empty dorm double with both arms stretched out, trying to judge how wide the room is." fill loading="eager" fetchPriority="high" quality={70} sizes="(max-width: 767px) 145vw, 100vw" />
         <svg className={css.span} viewBox="0 0 760 427.5" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
           {["M400 146H263", "M400 146H537", "M263 137v18", "M537 137v18"].map((d) => <path key={d} pathLength="1" d={d} />)}
         </svg>

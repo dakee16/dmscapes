@@ -19,7 +19,7 @@ import Magnetic from "@/components/pages/Magnetic";
 import { getPost, allPostSlugs, POSTS } from "@/content/blog";
 import { articleJsonLd } from "@/lib/blog";
 import { FOUNDER, RSS_FEED, breadcrumbJsonLd } from "@/lib/seo";
-import p from "@/components/pages/Pages.module.css";
+import p from "@/components/pages/styles";
 import css from "@/components/blog/Post.module.css";
 
 /** The one guide with a full-width photo, the open-floor figure and the dark mistakes section. */
@@ -126,7 +126,7 @@ export default async function BlogPostPage(props: {
       <article id="post-body" aria-labelledby="page-title">
         {measuring ? (
           <header className={css.open}>
-            <Image src="/pages/guide-measuring.webp" alt="Seen from above, two pairs of hands mark out a rug-sized rectangle in blue painter’s tape on a dorm floor, beside a roll of tape, a phone and an open notebook." width={2400} height={1350} sizes="(max-width: 767px) 160vw, 100vw" loading="eager" fetchPriority="high" />
+            <Image src="/pages/guide-measuring.webp" alt="Seen from above, two pairs of hands mark out a rug-sized rectangle in blue painter’s tape on a dorm floor, beside a roll of tape, a phone and an open notebook." width={2400} height={1350} quality={70} sizes="(max-width: 767px) 145vw, 100vw" loading="eager" fetchPriority="high" />
             <div className={p.wrap}>
               <div className={css.openT}>
                 {heading}
@@ -138,7 +138,7 @@ export default async function BlogPostPage(props: {
           <header className={css.head}>
             <div className={`${p.wrap} ${css.headG}`}>
               <div>{heading}</div>
-              <div className={css.cover}><PostCover slug={post.slug} topic={topic?.id} sizes="(max-width: 1023px) 100vw, 660px" first /></div>
+              <div className={css.cover}><PostCover slug={post.slug} topic={topic?.id} sizes="(max-width: 767px) 88vw, (max-width: 1023px) 100vw, 660px" first /></div>
             </div>
           </header>
         )}

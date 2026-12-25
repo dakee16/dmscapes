@@ -15,6 +15,7 @@ import "./globals.css";
 import "./experience.css";
 import "./ds.css";
 import "./ds-dialog.css";
+import "./pages.css";
 // The 404 page's styles ship with the site stylesheet: Next otherwise preloads them on every page as the
 // root not-found boundary's CSS, unused, which the browser flags as a wasted preload.
 import "@/components/not-found/NotFound.module.css";
@@ -45,6 +46,7 @@ const fraunces = localFont({
   weight: "300 700",
   style: "italic",
   display: "swap",
+  preload: false,
 });
 const martian = localFont({
   src: "./fonts/martian-mono.woff2",

@@ -19,7 +19,7 @@ import { BlueClose, QaCard, curly } from "@/components/pages/Parts";
 import Magnetic from "@/components/pages/Magnetic";
 import RoomDial, { type DialRoom, type Piece } from "@/components/dorm-size/RoomDial";
 import SchoolRanges from "@/components/dorm-size/SchoolRanges";
-import p from "@/components/pages/Pages.module.css";
+import p from "@/components/pages/styles";
 import css from "@/components/dorm-size/Sizes.module.css";
 
 // Every number on this page comes from the published sizes in the school index

@@ -178,6 +178,6 @@ export default function PostCover({ slug, topic, first, sizes = "(max-width: 102
   const photo = PHOTOS[slug];
   if (!photo) return <>{DRAWN[slug] ?? (topic ? BY_TOPIC[topic] : outline)}</>;
   return (
-    <Image className={css.photo} src={`/pages/${photo.file}.webp`} alt={photo.alt} width={photo.w} height={photo.h} sizes={sizes} {...(first ? { loading: "eager", fetchPriority: "high" } : {})} />
+    <Image className={css.photo} src={`/pages/${photo.file}.webp`} alt={photo.alt} width={photo.w} height={photo.h} sizes={sizes} {...(first ? { loading: "eager", fetchPriority: "high", quality: 70 } : {})} />
   );
 }
