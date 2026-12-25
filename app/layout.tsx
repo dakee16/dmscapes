@@ -5,6 +5,7 @@ import { AuthProvider } from "@/lib/auth-context";
 import { UpgradeProvider } from "@/lib/upgrade-context";
 import CookieConsent from "@/components/site/CookieConsent";
 import GoogleAnalytics from "@/components/site/GoogleAnalytics";
+import PageViews from "@/components/site/PageViews";
 import RevealObserver from "@/components/ds/RevealObserver";
 import JsonLd from "@/components/site/JsonLd";
 import { organizationJsonLd, webSiteJsonLd } from "@/lib/seo";
@@ -109,6 +110,7 @@ export default function RootLayout({
         <MotionProvider>
           <CookieConsent />
           <GoogleAnalytics />
+          <PageViews />
           <RevealObserver />
           <AuthProvider>
             <UpgradeProvider>{children}</UpgradeProvider>
