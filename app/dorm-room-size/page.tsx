@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageShell from "@/components/ds/PageShell";
+import ScrollTable from "@/components/ds/ScrollTable";
 import PageHero from "@/components/ds/PageHero";
 import Headline from "@/components/ds/Headline";
 import Crumbs from "@/components/ds/Crumbs";
@@ -256,7 +257,7 @@ export default function DormRoomSizePage() {
             className="ds-h2 ds-h2--inline"
             lines={[{ text: "The numbers," }, { text: "room by room.", serif: true }]}
           />
-          <div className={css.tableWrap} data-reveal="">
+          <ScrollTable className={css.tableWrap} labelledBy="numbers-title" data-reveal="">
             <table className="ds-table">
               <thead>
                 <tr>
@@ -283,7 +284,7 @@ export default function DormRoomSizePage() {
                 ))}
               </tbody>
             </table>
-          </div>
+          </ScrollTable>
           <p className={css.caption}>
             {`Typical size is the size the most colleges publish, to the nearest foot, among sizes within 3% (6 sq ft at least) of the median floor area. "Most rooms" is the middle half: a quarter of rooms are smaller, a quarter larger.`}
           </p>
@@ -334,7 +335,7 @@ export default function DormRoomSizePage() {
             className="ds-h2 ds-h2--inline"
             lines={[{ text: "Doubles, school" }, { text: "by school.", serif: true }]}
           />
-          <div className={css.tableWrap} data-reveal="">
+          <ScrollTable className={css.tableWrap} labelledBy="college-title" data-reveal="">
             <table className="ds-table">
               <thead>
                 <tr>
@@ -359,7 +360,7 @@ export default function DormRoomSizePage() {
                 ))}
               </tbody>
             </table>
-          </div>
+          </ScrollTable>
           <p className={css.caption}>
             The median published double at each of the {S.doublesBySchool.length} schools with at least {MIN_SCHOOL_ROOMS} published
             doubles, largest first. Pick a school to see every hall drawn to scale.

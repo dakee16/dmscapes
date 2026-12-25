@@ -1,0 +1,6 @@
+.box { --l: 0px; --r: 0px; overflow-x: auto; }
+.box[data-more-left] { --l: 44px; }
+.box[data-more-right] { --r: 44px; }
+.box[data-more-left], .box[data-more-right] {
+  mask-image: linear-gradient(90deg, transparent, #000 var(--l), #000 calc(100% - var(--r)), transparent);
+}

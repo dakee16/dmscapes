@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Fragment } from "react";
 import Link from "next/link";
 import PageShell from "@/components/ds/PageShell";
+import ScrollTable from "@/components/ds/ScrollTable";
 import PageHero from "@/components/ds/PageHero";
 import Headline from "@/components/ds/Headline";
 import CtaBand from "@/components/ds/CtaBand";
@@ -462,7 +463,7 @@ export default function PricingPage() {
           <h2 id="compare-title" className={css.compareTitle} data-reveal="">
             Side by side
           </h2>
-          <div className={css.tableWrap} role="region" aria-labelledby="compare-title" tabIndex={0}>
+          <ScrollTable className={css.tableWrap} labelledBy="compare-title">
             <table className={css.table}>
               <thead>
                 <tr>
@@ -487,7 +488,7 @@ export default function PricingPage() {
                 ))}
               </tbody>
             </table>
-          </div>
+          </ScrollTable>
 
           <div className={css.details}>
             {[

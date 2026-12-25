@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageShell from "@/components/ds/PageShell";
+import ScrollTable from "@/components/ds/ScrollTable";
 import PageHero from "@/components/ds/PageHero";
 import Headline from "@/components/ds/Headline";
 import Crumbs from "@/components/ds/Crumbs";
@@ -81,7 +82,7 @@ export default function TwinXlSheetsPage() {
             Mattress sizes compared
           </p>
           <Headline id="sizes-title" className="ds-h2 ds-h2--inline" lines={[{ text: "Five inches" }, { text: "make the difference.", serif: true }]} />
-          <div className={dsz.tableWrap} data-reveal="">
+          <ScrollTable className={dsz.tableWrap} labelledBy="sizes-title" data-reveal="">
             <table className="ds-table">
               <thead>
                 <tr>
@@ -108,7 +109,7 @@ export default function TwinXlSheetsPage() {
                 ))}
               </tbody>
             </table>
-          </div>
+          </ScrollTable>
           <p className={dsz.caption}>Standard US mattress sizes. Fitted sheets are cut to these, so match the size exactly.</p>
         </div>
       </section>
@@ -120,7 +121,7 @@ export default function TwinXlSheetsPage() {
               Dorms without Twin XL beds
             </p>
             <Headline id="exceptions-title" className="ds-h2 ds-h2--inline" lines={[{ text: "The few" }, { text: "exceptions.", serif: true }]} />
-            <div className={dsz.tableWrap} data-reveal="">
+            <ScrollTable className={dsz.tableWrap} labelledBy="exceptions-title" data-reveal="">
               <table className="ds-table">
                 <thead>
                   <tr>
@@ -143,7 +144,7 @@ export default function TwinXlSheetsPage() {
                   ))}
                 </tbody>
               </table>
-            </div>
+            </ScrollTable>
             <p className={dsz.caption}>
               Room types whose school lists a bed other than Twin XL. Every other room type here is a Twin XL. Open your
               school to see the bed for each hall and room.

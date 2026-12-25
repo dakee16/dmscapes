@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageShell from "@/components/ds/PageShell";
+import ScrollTable from "@/components/ds/ScrollTable";
 import PageHero from "@/components/ds/PageHero";
 import Headline from "@/components/ds/Headline";
 import Crumbs from "@/components/ds/Crumbs";
@@ -246,7 +247,7 @@ export default async function DormRoomPlannerPage() {
             Dorm room dimensions
           </p>
           <Headline id="sizes-title" className="ds-h2 ds-h2--inline" lines={[{ text: "Real sizes," }, { text: "not guesses.", serif: true }]} />
-          <div className={dsz.tableWrap} data-reveal="">
+          <ScrollTable className={dsz.tableWrap} labelledBy="sizes-title" data-reveal="">
             <table className="ds-table">
               <thead>
                 <tr>
@@ -271,7 +272,7 @@ export default async function DormRoomPlannerPage() {
                 ))}
               </tbody>
             </table>
-          </div>
+          </ScrollTable>
           <p className={dsz.caption}>
             Medians of {fmt(S.rooms)} room sizes published by the housing offices of {S.schools}{" "}colleges. Your room can be
             different: the planner uses your own hall&apos;s published size, and{" "}

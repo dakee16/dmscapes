@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import Link from "next/link";
 import PageShell from "@/components/ds/PageShell";
+import ScrollTable from "@/components/ds/ScrollTable";
 import PageHero from "@/components/ds/PageHero";
 import Headline from "@/components/ds/Headline";
 import Crumbs from "@/components/ds/Crumbs";
@@ -101,7 +102,7 @@ export default function DormRugSizePage() {
             Rug sizes for common dorm rooms
           </p>
           <Headline id="table-title" className="ds-h2 ds-h2--inline" lines={[{ text: "The rooms schools" }, { text: "publish most.", serif: true }]} />
-          <div className={dsz.tableWrap} data-reveal="">
+          <ScrollTable className={dsz.tableWrap} labelledBy="table-title" data-reveal="">
             <table className="ds-table">
               <thead>
                 <tr>
@@ -124,7 +125,7 @@ export default function DormRugSizePage() {
                 ))}
               </tbody>
             </table>
-          </div>
+          </ScrollTable>
           <p className={dsz.caption}>
             From {S.rooms.toLocaleString("en-US")} room sizes published by {S.schools} colleges, laid out the way the planner
             starts them. See{" "}

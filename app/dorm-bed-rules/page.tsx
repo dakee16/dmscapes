@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageShell from "@/components/ds/PageShell";
+import ScrollTable from "@/components/ds/ScrollTable";
 import PageHero from "@/components/ds/PageHero";
 import Headline from "@/components/ds/Headline";
 import Crumbs from "@/components/ds/Crumbs";
@@ -103,7 +104,7 @@ export default function DormBedRulesPage() {
       <section className="ds-section" aria-labelledby="rules-title">
         <div className="ds-wrap">
           <Headline id="rules-title" className="ds-h2 ds-h2--inline" lines={[{ text: "School" }, { text: "by school.", serif: true }]} />
-          <div className={dsz.tableWrap} data-reveal="">
+          <ScrollTable className={dsz.tableWrap} labelledBy="rules-title" data-reveal="">
             <table className="ds-table">
               <thead>
                 <tr>
@@ -139,7 +140,7 @@ export default function DormBedRulesPage() {
                 ))}
               </tbody>
             </table>
-          </div>
+          </ScrollTable>
           <p className={dsz.caption}>
             &ldquo;In some halls&rdquo; means only certain buildings or rooms, or only when staff set it up. Each school&apos;s
             page has the details, exceptions and sources.

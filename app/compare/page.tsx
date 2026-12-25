@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageShell from "@/components/ds/PageShell";
+import ScrollTable from "@/components/ds/ScrollTable";
 import PageHero from "@/components/ds/PageHero";
 import Headline from "@/components/ds/Headline";
 import Crumbs from "@/components/ds/Crumbs";
@@ -104,7 +105,7 @@ export default function CompareIndexPage() {
             Dorm room planners at a glance
           </p>
           <Headline id="glance-title" className="ds-h2 ds-h2--inline" lines={[{ text: "All of them," }, { text: "side by side.", serif: true }]} />
-          <div className={dsz.tableWrap} data-reveal="">
+          <ScrollTable className={dsz.tableWrap} labelledBy="glance-title" data-reveal="">
             <table className={`ds-table ${css.table}`}>
               <thead>
                 <tr>
@@ -131,7 +132,7 @@ export default function CompareIndexPage() {
                 ))}
               </tbody>
             </table>
-          </div>
+          </ScrollTable>
           <p className={dsz.caption}>
             From each product&apos;s own pages, last checked {checkedOn(latest)}. Open a comparison for prices, shopping and
             every source.
