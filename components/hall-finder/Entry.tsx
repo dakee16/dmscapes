@@ -25,9 +25,9 @@ export interface Example {
   top: { dormId: string; name: string; weekly: number }[];
 }
 
-const finderHref = (collegeId?: string) => (collegeId ? `/colleges/${collegeId}/hall-finder` : "/hall-finder");
+export const finderHref = (collegeId?: string) => (collegeId ? `/colleges/${collegeId}/hall-finder` : "/hall-finder");
 
-function EntryLink({ where, href, className, children }: { where: Where; href: string; className?: string; children: ReactNode }) {
+export function EntryLink({ where, href, className, children }: { where: Where; href: string; className?: string; children: ReactNode }) {
   return (
     <Link href={href} className={className} onClick={() => track("hall_finder_entry_clicked", { where })}>
       {children}
@@ -145,70 +145,6 @@ export function HeroChip({ className, arrowClassName }: { className: string; arr
       <span>Hall Finder for housing season</span>
       <ArrowRight size={16} className={arrowClassName} />
     </EntryLink>
-  );
-}
-
-/** College page, above the eyebrow (pilot schools only; the page decides). */
-export function CollegeChip({ collegeId, short }: { collegeId: string; short: string }) {
-  const on = useHallFinderOn();
-  if (!on) return null;
-  return (
-    <EntryLink where="college-chip" href={finderHref(collegeId)} className={css.collegeChip}>
-      <New className={css.newChip} />
-      <span>Hall Finder: which {short} hall is closest to your classes?</span>
-      <ArrowRight size={16} />
-    </EntryLink>
-  );
-}
-
-/** College page, the dark band after the tape stats. */
-/** `covers`: what the school's data has for every hall besides walking routes (AC, room sizes). */
-export function CollegeBand({ example, allHalls, covers = ["AC", "room sizes"] }: { example: Example; allHalls: boolean; covers?: string[] }) {
-  const on = useHallFinderOn();
-  if (!on) return null;
-  return (
-    <section className={css.bandWrap} aria-labelledby="hf-band-title">
-      <div className={css.band}>
-        <div className={css.bandCopy}>
-          <p className={`ds-eyebrow ${css.eyebrow} ${css.bandEyebrow}`}>
-            <New />
-            Hall Finder · {example.short}
-          </p>
-          <Headline
-            id="hf-band-title"
-            className={css.bandH}
-            lines={[{ text: "Which hall is closest" }, { text: "to your classes?", serif: true }]}
-          />
-          <p className={css.bandLede}>
-            {`Upload your schedule or add your classes. We rank ${allHalls ? "all " : ""}${example.halls} ${example.short} halls by `}weekly
-            walking time and draw the routes.
-          </p>
-          <ol className={css.facts}>
-            <li>
-              <b>01</b>Works with a calendar file (.ics) of your schedule, or add classes by hand
-            </li>
-            <li>
-              <b>02</b>
-              {(() => {
-                const items = ["Real walking routes", ...covers];
-                return `${items.length <= 2 ? items.join(" and ") : `${items.slice(0, -1).join(", ")} and ${items.at(-1)}`} for every hall`;
-              })()}
-            </li>
-            <li>
-              <b>03</b>Plan the room in your top pick with one tap
-            </li>
-          </ol>
-          <div className={css.bandCta}>
-            <EntryLink where="college-band" href={finderHref(example.collegeId)} className="ds-btn ds-btn--yellow">
-              Open Hall Finder
-              <ArrowRight size={18} />
-            </EntryLink>
-            <span className={css.bandNote}>Free account · your top pick is free</span>
-          </div>
-        </div>
-        <MapCard example={example} rows={2} className={css.bandMap} />
-      </div>
-    </section>
   );
 }
 

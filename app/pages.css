@@ -67,6 +67,13 @@
 .pg-find form > button svg { display: none; }
 .pg-close[data-tight] { padding: clamp(64px, 6vw, 88px) 0; }
 .pg-close-btn { margin-top: 34px; }
+/* The embed button as a row of its own (components/site/EmbedChart). */
+.pg-embed { margin-top: 34px; }
+.pg-embed > div > p { font-weight: 500; font-size: 16px; line-height: 1.55; color: var(--ds-body); }
+.pg-embed > div > p:first-child { max-width: 36em; margin-right: auto; }
+.pg-embed > div > p:empty { margin-left: -16px; }
+.pg-embed button svg { display: none; }
+.pg-embed :is(img, textarea) { max-width: 640px; }
 .pg main .pg-close-btn .ds-btn { color: #fff; }
 .pg main .pg-close-btn .ds-btn:hover { background: #000; }
 

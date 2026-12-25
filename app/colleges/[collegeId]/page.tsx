@@ -2,30 +2,34 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import PageShell from "@/components/ds/PageShell";
-import PageHero from "@/components/ds/PageHero";
-import Headline from "@/components/ds/Headline";
-import Crumbs from "@/components/ds/Crumbs";
-import TapeStats from "@/components/ds/TapeStats";
-import CtaBand from "@/components/ds/CtaBand";
 import PlanCta from "@/components/site/PlanCta";
 import JsonLd from "@/components/site/JsonLd";
 import { ArrowRight } from "@/components/ds/Icons";
-import HallDirectory, { type HallCard } from "@/components/college/HallDirectory";
-import { CollegeBand, CollegeChip } from "@/components/hall-finder/Entry";
-import SectionRail from "@/components/ds/SectionRail";
 import BedRules from "@/components/college/BedRules";
+import HallDirectory from "@/components/college/HallDirectory";
+import { CollegeBand, CollegeChip } from "@/components/college/HallFinderBand";
+import HallRows, { type HallRow } from "@/components/college/HallRows";
+import Pennant, { feltFor } from "@/components/college/Pennant";
+import SizesCompared from "@/components/college/SizesCompared";
+import Waving from "@/components/college/Waving";
+import { GuideCrumbs } from "@/components/pages/Guide";
+import Magnetic from "@/components/pages/Magnetic";
+import { BlueClose } from "@/components/pages/Parts";
+import p from "@/components/pages/styles";
 import { exampleFor } from "@/lib/hall-finder-example";
 import { readSchoolDorms } from "@/lib/hall-finder-server";
 import { SCHOOLS, formatDims, getSchool, publishedDimsCount } from "@/lib/schools";
+import { feltOf } from "@/lib/pennant";
 import { shortName } from "@/lib/school-names";
-import { roomFamily, roomName, ft } from "@/lib/room-preview";
+import { roomFamily, roomName, tidyName } from "@/lib/room-preview";
 import { pageMetadata, fitDescription, fitTitle, breadcrumbJsonLd, postalAddressJsonLd, itemListJsonLd, dataPageJsonLd } from "@/lib/seo";
 import { dormSizeStats } from "@/lib/dorm-sizes";
-import { names, scaleWall, schoolAnswer, schoolSource, schoolSummary, spread } from "@/lib/school-facts";
+import { names, schoolAnswer, schoolSource, schoolSummary, spread } from "@/lib/school-facts";
 import SourceLine from "@/components/college/SourceLine";
 import EmbedChart from "@/components/site/EmbedChart";
 import { chartHeight, collegeChart, embedSnippet } from "@/lib/embed";
-import css from "@/components/college/College.module.css";
+import campus from "@/components/college/Campus.module.css";
+import css from "@/components/college/CollegePage.module.css";
 
 // SEO pages targeting "[College Name] dorm room planner / dimensions" queries,
 // and the hub that links out to every residence-hall page for the school.
@@ -65,6 +69,13 @@ export async function generateMetadata(props: {
 
 // The typical single, double and triple across every school, for comparison.
 const TYPICAL = dormSizeStats(SCHOOLS);
+/** Halls showing before "Show all", and the fewest halls that get a search. */
+const FIRST = 12;
+const SEARCH_FROM = 7;
+
+/** Keeps a number and its unit on one line. */
+const glue = (s: string) => s.replace(/(\d) (sq )?ft\b/g, (_, n, sq) => `${n}\u00a0${sq ? "sq\u00a0" : ""}ft`);
+
 const OCCUPANTS: Record<string, number> = { single: 1, double: 2, triple: 3 };
 
 export default async function CollegePage(props: {
@@ -93,36 +104,18 @@ export default async function CollegePage(props: {
     { name: school.name, path: `/colleges/${school.id}` },
   ];
 
-  const wall = scaleWall(school);
-  const maxL = Math.max(0, ...wall.map((p) => p.l));
-  const ppf = maxL ? Math.min(7, 560 / maxL) : 7;
-  const featured = wall.find((p) => /double/i.test(p.type)) ?? wall[0];
-  // An apartment or studio bedroom isn't "the same double" as a dorm double (same rule as the answer above it).
-  const doubles = wall.filter((p) => /double/i.test(p.type) && !/apartment|studio/i.test(p.type));
-  const caption =
-    doubles.length >= 2 && doubles[0].sqft !== doubles[doubles.length - 1].sqft
-      ? <>
-          The same “double” can be{" "}
-          <mark className="ds-marker" data-mark="load" style={{ "--d": "1.4s" } as React.CSSProperties}>
-            {doubles[doubles.length - 1].sqft} or {doubles[0].sqft} square feet
-          </mark>{" "}
-          here. Seeing them side by side is the whole point.
-        </>
-      : `Published sizes at ${short}, drawn side by side at one scale.`;
-
   const bars = spread(school);
   // The answer leads (typical size and range, then how many published sizes and where from);
   // the summary follows only when it is about a different kind of room than the answer.
   const answer = schoolAnswer(school, short, withDims);
   const summary = bars && bars.family !== answer.family ? schoolSummary(school, short, withDims) : null;
   const source = schoolSource(school.id);
-  const maxSq = bars ? bars.groups[0].sqft : 1;
   const typical = bars ? TYPICAL.byType.find((t) => t.occupants === OCCUPANTS[bars.family]) : undefined;
   // The bars chart when the page has one; otherwise the same sizes as a chart to embed, previewed on copy.
   const chart = collegeChart(school);
   const embed = chart && embedSnippet(chart);
 
-  const halls: HallCard[] = [...school.dorms]
+  const halls: HallRow[] = [...school.dorms]
     .sort((a, b) => a.name.localeCompare(b.name))
     .map((d) => ({
       id: d.id,
@@ -130,20 +123,35 @@ export default async function CollegePage(props: {
       href: `/colleges/${school.id}/${d.id}`,
       planHref: `/plan?school=${school.id}&dorm=${d.id}`,
       rooms: d.rooms.map((r) => ({
-        label: roomName(r),
+        label: tidyName(roomName(r)),
         dims: formatDims(r.length_ft, r.width_ft) ?? (r.sqft ? `${r.sqft} sq ft` : null),
         estimated: Boolean(r.dims_estimated),
         l: r.length_ft && r.width_ft ? Math.max(r.length_ft, r.width_ft) : null,
         w: r.length_ft && r.width_ft ? Math.min(r.length_ft, r.width_ft) : null,
         family: roomFamily(r.type),
       })),
+      named: 4,
+      drawn: 4,
+      countRest: true,
     }));
   const famOrder = ["Single", "Double", "Triple", "Quad", "Suite"];
   const families = famOrder.filter((f) => halls.some((h) => h.rooms.some((r) => r.family === f)));
   const anyEstimated = halls.some((h) => h.rooms.some((r) => r.estimated));
 
+  const felt = feltFor(school.id);
+  const planCta = (className: string) => (
+    <PlanCta
+      className={className}
+      href={`/plan?school=${school.id}`}
+      freeLabel="Design your room for free"
+      paidLabel="Design your room"
+      icon={<ArrowRight size={19} />}
+    />
+  );
+
   return (
-    <PageShell navOverlay>
+    <PageShell navOverlay navBare navTone={felt.text === "#ffffff" ? "dark" : "light"} className={p.page}>
+      <Magnetic />
       <JsonLd
         data={[
           breadcrumbJsonLd(crumbs),
@@ -164,246 +172,139 @@ export default async function CollegePage(props: {
           }),
         ]}
       />
-      <PageHero
-        bg="var(--ds-sky)"
-        crumbs={
-          <>
-            <Crumbs items={[{ name: "Colleges", path: "/colleges" }, { name: short, path: `/colleges/${school.id}` }]} />
-            {hallFinder && <CollegeChip collegeId={school.id} short={short} />}
-          </>
-        }
-        eyebrow={
-          // The crumb already shows the short name; when that is the full name, the eyebrow gives the place instead.
-          short === school.name && place ? (
-            <>{place}</>
-          ) : (
-            <>
-              {school.name}
-              {place && school.name.includes(school.city ?? "\u0000") ? "" : place ? ` · ${place}` : ""}
-            </>
-          )
-        }
-        lines={[
-          { text: short, riso: true },
-          { text: "dorm room planner.", serif: true },
-        ]}
-        className={css.hero}
-        lede={
-          <>
-            <p>
-              <strong>{answer.lead}</strong> {answer.rest}
-            </p>
-            {source && (
-              <SourceLine source={source} what={withDims > 0 ? `${withDims} published room size${withDims === 1 ? "" : "s"}` : "Room types"} />
-            )}
-            <p>
-              {school.dorms.length} residence halls.{summary && ` ${summary}`} Pick your building, get a layout that
-              fits to the inch, and a shoppable list that fits your budget.
-            </p>
-          </>
-        }
-        visual={
-          wall.length > 0 ? (
-            <figure className={`ds-plan-paper ${css.wall}`} style={{ "--ppf": ppf } as React.CSSProperties}>
-              <figcaption className={css.wallHead}>
-                <span>Every room type, one scale</span>
-                <span className="ds-mono">1 square = 1 ft</span>
-              </figcaption>
-              <ul className={css.wallStage}>
-                {wall.map((p, i) => (
-                  <li key={p.key}>
-                    <Link
-                      href={p.href}
-                      className={css.wallRoom}
-                      data-featured={p === featured || undefined}
-                      data-grow="load"
-                      style={{ "--l": p.l, "--w": p.w, "--i": i } as React.CSSProperties}
-                    >
-                      <b>
-                        {p.hall} · {p.type}
-                      </b>
-                      <span>
-                        {ft(p.l)} × {ft(p.w)} ft
-                      </span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-              <div className={css.wallFoot}>
-                <p>{caption}</p>
-                <span className={css.tenFt} aria-hidden="true">
-                  <i style={{ width: `calc(10 * var(--ppf) * var(--k, 1) * 1px)` }} />
-                  10 ft
-                </span>
-              </div>
-            </figure>
-          ) : undefined
-        }
+      <section
+        className={`${campus.ground} ${css.open} ${felt.text === "#ffffff" ? p.dark : ""}`}
+        data-k={feltOf(school.id)}
+        style={{ "--g": felt.ground, "--t": felt.text, "--p": felt.cloth } as React.CSSProperties}
+        aria-labelledby="page-title"
       >
-        <PlanCta
-          className="ds-btn ds-btn--ink-yellow ds-btn--lg"
-          href={`/plan?school=${school.id}`}
-          freeLabel="Design your room for free"
-          paidLabel="Design your room"
-          icon={<ArrowRight size={20} />}
-        />
-        <a href="#halls" className="ds-btn ds-btn--ghost">
-          Start with your building
-        </a>
-      </PageHero>
+        <div className={p.wrap}>
+          <GuideCrumbs items={[{ name: "Colleges", path: "/colleges" }, { name: short, path: `/colleges/${school.id}` }]} />
+          <div className={css.top1}>
+            <h1 id="page-title" aria-label={`${short} dorm room planner.`}>
+              <Waving className={css.flag}><Pennant name={short} felt={felt} wave /></Waving>{" "}
+              <span className={`${p.h1} ${css.rest}`}>dorm room planner.</span>
+            </h1>
+            <ul className={css.totals}>
+              <li><b>{school.dorms.length}</b>residence halls</li>
+              <li><b>{roomTypes}</b>room types</li>
+              {withDims > 0 ? <li><b>{withDims}</b>published sizes</li> : <li>Sizes estimated, clearly marked</li>}
+            </ul>
+          </div>
+          <div className={css.cols}>
+            <div className={css.btns}>
+              {planCta(`ds-btn ${campus.solid}`)}
+              <a href="#halls" className={`ds-btn ${campus.outline}`}>Start with your building</a>
+              {hallFinder && <CollegeChip collegeId={school.id} short={short} />}
+            </div>
+            <div className={css.facts}>
+              <p className={css.answer}><strong>{glue(answer.lead)}</strong> {glue(answer.rest)}</p>
+              <p>
+                {`${school.dorms.length} residence halls${place ? ` in ${place}` : ""}.${summary ? ` ${summary}` : ""} `}
+                Pick your building, get a layout that fits to the inch, and a shoppable list that fits your budget.
+              </p>
+              {source && (
+                <SourceLine
+                  className={css.source}
+                  source={source}
+                  what={withDims > 0 ? `${withDims} published room size${withDims === 1 ? "" : "s"}` : "Room types"}
+                />
+              )}
+            </div>
+          </div>
+        </div>
+      </section>
 
-      <TapeStats
-        label={`${short} totals`}
-        items={[
-          <>{short}</>,
-          <>{school.dorms.length} residence halls</>,
-          <>{roomTypes} room types</>,
-          withDims > 0 ? <>{withDims} published sizes</> : <>Sizes estimated, clearly marked</>,
-        ]}
-      />
-
-      <SectionRail
-        sections={[
-          ...(hallFinder ? [{ id: "hf-band-title", label: "Hall Finder" }] : []),
-          { id: "halls", label: "Buildings" },
-          ...(bars ? [{ id: "bars-title", label: "Sizes compared" }] : []),
-          { id: "bed-rules-title", label: "Loft & bunk" },
-        ]}
-      />
-
-      {hallFinder && (
-        <CollegeBand
-          example={hallFinder}
-          allHalls={hallFinder.halls === school.dorms.length}
-          covers={bandCovers}
-        />
-      )}
-
-      <section id="halls" className="ds-section" aria-labelledby="halls-title" style={{ scrollMarginTop: 80 }}>
-        <div className="ds-wrap">
-          <p className="ds-eyebrow" style={{ marginBottom: 18 }} data-reveal="">
-            Residence halls · A to Z
-          </p>
-          <Headline
-            id="halls-title"
-            className="ds-h2 ds-h2--inline"
-            lines={[{ text: "Pick your" }, { text: "building.", serif: true }]}
-          />
-          <p className={css.hallsLede} data-reveal="">
-            Open a building for its room types, measured dimensions, bed and closet sizes, and an example layout drawn
-            to scale.
-            {anyEstimated && (
-              <>
-                {" "}
-                Sizes marked ≈ are estimated from similar rooms because the school doesn&apos;t publish them.{" "}
-                <Link href="/methodology" className="ds-link">
-                  How we measure these rooms
-                </Link>
-              </>
+      <section className={p.sec} id="halls" aria-labelledby="halls-title">
+        <div className={p.wrap}>
+          <div className={p.hd}>
+            <h2 className={p.h2} id="halls-title" data-headline="">Pick your <span className={p.b}>building.</span></h2>
+            <p className={p.lede}>
+              Open a building for its room types, measured dimensions, bed and closet sizes, and an example layout drawn
+              to scale.
+              {anyEstimated && (
+                <>
+                  {" "}
+                  Sizes marked ≈ are estimated from similar rooms because the school doesn&apos;t publish them.{" "}
+                  <Link href="/methodology" className={p.lnk}>How we measure these rooms</Link>
+                </>
+              )}
+            </p>
+          </div>
+          <HallDirectory
+            count={halls.length}
+            first={FIRST}
+            families={families}
+            tools={halls.length >= SEARCH_FROM}
+            more={!bars && chart && embed && (
+              <EmbedChart
+                row
+                snippet={embed}
+                label="Embed a chart of these sizes"
+                preview={{ src: chart.image, alt: chart.alt, width: 1200, height: chartHeight(chart.rows.length) }}
+              />
             )}
-          </p>
-          <HallDirectory halls={halls} families={families} />
-          {!bars && chart && embed && (
-            <EmbedChart
-              snippet={embed}
-              label="Embed a chart of these sizes"
-              preview={{ src: chart.image, alt: chart.alt, width: 1200, height: chartHeight(chart.rows.length) }}
-            />
-          )}
+          >
+            <HallRows halls={halls} first={FIRST} />
+          </HallDirectory>
         </div>
       </section>
 
       {bars && (
-        <section className={`ds-section ${css.barsSection}`} aria-labelledby="bars-title">
-          <div className="ds-wrap">
-            <p className="ds-eyebrow" style={{ marginBottom: 18 }} data-reveal="">
-              {short} dorms ranked by {bars.family} size · published sizes
-            </p>
-            <Headline
-              id="bars-title"
-              className="ds-h2 ds-h2--inline"
-              lines={[{ text: `Not all ${bars.family}s` }, { text: "are equal.", serif: true }]}
+        <section className={`${p.sec} ${css.sky}`} aria-labelledby="bars-title">
+          <div className={p.wrap}>
+            <div className={p.hd}>
+              <h2 className={p.h2} id="bars-title" data-headline="">Not all {bars.family}s <span className={p.b}>are equal.</span></h2>
+              <p className={p.lede}>
+                The biggest {bars.family} at {short} is at {names(bars.groups[0].halls)}: {bars.groups[0].sqft} sq ft. The
+                smallest is at {names(bars.groups[bars.groups.length - 1].halls)}, {bars.groups[bars.groups.length - 1].sqft} sq ft.
+                {typical && (
+                  <>
+                    {" "}
+                    For comparison, the typical {bars.family} across {typical.schools} colleges is {typical.sqft} sq ft (
+                    <Link href="/dorm-room-size" className={p.lnk}>average dorm room size</Link>
+                    ).
+                  </>
+                )}
+              </p>
+            </div>
+            <SizesCompared
+              caption={`Floor area of ${bars.family} rooms at ${school.name}, largest first`}
+              sizes={bars.groups.map((g) => ({
+                l: g.l,
+                w: g.w,
+                sqft: g.sqft,
+                type: g.type,
+                who: g.halls.length > 3 ? `${g.halls.slice(0, 3).join(", ")} +${g.halls.length - 3}` : g.halls.join(", "),
+              }))}
             />
-            <p className={css.barsLede} data-reveal="">
-              The biggest {bars.family} at {short} is at {names(bars.groups[0].halls)}: {bars.groups[0].sqft} sq ft. The
-              smallest is at {names(bars.groups[bars.groups.length - 1].halls)}, {bars.groups[bars.groups.length - 1].sqft} sq ft.
-              {typical && (
-                <>
-                  {" "}
-                  For comparison, the typical {bars.family} across {typical.schools} colleges is {typical.sqft} sq ft (
-                  <Link href="/dorm-room-size" className="ds-link">
-                    average dorm room size
-                  </Link>
-                  ).
-                </>
-              )}{" "}
-              Published dimensions describe room types, not individual rooms, so confirm anything tight on move-in day.
-            </p>
-            <table className={css.bars}>
-              <caption className="ds-sr">
-                Floor area of {bars.family} rooms at {school.name}, largest first
-              </caption>
-              <thead className="ds-sr">
-                <tr>
-                  <th scope="col">Halls and size</th>
-                  <th scope="col">Floor area</th>
-                </tr>
-              </thead>
-              <tbody>
-                {bars.groups.map((g, i) => (
-                  <tr key={i}>
-                    <th scope="row">
-                      <b>
-                        {g.halls.length > 3 ? `${g.halls.slice(0, 3).join(", ")} +${g.halls.length - 3}` : g.halls.join(", ")} · {g.type}
-                      </b>
-                      <span>
-                        {ft(g.l)} × {ft(g.w)} ft
-                      </span>
-                    </th>
-                    <td>
-                      <span className={css.barCell}>
-                      <span className={css.barTrack}>
-                        <span
-                          className={css.bar}
-                          data-bar=""
-                          style={{ width: `${(g.sqft / maxSq) * 100}%`, "--i": i } as React.CSSProperties}
-                        />
-                      </span>
-                      <span className={css.barValue}>{g.sqft} sq ft</span>
-                      </span>
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-            {embed && <EmbedChart snippet={embed} />}
+            {embed && (
+              <EmbedChart
+                row
+                snippet={embed}
+                note={<p>Published dimensions describe room types, not individual rooms, so confirm anything tight on move-in day.</p>}
+              />
+            )}
           </div>
         </section>
       )}
 
+      {hallFinder && <CollegeBand example={hallFinder} allHalls={hallFinder.halls === school.dorms.length} covers={bandCovers} />}
+
       <BedRules schoolId={school.id} short={short} />
 
-      <CtaBand
-        lead={`Your room at ${short},`}
-        tail="planned."
-        note={
-          <>
-            Your {school.name} room, planned to the inch.{" "}
-            <Link href="/methodology">How we measure these rooms</Link>
-          </>
+      <BlueClose
+        id="end-title"
+        title={<>Your room at {short}, <span className={p.y}>planned.</span></>}
+        action={
+          <div className={css.end}>
+            {planCta("ds-btn ds-btn--ink")}
+            <p>No card. No account needed to start.</p>
+          </div>
         }
       >
-        <PlanCta
-          href={`/plan?school=${school.id}`}
-          className="ds-btn ds-btn--yellow ds-btn--lg"
-          freeLabel="Design your room for free"
-          paidLabel="Design your room"
-          icon={<ArrowRight size={20} />}
-        />
-        <span className="ds-mono" style={{ fontSize: 11, color: "#c9c6d4" }}>
-          No card · No account needed to start
-        </span>
-      </CtaBand>
+        Your {short} room, planned to the inch. <Link href="/methodology">How we measure these rooms</Link>
+      </BlueClose>
     </PageShell>
   );
 }
