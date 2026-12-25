@@ -4,8 +4,8 @@ import { QaCard } from "./QaCard";
 import p from "./styles";
 
 /** "Home / This page", as every guide and comparison page starts. */
-export function GuideCrumbs({ items }: { items: { name: string; path: string }[] }) {
-  return <Crumbs items={items} showHome className={p.cr} />;
+export function GuideCrumbs({ items, className = "" }: { items: { name: string; path: string }[]; className?: string }) {
+  return <Crumbs items={items} showHome className={`${p.cr} ${className}`} />;
 }
 
 export interface Col { label: string; width: string }

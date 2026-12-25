@@ -97,6 +97,19 @@ export function compareRows(c: Competitor): [string, string, string][] {
   ];
 }
 
+/**
+ * The six things /compare lets a visitor tick, each a row of compareRows. `them` reads a
+ * planner's own facts, and "not stated" (null) never counts. Needing no account is the good answer.
+ */
+export const NEEDS: { what: string; hint?: string; us: boolean; them: (f: Competitor["facts"]) => boolean }[] = [
+  { what: "Real room sizes for your residence hall", us: true, them: (f) => f.dorm_dimensions_preloaded === true },
+  { what: "To-scale floor plan", us: true, them: (f) => f.to_scale_plan === true },
+  { what: "3D view", us: true, them: (f) => f.three_d === true },
+  { what: "AI redesign of a room photo", us: false, them: (f) => f.ai_photo_render === true },
+  { what: "Planning with roommates", us: true, them: (f) => f.roommate_collaboration === true },
+  { what: "Account to start", hint: "Tick if you’d rather not", us: true, them: (f) => f.account_to_start === false },
+];
+
 /** "Oct 28, 2026" */
 export function checkedOn(c: Competitor): string {
   return new Date(`${c.checked}T12:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
