@@ -297,40 +297,6 @@ export function FooterLink() {
   );
 }
 
-/** Methodology, how Hall Finder counts minutes (wording approved by the owner). */
-export function WalkTimes() {
-  const on = useHallFinderOn();
-  if (!on) return null;
-  return (
-    <section id="walk-times" className="ds-section" aria-labelledby="walk-title">
-      <div className={`ds-wrap ${css.walk}`}>
-        <Headline id="walk-title" className="ds-h2" lines={[{ text: "Walk" }, { text: "times.", serif: true }]} />
-        <div className={css.walkText} data-reveal="">
-          <p>
-            <Link href="/hall-finder" className="ds-link">
-              Hall Finder
-            </Link>
-            &rsquo;s minutes come from walking routes along OpenStreetMap&rsquo;s paths and sidewalks, door to door, at an
-            average pace of 1.35 metres a second (about 3 mph); steps count a little longer. A week&rsquo;s walk is, for
-            each place, the days you go × the one-way walk × 2.
-          </p>
-          <p>
-            It doesn&rsquo;t include buses, waits at crossings or the order of your classes, so use it to compare halls
-            rather than as a stopwatch.
-          </p>
-          <p className={css.walkNote}>
-            Map data ©{" "}
-            <a href="https://www.openstreetmap.org/copyright" className="ds-link" target="_blank" rel="noopener noreferrer">
-              OpenStreetMap contributors
-            </a>
-            , under the Open Database License.
-          </p>
-        </div>
-      </div>
-    </section>
-  );
-}
-
 /** One of a hall's nearest places, as the hall page passes it. */
 export interface NearPlace {
   name: string;

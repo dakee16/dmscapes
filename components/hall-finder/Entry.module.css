@@ -317,15 +317,6 @@
 .perkLink { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .perkLink:hover { color: inherit; }
 
-
-.walk { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 48px; align-items: start; }
-.walkText p { margin: 0 0 18px; max-width: 680px; font-size: 19px; line-height: 1.55; color: var(--ds-body); }
-.walkText .walkNote { font-size: 15px; color: var(--ds-caption); }
-@media (max-width: 900px) {
-  .walk { display: block; }
-  .walkText { margin-top: 22px; }
-}
-
 /* ---------- Hall page (16-Hall) ---------- */
 .hall { padding: 88px var(--ds-gutter, clamp(20px, 5vw, 72px)); background: var(--ds-paper); }
 .hallInner { max-width: 1296px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: stretch; gap: 48px; }
