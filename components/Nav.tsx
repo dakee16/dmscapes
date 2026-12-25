@@ -124,7 +124,7 @@ export default function Nav({
 }: {
   /** Float over the page's first section (homepage hero) until scrolled. */
   overlay?: boolean;
-  /** No card or ruler at the top of the page; they appear once it scrolls (homepage). */
+  /** No card at the top of the page; it appears once the page scrolls, always white (homepage, About, FAQ, blog, sizes). */
   cardOnScroll?: boolean;
   /** "dark" for pages that open on a night ground (the 3D builder). */
   tone?: "light" | "dark";
@@ -141,7 +141,7 @@ export default function Nav({
   const hallFinder = useHallFinderOn();
   const { user, loading } = useAuth();
   const signedIn = !loading && user !== null;
-  const dark = tone === "dark";
+  const dark = tone === "dark" && !(cardOnScroll && (scrolled || mobileOpen));
 
   useEffect(close, [pathname]);
   // Scrolled past 8px: the pill. Past 240px it slides away on a deliberate scroll
@@ -333,7 +333,7 @@ export default function Nav({
         <div className={s.actions}>
           <SearchPalette hallFinder={hallFinder} />
           <div className={s.profile}><ProfileMenu capsule /></div>
-          <Link href={planHref(pathname)} className={`ds-btn ds-btn--sm ${dark ? "ds-btn--yellow" : "ds-btn--ink"} ${s.cta} ${signedIn ? s.ctaNew : ""}`}
+          <Link href={planHref(pathname)} className={`ds-btn ds-btn--sm ${dark && !cardOnScroll ? "ds-btn--yellow" : "ds-btn--ink"} ${s.cta} ${signedIn ? s.ctaNew : ""}`}
             aria-label={signedIn ? "New design" : undefined}>
             {signedIn ? (
               <><PlusIcon size={16} /><span className={s.ctaLong}>New design</span><span className={s.ctaShort}>New</span></>

@@ -17,6 +17,7 @@ import { usePathname } from "next/navigation";
  *   data-pop          a badge pops in
  *   data-plan         a floor plan's walls draw, then its furniture fades in
  *   data-mark         a marker highlight sweeps under a key fact
+ *   data-see          no look of its own: a page's CSS reads "armed" and "in"
  *   data-count        the number counts up once (1.2s, tabular figures)
  *
  * Value "" animates when 20% of the element is in view; "load" animates on
@@ -34,6 +35,7 @@ const KINDS = [
   "data-pop",
   "data-plan",
   "data-mark",
+  "data-see",
 ] as const;
 // "armed" elements are included on purpose: this effect re-runs on every route
 // change, and an element armed by the previous run (which can happen when the
