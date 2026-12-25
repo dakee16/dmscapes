@@ -84,3 +84,8 @@ export function shortName(s: Pick<SchoolSummary, "id" | "name">): string {
 export function sortKey(name: string): string {
   return name.replace(/^The\s+/i, "").toLowerCase();
 }
+
+/** Everything a list search should match a college by, lower case and split by "|": full name, short name, acronyms. */
+export function searchNames(s: Pick<SchoolSummary, "id" | "name" | "aliases">): string {
+  return [...new Set([s.name, shortName(s), ...(s.aliases ?? [])].map((n) => n.toLowerCase()))].join("|");
+}
