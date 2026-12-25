@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageShell from "@/components/ds/PageShell";
-import PageHero from "@/components/ds/PageHero";
 import RedeemForm from "@/components/gift/RedeemForm";
+import Magnetic from "@/components/pages/Magnetic";
+import p from "@/components/pages/styles";
+import css from "@/components/gift/Redeem.module.css";
 import { pageMetadata } from "@/lib/seo";
-import css from "@/components/gift/Gift.module.css";
 
 // A utility page reached from the gift email, so it stays out of search.
 export const metadata: Metadata = pageMetadata({
@@ -16,32 +17,25 @@ export const metadata: Metadata = pageMetadata({
 
 export default function RedeemGiftPage() {
   return (
-    <PageShell navOverlay>
-      <PageHero
-        bg="var(--ds-paper)"
-        size="md"
-        className={css.hero}
-        eyebrow="Got a gift? · no expiry"
-        lines={[
-          { text: "Unwrap", riso: true },
-          { text: "your room.", serif: true },
-        ]}
-        lede={
-          <p>
-            Enter the code from your gift email. Redeeming adds the plan and its plan credits to your dormscape account, and
-            gift codes never expire.
+    <PageShell navOverlay className={p.page}>
+      <Magnetic />
+      <RedeemForm
+        intro={
+          <div className={css.intro}>
+            <h1 className={p.h1} id="page-title">Unwrap <span className={p.y}>your room.</span></h1>
+            <p className={p.lede}>
+              Enter the code from your gift email. Redeeming adds the plan and its plan credits to your dormscape account, and
+              gift codes never expire.
+            </p>
+          </div>
+        }
+        aside={
+          <p className={css.aside}>
+            Want to send one?{" "}
+            <Link href="/gift" className={p.lnk}>Give dormscape as a gift</Link>.
           </p>
         }
-        visual={<RedeemForm />}
-      >
-        <p className={css.aside}>
-          Want to send one?{" "}
-          <Link href="/gift" className="ds-link">
-            Give dormscape as a gift
-          </Link>
-          .
-        </p>
-      </PageHero>
+      />
     </PageShell>
   );
 }

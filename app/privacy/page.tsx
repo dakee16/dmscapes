@@ -277,7 +277,7 @@ export default function PrivacyPage() {
           retailer orders. For help, email{" "}
           <a href="mailto:info@dormscape.us">
             info@dormscape.us
-          </a>{" "}
+          </a>
           . Rooms and saved versions owned by other people, exported copies,
           support correspondence and payment records may remain. Reports may be
           retained for investigation; their linked account identifier and matching

@@ -47,6 +47,8 @@ body {
 .dm-skip:focus {
   top: 12px;
 }
+/* Fixed to the window, so they would print over the text of every page. */
+@media print { .dm-skip, #cookie-consent { display: none !important; } }
 .dm-app[data-motion="paused"] section {
   animation: none !important;
 }
