@@ -1,22 +1,23 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import PageShell from "@/components/ds/PageShell";
-import ScrollTable from "@/components/ds/ScrollTable";
-import PageHero from "@/components/ds/PageHero";
-import Headline from "@/components/ds/Headline";
-import Crumbs from "@/components/ds/Crumbs";
-import CtaBand from "@/components/ds/CtaBand";
-import { ArrowRight } from "@/components/ds/Icons";
-import PlanCta from "@/components/site/PlanCta";
 import JsonLd from "@/components/site/JsonLd";
 import FounderLink from "@/components/site/FounderLink";
-import { SCHOOLS } from "@/lib/schools";
+import { BlueClose } from "@/components/pages/Parts";
+import { Answers, GuideCrumbs, GuideTable } from "@/components/pages/Guide";
+import ListFilter from "@/components/pages/ListFilter";
+import Magnetic from "@/components/pages/Magnetic";
+import SheetSizes from "@/components/guides/SheetSizes";
+import { SCHOOLS, getSchool } from "@/lib/schools";
+import { searchNames } from "@/lib/school-names";
 import { LAYOUT_COUNT } from "@/lib/home-data";
 import { bedName } from "@/lib/room-preview";
 import { SIZES, TWIN_XL_FAQS, exceptions, other, shortBy, xl } from "@/lib/guide-twin-xl";
 import { pageMetadata, fitDescription, fitTitle, breadcrumbJsonLd, guidePageJsonLd } from "@/lib/seo";
 import { shortDate } from "@/components/blog/topics";
-import dsz from "@/components/dorm-size/DormSize.module.css";
+import p from "@/components/pages/styles";
+import css from "@/components/guides/TwinXl.module.css";
 
 // Mattress sizes and the schools with other beds come from lib/guide-twin-xl.
 const PATH = "/twin-xl-sheets";
@@ -37,9 +38,45 @@ const crumbs = [
   { name: "Twin XL sheets", path: PATH },
 ];
 
+const FIRST = 10;
+const fmt = (n: number) => n.toLocaleString("en-US");
+
+/** How a mattress differs from a Twin XL, in words. */
+const besideXl = (s: (typeof SIZES)[number]) =>
+  s.size === "twin_xl"
+    ? "The usual dorm bed"
+    : [
+        s.w !== xl.w && `${Math.abs(s.w - xl.w)} in ${s.w > xl.w ? "wider" : "narrower"}`,
+        s.l !== xl.l && `${Math.abs(s.l - xl.l)} in ${s.l > xl.l ? "longer" : "shorter"}`,
+      ].filter(Boolean).join(", ");
+
+/** One dot for every room type, `per` to a row; the ones with another bed come first, in blue. */
+function Dots({ per, className }: { per: number; className: string }) {
+  const block = (n: number, fill: string) => {
+    const full = Math.floor(n / per);
+    return (
+      <>
+        {full > 0 && <rect width={per} height={full} fill={fill} />}
+        {n % per > 0 && <rect y={full} width={n % per} height="1" fill={fill} />}
+      </>
+    );
+  };
+  return (
+    <svg className={className} viewBox={`0 0 ${per} ${Math.ceil(LAYOUT_COUNT / per)}`} aria-hidden="true">
+      <defs>
+        <pattern id={`all${per}`} width="1" height="1" patternUnits="userSpaceOnUse"><circle cx=".5" cy=".5" r=".24" fill="#16161d" opacity=".3" /></pattern>
+        <pattern id={`other${per}`} width="1" height="1" patternUnits="userSpaceOnUse"><circle cx=".5" cy=".5" r=".42" fill="#2449ff" /></pattern>
+      </defs>
+      {block(LAYOUT_COUNT, `url(#all${per})`)}
+      <g className={css.hi}>{block(other.length, `url(#other${per})`)}</g>
+    </svg>
+  );
+}
+
 export default function TwinXlSheetsPage() {
   return (
-    <PageShell navOverlay>
+    <PageShell navOverlay navBare className={p.page}>
+      <Magnetic />
       <JsonLd
         data={[
           breadcrumbJsonLd(crumbs),
@@ -51,125 +88,72 @@ export default function TwinXlSheetsPage() {
           },
         ]}
       />
-      <PageHero
-        size="md"
-        bg="var(--ds-sky)"
-        crumbs={<Crumbs items={crumbs} />}
-        eyebrow={
-          <>
-            Dorm bed sizes · updated <time dateTime={UPDATED}>{shortDate(UPDATED)}</time> · by <FounderLink />
-          </>
-        }
-        lines={[
-          { text: "Twin XL sheets,", riso: true },
-          { text: "not Twin.", serif: true },
-        ]}
-        lede={
-          <p>
-            Almost every dorm bed is a{" "}
-            <mark className="ds-marker" data-mark="load">
-              Twin XL, {xl.w} × {xl.l} inches
-            </mark>
-            , {shortBy} inches longer than a regular Twin. Of {LAYOUT_COUNT.toLocaleString("en-US")} room types at{" "}
-            {SCHOOLS.length} colleges, schools list another bed for just {other.length}.
-          </p>
-        }
-      />
+      <section className={css.hero} aria-labelledby="page-title">
+        <Image className={css.photo} src="/pages/twin-xl-sheet.webp" alt="A white fitted sheet that has popped off the corner of a striped dorm mattress" width={1600} height={1066} sizes="(max-width: 767px) 193vw, 100vw" quality={70} loading="eager" fetchPriority="high" />
+        <div className={`${p.wrap} ${css.heroIn}`}>
+          <div>
+            <GuideCrumbs items={crumbs} />
+            <h1 className={`${p.h1} ${css.h1}`} id="page-title">Twin XL sheets, <span className={p.b}>not Twin.</span></h1>
+          </div>
+          <div className={css.pack}>
+            <p className={css.packTop}><b>Twin XL</b><span className={`${p.num} ${css.num}`}>{xl.w} × {xl.l} in</span></p>
+            <p className={`${p.lede} ${css.lede}`}>
+              Almost every dorm bed is a Twin XL, {xl.w} × {xl.l} inches, {shortBy} inches longer than a regular Twin. Of {fmt(LAYOUT_COUNT)} room types at {SCHOOLS.length} colleges, schools list another bed for just {other.length}.
+            </p>
+          </div>
+        </div>
+        <p className={css.tag}>A Twin sheet is {shortBy} in too short</p>
+      </section>
 
-      <section className="ds-section" aria-labelledby="sizes-title">
-        <div className="ds-wrap">
-          <p className="ds-eyebrow" style={{ marginBottom: 18 }} data-reveal="">
-            Mattress sizes compared
-          </p>
-          <Headline id="sizes-title" className="ds-h2 ds-h2--inline" lines={[{ text: "Five inches" }, { text: "make the difference.", serif: true }]} />
-          <ScrollTable className={dsz.tableWrap} labelledBy="sizes-title" data-reveal="">
-            <table className="ds-table">
-              <thead>
-                <tr>
-                  <th scope="col">Mattress</th>
-                  <th scope="col">Width</th>
-                  <th scope="col">Length</th>
-                  <th scope="col">Next to a Twin XL</th>
-                </tr>
-              </thead>
-              <tbody>
-                {SIZES.map((s) => (
-                  <tr key={s.size}>
-                    <th scope="row">{bedName(s.size)}</th>
-                    <td>{s.w} in</td>
-                    <td>{s.l} in</td>
-                    <td>
-                      {s.size === "twin_xl"
-                        ? "The usual dorm bed"
-                        : [s.w !== xl.w ? `${Math.abs(s.w - xl.w)} in ${s.w > xl.w ? "wider" : "narrower"}` : null, s.l !== xl.l ? `${Math.abs(s.l - xl.l)} in ${s.l > xl.l ? "longer" : "shorter"}` : null]
-                            .filter(Boolean)
-                            .join(", ")}
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </ScrollTable>
-          <p className={dsz.caption}>Standard US mattress sizes. Fitted sheets are cut to these, so match the size exactly.</p>
+      <section className={`${p.sec} ${p.dk} ${p.dark} ${css.dk}`} aria-labelledby="sizes-title">
+        <div className={p.wrap}>
+          <h2 className={`${p.h2} ${css.sizesH}`} id="sizes-title" data-headline="">Five inches <span className={p.y}>make the difference.</span></h2>
+          <SheetSizes caption="Mattress sizes compared" bed={{ w: xl.w, l: xl.l }} sizes={SIZES.map((s) => ({ name: bedName(s.size), w: s.w, l: s.l, note: besideXl(s) }))}>
+            <p className={p.sm}>Standard US mattress sizes. Fitted sheets are cut to these, so match the size exactly.</p>
+          </SheetSizes>
         </div>
       </section>
 
       {exceptions.length > 0 && (
-        <section className={`ds-section ${dsz.numbers}`} aria-labelledby="exceptions-title">
-          <div className="ds-wrap">
-            <p className="ds-eyebrow" style={{ marginBottom: 18 }} data-reveal="">
-              Dorms without Twin XL beds
-            </p>
-            <Headline id="exceptions-title" className="ds-h2 ds-h2--inline" lines={[{ text: "The few" }, { text: "exceptions.", serif: true }]} />
-            <ScrollTable className={dsz.tableWrap} labelledBy="exceptions-title" data-reveal="">
-              <table className="ds-table">
-                <thead>
-                  <tr>
-                    <th scope="col">College</th>
-                    <th scope="col">Other bed listed</th>
-                    <th scope="col">Room types</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {exceptions.map((e) => (
-                    <tr key={e.id}>
-                      <th scope="row">
-                        <Link href={`/colleges/${e.id}`} className={`ds-link ${dsz.schoolLink}`}>
-                          {e.name}
-                        </Link>
-                      </th>
-                      <td>{e.beds.join(", ")}</td>
-                      <td>{e.count}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </ScrollTable>
-            <p className={dsz.caption}>
-              Room types whose school lists a bed other than Twin XL. Every other room type here is a Twin XL. Open your
-              school to see the bed for each hall and room.
-            </p>
+        <section className={p.sec} aria-labelledby="exceptions-title">
+          <div className={p.wrap}>
+            <div className={`${p.hd} ${css.few}`}>
+              <h2 className={p.h2} id="exceptions-title" data-headline="">The few <span className={p.b}>exceptions.</span></h2>
+              <p className={p.lede}>Room types whose school lists a bed other than Twin XL. Every other room type here is a Twin XL.</p>
+            </div>
+            <div className={css.dots} data-see="">
+              <Dots per={140} className={css.fw} />
+              <Dots per={78} className={css.fn} />
+              <p>
+                <span><i aria-hidden="true" />{other.length} list another bed, at {exceptions.length} schools</span>
+                <span><i className={css.o} aria-hidden="true" />{fmt(LAYOUT_COUNT)} room types in all</span>
+              </p>
+            </div>
+            <ListFilter first={FIRST} more={`Show all ${exceptions.length} colleges`} empty="No match on this list. Every other room type on dormscape is a Twin XL.">
+              <GuideTable
+                caption="Dorms without Twin XL beds"
+                cols={[{ label: "College", width: "52%" }, { label: "Other bed listed", width: "30%" }, { label: "Room types", width: "18%" }]}
+                rows={exceptions.map((e, i) => ({
+                  key: e.id,
+                  names: searchNames(getSchool(e.id)!),
+                  hidden: i >= FIRST,
+                  head: <Link href={`/colleges/${e.id}`} prefetch={false}>{e.name}</Link>,
+                  cells: [{ v: e.beds.join(", ") }, { v: e.count, num: true }],
+                }))}
+              />
+            </ListFilter>
+            <p className={p.sm}>Open your school to see the bed for each hall and room.</p>
           </div>
         </section>
       )}
 
-      <section className="ds-section" aria-labelledby="answers-title">
-        <div className="ds-wrap">
-          <Headline id="answers-title" className="ds-h2 ds-h2--inline" lines={[{ text: "Short answers," }, { text: "before you buy.", serif: true }]} />
-          <div className={dsz.answers}>
-            {TWIN_XL_FAQS.map(({ q, a }) => (
-              <div key={q} data-reveal="">
-                <h3>{q}</h3>
-                <p>{a}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Answers title={<>Short answers, <span className={p.b}>before you buy.</span></>} faqs={TWIN_XL_FAQS} name="twin-xl">
+        <p className={p.note}>Updated <time dateTime={UPDATED}>{shortDate(UPDATED)}</time> by <FounderLink className={p.lnk} />.</p>
+      </Answers>
 
-      <CtaBand lead="Sheets sorted." tail="Now the room." note="Find your hall to see its bed, then get a layout and a shopping list that fit.">
-        <PlanCta href="/plan" className="ds-btn ds-btn--yellow ds-btn--lg" freeLabel="Plan my room free" paidLabel="Plan my room" icon={<ArrowRight />} />
-      </CtaBand>
+      <BlueClose id="yours" title={<>Sheets sorted. <span className={p.y}>Now the room.</span></>}>
+        Find your hall to see its bed, then get a layout and a shopping list that fit.
+      </BlueClose>
     </PageShell>
   );
 }
