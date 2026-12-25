@@ -87,11 +87,14 @@ ${outline}`),
 
   // Buildings OSM leaves unnamed, inside the campus outline only. build.mjs names them from the
   // official list where a listed footprint or point lands on one, so it's only fetched when the
-  // list has locations (an ArcGIS layer, or points in config/<id>.codes.json).
+  // list has locations (an ArcGIS layer, or points in config/<id>.codes.json). map_to_area builds
+  // the area from the outline itself: Overpass's precomputed area for Mississippi State's
+  // way/895007900 is missing, so area(2400000000 + id) came back empty.
   unnamed: osmId && (config.codes?.arcgis || listHasPoints())
     ? () =>
         overpass(`[out:json][timeout:300];
-area(${(osmType === "relation" ? 3600000000 : 2400000000) + Number(osmId)})->.campus;
+${osmType}(${osmId});
+map_to_area->.campus;
 way["building"][!"name"](area.campus)->.u;
 .u out body geom;
 node(w.u)["entrance"];
