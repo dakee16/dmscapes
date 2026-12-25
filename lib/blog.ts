@@ -54,7 +54,7 @@ const org = {
  * dormscape, with both dates, since AI systems weight source and freshness signals. FAQ
  * markup lives on the standalone /faq page now, not here.
  */
-export function articleJsonLd(post: BlogPost) {
+export function articleJsonLd(post: BlogPost, cover?: { path: string; width: number; height: number }) {
   const url = `${BLOG_BASE}/blog/${post.slug}`;
   return {
     "@context": "https://schema.org",
@@ -68,12 +68,13 @@ export function articleJsonLd(post: BlogPost) {
       ...org,
       logo: {
         "@type": "ImageObject",
-        url: `${BLOG_BASE}/icons/icon-512.png?v=christmas`,
+        url: `${BLOG_BASE}/icons/icon-512.png?v=room-mark`,
         width: 512,
         height: 512,
       },
     },
-    image: `${BLOG_BASE}/og.png?v=christmas`,
+    // The guide's own photograph where it has one, else the site's card.
+    image: cover ? { "@type": "ImageObject", url: `${BLOG_BASE}${cover.path}`, width: cover.width, height: cover.height } : `${BLOG_BASE}/og.png?v=room-mark`,
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
     url,
   };

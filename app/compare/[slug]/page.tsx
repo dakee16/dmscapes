@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import PageShell from "@/components/ds/PageShell";
+import ScrollTable from "@/components/ds/ScrollTable";
 import PageHero from "@/components/ds/PageHero";
 import Headline from "@/components/ds/Headline";
 import Crumbs from "@/components/ds/Crumbs";
@@ -85,7 +86,7 @@ export default async function ComparePage(props: { params: Promise<{ slug: strin
       <section className="ds-section" aria-labelledby="table-title">
         <div className="ds-wrap">
           <Headline id="table-title" className="ds-h2 ds-h2--inline" lines={[{ text: "Side by side," }, { text: "feature by feature.", serif: true }]} />
-          <div className={dsz.tableWrap} data-reveal="">
+          <ScrollTable className={dsz.tableWrap} labelledBy="table-title" data-reveal="">
             <table className={`ds-table ${css.table}`}>
               <thead>
                 <tr>
@@ -104,7 +105,7 @@ export default async function ComparePage(props: { params: Promise<{ slug: strin
                 ))}
               </tbody>
             </table>
-          </div>
+          </ScrollTable>
           <p className={dsz.caption}>
             How {name} works: {c.how_it_works}
           </p>

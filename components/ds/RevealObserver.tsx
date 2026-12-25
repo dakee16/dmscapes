@@ -10,13 +10,14 @@ import { usePathname } from "next/navigation";
  * them in client components:
  *   data-reveal       rise 24px + fade, 600ms, out-expo
  *   data-reveal-img   same, with a 1.02 → 1 settle
- *   data-headline     each `.ds-line` rises out of its mask, 90ms apart
+ *   data-headline     the headline rises .4em and sharpens from a blur
  *   data-draw         a rule draws left to right
  *   data-grow         a to-scale rectangle grows from its top-left corner
  *   data-bar          a bar grows from its baseline
  *   data-pop          a badge pops in
  *   data-plan         a floor plan's walls draw, then its furniture fades in
  *   data-mark         a marker highlight sweeps under a key fact
+ *   data-see          no look of its own: a page's CSS reads "armed" and "in"
  *   data-count        the number counts up once (1.2s, tabular figures)
  *
  * Value "" animates when 20% of the element is in view; "load" animates on
@@ -34,6 +35,7 @@ const KINDS = [
   "data-pop",
   "data-plan",
   "data-mark",
+  "data-see",
 ] as const;
 // "armed" elements are included on purpose: this effect re-runs on every route
 // change, and an element armed by the previous run (which can happen when the
@@ -156,9 +158,6 @@ export default function RevealObserver() {
         if (parent?.hasAttribute("data-stagger")) {
           const siblings = Array.from(parent.children).filter((c) => kindOf(c));
           el.style.setProperty("--i", String(Math.max(0, siblings.indexOf(el))));
-        }
-        if (kind === "data-headline") {
-          el.querySelectorAll<HTMLElement>(".ds-line").forEach((line, i) => line.style.setProperty("--l", String(i)));
         }
         // First-paint reveals are pure CSS (ds.css); only count-ups need us.
         if (kind && el.getAttribute(kind) === "load") {

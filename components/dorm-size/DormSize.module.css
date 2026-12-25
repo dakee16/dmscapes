@@ -54,7 +54,7 @@
 
 /* ---------- The numbers ---------- */
 .numbers { background: var(--ds-paper); }
-.tableWrap { margin: 36px 0 0; overflow-x: auto; background: #fff; border-radius: 18px; box-shadow: 0 0 0 1px rgba(22, 22, 29, 0.08); }
+.tableWrap { margin: 36px 0 0; background: #fff; border-radius: 18px; box-shadow: 0 0 0 1px rgba(22, 22, 29, 0.08); }
 .tableWrap :global(.ds-table) { min-width: 640px; }
 .tableWrap td,
 .tableWrap tbody th { font-variant-numeric: tabular-nums; }

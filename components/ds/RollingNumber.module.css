@@ -1,7 +1,9 @@
 /* components/ds/RollingNumber.tsx: 1em digit columns that slide into place. */
 .roll { position: relative; display: inline-flex; align-items: center; justify-content: center; line-height: 1; font-variant-numeric: tabular-nums; }
-.dc { display: inline-block; height: 1em; overflow: hidden; }
-.dc > span { display: flex; flex-direction: column; transition: transform 0.7s var(--ds-ease); }
+/* The shown digit, unseen, sets the column's width: a 0-9 strip is as wide as its widest digit, which left gaps round a 1. */
+.dc { position: relative; display: inline-block; height: 1em; overflow: hidden; }
+.dc > i { visibility: hidden; font-style: normal; }
+.dc > span { position: absolute; inset: 0 auto auto 50%; translate: -50%; display: flex; flex-direction: column; align-items: center; transition: transform 0.7s var(--ds-ease); }
 .dc b { height: 1em; font-weight: inherit; }
 @media (prefers-reduced-motion: reduce) {
   .dc > span { transition: none; }

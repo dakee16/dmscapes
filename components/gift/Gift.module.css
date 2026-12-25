@@ -1,7 +1,8 @@
 /* Gift a plan: /gift (send) and /gift/redeem. The form card follows add-school's (AddSchool.module.css). */
 
 /* ---------- Hero ---------- */
-.hero :global(.ds-h1 .ds-display) { font-size: clamp(60px, 7.4vw, 108px); line-height: 0.9; font-stretch: 88%; }
+.hero :global(.ds-h1) { font-size: clamp(60px, 7.4vw, 108px); line-height: 0.9; }
+.hero :global(.ds-h1 .ds-display) { font-stretch: 88%; }
 .hero :global(.ds-h1 .ds-serif) { font-size: clamp(60px, 8.2vw, 118px); line-height: 1; }
 .hero :global(.ds-lede) { max-width: 540px; font-size: clamp(17px, 1.46vw, 21px); line-height: 1.5; }
 .hero[data-art] > div:last-child {
@@ -97,7 +98,8 @@ textarea.input { height: auto; min-height: 112px; padding: 14px 16px; line-heigh
 
 /* ---------- How it works ---------- */
 .how { background: var(--ds-paper); }
-.how :global(.ds-h2 .ds-display) { font-size: clamp(36px, 3.4vw, 48px); font-weight: 850; }
+.how :global(.ds-h2) { font-size: clamp(36px, 3.4vw, 48px); }
+.how :global(.ds-h2 .ds-display) { font-weight: 850; }
 .how :global(.ds-h2 .ds-serif) { font-size: clamp(38px, 3.5vw, 50px); }
 .steps { margin: 32px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; counter-reset: step; }
 .steps li { position: relative; padding: 24px 26px 26px; border-radius: 18px; background: #fff; counter-increment: step; }

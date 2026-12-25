@@ -5,15 +5,17 @@ import { AuthProvider } from "@/lib/auth-context";
 import { UpgradeProvider } from "@/lib/upgrade-context";
 import CookieConsent from "@/components/site/CookieConsent";
 import GoogleAnalytics from "@/components/site/GoogleAnalytics";
+import PageViews from "@/components/site/PageViews";
 import RevealObserver from "@/components/ds/RevealObserver";
 import JsonLd from "@/components/site/JsonLd";
-import { organizationJsonLd, webSiteJsonLd } from "@/lib/seo";
+import { organizationJsonLd, siteIcons, webSiteJsonLd } from "@/lib/seo";
 import { SEASON_ENABLED, SEASON_SCRIPT } from "@/lib/season";
 import { SALE_ENABLED, SALE_SCRIPT } from "@/lib/sale";
 import "./globals.css";
 import "./experience.css";
 import "./ds.css";
 import "./ds-dialog.css";
+import "./pages.css";
 // The 404 page's styles ship with the site stylesheet: Next otherwise preloads them on every page as the
 // root not-found boundary's CSS, unused, which the browser flags as a wasted preload.
 import "@/components/not-found/NotFound.module.css";
@@ -44,6 +46,7 @@ const fraunces = localFont({
   weight: "300 700",
   style: "italic",
   display: "swap",
+  preload: false,
 });
 const martian = localFont({
   src: "./fonts/martian-mono.woff2",
@@ -63,6 +66,7 @@ export const metadata: Metadata = {
   // the lowercase brand rides along so tabs and results still read dormscape.
   title: { default: "dormscape", template: "%s | dormscape" },
   applicationName: "dormscape",
+  icons: siteIcons(),
   description: DESCRIPTION,
   openGraph: {
     title: "dormscape: your dorm room, planned before move-in day",
@@ -73,7 +77,7 @@ export const metadata: Metadata = {
     url: "/",
     images: [
       {
-        url: "/og.png?v=christmas",
+        url: "/og.png?v=room-mark",
         width: 1200,
         height: 630,
         alt: "dormscape, the free AI dorm room planner",
@@ -84,7 +88,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "dormscape: your dorm room, planned before move-in day",
     description: DESCRIPTION,
-    images: ["/og.png?v=christmas"],
+    images: ["/og.png?v=room-mark"],
   },
 };
 
@@ -109,6 +113,7 @@ export default function RootLayout({
         <MotionProvider>
           <CookieConsent />
           <GoogleAnalytics />
+          <PageViews />
           <RevealObserver />
           <AuthProvider>
             <UpgradeProvider>{children}</UpgradeProvider>

@@ -1,17 +1,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageShell from "@/components/ds/PageShell";
-import PageHero from "@/components/ds/PageHero";
-import CtaBand from "@/components/ds/CtaBand";
-import { ArrowRight } from "@/components/ds/Icons";
-import PlanCta from "@/components/site/PlanCta";
 import JsonLd from "@/components/site/JsonLd";
-import { FaqBrowser, FaqProvider, FaqSearch, type FaqGroup } from "@/components/faq/FaqExplorer";
-import { topicOf } from "@/components/blog/topics";
+import FounderPortrait from "@/components/site/FounderPortrait";
+import FaqExplorer, { type FaqGroup } from "@/components/faq/FaqExplorer";
+import { faqFigures } from "@/components/faq/figures";
+import Magnetic from "@/components/pages/Magnetic";
+import { shortDate } from "@/components/blog/topics";
 import { POSTS } from "@/content/blog";
 import { faqPageJsonLd } from "@/lib/blog";
-import { FOUNDER_AUTHOR, SITE_URL, absoluteUrl } from "@/lib/seo";
-import { shortDate } from "@/components/blog/topics";
+import { dormSizeStats } from "@/lib/dorm-sizes";
+import { PILOT_SCHOOLS } from "@/lib/hall-finder";
+import { fitRoom, furnitureSqFt } from "@/lib/room-preview";
+import { SCHOOLS } from "@/lib/schools";
+import { FOUNDER_AUTHOR, RSS_FEED, SITE_URL, absoluteUrl } from "@/lib/seo";
+import p from "@/components/pages/styles";
 import css from "@/components/faq/Faq.module.css";
 
 const DESCRIPTION =
@@ -20,7 +23,7 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   title: "Dorm Room Planning FAQ",
   description: DESCRIPTION,
-  alternates: { canonical: "/faq" },
+  alternates: { canonical: "/faq", types: RSS_FEED },
   openGraph: {
     title: "Dorm FAQ",
     description: DESCRIPTION,
@@ -29,7 +32,7 @@ export const metadata: Metadata = {
     url: "/faq",
     images: [
       {
-        url: "/og.png?v=christmas",
+        url: "/og.png?v=room-mark",
         width: 1200,
         height: 630,
         alt: "dormscape, the free AI dorm room planner",
@@ -40,7 +43,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Dorm FAQ",
     description: DESCRIPTION,
-    images: ["/og.png?v=christmas"],
+    images: ["/og.png?v=room-mark"],
   },
 };
 
@@ -99,63 +102,45 @@ export default function FAQPage() {
   // Array sort is stable, so unlisted topics keep their live order.
   const shown: FaqGroup[] = [...GROUPS]
     .sort((a, b) => rank(a.topic) - rank(b.topic))
-    .map((g) => {
-      const post = POSTS.find((p) => p.slug === g.slug);
-      const tone: FaqGroup["tone"] =
-        post?.faqTopic === "Plus" ? "ink" : post && topicOf(post)?.id === "3d" ? "night" : "white";
-      return { ...g, tone };
-    });
+    .map(({ topic, slug, faqs }) => ({ topic, slug, faqs }));
   const total = GROUPS.reduce((n, g) => n + g.faqs.length, 0);
 
+  // The typical double, measured as the packing guide's answer measures it.
+  const d = dormSizeStats(SCHOOLS).byType[1];
+  const fit = fitRoom({ type: "double", label: "Double", occupants: 2, length_ft: d.lengthFt, width_ft: d.widthFt, sqft: null, bed_size: "twin_xl", closet: null })!;
+  const sqft = Math.round(fit.lengthFt * fit.widthFt);
+  const figures = faqFigures({
+    answers: new Map(GROUPS.flatMap((g) => g.faqs.map((f) => [f.q, f.a] as const))),
+    schools: PILOT_SCHOOLS.length,
+    room: { l: Math.round(fit.lengthFt), w: Math.round(fit.widthFt), sqft, open: sqft - furnitureSqFt(fit) },
+  });
+
   return (
-    <PageShell navOverlay>
+    <PageShell navOverlay navBare navTone="dark" className={`${p.page} ${css.page}`}>
       <JsonLd data={jsonLd} />
-      <FaqProvider>
-        <PageHero
-          bg="var(--ds-sky)"
-          size="md"
-          className={css.hero}
-          eyebrow={
-            <>
-              FAQ · {total} questions · {GROUPS.length} topics · updated <time dateTime={UPDATED}>{shortDate(UPDATED)}</time>
-            </>
-          }
-          lines={[
-            { text: "Dorm questions,", riso: true },
-            { text: "answered.", serif: true },
-          ]}
-          lede={
-            <p>
-              The short answers to what people ask most about setting up a dorm
-              room. Each one links out to the full guide if you want the detail.
-              Wondering how big a dorm room is? See the{" "}
-              <Link href="/dorm-room-size" className="ds-link">average dorm room size</Link>.
-            </p>
-          }
-        >
-          <FaqSearch total={total} />
-        </PageHero>
-
-        <section className={css.section} aria-label="Questions">
-          <FaqBrowser groups={shown} />
-        </section>
-      </FaqProvider>
-
-      <CtaBand
-        lead="Still have a question"
-        tail="about your room?"
+      <Magnetic />
+      <FaqExplorer
+        groups={shown}
+        figures={figures}
+        title={<h1 className={p.h1} id="page-title">Dorm questions, <span className={p.y}>answered.</span></h1>}
         note={
-          <a href="mailto:info@dormscape.us" className={css.mail}>
-            info@dormscape.us
-          </a>
+          <p className={css.note}>
+            <span className={p.num}>{total}</span> short answers in <span className={p.num}>{GROUPS.length}</span> topics, updated{" "}
+            <time dateTime={UPDATED}>{shortDate(UPDATED)}</time>. Wondering how big a dorm room is? See the{" "}
+            <Link href="/dorm-room-size">average dorm room size.</Link>
+          </p>
         }
-      >
-        <Link href="/contact" className="ds-btn ds-btn--yellow ds-btn--lg">
-          Contact us
-          <ArrowRight />
-        </Link>
-        <PlanCta className="ds-btn ds-btn--ghost" icon={<ArrowRight />} />
-      </CtaBand>
+      />
+      <section className={css.ask} aria-labelledby="ask">
+        <div className={`${p.wrap} ${css.askG}`}>
+          <div className={css.askP}><FounderPortrait className={p.portrait} strokeWidth={5.4} /></div>
+          <div>
+            <h2 className={p.h2} id="ask" data-headline="">Still stuck? <span className={p.b}>Ask Daksh.</span></h2>
+            <p className={`${p.lede} ${css.askL}`}>He builds dormscape. Tell him what you couldn’t find here.</p>
+          </div>
+          <Link className="ds-btn ds-btn--blue" href="/contact">Send a question</Link>
+        </div>
+      </section>
     </PageShell>
   );
 }

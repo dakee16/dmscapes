@@ -1,0 +1,31 @@
+/** Class names from app/pages.css, the styles About, FAQ, the guides and Dorm room sizes share. They are part of the site
+ *  stylesheet: as a CSS module they were bundled with unrelated pages' styles, 19 KB for these pages to wait on. */
+const pages = {
+  a: "pg-a",
+  b: "pg-b",
+  close: "pg-close",
+  closeBtn: "pg-close-btn",
+  closeH: "pg-close-h",
+  closeP: "pg-close-p",
+  dark: "pg-dark",
+  end: "pg-end",
+  endIn: "pg-end-in",
+  endPh: "pg-end-ph",
+  find: "pg-find",
+  h1: "pg-h1",
+  h2: "pg-h2",
+  h3: "pg-h3",
+  lb: "pg-lb",
+  lede: "pg-lede",
+  lnk: "pg-lnk",
+  num: "pg-num",
+  nw: "pg-nw",
+  page: "pg",
+  plus: "pg-plus",
+  portrait: "pg-portrait",
+  qa: "pg-qa",
+  qas: "pg-qas",
+  wrap: "pg-wrap",
+  y: "pg-y",
+};
+export default pages;

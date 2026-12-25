@@ -1,6 +1,6 @@
 /* Pricing (design-handoff/designs/site/Pricing.dc.html) */
 
-.hero :global(.ds-h1 .ds-display) { font-size: clamp(56px, 7vw, 104px); }
+.hero :global(.ds-h1) { font-size: clamp(56px, 7vw, 104px); }
 .hero :global(.ds-h1 .ds-serif) { font-size: clamp(40px, 4.6vw, 66px); line-height: 1.04; }
 
 /* ---------- Hero ruler ---------- */
@@ -35,12 +35,12 @@
   transform: translateX(-50%);
   white-space: nowrap;
 }
-.mark b { font-size: clamp(30px, 3vw, 44px); font-weight: 900; letter-spacing: -0.03em; }
+.mark b { font-size: clamp(30px, 3vw, 44px); line-height: 1; font-weight: 900; letter-spacing: -0.03em; }
 .mark small { font-family: var(--ds-mono); font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
 .mark[data-pos="up"] b { bottom: calc(100% + 58px); }
 .mark[data-pos="up"] small { bottom: calc(100% + 40px); }
 .mark[data-pos="down"] b { top: calc(100% + 34px); }
-.mark[data-pos="down"] small { top: calc(100% + 80px); }
+.mark[data-pos="down"] small { top: calc(100% + 40px + clamp(30px, 3vw, 44px)); } /* clear of the price above it */
 .mark:first-child b, .mark:first-child small { transform: none; }
 .mark:last-child b, .mark:last-child small { transform: translateX(-90%); }
 .mark[data-tone="blue"] b { color: var(--ds-blue); }
@@ -183,7 +183,7 @@
 /* ---------- Compare ---------- */
 .compare { background: #fff; }
 .compareTitle { margin: 0; font-size: clamp(32px, 3.4vw, 46px); font-weight: 850; font-stretch: 90%; letter-spacing: -0.03em; }
-.tableWrap { margin-top: 28px; overflow-x: auto; }
+.tableWrap { margin-top: 28px; }
 .table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 15px; }
 .table th, .table td { padding: 12px 14px; border-bottom: 1px solid var(--ds-line); text-align: center; }
 .table thead th { font-family: var(--ds-mono); font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; padding-top: 16px; padding-bottom: 14px; }

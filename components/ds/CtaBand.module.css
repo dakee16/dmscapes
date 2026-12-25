@@ -13,8 +13,7 @@
   gap: 32px 48px;
   padding: clamp(56px, 6vw, 88px) 0;
 }
-.title .ds-display,
-.title :global(.ds-display) {
+.title:global(.ds-h) {
   font-size: clamp(42px, 5.2vw, 76px);
   line-height: 0.98;
 }

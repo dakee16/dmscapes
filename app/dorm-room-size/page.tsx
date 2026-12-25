@@ -1,63 +1,66 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageShell from "@/components/ds/PageShell";
-import PageHero from "@/components/ds/PageHero";
-import Headline from "@/components/ds/Headline";
-import Crumbs from "@/components/ds/Crumbs";
-import TapeStats from "@/components/ds/TapeStats";
-import CtaBand from "@/components/ds/CtaBand";
-import SchoolSearch from "@/components/ds/SchoolSearch";
-import { ArrowRight } from "@/components/ds/Icons";
 import PlanCta from "@/components/site/PlanCta";
 import JsonLd from "@/components/site/JsonLd";
-import ScalePlan from "@/components/hall/ScalePlan";
-import SectionRail from "@/components/ds/SectionRail";
 import EmbedChart from "@/components/site/EmbedChart";
 import { dormSizeChart, embedSnippet } from "@/lib/embed";
 import { SCHOOLS } from "@/lib/schools";
 import { shortName } from "@/lib/school-names";
-import { dormSizeStats, MAX_SQFT_PER_PERSON, MIN_SCHOOL_ROOMS, type TypeStats } from "@/lib/dorm-sizes";
-import { fitRoom, furnitureSqFt, ft, type FittedRoom } from "@/lib/room-preview";
-import { pageMetadata, fitDescription, breadcrumbJsonLd, absoluteUrl, DATA_LICENSE, SITE_NAME, SITE_URL } from "@/lib/seo";
+import { MAX_SQFT_PER_PERSON, MIN_SCHOOL_ROOMS, type TypeStats } from "@/lib/dorm-sizes";
+import { ft } from "@/lib/room-preview";
+import { ROOM_NAME, SIZE_STATS, TYPICAL_DOUBLE, TYPICAL_ROOMS } from "@/lib/typical-room";
+import { pageMetadata, fitDescription, breadcrumbJsonLd, absoluteUrl, DATA_LICENSE, FOUNDER_AUTHOR, SITE_NAME, SITE_URL } from "@/lib/seo";
 import { faqPageJsonLd } from "@/lib/blog";
 import { shortDate } from "@/components/blog/topics";
 import SCHOOL_DATES from "@/lib/school-dates.json";
-import css from "@/components/dorm-size/DormSize.module.css";
+import { footprint } from "@/components/canvas/geometry";
+import { BlueClose, QaCard, curly } from "@/components/pages/Parts";
+import Magnetic from "@/components/pages/Magnetic";
+import RoomDial, { type DialRoom, type Piece } from "@/components/dorm-size/RoomDial";
+import SchoolRanges from "@/components/dorm-size/SchoolRanges";
+import p from "@/components/pages/styles";
+import css from "@/components/dorm-size/Sizes.module.css";
 
 // Every number on this page comes from the published sizes in the school index
 // (lib/dorm-sizes); nothing is typed in by hand.
-const S = dormSizeStats(SCHOOLS);
+const S = SIZE_STATS;
 const [single, double, triple] = S.byType;
 
 const fmt = (n: number) => Math.round(n).toLocaleString("en-US");
-const NAME: Record<number, string> = { 1: "Single", 2: "Double", 3: "Triple" };
+const NAME = ROOM_NAME;
 const dims = (t: TypeStats) => `${ft(t.lengthFt)} × ${ft(t.widthFt)}\u00a0ft`;
 const twinXl = Math.round(S.twinXlShare * 100);
 
-// The typical room for each type, fitted with the planner's starting furniture.
-const typical = S.byType.map((t) => ({
-  t,
-  fit: fitRoom({
-    type: NAME[t.occupants].toLowerCase(),
-    label: NAME[t.occupants],
-    occupants: t.occupants,
-    length_ft: t.lengthFt,
-    width_ft: t.widthFt,
-    sqft: null,
-    bed_size: "twin_xl",
-    closet: null,
-  }) as FittedRoom,
-}));
+const typical = TYPICAL_ROOMS;
 // Open floor in the typical double once its built-in furniture is in.
-const doubleFit = typical[1].fit;
-const doubleArea = Math.round(doubleFit.lengthFt * doubleFit.widthFt);
-const doubleOpen = doubleArea - furnitureSqFt(doubleFit);
+const { fit: doubleFit, area: doubleArea, open: doubleOpen } = TYPICAL_DOUBLE;
 const [biggest, second, third] = S.doublesBySchool;
 const [smallest, nextSmallest] = [...S.doublesBySchool].reverse();
 const nameOf = (s: { schoolId: string; schoolName: string }) => shortName({ id: s.schoolId, name: s.schoolName });
 
-// One scale for all three cards, sized so the longest fits a narrow card.
-const ppf = Math.min(18, 300 / (Math.max(...typical.map((x) => x.fit.lengthFt)) + 1.75));
+// The opening's three rooms. Singles and doubles use the planner's starting layout; the triple's template has
+// two beds, so its pieces are placed here, in feet, and held inside the walls if the typical size changes.
+const KIND: Record<string, Piece["kind"]> = { bed: "bed", desk: "desk", desk_chair: "chair", dresser: "dresser" };
+const TRIPLE: Piece[] = (
+  [
+    ["bed", 0.5, 0.5, 6.67, 3.17], ["bed", 12.83, 0.5, 3.17, 6.67], ["bed", 9.3, 10.83, 6.67, 3.17],
+    ["desk", 0.2, 4.83, 3.5, 2], ["desk", 0.2, 7.4, 3.5, 2], ["desk", 4.34, 12, 3.5, 2],
+    ["chair", 4, 5.03, 1.5, 1.5], ["chair", 4, 7.59, 1.5, 1.5], ["chair", 5.1, 10.2, 1.5, 1.5],
+    ["dresser", 7.6, 0.2, 2.5, 2], ["dresser", 10.2, 0.2, 2.5, 2], ["dresser", 14, 7.75, 2, 2.5],
+  ] as const
+).map(([kind, x, y, w, h]) => ({ kind, x: Math.min(x, triple.lengthFt - w), y: Math.min(y, triple.widthFt - h), w, h }));
+const DIAL: DialRoom[] = typical.map(({ t, fit }) => ({
+  name: NAME[t.occupants],
+  sqft: Math.round(t.sqft),
+  l: t.lengthFt,
+  w: t.widthFt,
+  says: `Typical ${NAME[t.occupants].toLowerCase()}: ${dims(t)}. Most are between ${fmt(t.p25)} and ${fmt(t.p75)} sq ft, from ${fmt(t.rooms)} rooms at ${t.schools} schools.`,
+  alt: `A typical ${NAME[t.occupants].toLowerCase()} dorm room drawn to scale, ${ft(t.lengthFt)} by ${ft(t.widthFt)} feet, seen from above with its furniture`,
+  pieces: t.occupants === 3 ? TRIPLE : fit.furniture.flatMap((f) => (KIND[f.type] ? [{ kind: KIND[f.type], ...footprint(f) }] : [])),
+}));
+const COLS = ["Typical size", "Median", "Average", "Most rooms", "Per person"];
+const SVG = 40; // drawing units per foot in the open-floor figure
 
 const PATH = "/dorm-room-size";
 // Searches here are "average dorm room size", "dorm room dimensions", "square footage": the title
@@ -122,17 +125,10 @@ const answers = [
 ];
 
 export default function DormRoomSizePage() {
+  const [L, W] = [doubleFit.lengthFt * SVG, doubleFit.widthFt * SVG];
   return (
-    <PageShell navOverlay>
-      <SectionRail
-        sections={[
-          { id: "sizes", label: "Typical rooms" },
-          { id: "numbers-title", label: "The numbers" },
-          { id: "answers-title", label: "Short answers" },
-          { id: "by-college", label: "By school" },
-          { id: "method-title", label: "Method" },
-        ]}
-      />
+    <PageShell navOverlay navBare className={p.page}>
+      <Magnetic />
       <JsonLd
         data={[
           breadcrumbJsonLd(crumbs),
@@ -143,6 +139,8 @@ export default function DormRoomSizePage() {
             description: `Length, width and floor area of ${fmt(S.rooms)} single, double and triple dorm room types, as published by the housing offices of ${S.schools} US colleges, with typical sizes by room type and by college.`,
             url: absoluteUrl(PATH),
             creator: { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: SITE_NAME, url: SITE_URL },
+            author: FOUNDER_AUTHOR,
+            datePublished: "2026-10-13",
             license: DATA_LICENSE,
             dateModified: UPDATED,
             isAccessibleForFree: true,
@@ -153,263 +151,142 @@ export default function DormRoomSizePage() {
           faqPageJsonLd(answers),
         ]}
       />
-      <PageHero
-        bg="var(--ds-sky)"
-        crumbs={<Crumbs items={crumbs} />}
-        eyebrow={
-          <>
-            {fmt(S.rooms)} published rooms · {S.schools} colleges · updated <time dateTime={UPDATED}>{shortDate(UPDATED)}</time>
-          </>
-        }
-        lines={[
-          { text: "How big is a", riso: true },
-          { text: "dorm room?", serif: true },
-        ]}
-        lede={
-          <p>
-            {`A typical double dorm room is ${dims(double)}, `}
-            <mark className="ds-marker" data-mark="load">{`about ${fmt(double.sqft)} square feet`}</mark>
-            {`. A single is about ${fmt(single.sqft)} sq ft and a triple about ${fmt(triple.sqft)}. They come from the ${fmt(S.rooms)} room sizes that ${S.schools} colleges publish, so you know what's normal before you find your own room.`}
-          </p>
-        }
-        visual={
-          <figure className={css.heroPlan}>
-            <ScalePlan
-              uid="hero"
-              draw="load"
-              room={typical[1].fit}
-              title={`A typical double dorm room, ${ft(double.lengthFt)} by ${ft(double.widthFt)} feet, with two beds, desks and dressers`}
-              className={css.plan}
-            />
-            <figcaption>
-              <span>Typical double · {fmt(double.sqft)} sq ft</span>
-              <span className="ds-mono">1 square = 1 ft</span>
-            </figcaption>
-          </figure>
-        }
-      >
-        <PlanCta href="/plan" className="ds-btn ds-btn--ink-yellow" freeLabel="Plan my room free" paidLabel="Plan my room" icon={<ArrowRight />} />
-        <a href="#by-college" className="ds-btn ds-btn--ghost-ink">
-          Sizes by college
-        </a>
-      </PageHero>
-
-      <TapeStats
-        label="Typical dorm room sizes"
-        items={[
-          <>Single · {fmt(single.sqft)} sq ft</>,
-          <>Double · {fmt(double.sqft)} sq ft</>,
-          <>Triple · {fmt(triple.sqft)} sq ft</>,
-          <>{twinXl}% Twin XL beds</>,
-        ]}
-      />
-
-      <section className="ds-section" aria-labelledby="types-title" id="sizes">
-        <div className="ds-wrap">
-          <p className="ds-eyebrow" style={{ marginBottom: 18 }} data-reveal="">
-            Single, double and triple dorm room dimensions
-          </p>
-          <Headline
-            id="types-title"
-            className="ds-h2 ds-h2--inline"
-            lines={[{ text: "The typical room," }, { text: "drawn to scale.", serif: true }]}
+      <section className={css.hero} id="sizes" aria-labelledby="page-title">
+        <div className={p.wrap}>
+          <RoomDial
+            rooms={DIAL}
+            title={<h1 id="page-title"><span id="types-title">How big is a dorm room?</span></h1>}
+            lede={
+              <p className={`${p.lede} ${css.lede}`}>
+                {`A typical double dorm room is ${dims(double)}, about ${fmt(double.sqft)} square feet. A single is about ${fmt(single.sqft)} sq ft and a triple about ${fmt(triple.sqft)}. They come from the `}
+                <b>{fmt(S.rooms)} room sizes</b> that <b>{S.schools} colleges</b> publish, so you know what’s normal before you find your own room.
+              </p>
+            }
+            actions={
+              <p className={css.acts}>
+                <PlanCta href="/plan" className="ds-btn ds-btn--blue" freeLabel="Plan my room free" paidLabel="Plan my room" />
+                <a href="#by-college">Sizes by college</a>
+              </p>
+            }
           />
-          <ul className={css.cards} style={{ "--ppf": ppf.toFixed(2) } as React.CSSProperties}>
-            {typical.map(({ t, fit }) => (
-              <li key={t.occupants} className={css.card} data-featured={t.occupants === 2 || undefined} data-reveal="">
-                <p className={css.kicker}>
-                  {NAME[t.occupants]} · Sleeps {t.occupants}
-                </p>
-                <h3 className={css.dims}>{dims(t)}</h3>
-                <p className={css.meta}>
-                  <strong>{fmt(t.sqft)} sq ft</strong> typical · most between {fmt(t.p25)} and {fmt(t.p75)}
-                </p>
-                <div className={css.planWrap}>
-                  <ScalePlan
-                    uid={`type-${t.occupants}`}
-                    draw=""
-                    room={fit}
-                    title={`A typical ${NAME[t.occupants].toLowerCase()} dorm room, ${ft(t.lengthFt)} by ${ft(t.widthFt)} feet, with its furniture placed where a typical layout puts it`}
-                    className={css.plan}
-                  />
-                </div>
-                <div className={css.foot}>
-                  <span>
-                    Median of {fmt(t.rooms)} rooms at {t.schools} schools
-                  </span>
-                  <span className="ds-mono">1 square = 1 ft</span>
-                </div>
-              </li>
-            ))}
-          </ul>
-          <EmbedChart snippet={embedSnippet(dormSizeChart())} />
         </div>
       </section>
 
-      <section className={`ds-section ${css.numbers}`} aria-labelledby="numbers-title">
-        <div className="ds-wrap">
-          <p className="ds-eyebrow" style={{ marginBottom: 18 }} data-reveal="">
-            Average dorm room size in feet
-          </p>
-          <Headline
-            id="numbers-title"
-            className="ds-h2 ds-h2--inline"
-            lines={[{ text: "The numbers," }, { text: "room by room.", serif: true }]}
-          />
-          <div className={css.tableWrap} data-reveal="">
-            <table className="ds-table">
-              <thead>
-                <tr>
-                  <th scope="col">Room</th>
-                  <th scope="col">Typical size</th>
-                  <th scope="col">Median</th>
-                  <th scope="col">Average</th>
-                  <th scope="col">Most rooms</th>
-                  <th scope="col">Per person</th>
-                </tr>
-              </thead>
-              <tbody>
-                {S.byType.map((t) => (
-                  <tr key={t.occupants}>
-                    <th scope="row">{NAME[t.occupants]}</th>
-                    <td>{dims(t)}</td>
-                    <td>{fmt(t.median)} sq ft</td>
-                    <td>{fmt(t.mean)} sq ft</td>
-                    <td>
-                      {fmt(t.p25)}–{fmt(t.p75)} sq ft
-                    </td>
-                    <td>{fmt(t.perPerson)} sq ft</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+      <section className={css.tb} aria-labelledby="numbers-title">
+        <div className={p.wrap}>
+          <div className={css.tbHead}>
+            <h2 className={p.h2} id="numbers-title" data-headline="">The numbers, <span className={p.b}>room by room.</span></h2>
+            <p className={p.lede}>Every square on the plan above is one foot. Updated <time dateTime={UPDATED}>{shortDate(UPDATED)}</time>.</p>
           </div>
-          <p className={css.caption}>
-            {`Typical size is the size the most colleges publish, to the nearest foot, among sizes within 3% (6 sq ft at least) of the median floor area. "Most rooms" is the middle half: a quarter of rooms are smaller, a quarter larger.`}
+          <table className={css.nums} role="table">
+            <caption className="ds-sr">Average dorm room size in feet</caption>
+            <thead role="rowgroup">
+              <tr role="row">
+                {["Room", ...COLS].map((c) => <th key={c} scope="col" role="columnheader">{c}</th>)}
+              </tr>
+            </thead>
+            <tbody role="rowgroup">
+              {S.byType.map((t) => (
+                <tr key={t.occupants} role="row">
+                  <th scope="row" role="rowheader">{NAME[t.occupants]}</th>
+                  {[dims(t), `${fmt(t.median)} sq ft`, `${fmt(t.mean)} sq ft`, `${fmt(t.p25)}–${fmt(t.p75)} sq ft`, `${fmt(t.perPerson)} sq ft`].map((v, i) => (
+                    <td key={COLS[i]} role="cell" className={p.num} data-l={COLS[i]}>{v}</td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <p className={css.small}>
+            Typical size is the size the most colleges publish, to the nearest foot, among sizes within 3% (6 sq ft at least) of the median floor area. “Most rooms” is the middle half: a quarter of rooms are smaller, a quarter larger.
           </p>
-          <ul className={css.common} aria-label="The most common published dorm room sizes">
+          <h3 className={`${p.h3} ${css.exact}`}>The exact sizes schools publish most often.</h3>
+          <ul className={css.common}>
             {S.commonSizes.map((c) => (
               <li key={`${c.occupants}-${c.lengthFt}-${c.widthFt}`}>
-                {ft(c.lengthFt)} × {ft(c.widthFt)} ft {NAME[c.occupants].toLowerCase()}
-                <span>{c.rooms} rooms</span>
+                <i style={{ width: `${c.lengthFt}em`, height: `${c.widthFt}em` }} />
+                <b className={p.num}>{ft(c.lengthFt)} × {ft(c.widthFt)} ft</b>
+                <span>{NAME[c.occupants].toLowerCase()}, {c.rooms} rooms</span>
               </li>
             ))}
           </ul>
-          <p className={css.caption}>The exact sizes schools publish most often.</p>
+          <div className={css.embed}>
+            <EmbedChart snippet={embedSnippet(dormSizeChart())} />
+          </div>
         </div>
       </section>
 
-      <section className="ds-section" aria-labelledby="answers-title">
-        <div className="ds-wrap">
-          <p className="ds-eyebrow" style={{ marginBottom: 18 }} data-reveal="">
-            Dorm room size questions
-          </p>
-          <Headline
-            id="answers-title"
-            className="ds-h2 ds-h2--inline"
-            lines={[{ text: "Short answers," }, { text: "real numbers.", serif: true }]}
+      <section className={`${css.open} ${p.dark}`} aria-labelledby="floor-title">
+        <div className={`${p.wrap} ${css.openG}`}>
+          <div>
+            <h2 className={p.h2} id="floor-title" data-headline="">Less than the size <span className={p.y}>suggests.</span></h2>
+            <p className={css.openP}>
+              In a typical {ft(doubleFit.lengthFt)} × {ft(doubleFit.widthFt)} ft double, two beds, desks and dressers cover about{" "}
+              <b className={p.num}>{fmt(doubleArea - doubleOpen)}</b> sq ft. That leaves about <b className={p.num} data-y="">{fmt(doubleOpen)}</b> sq ft of open floor, or{" "}
+              <b className={p.num} data-y="">{fmt(doubleOpen / 2)}</b> each. That open floor decides your rug size and storage.
+            </p>
+          </div>
+          <svg
+            data-see=""
+            viewBox={`-8 -8 ${L + 16} ${W + 16}`}
+            role="img"
+            aria-label={`A ${ft(doubleFit.lengthFt)} by ${ft(doubleFit.widthFt)} foot double from above. Furniture covers about ${fmt(doubleArea - doubleOpen)} square feet and the open floor, about ${fmt(doubleOpen)} square feet, is yellow.`}
+          >
+            <rect className={css.op} width={L} height={W} />
+            <rect width={L} height={W} fill="none" stroke="#f7f1e8" strokeWidth="8" />
+            {doubleFit.furniture.map((f, i) => {
+              const b = footprint(f);
+              return <rect key={i} className={css.fx} style={{ "--i": i } as React.CSSProperties} x={b.x * SVG} y={b.y * SVG} width={b.w * SVG} height={b.h * SVG} rx="5" />;
+            })}
+            <text x={L * 0.2933} y={W * 0.6083}>{fmt(doubleOpen)}</text>
+            <text className={css.u} x={L * 0.3033} y={W * 0.6708}>sq ft open</text>
+          </svg>
+        </div>
+      </section>
+
+      <section className={css.bc} id="by-college" aria-labelledby="college-title">
+        <div className={p.wrap}>
+          <h2 className={p.h2} id="college-title" data-headline="">Doubles, <span className={p.b}>school by school.</span></h2>
+          <SchoolRanges
+            rows={S.doublesBySchool.map((s) => ({ id: s.schoolId, name: curly(s.schoolName), typical: Math.round(s.median), min: Math.round(s.min), max: Math.round(s.max), rooms: s.rooms }))}
+            typical={Math.round(double.sqft)}
+            schools={SCHOOLS.length}
           />
-          <div className={css.answers}>
-            {answers.map(({ q, a }) => (
-              <div key={q} data-reveal="">
-                <h3>{q}</h3>
-                <p>{a}</p>
-              </div>
+          <p className={css.small}>
+            In square feet: the median published double at each of the {S.doublesBySchool.length} schools with at least {MIN_SCHOOL_ROOMS} published doubles, largest first. Pick a school to see every hall drawn to scale.
+          </p>
+        </div>
+      </section>
+
+      <section className={css.an} aria-labelledby="answers-title">
+        <div className={`${p.wrap} ${css.anG}`}>
+          <h2 className={p.h2} id="answers-title" data-headline="">Short answers, <span className={p.b}>real numbers.</span></h2>
+          <div className={p.qas}>
+            {answers.map(({ q, a }, i) => (
+              <QaCard key={q} q={q} a={a} name="sizes" open={i === 0} />
             ))}
           </div>
-          <div className={css.find} data-reveal="">
-            <h3>How big is your dorm room? Find your hall.</h3>
-            <SchoolSearch to="college" tone="ink" button="Find my room" placeholder={`Search ${SCHOOLS.length} schools`} />
-          </div>
         </div>
       </section>
 
-      <section className={`ds-section ${css.numbers}`} aria-labelledby="college-title" id="by-college">
-        <div className="ds-wrap">
-          <p className="ds-eyebrow" style={{ marginBottom: 18 }} data-reveal="">
-            Dorm room size by college
-          </p>
-          <Headline
-            id="college-title"
-            className="ds-h2 ds-h2--inline"
-            lines={[{ text: "Doubles, school" }, { text: "by school.", serif: true }]}
-          />
-          <div className={css.tableWrap} data-reveal="">
-            <table className="ds-table">
-              <thead>
-                <tr>
-                  <th scope="col">College</th>
-                  <th scope="col">Typical double</th>
-                  <th scope="col">Range</th>
-                  <th scope="col">Doubles listed</th>
-                </tr>
-              </thead>
-              <tbody>
-                {S.doublesBySchool.map((s) => (
-                  <tr key={s.schoolId}>
-                    <th scope="row">
-                      <Link href={`/colleges/${s.schoolId}`} className={`ds-link ${css.schoolLink}`}>
-                        {s.schoolName}
-                      </Link>
-                    </th>
-                    <td>{fmt(s.median)} sq ft</td>
-                    <td>{s.min === s.max ? `${fmt(s.min)} sq ft` : `${fmt(s.min)}–${fmt(s.max)} sq ft`}</td>
-                    <td>{s.rooms}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <p className={css.caption}>
-            The median published double at each of the {S.doublesBySchool.length} schools with at least {MIN_SCHOOL_ROOMS} published
-            doubles, largest first. Pick a school to see every hall drawn to scale.
-          </p>
-        </div>
-      </section>
-
-      <section className="ds-section" aria-labelledby="method-title">
-        <div className="ds-wrap">
-          <Headline
-            id="method-title"
-            className="ds-h2 ds-h2--inline"
-            lines={[{ text: "Where these" }, { text: "numbers come from.", serif: true }]}
-          />
-          <ul className={css.method}>
+      <section className={css.me} aria-labelledby="method-title">
+        <div className={`${p.wrap} ${css.anG}`}>
+          <h2 className={p.h3} id="method-title">Where these numbers come from.</h2>
+          <ul>
+            <li>Only sizes a college publishes. Estimated sizes are left out, so {fmt(S.rooms)} room types across {fmt(S.halls)} halls at {S.schools} schools count.</li>
+            <li>Singles, doubles and triples only. Graduate and family housing, studios, quads and any listing over {MAX_SQFT_PER_PERSON} sq ft per person are left out: those describe a whole apartment, not a room.</li>
+            <li>Typical is the size the most colleges publish near the median, the middle room, so a handful of big suites can’t skew it. The median and the average (mean) are shown too.</li>
             <li>
-              Only sizes a college publishes. Estimated sizes are left out, so {fmt(S.rooms)} room types across {fmt(S.halls)} halls at{" "}
-              {S.schools} schools count.
+              Every college’s page links the housing site its sizes come from, with the date we collected them. The figures here are free to reuse under{" "}
+              <a href={DATA_LICENSE} className={p.lnk} target="_blank" rel="noopener license">CC BY 4.0</a>: credit dormscape and link to this page.
             </li>
-            <li>
-              Singles, doubles and triples only. Graduate and family housing, studios, quads and any listing over{" "}
-              {MAX_SQFT_PER_PERSON} sq ft per person are left out: those describe a whole apartment, not a room.
-            </li>
-            <li>Typical is the size the most colleges publish near the median, the middle room, so a handful of big suites can&apos;t skew it. The median and the average (mean) are shown too.</li>
-            <li>
-              Every college&apos;s page links the housing site its sizes come from, with the date we collected them.
-              The figures here are free to reuse under{" "}
-              <a href={DATA_LICENSE} className="ds-link" target="_blank" rel="noopener license">
-                CC BY 4.0
-              </a>
-              : credit dormscape and link to this page.
-            </li>
-            <li>
-              Sizes describe a room type as the school publishes it, not your exact room. See{" "}
-              <Link href="/methodology" className="ds-link">
-                how we measure dorm rooms
-              </Link>
-              .
-            </li>
+            <li>Sizes describe a room type as the school publishes it, not your exact room. See <Link href="/methodology" className={p.lnk}>how we measure dorm rooms.</Link></li>
           </ul>
         </div>
       </section>
 
-      <CtaBand
-        lead="Your room,"
-        tail="not the average."
-        note="Find your hall, see your actual room drawn to scale, then lay it out for free."
-      >
-        <PlanCta href="/plan" className="ds-btn ds-btn--yellow ds-btn--lg" freeLabel="Plan my room free" paidLabel="Plan my room" icon={<ArrowRight />} />
-      </CtaBand>
+      <BlueClose id="yours" title={<>Your room, <span className={p.y}>not the average.</span></>}>
+        Find your hall, see your actual room drawn to scale, then lay it out for free.
+      </BlueClose>
     </PageShell>
   );
 }

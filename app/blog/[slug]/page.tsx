@@ -1,22 +1,30 @@
+import { Fragment } from "react";
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import PageShell from "@/components/ds/PageShell";
-import Headline from "@/components/ds/Headline";
-import { ArrowRight } from "@/components/ds/Icons";
 import JsonLd from "@/components/site/JsonLd";
 import FounderLink from "@/components/site/FounderLink";
+import FounderPortrait from "@/components/site/FounderPortrait";
 import PreferredSource from "@/components/site/PreferredSource";
+import OpenFloor from "@/components/blog/OpenFloor";
 import ReadingBar from "@/components/blog/ReadingBar";
-import PostToc from "@/components/blog/PostToc";
-import PostHeroArt from "@/components/blog/PostHeroArt";
 import PostCard from "@/components/blog/PostCard";
+import PostCover, { coverImage } from "@/components/blog/PostCover";
 import { outlineOf } from "@/components/blog/outline";
-import { TOPIC_PHRASE, shortDate, splitTitle, summarize, topicOf } from "@/components/blog/topics";
+import { shortDate, splitTitle, summarize, topicOf } from "@/components/blog/topics";
+import LiveLoops from "@/components/pages/LiveLoops";
+import Magnetic from "@/components/pages/Magnetic";
 import { getPost, allPostSlugs, POSTS } from "@/content/blog";
 import { articleJsonLd } from "@/lib/blog";
 import { FOUNDER, RSS_FEED, breadcrumbJsonLd } from "@/lib/seo";
+import p from "@/components/pages/styles";
 import css from "@/components/blog/Post.module.css";
+
+/** The one guide with a full-width photo, the open-floor figure and the dark mistakes section. */
+const MEASURING = "how-to-measure-your-dorm-room";
+const MISTAKES = "the-mistakes-that-cost-you-a-return-trip";
 
 // Prebuild every post at build time; unknown slugs 404.
 export function generateStaticParams() {
@@ -47,7 +55,7 @@ export async function generateMetadata(props: {
       authors: [FOUNDER.name],
       images: [
         {
-          url: "/og.png?v=christmas",
+          url: "/og.png?v=room-mark",
           width: 1200,
           height: 630,
           alt: "dormscape, the free AI dorm room planner",
@@ -58,7 +66,7 @@ export async function generateMetadata(props: {
       card: "summary_large_image",
       title: post.metaTitle ?? post.title,
       description: post.description,
-      images: ["/og.png?v=christmas"],
+      images: ["/og.png?v=room-mark"],
     },
   };
 }
@@ -70,134 +78,116 @@ export default async function BlogPostPage(props: {
   const post = getPost(slug);
   if (!post) notFound();
 
-  const { Body } = post;
   const updated = post.updated ?? post.date;
-  const jsonLd = articleJsonLd(post);
   const topic = topicOf(post);
-  const outline = outlineOf(Body);
+  const { intro, sections, end } = outlineOf(post.Body);
   const { lead, tail } = splitTitle(post.slug, post.title);
-  const size = lead.length <= 32 ? css.titleL : lead.length <= 56 ? css.titleM : css.titleS;
+  const measuring = post.slug === MEASURING;
+  const checklist = sections.find((s) => s.checklist);
 
   // Three more guides for the foot: the same topic first, then the newest.
-  const others = POSTS.filter((p) => p.slug !== post.slug);
-  const sameTopic = topic ? others.filter((p) => topicOf(p)?.id === topic.id) : [];
-  const more = [...sameTopic, ...others.filter((p) => !sameTopic.includes(p))].slice(0, 3).map(summarize);
-  const moreTail = topic && more.every((p) => p.topic === topic.id) ? TOPIC_PHRASE[topic.id] : "the guides.";
+  const others = POSTS.filter((x) => x.slug !== post.slug);
+  const sameTopic = topic ? others.filter((x) => topicOf(x)?.id === topic.id) : [];
+  const more = [...sameTopic, ...others.filter((x) => !sameTopic.includes(x))].slice(0, 3).map(summarize);
+
+  const heading = (
+    <>
+      <nav aria-label="Breadcrumb" className={css.crumb}>
+        <ol>
+          <li><Link href="/blog">Guides</Link></li>
+          {topic && <li><Link href={`/blog?topic=${topic.id}`}>{topic.label}</Link></li>}
+        </ol>
+      </nav>
+      <h1 id="page-title" className={css.title}>{lead.split(/(\S+-\S+)/).map((w, i) => (i % 2 ? <span key={i} className={p.nw}>{w}</span> : w))}{tail && <> <span className={p.b}>{tail}</span></>}</h1>
+      <div className={css.by}>
+        <span className={css.face}><FounderPortrait strokeWidth={9} /></span>
+        <span>
+          <b>By <FounderLink className="" /></b>
+          <time dateTime={post.date}>{shortDate(post.date)}</time>, {post.readingTimeMin} min read
+          {updated !== post.date && <>. Updated <time dateTime={updated}>{shortDate(updated)}</time></>}
+        </span>
+      </div>
+    </>
+  );
+  const sources = (
+    <p className={css.src}>
+      <Link className={p.lnk} href="/methodology">How we source room sizes</Link>
+      <PreferredSource tone="text" className={p.lnk} />
+    </p>
+  );
 
   return (
-    <PageShell>
-      <JsonLd data={[jsonLd, breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Blog", path: "/blog" }, { name: post.title, path: `/blog/${post.slug}` }])]} />
+    <PageShell navOverlay navBare className={p.page}>
+      <JsonLd data={[articleJsonLd(post, coverImage(post.slug)), breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Blog", path: "/blog" }, { name: post.title, path: `/blog/${post.slug}` }])]} />
       <ReadingBar targetId="post-body" />
+      <Magnetic />
+      <LiveLoops />
 
-      <header className={css.header} aria-labelledby="page-title">
-        <div className={`ds-wrap ${css.headerGrid}`}>
-          <div>
-            <nav aria-label="Breadcrumb" className={`ds-crumbs ${css.crumbs}`} data-reveal="load">
-              <ol>
-                <li>
-                  <Link href="/blog">Blog</Link>
-                </li>
-                {topic && (
-                  <li>
-                    <Link href={`/blog?topic=${topic.id}`}>{topic.label}</Link>
-                  </li>
-                )}
-              </ol>
-            </nav>
-            <Headline
-              as="h1"
-              id="page-title"
-              load
-              delayMs={60}
-              className={`${css.title} ${size}`}
-              lines={[
-                { text: tail ? `${lead} ` : lead, riso: true },
-                ...(tail ? [{ text: tail, serif: true }] : []),
-              ]}
-            />
-            <div className={css.byline} data-reveal="load" style={{ "--i": 3 } as React.CSSProperties}>
-              <div className={css.author}>
-                <span className={css.avatar} aria-hidden="true">
-                  d<i />
-                </span>
-                <div className={css.authorText}>
-                  <p className={css.authorName}>
-                    By <FounderLink className={css.authorLink} />
-                  </p>
-                  <p className={css.authorMeta}>
-                    <time dateTime={post.date}>{shortDate(post.date)}</time> · {post.readingTimeMin} min read
-                    {updated !== post.date && (
-                      <>
-                        {" "}
-                        · Updated <time dateTime={updated}>{shortDate(updated)}</time>
-                      </>
-                    )}
-                  </p>
-                </div>
+      <article id="post-body" aria-labelledby="page-title">
+        {measuring ? (
+          <header className={css.open}>
+            <Image src="/pages/guide-measuring.webp" alt="Seen from above, two pairs of hands mark out a rug-sized rectangle in blue painter’s tape on a dorm floor, beside a roll of tape, a phone and an open notebook." width={2400} height={1350} quality={70} sizes="(max-width: 767px) 145vw, 100vw" loading="eager" fetchPriority="high" />
+            <div className={p.wrap}>
+              <div className={css.openT}>
+                {heading}
+                {checklist && <a className="ds-btn ds-btn--blue" href={`#${checklist.id}`}>Jump to the checklist</a>}
               </div>
-              {outline.checklistId && (
-                <a href={`#${outline.checklistId}`} className={css.jump}>
-                  Jump to the checklist
-                  <ArrowRight size={16} />
-                </a>
-              )}
             </div>
-          </div>
-          <div className={css.visual} data-reveal-img="load">
-            <PostHeroArt slug={post.slug} />
-          </div>
-        </div>
-      </header>
+          </header>
+        ) : (
+          <header className={css.head}>
+            <div className={`${p.wrap} ${css.headG}`}>
+              <div>{heading}</div>
+              <div className={css.cover}><PostCover slug={post.slug} topic={topic?.id} sizes="(max-width: 767px) 88vw, (max-width: 1023px) 100vw, 660px" first /></div>
+            </div>
+          </header>
+        )}
 
-      <div className={css.body}>
-        <div className={`ds-wrap ${css.bodyGrid}`}>
-          {outline.headings.length > 0 ? <PostToc headings={outline.headings} title={post.title} /> : <div />}
-          <article className={css.article} id="post-body" aria-labelledby="page-title">
-            <div className={`ds-prose ${css.prose}`}>
-              <Body />
-            </div>
-            <footer className={css.foot}>
-              <p className={css.footBy}>
-                <span className={css.avatar} aria-hidden="true">
-                  d
-                </span>
-                <span>
-                  <strong>Written by dormscape.</strong>
-                  {topic && <> Filed under {topic.label}.</>}
-                </span>
-              </p>
-              <Link href="/methodology" className={css.footLink}>
-                How we source room sizes
-                <ArrowRight size={15} />
-              </Link>
-              <p className={css.prefer}>
-                <PreferredSource tone="light" />
-              </p>
-            </footer>
-          </article>
+        <div className={`${css.sec} ${css.first} ${sections.length ? "" : css.last}`}>
+          <div className={`${p.wrap} ${css.rd}`}>
+            <nav className={css.toc} aria-labelledby="post-contents">
+              <p id="post-contents">In this guide</p>
+              {sections.map((s) => s.id && <a key={s.id} href={`#${s.id}`}>{s.text}</a>)}
+            </nav>
+            <div className={css.tx}>{intro}{sections.length === 0 && sources}</div>
+          </div>
         </div>
-      </div>
+
+        {sections.map((s, i) => {
+          if (s.checklist) return (
+            <section key={i} className={css.ck} aria-labelledby={s.id}>
+              <div className={`${p.wrap} ${css.ckG}`}>{s.heading}{s.body}</div>
+            </section>
+          );
+          if (measuring && s.id === MISTAKES) return (
+            <section key={i} className={`${css.ms} ${p.dark}`} aria-labelledby={s.id}>
+              <div className={p.wrap}>{s.heading}{s.body}</div>
+            </section>
+          );
+          const last = i === sections.length - 1;
+          return (
+            <Fragment key={i}>
+              <section className={`${css.sec} ${last ? css.last : ""}`} aria-labelledby={s.id}>
+                <div className={`${p.wrap} ${css.rd}`}>
+                  {s.heading}
+                  <div className={css.tx}>{s.body}{last && sources}</div>
+                </div>
+              </section>
+              {measuring && i === 0 && <OpenFloor />}
+            </Fragment>
+          );
+        })}
+      </article>
+
+      {end}
 
       <section className={css.more} aria-labelledby="more-title">
-        <div className="ds-wrap">
-          <div className={css.moreHead}>
-            <Headline
-              id="more-title"
-              className="ds-h2 ds-h2--inline"
-              lines={[{ text: "Keep reading " }, { text: moreTail, serif: true }]}
-            />
-            <Link href="/blog" className={css.moreAll}>
-              All guides
-              <ArrowRight size={17} />
-            </Link>
+        <div className={p.wrap}>
+          <div className={css.moreH}>
+            <h2 className={p.h2} id="more-title" data-headline="">Keep reading</h2>
+            <Link className={p.lnk} href="/blog">All guides</Link>
           </div>
-          <ul className={css.moreGrid}>
-            {more.map((p, i) => (
-              <li key={p.slug} data-reveal="" style={{ "--i": i } as React.CSSProperties}>
-                <PostCard post={p} as="h3" />
-              </li>
-            ))}
-          </ul>
+          <ul className={css.moreG}>{more.map((x) => <PostCard key={x.slug} post={x} as="h3" />)}</ul>
         </div>
       </section>
     </PageShell>

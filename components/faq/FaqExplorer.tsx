@@ -1,302 +1,204 @@
 "use client";
 
-import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import Link from "next/link";
-import ActivePill from "@/components/ds/ActivePill";
-import { ArrowRight, SearchIcon } from "@/components/ds/Icons";
+import { QaCard } from "@/components/pages/QaCard";
+import p from "@/components/pages/styles";
 import css from "./Faq.module.css";
 
 export interface FaqGroup {
   topic: string;
   slug: string;
-  title: string;
   faqs: { q: string; a: string }[];
-  /** card colour for the collapsed topic */
-  tone: "white" | "ink" | "night";
+}
+/** A drawing for one question: beside the search while that question is the example, and in its answer. */
+export interface FaqFigure {
+  q: string;
+  drawing: ReactNode;
+  /** under the drawing beside the search */
+  short: string;
+  /** under the drawing in the answer; no answer drawing without it */
+  long?: string;
 }
 
-/* ---------- shared search state (hero input + question list) ---------- */
-
-const SearchCtx = createContext<{ query: string; setQuery: (q: string) => void }>({
-  query: "",
-  setQuery: () => {},
-});
-
-export function FaqProvider({ children }: { children: ReactNode }) {
-  const [query, setQuery] = useState("");
-  return <SearchCtx.Provider value={{ query, setQuery }}>{children}</SearchCtx.Provider>;
-}
-
-/** The hero's search box: filters every question and answer as you type. */
-export function FaqSearch({ total }: { total: number }) {
-  const { query, setQuery } = useContext(SearchCtx);
-  return (
-    <form role="search" className={css.search} onSubmit={(e) => e.preventDefault()}>
-      <label htmlFor="faq-search" className="ds-sr">
-        Search the FAQ
-      </label>
-      <SearchIcon size={22} />
-      <input
-        id="faq-search"
-        type="search"
-        value={query}
-        onChange={(e) => setQuery(e.target.value)}
-        placeholder={`Search ${total} questions, e.g. measure, cost, style…`}
-        autoComplete="off"
-      />
-      {query && (
-        <button type="button" className={css.clear} onClick={() => setQuery("")}>
-          Clear
-        </button>
-      )}
-    </form>
-  );
-}
-
-/* ---------- small figures drawn from specific answers ---------- */
-
-function Figure({ q }: { q: string }) {
-  if (q === "How much space do I need between dorm furniture?") {
-    return (
-      <span className={css.figClearance} aria-hidden="true">
-        <span className={css.figBlock} />
-        <span className={css.figRule}>
-          <b>2′ 6″</b>
-        </span>
-        <span className={css.figBlock} />
-      </span>
-    );
-  }
-  if (q === "What size rug fits a standard dorm room?") {
-    return (
-      <span className={css.figRug} aria-hidden="true">
-        5′ × 7′
-      </span>
-    );
-  }
-  if (q === "How much does it cost to set up a dorm room in 2026?") {
-    return (
-      <span className={css.figTiers} aria-hidden="true">
-        <span>$300–450 budget</span>
-        <span>$600–1,000 mid-range</span>
-        <span>$1,200+ premium</span>
-      </span>
-    );
-  }
-  return null;
-}
-const WIDE_FIGURE = "How much does it cost to set up a dorm room in 2026?";
-
-/* ---------- index + groups ---------- */
-
-const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
+const HIGHLIGHT = "faq-q";
+const plain = (s: string) => s.toLowerCase().replace(/[‘’]/g, "'").replace(/[“”]/g, '"');
 
 /**
- * Every topic with its questions. The first few topics open on load; the rest
- * wait as cards (and in the side index) and open in place when picked. Every
- * question stays in the page either way, and a search opens whatever matches.
+ * The FAQ: a heading and a search whose example question types itself, then one topic at a time.
+ * Every question and answer is in the HTML; topics and search only choose what shows.
  */
-export function FaqBrowser({ groups, openFirst = 3 }: { groups: FaqGroup[]; openFirst?: number }) {
-  const { query, setQuery } = useContext(SearchCtx);
-  const q = query.trim().toLowerCase();
-  const [opened, setOpened] = useState<Set<string>>(() => new Set(groups.slice(0, openFirst).map((g) => g.slug)));
-  const [target, setTarget] = useState<string | null>(null);
-  const [active, setActive] = useState<string | null>(null);
-  const indexRef = useRef<HTMLUListElement>(null);
+export default function FaqExplorer({ title, note, groups, figures }: { title: ReactNode; note: ReactNode; groups: FaqGroup[]; figures: FaqFigure[] }) {
+  const [topic, setTopic] = useState(0);
+  const [query, setQuery] = useState("");
+  const [example, setExample] = useState({ i: 0, text: figures[0].q });
+  const list = useRef<HTMLDivElement>(null);
+  const input = useRef<HTMLInputElement>(null);
+  const used = useRef(false);
+  const settled = useRef(false);
 
-  const matches = useMemo(() => {
-    const m = new Map<string, FaqGroup["faqs"]>();
-    for (const g of groups) {
-      m.set(g.slug, q ? g.faqs.filter((f) => f.q.toLowerCase().includes(q) || f.a.toLowerCase().includes(q)) : g.faqs);
-    }
-    return m;
-  }, [groups, q]);
-  const totalMatches = q ? [...matches.values()].reduce((n, f) => n + f.length, 0) : 0;
-  const isShown = useCallback(
-    (slug: string) => (q ? (matches.get(slug)?.length ?? 0) > 0 : opened.has(slug)),
-    [q, matches, opened]
-  );
+  const words = plain(query.trim()).length > 1 ? plain(query).trim().split(/\s+/) : null;
+  const hit = (f: { q: string; a: string }) => !words || words.every((w) => plain(`${f.q} ${f.a}`).includes(w));
+  const matches = words ? groups.reduce((n, g) => n + g.faqs.filter(hit).length, 0) : 0;
+  const search = words?.join(" ") ?? "";
 
-  const open = useCallback((slug: string) => {
-    setOpened((prev) => (prev.has(slug) ? prev : new Set(prev).add(slug)));
-    setTarget(slug);
-  }, []);
-
-  // A link to /faq#faq-<topic> opens that topic.
+  // A link to /faq#faq-<topic> opens that topic, on arrival or while the page is open.
   useEffect(() => {
-    const hash = decodeURIComponent(window.location.hash.slice(1));
-    if (hash.startsWith("faq-") && groups.some((g) => g.slug === hash.slice(4))) open(hash.slice(4));
-  }, [groups, open]);
+    const open = () => {
+      const id = decodeURIComponent(location.hash.slice(1));
+      const i = groups.findIndex((g) => `faq-${g.slug}` === id);
+      if (i < 0) return;
+      setQuery("");
+      setTopic(i);
+      requestAnimationFrame(() => requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView({ block: "start" })));
+    };
+    open();
+    window.addEventListener("hashchange", open);
+    return () => window.removeEventListener("hashchange", open);
+  }, [groups]);
 
-  // After a topic opens, bring it into view and move focus to its heading.
+  // The first card on show is open, and a search marks its words where the browser can.
   useEffect(() => {
-    if (!target) return;
-    const section = document.getElementById(`faq-${target}`);
-    if (section && !section.hidden) {
-      const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      section.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
-      section.querySelector<HTMLElement>("h2")?.focus({ preventScroll: true });
-      window.history.replaceState(window.history.state, "", `#faq-${target}`);
-    }
-    setTarget(null);
-  }, [target]);
-
-  // Highlight the topic in view.
-  useEffect(() => {
-    let raf = 0;
-    const update = () => {
-      raf = 0;
-      const line = window.innerHeight * 0.35;
-      let id: string | null = null;
-      for (const g of groups) {
-        const el = document.getElementById(`faq-${g.slug}`);
-        if (!el || el.hidden) continue;
-        if (el.getBoundingClientRect().top <= line) id = g.slug;
+    if (!settled.current) { settled.current = true; if (!topic && !search) return; }
+    const root = list.current!;
+    const cards = [...root.querySelectorAll<HTMLElement>("section:not([hidden]) > div > div:not([hidden]) > details")] as HTMLDetailsElement[];
+    root.querySelectorAll("details").forEach((d) => { d.open = d === cards[0]; });
+    const marks = typeof CSS !== "undefined" && "highlights" in CSS ? CSS.highlights : null;
+    if (!marks || !search) return;
+    const ranges: Range[] = [];
+    for (const card of cards) {
+      const walk = document.createTreeWalker(card, NodeFilter.SHOW_TEXT);
+      for (let node = walk.nextNode(); node; node = walk.nextNode()) {
+        const text = plain(node.nodeValue ?? "");
+        for (const w of search.split(" ").filter((x) => x.length > 1)) for (let at = text.indexOf(w); at > -1; at = text.indexOf(w, at + 1)) {
+          const r = new Range();
+          r.setStart(node, at);
+          r.setEnd(node, at + w.length);
+          ranges.push(r);
+        }
       }
-      setActive(id ?? groups.find((g) => isShown(g.slug))?.slug ?? null);
-    };
-    const queue = () => {
-      if (!raf) raf = requestAnimationFrame(update);
-    };
-    update();
-    window.addEventListener("scroll", queue, { passive: true });
-    window.addEventListener("resize", queue);
-    return () => {
-      cancelAnimationFrame(raf);
-      window.removeEventListener("scroll", queue);
-      window.removeEventListener("resize", queue);
-    };
-  }, [groups, isShown]);
+    }
+    if (ranges.length) marks.set(HIGHLIGHT, new Highlight(...ranges));
+    return () => { marks.delete(HIGHLIGHT); };
+  }, [topic, search]);
 
-  // On phones the index is a sideways strip: keep the current topic in it.
+  // The example question types itself until the field is focused or used, and only while it is on screen.
   useEffect(() => {
-    const list = indexRef.current;
-    if (!list || list.scrollWidth <= list.clientWidth) return;
-    const link = list.querySelector<HTMLElement>('[aria-current="true"]');
-    if (link) list.scrollTo({ left: link.offsetLeft - 16, behavior: "auto" });
-  }, [active]);
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    let live = true, timer = 0, i = 0;
+    const wait = (ms: number) => new Promise<void>((ok) => { timer = window.setTimeout(ok, ms); });
+    const stop = () => live && !used.current;
+    (async () => {
+      await wait(3600);
+      while (stop()) {
+        const box = input.current!.getBoundingClientRect();
+        if (document.hidden || box.bottom < 0 || box.top > innerHeight) { await wait(800); continue; }
+        const from = figures[i].q;
+        i = (i + 1) % figures.length;
+        const to = figures[i].q;
+        for (let k = from.length; k > 0 && stop(); k -= 3) { setExample((e) => ({ ...e, text: from.slice(0, k) })); await wait(14); }
+        for (let k = 1; k < to.length && stop(); k++) { setExample({ i, text: to.slice(0, k) }); await wait(30); }
+        if (live) setExample({ i, text: to });
+        if (stop()) await wait(3200);
+      }
+    })();
+    return () => { live = false; clearTimeout(timer); };
+  }, [figures]);
 
-  const closed = groups.filter((g) => !opened.has(g.slug));
+  function show(i: number) {
+    setQuery("");
+    setTopic(i);
+    history.replaceState(history.state, "", `#faq-${groups[i].slug}`);
+  }
 
   return (
-    <div className={`ds-wrap ${css.layout}`}>
-      <nav className={css.index} aria-label="FAQ topics">
-        <p className={css.indexLabel}>Topics</p>
-        <ul ref={indexRef}>
-          {groups.map((g) => {
-            const count = matches.get(g.slug)?.length ?? 0;
-            const empty = q !== "" && count === 0;
-            return (
-              <li key={g.slug}>
-                <a
-                  href={`#faq-${g.slug}`}
-                  aria-current={active === g.slug ? "true" : undefined}
-                  aria-disabled={empty || undefined}
-                  data-empty={empty || undefined}
-                  onClick={(e) => {
-                    e.preventDefault();
-                    if (!empty) open(g.slug);
-                  }}
-                >
-                  {active === g.slug && <ActivePill id="faq-topic" />}
-                  {g.topic}
-                  <span className={css.indexCount}>
-                    {count}
-                    <span className="ds-sr"> {count === 1 ? "question" : "questions"}</span>
-                  </span>
-                </a>
-              </li>
-            );
-          })}
-        </ul>
-      </nav>
-
-      <div className={css.groups}>
-        <p className={css.status} aria-live="polite">
-          {q ? `${plural(totalMatches, "match", "matches")} for “${query.trim()}”` : ""}
-        </p>
-        {q && totalMatches === 0 && (
-          <div className={css.empty}>
-            <p>
-              No questions match &ldquo;{query.trim()}&rdquo;. Try a different word, or{" "}
-              <Link href="/contact" className="ds-link">
-                ask us directly
-              </Link>
-              .
-            </p>
-            <button type="button" className="ds-btn ds-btn--ghost-ink ds-btn--sm" onClick={() => setQuery("")}>
-              Clear the search
-            </button>
-          </div>
-        )}
-
-        {groups.map((g) => {
-          const faqs = matches.get(g.slug) ?? [];
-          const shown = isShown(g.slug);
-          return (
-            <section
-              key={g.slug}
-              id={`faq-${g.slug}`}
-              className={css.group}
-              aria-labelledby={`faq-${g.slug}-title`}
-              hidden={!shown}
-            >
-              <div className={css.groupHead}>
-                <h2 id={`faq-${g.slug}-title`} tabIndex={-1}>
-                  {g.topic}
-                </h2>
-                <span className={css.groupCount}>{plural(faqs.length, "question", "questions")}</span>
-                <Link href={`/blog/${g.slug}`} className={css.guide}>
-                  Read the guide
-                  <ArrowRight size={14} />
-                </Link>
-              </div>
-              {faqs.map((f) => (
-                <details key={f.q} className={css.qa} open>
-                  <summary>
-                    <h3>{f.q}</h3>
-                  </summary>
-                  <div className={css.answer} data-wide={f.q === WIDE_FIGURE || undefined}>
-                    <p>{f.a}</p>
-                    <Figure q={f.q} />
-                  </div>
-                </details>
+    <>
+      {/* Here because the build's CSS parser doesn't know ::highlight() yet and warns about it. */}
+      <style>{`::highlight(${HIGHLIGHT}){background-color:#ffd83d;color:#16161d}`}</style>
+      <section className={`${css.hero} ${p.dark}`} aria-labelledby="page-title">
+        <div className={p.wrap}>
+          <div className={css.heroG}>
+            {title}
+            <div className={css.show} aria-hidden="true">
+              {figures.map((f, i) => (
+                <div key={f.q} className={css.sh} data-on={i === example.i || undefined}>{f.drawing}<p className={p.num}>{f.short}</p></div>
               ))}
-            </section>
-          );
-        })}
+            </div>
+          </div>
+          <form
+            className={css.search}
+            role="search"
+            onSubmit={(e) => {
+              e.preventDefault();
+              used.current = true;
+              if (!query.trim()) setQuery(figures[example.i].q);
+              list.current?.scrollIntoView({ block: "start" });
+            }}
+          >
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-4-4" /></svg>
+            <label className="ds-sr" htmlFor="faq-search">Search the FAQ</label>
+            <input
+              id="faq-search" ref={input} type="search" autoComplete="off" value={query} placeholder={example.text}
+              onFocus={() => { used.current = true; }}
+              onChange={(e) => { used.current = true; setQuery(e.target.value); }}
+            />
+            <button className="ds-btn ds-btn--blue" type="submit">
+              <span>Search</span>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </button>
+          </form>
+          {note}
+        </div>
+      </section>
 
-        {!q && closed.length > 0 && (
-          <div className={css.more}>
-            <h2 className="ds-sr">More topics</h2>
-            <ul className={css.cards}>
-              {closed.map((g) => (
+      <section className={css.body} aria-label="Questions and answers">
+        <div className={p.wrap}>
+          <nav className={css.topics} aria-label="Topics">
+            <ul>
+              {groups.map((g, i) => (
                 <li key={g.slug}>
-                  <a
-                    href={`#faq-${g.slug}`}
-                    className={css.card}
-                    data-tone={g.tone}
-                    onClick={(e) => {
-                      e.preventDefault();
-                      open(g.slug);
-                    }}
-                  >
-                    <span className={css.cardTop}>
-                      <span className={css.cardTitle}>{g.topic}</span>
-                      <span className={css.cardCount}>
-                        {g.faqs.length}
-                        <span className="ds-sr"> {g.faqs.length === 1 ? "question" : "questions"}, open topic</span>
-                        <ArrowRight size={13} />
-                      </span>
-                    </span>
-                    <span className={css.cardQ}>{g.faqs[0]?.q}</span>
+                  <a href={`#faq-${g.slug}`} aria-current={!words && i === topic ? "true" : undefined} onClick={(e) => { e.preventDefault(); show(i); }}>
+                    <span>{g.topic}</span>
+                    <span className={p.num}>{g.faqs.length}<span className="ds-sr"> {g.faqs.length === 1 ? "question" : "questions"}</span></span>
                   </a>
                 </li>
               ))}
             </ul>
+          </nav>
+          <label className={css.pick}>
+            Topic
+            <select value={topic} onChange={(e) => show(Number(e.target.value))}>
+              {groups.map((g, i) => <option key={g.slug} value={i}>{g.topic} ({g.faqs.length})</option>)}
+            </select>
+          </label>
+          <p className="ds-sr" role="status">{words ? `${matches} ${matches === 1 ? "answer matches" : "answers match"}` : ""}</p>
+          <div className={css.list} ref={list} data-searching={words ? "" : undefined}>
+            {words && matches === 0 && (
+              <p className={css.none}>Nothing matches that yet. <Link className={p.lnk} href="/contact">Ask us</Link> and we’ll answer it.</p>
+            )}
+            {groups.map((g, i) => (
+              <section key={g.slug} className={css.topic} id={`faq-${g.slug}`} aria-labelledby={`faq-${g.slug}-title`} hidden={words ? !g.faqs.some(hit) : i !== topic}>
+                <div className={css.topicH}>
+                  <h2 id={`faq-${g.slug}-title`}>{g.topic}</h2>
+                  <Link className={p.lnk} href={`/blog/${g.slug}`} prefetch={false}>Read the guide<span className="ds-sr">: {g.topic}</span></Link>
+                </div>
+                <div className={p.qas}>
+                  {g.faqs.map((f, k) => {
+                    const fig = figures.find((x) => x.q === f.q && x.long);
+                    return (
+                      <div key={f.q} hidden={!hit(f)}>
+                        <QaCard q={f.q} a={f.a} name="faq" open={i === 0 && k === 0} figure={fig && (
+                          <figure className={css.fig}>{fig.drawing}<figcaption className={p.num}>{fig.long}</figcaption></figure>
+                        )} />
+                      </div>
+                    );
+                  })}
+                </div>
+              </section>
+            ))}
           </div>
-        )}
-      </div>
-    </div>
+        </div>
+      </section>
+    </>
   );
 }

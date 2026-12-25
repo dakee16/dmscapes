@@ -81,13 +81,13 @@
 /* ---------- Seasons ----------
    lib/season.ts sets <html data-season="halloween|holiday"> before paint. A
    season's pieces carry data-season-show="<its id>" (hidden otherwise);
-   anything they replace carries data-season-hide (hidden in any season).
+   anything they replace carries data-season-hide (hidden in Halloween).
    Without the attribute nothing here applies. */
 :root:not([data-season="halloween"]) [data-season-show="halloween"],
 :root:not([data-season="holiday"]) [data-season-show="holiday"] { display: none !important; }
-:root[data-season] [data-season-hide] { display: none !important; }
-/* Holiday: every page's ground warms a shade toward cream (the hero adds a lamplight glow). */
-:root[data-season="holiday"] { --ds-paper: color-mix(in srgb, var(--ds-warm) 55%, var(--ds-plan)); }
+:root[data-season="halloween"] [data-season-hide] { display: none !important; }
+/* Holiday: the homepage's ground alone warms a shade toward cream (the hero adds a lamplight glow). */
+:root[data-season="holiday"]:has(.hm-root) { --ds-paper: color-mix(in srgb, var(--ds-warm) 55%, var(--ds-plan)); }
 
 /* ---------- Black Friday sale ----------
    lib/sale.ts sets <html data-sale="bf2026"> inside the window (or with ?sale=on).
@@ -238,22 +238,15 @@ body, .dm-app > .ds { background: transparent; }
 }
 .ds-num { font-variant-numeric: tabular-nums; }
 
-/* Headline lines. Each line is its own mask so it can rise out of it. */
+/* Headlines. The size sits on the heading, so the line and the word gap between lines are in its own ems.
+   Nothing is masked, so no letter's tail can be clipped. */
 .ds-h {
   margin: 0;
   font-weight: 400;
   text-wrap: balance;
 }
-.ds-line {
-  display: block;
-  overflow: hidden;
-  /* room for italic overhang, descenders and the riso shadow */
-  padding: 0.04em 0.14em 0.2em 0.06em;
-  margin: -0.04em -0.14em -0.2em -0.06em;
-}
-.ds-line > span {
-  display: inline-block;
-}
+.ds-line,
+.ds-line > span { display: block; }
 
 /* ---------- Buttons ---------- */
 .ds-btn {
@@ -312,6 +305,11 @@ main .ds-btn svg { transition: transform 0.25s var(--ds-ease); }
 main .ds-btn:hover svg { transform: translateX(3px); }
 main form[role="search"] .ds-btn { box-shadow: none; }
 main form[role="search"] .ds-btn:hover, main form[role="search"] .ds-btn:active { transform: none; box-shadow: none; }
+/* Outline buttons keep their ring in a page: no hard shadow, and a darker ring on hover. */
+main .ds-btn--ghost { box-shadow: inset 0 0 0 1.5px color-mix(in srgb, currentColor 65%, transparent); }
+main .ds-btn--ghost-ink { box-shadow: inset 0 0 0 1.5px rgba(22, 22, 29, 0.2); }
+main .ds-btn--ghost:hover, main .ds-btn--ghost:active { transform: none; box-shadow: inset 0 0 0 1.5px currentColor; }
+main .ds-btn--ghost-ink:hover, main .ds-btn--ghost-ink:active { transform: none; box-shadow: inset 0 0 0 1.5px var(--ds-ink); }
 @media (prefers-reduced-motion: reduce) {
   main .ds-btn, main .ds-btn svg { transition: none; }
 }
@@ -444,21 +442,13 @@ main form[role="search"] .ds-btn:hover, main form[role="search"] .ds-btn:active 
   transition: opacity 0.9s var(--ds-ease), transform 1.1s var(--ds-ease);
 }
 
-/* Headlines: each line rises out of its mask, 700ms, 90ms apart; the riso
-   shadow slides out over the last 200ms. */
-[data-headline="armed"] .ds-line > span {
-  transform: translate3d(0, 108%, 0);
-}
-[data-headline="armed"] .ds-riso,
-[data-headline="armed"] .ds-line > .ds-riso {
-  text-shadow: 0 0 0 rgba(36, 73, 255, 0);
-}
-[data-headline="in"] .ds-line > span {
-  transform: none;
-  transition: transform 0.7s var(--ds-ease) calc(var(--l, 0) * 90ms + var(--d, 0ms));
-}
-[data-headline="in"] .ds-riso {
-  transition: text-shadow 0.2s ease-out calc(var(--l, 0) * 90ms + 500ms + var(--d, 0ms));
+/* Headlines rise and sharpen once, like the homepage's (home.css .q-rv). */
+[data-headline="armed"] { opacity: 0; translate: 0 0.4em; filter: blur(8px); }
+[data-headline="in"] {
+  opacity: 1;
+  translate: none;
+  filter: none;
+  transition: opacity 0.7s ease var(--d, 0ms), translate 0.9s var(--ds-ease) var(--d, 0ms), filter 0.8s ease var(--d, 0ms);
 }
 
 /* Rules that draw left to right */
@@ -511,19 +501,12 @@ main form[role="search"] .ds-btn:hover, main form[role="search"] .ds-btn:active 
 /* First-paint ("load") reveals run on CSS alone, so heroes animate from
    the very first frame, nothing flashes when scripts hydrate, and the hero
    image (the LCP element) is never hidden. RevealObserver leaves these alone. */
-@keyframes ds-line-in { from { transform: translate3d(0, 108%, 0); } to { transform: none; } }
-@keyframes ds-riso-in { from { text-shadow: 0 0 0 rgba(36, 73, 255, 0); } to { text-shadow: var(--ds-riso); } }
+/* 0.01, not 0: a fully transparent headline isn't counted as painted, which would push LCP to the end of the fade. */
+@keyframes ds-headline-in { from { opacity: 0.01; translate: 0 0.4em; filter: blur(8px); } }
 @keyframes ds-rise-in { from { opacity: 0; transform: translate3d(0, 24px, 0); } to { opacity: 1; transform: none; } }
 @keyframes ds-settle-in { from { transform: scale(1.02); } to { transform: none; } }
 @keyframes ds-grow-in { from { transform: scale(0); } to { transform: none; } }
-[data-headline="load"] .ds-line > span {
-  animation: ds-line-in 0.7s var(--ds-ease) both;
-  animation-delay: calc(var(--l, 0) * 90ms + var(--d, 0ms));
-}
-[data-headline="load"] .ds-line > .ds-riso {
-  animation: ds-line-in 0.7s var(--ds-ease) both, ds-riso-in 0.2s ease-out both;
-  animation-delay: calc(var(--l, 0) * 90ms + var(--d, 0ms)), calc(var(--l, 0) * 90ms + 500ms + var(--d, 0ms));
-}
+[data-headline="load"] { animation: ds-headline-in 0.9s var(--ds-ease) var(--d, 0ms) backwards; }
 [data-reveal="load"] { animation: ds-rise-in 0.6s var(--ds-ease) both; animation-delay: calc(var(--i, 0) * 80ms); }
 [data-reveal-img="load"] { animation: ds-settle-in 1.1s var(--ds-ease) both; }
 [data-grow="load"] { transform-origin: left top; animation: ds-grow-in 0.6s var(--ds-ease) both; animation-delay: calc(240ms + var(--i, 0) * 50ms); }
@@ -535,13 +518,12 @@ main form[role="search"] .ds-btn:hover, main form[role="search"] .ds-btn:active 
 [data-plan="load"] .ds-plan-fill { animation: ds-fade-in 0.4s ease-out 0.9s both; }
 [data-mark="load"] { animation: ds-mark-in 0.8s var(--ds-ease) both; animation-delay: var(--d, 0.8s); }
 @media (prefers-reduced-motion: reduce) {
-  [data-headline="load"] .ds-line > span,
-  [data-reveal="load"], [data-reveal-img="load"], [data-grow="load"], [data-pop="load"], [data-mark="load"],
+  [data-headline="load"], [data-reveal="load"], [data-reveal-img="load"], [data-grow="load"], [data-pop="load"], [data-mark="load"],
   [data-plan="load"] :is(.ds-plan-line, .ds-plan-fill) { animation: none !important; }
 }
 .dm-app[data-motion="paused"] :is([data-reveal="load"], [data-reveal-img="load"], [data-grow="load"], [data-pop="load"], [data-mark="load"]),
 .dm-app[data-motion="paused"] [data-plan="load"] :is(.ds-plan-line, .ds-plan-fill),
-.dm-app[data-motion="paused"] [data-headline="load"] .ds-line > span { animation: none !important; }
+.dm-app[data-motion="paused"] [data-headline="load"] { animation: none !important; }
 @media (prefers-reduced-motion: reduce) {
   .ds-link:hover { animation: none; }
   details::details-content { transition: none; }
@@ -552,19 +534,17 @@ main form[role="search"] .ds-btn:hover, main form[role="search"] .ds-btn:active 
 /* Reduced motion: final states, short fades, nothing loops. MotionProvider
    mirrors the setting onto .dm-app[data-motion="paused"] / .ds-still. */
 @media (prefers-reduced-motion: reduce) {
-  [data-reveal], [data-reveal-img], [data-draw], [data-grow], [data-bar], [data-pop],
-  [data-headline] .ds-line > span {
+  [data-reveal], [data-reveal-img], [data-draw], [data-grow], [data-bar], [data-pop] {
     transform: none !important;
     transition: opacity 0.2s linear !important;
   }
-  [data-headline] .ds-riso { text-shadow: var(--ds-riso) !important; }
+  [data-headline] { opacity: 1 !important; translate: none !important; filter: none !important; transition: none !important; }
 }
-.dm-app[data-motion="paused"] :is([data-reveal], [data-reveal-img], [data-draw], [data-grow], [data-bar], [data-pop]),
-.dm-app[data-motion="paused"] [data-headline] .ds-line > span {
+.dm-app[data-motion="paused"] :is([data-reveal], [data-reveal-img], [data-draw], [data-grow], [data-bar], [data-pop]) {
   transform: none !important;
   transition: opacity 0.2s linear !important;
 }
-.dm-app[data-motion="paused"] [data-headline] .ds-riso { text-shadow: var(--ds-riso) !important; }
+.dm-app[data-motion="paused"] [data-headline] { opacity: 1 !important; translate: none !important; filter: none !important; transition: none !important; }
 
 /* Reduced motion (MOTION.md; MotionProvider adds .ds-still): every loop and keyframe inside [data-anim] stops. Each component
    styles its own finished state under the same two conditions; scroll scenes
@@ -667,14 +647,17 @@ main form[role="search"] .ds-btn:hover, main form[role="search"] .ds-btn:active 
    ========================================================================== */
 
 /* Heading sizes. Pair with <Headline className="ds-h1|ds-h2|ds-h3">. */
-.ds-h1 .ds-display { font-size: clamp(56px, 7.4vw, 108px); line-height: 0.92; letter-spacing: -0.04em; }
+.ds-h1 { font-size: clamp(56px, 7.4vw, 108px); line-height: 0.92; }
+.ds-h1 .ds-display { letter-spacing: -0.04em; }
 .ds-h1 .ds-serif { font-size: clamp(38px, 4.2vw, 60px); line-height: 1.08; }
 .ds-h1--tight .ds-serif { font-size: clamp(54px, 6.6vw, 96px); line-height: 1; }
-.ds-h2 .ds-display { font-size: clamp(38px, 4.2vw, 60px); line-height: 1.02; font-weight: 800; letter-spacing: -0.03em; }
+.ds-h2 { font-size: clamp(38px, 4.2vw, 60px); line-height: 1.02; }
+.ds-h2 .ds-display { font-weight: 800; letter-spacing: -0.03em; }
 .ds-h2 .ds-serif { font-size: clamp(44px, 4.8vw, 68px); line-height: 1.04; }
 .ds-h2--inline { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 0.28em; }
 .ds-h2--inline .ds-line { display: inline-block; }
-.ds-h3 .ds-display { font-size: clamp(28px, 2.6vw, 36px); line-height: 1.05; font-weight: 800; letter-spacing: -0.025em; }
+.ds-h3 { font-size: clamp(28px, 2.6vw, 36px); line-height: 1.05; }
+.ds-h3 .ds-display { font-weight: 800; letter-spacing: -0.025em; }
 .ds-h3 .ds-serif { font-size: clamp(30px, 2.8vw, 40px); line-height: 1.05; }
 
 .ds-section { padding-block: clamp(56px, 7.2vw, 104px); }

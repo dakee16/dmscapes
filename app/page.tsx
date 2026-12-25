@@ -14,7 +14,7 @@ import Faq from "@/components/home/Faq";
 import Final from "@/components/home/Final";
 import Fx from "@/components/home/Fx";
 import "@/components/home/home.css";
-import { pageMetadata, softwareApplicationJsonLd, webPageJsonLd } from "@/lib/seo";
+import { pageMetadata, siteIcons, softwareApplicationJsonLd, webPageJsonLd } from "@/lib/seo";
 import { SCHOOLS, getSchool } from "@/lib/schools";
 import { HALL_COUNT, LAYOUT_COUNT, SCHOOL_COUNT } from "@/lib/home-data";
 
@@ -29,7 +29,11 @@ const pageMeta = pageMetadata({
   ogTitle: "dormscape: your dorm room, planned before move-in day",
 });
 // Point agents at the Markdown version (also served at / for Accept: text/markdown).
-export const metadata = { ...pageMeta, alternates: { ...pageMeta.alternates, types: { ...pageMeta.alternates?.types, "text/markdown": "/index.md" } } };
+// Christmas is on the homepage and the planner's vibe only: the Santa-hat tab icon and social card are this page's own.
+// After the holidays, drop these three lines and public/christmas.
+const XMAS_CARD = { url: "/christmas/og.png", width: 1200, height: 630, alt: "dormscape, the free dorm room planner" };
+const christmas = { icons: siteIcons("/christmas", "christmas"), openGraph: { ...pageMeta.openGraph, images: [XMAS_CARD] }, twitter: { ...pageMeta.twitter, images: [XMAS_CARD.url] } };
+export const metadata = { ...pageMeta, ...christmas, alternates: { ...pageMeta.alternates, types: { ...pageMeta.alternates?.types, "text/markdown": "/index.md" } } };
 
 // The board's Hall Finder retells a search at Penn State; its ranked-hall count is Penn State's real one.
 const HF_HALLS = getSchool("penn-state")?.dorms.length ?? 0;

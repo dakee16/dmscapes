@@ -60,20 +60,9 @@ export function summarize(post: BlogMeta): PostSummary {
   };
 }
 
-/** Phrase that finishes "Keep reading …" when every suggestion shares the topic. */
-export const TOPIC_PHRASE: Record<TopicId, string> = {
-  "3d": "in 3D.",
-  planning: "on planning.",
-  measuring: "on measuring.",
-  budget: "on budget and packing.",
-  style: "on style.",
-  plus: "on Plus and Pro.",
-};
-
 /**
- * The part of each post title set in the serif second voice on the post page.
- * Only used when the title really ends with it; any other post's title is
- * set entirely in the display face.
+ * The end of each post title, set in blue on the post page. Only used when the
+ * title really ends with it; any other post's title is all ink.
  */
 const TITLE_TAILS: Record<string, string> = {
   "how-to-measure-your-dorm-room": "before you move in",
@@ -83,13 +72,17 @@ const TITLE_TAILS: Record<string, string> = {
   "plan-an-irregular-dorm-room-in-3d": "in 3D",
   "arrange-a-dorm-room-in-3d": "in 3D",
   "dorm-packing-list-nobody-gives-you": "nobody gives you",
-  "how-much-does-a-dorm-room-cost": "in 2026",
+  "how-much-does-a-dorm-room-cost": "to set up a dorm room in 2026",
   "small-dorm-room-ideas-that-work": "that actually work",
   "how-to-pick-a-dorm-room-style": "before you pick a dorm room style",
   "is-dormscape-plus-worth-it": "Here's what you actually get",
   "compare-two-dorm-room-designs": "side by side",
   "describe-your-dorm-room-in-words": "in words",
   "dorm-room-layout-ideas": "that actually fit",
+  "find-the-dorm-closest-to-your-classes": "closest to your classes",
+  "introducing-dormscape-3d-room-studio": "3D Room Studio",
+  "design-your-own-dorm-room": "your own dorm room",
+  "how-to-plan-a-college-dorm-room": "a college dorm room",
 };
 
 export function splitTitle(slug: string, title: string): { lead: string; tail?: string } {

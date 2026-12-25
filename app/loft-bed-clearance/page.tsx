@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageShell from "@/components/ds/PageShell";
+import ScrollTable from "@/components/ds/ScrollTable";
 import PageHero from "@/components/ds/PageHero";
 import Headline from "@/components/ds/Headline";
 import Crumbs from "@/components/ds/Crumbs";
@@ -111,7 +112,7 @@ export default function LoftBedClearancePage() {
               Dorm bed heights by school
             </p>
             <Headline id="ranges-title" className="ds-h2 ds-h2--inline" lines={[{ text: "What schools" }, { text: "publish.", serif: true }]} />
-            <div className={dsz.tableWrap} data-reveal="">
+            <ScrollTable className={dsz.tableWrap} labelledBy="ranges-title" data-reveal="">
               <table className="ds-table">
                 <thead>
                   <tr>
@@ -144,7 +145,7 @@ export default function LoftBedClearancePage() {
                   ))}
                 </tbody>
               </table>
-            </div>
+            </ScrollTable>
             <p className={dsz.caption}>
               The adjustable range each school publishes, checked {checkedLabel()}. Schools measure it differently (to the
               frame, the rail or the mattress), so read the source and measure your own bed. Every school&apos;s rules are on{" "}

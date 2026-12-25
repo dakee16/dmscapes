@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageShell from "@/components/ds/PageShell";
+import ScrollTable from "@/components/ds/ScrollTable";
 import PageHero from "@/components/ds/PageHero";
 import Headline from "@/components/ds/Headline";
 import Crumbs from "@/components/ds/Crumbs";
@@ -64,7 +65,7 @@ export default function DormRoomPlannersComparePage() {
         <div className="ds-wrap">
           <Headline id="table-title" className="ds-h2 ds-h2--inline" lines={TABLE.title} />
           {/* Scrolls sideways inside its box on a phone; the page itself never does. */}
-          <div className={dsz.tableWrap} role="region" aria-labelledby="table-title" tabIndex={0} data-reveal="">
+          <ScrollTable className={dsz.tableWrap} labelledBy="table-title" data-reveal="">
             <table className={`ds-table ${css.table}`}>
               <thead>
                 <tr>
@@ -87,7 +88,7 @@ export default function DormRoomPlannersComparePage() {
                 ))}
               </tbody>
             </table>
-          </div>
+          </ScrollTable>
           <p className={dsz.caption}>
             {TABLE.caption}{" "}<time dateTime={CHECKED}>{checked}</time>.
           </p>

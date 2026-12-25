@@ -30,6 +30,8 @@ const NEWEST_POST = POSTS.map(postDate).sort().at(-1);
 const NEWEST_FAQ = POSTS.filter((p) => p.faqs?.length).map(postDate).sort().at(-1);
 /** When /methodology last changed in substance: its eyebrow and structured data show this date. */
 export const METHODOLOGY_UPDATED = "2026-11-03";
+/** When /about last changed in substance: its structured data says so too. */
+export const ABOUT_UPDATED = "2026-12-24";
 /**
  * When these hand-written pages last changed in substance (the page and the components on it).
  * They have no data date of their own, so bump the date here when you change one of them. The
@@ -44,7 +46,7 @@ const PAGE_UPDATED: Record<string, string> = {
   "/compare": "2026-11-14",
   "/pricing": "2026-11-02",
   "/my-room": "2026-11-03",
-  "/about": "2026-11-03",
+  "/about": ABOUT_UPDATED,
   "/add-school": "2026-10-13",
   "/contact": "2026-11-03",
   "/terms": "2026-11-03",

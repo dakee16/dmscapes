@@ -89,7 +89,7 @@ function Body() {
         saved designs with their budgets, styles, school, room, and dimensions
         side by side, so you&rsquo;re reading the same rows for both rooms at
         once. It&rsquo;s one of the premium tools in{" "}
-        <TextLink href="/pricing">dormscape Plus</TextLink> (a one-time $4.99
+        <TextLink href="/pricing">dormscape Plus</TextLink>{" "}(a one-time $4.99
         upgrade that also includes 3 plan credits) and Pro ($14.99
         with 10 plan credits). Saving designs is free on every tier. Generating a new
         room uses one plan credit; opening, editing, and comparing saved designs do not.

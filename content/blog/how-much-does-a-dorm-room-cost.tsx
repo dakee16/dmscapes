@@ -8,42 +8,9 @@ import {
   Li,
   Callout,
   EndCTA,
+  Table,
   TextLink,
 } from "@/components/blog/Prose";
-
-// One-off pricing table for this post. Kept local because no other post needs
-// it; the styling mirrors the bordered cards used across the site.
-function PriceRow({
-  cat,
-  budget,
-  mid,
-  premium,
-}: {
-  cat: string;
-  budget: string;
-  mid: string;
-  premium: string;
-}) {
-  return (
-    <tr className="border-t border-ink/8">
-      <th
-        scope="row"
-        className="py-3 pr-4 text-left align-top text-sm font-semibold text-ink"
-      >
-        {cat}
-      </th>
-      <td className="py-3 pr-4 text-right align-top font-mono text-sm text-ink-soft">
-        {budget}
-      </td>
-      <td className="py-3 pr-4 text-right align-top font-mono text-sm text-ink-soft">
-        {mid}
-      </td>
-      <td className="py-3 text-right align-top font-mono text-sm text-ink-soft">
-        {premium}
-      </td>
-    </tr>
-  );
-}
 
 function Body() {
   return (
@@ -67,53 +34,19 @@ function Body() {
         basics, and the small hardware that makes a room work.
       </P>
 
-      <div className="mt-6 overflow-x-auto rounded-xl border border-ink/10 bg-card">
-        <table className="w-full min-w-[30rem] border-collapse text-left">
-          <caption className="sr-only">
-            Estimated dorm setup cost per student by category and tier, 2026.
-          </caption>
-          <thead>
-            <tr>
-              <th className="px-5 pt-4 pb-2 text-left font-mono text-[11px] uppercase tracking-wide text-ink-soft">
-                Category
-              </th>
-              <th className="px-0 pt-4 pb-2 pr-4 text-right font-mono text-[11px] uppercase tracking-wide text-cobalt">
-                Budget
-              </th>
-              <th className="px-0 pt-4 pb-2 pr-4 text-right font-mono text-[11px] uppercase tracking-wide text-cobalt">
-                Mid
-              </th>
-              <th className="px-0 pt-4 pb-2 pr-5 text-right font-mono text-[11px] uppercase tracking-wide text-cobalt">
-                Premium
-              </th>
-            </tr>
-          </thead>
-          <tbody className="[&>tr>*:first-child]:pl-5 [&>tr>*:last-child]:pr-5">
-            <PriceRow cat="Bedding and sleep" budget="$80-120" mid="$150-250" premium="$300-450" />
-            <PriceRow cat="Storage" budget="$40-70" mid="$80-150" premium="$180-300" />
-            <PriceRow cat="Lighting" budget="$25-45" mid="$50-90" premium="$110-180" />
-            <PriceRow cat="Decor" budget="$50-90" mid="$120-220" premium="$280-450" />
-            <PriceRow cat="Bath" budget="$35-60" mid="$70-120" premium="$140-220" />
-            <PriceRow cat="Essentials and hardware" budget="$45-75" mid="$90-140" premium="$160-240" />
-          </tbody>
-          <tfoot>
-            <tr className="border-t-2 border-ink/15">
-              <th scope="row" className="py-3 pl-5 pr-4 text-left text-sm font-bold text-ink">
-                Rough total
-              </th>
-              <td className="py-3 pr-4 text-right font-mono text-sm font-semibold text-ink">
-                $300-450
-              </td>
-              <td className="py-3 pr-4 text-right font-mono text-sm font-semibold text-ink">
-                $600-1,000
-              </td>
-              <td className="py-3 pr-5 text-right font-mono text-sm font-semibold text-ink">
-                $1,200+
-              </td>
-            </tr>
-          </tfoot>
-        </table>
-      </div>
+      <Table
+        caption="Estimated dorm setup cost per student by category and tier, 2026."
+        head={["Category", "Budget", "Mid", "Premium"]}
+        rows={[
+          ["Bedding and sleep", "$80–120", "$150–250", "$300–450"],
+          ["Storage", "$40–70", "$80–150", "$180–300"],
+          ["Lighting", "$25–45", "$50–90", "$110–180"],
+          ["Decor", "$50–90", "$120–220", "$280–450"],
+          ["Bath", "$35–60", "$70–120", "$140–220"],
+          ["Essentials and hardware", "$45–75", "$90–140", "$160–240"],
+        ]}
+        foot={["Rough total", "$300–450", "$600–1,000", "$1,200+"]}
+      />
       <P>
         Those totals leave out shared big-ticket items on purpose. A mini fridge
         runs $90 to $250, a microwave $60 to $120, and a storage trunk $40 to

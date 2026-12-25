@@ -1,23 +1,26 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import PageShell from "@/components/ds/PageShell";
-import PageHero from "@/components/ds/PageHero";
-import Headline from "@/components/ds/Headline";
-import CtaBand from "@/components/ds/CtaBand";
-import { ArrowRight } from "@/components/ds/Icons";
 import PlanCta from "@/components/site/PlanCta";
-import BlindPlans from "@/components/about/BlindPlans";
 import JsonLd from "@/components/site/JsonLd";
-import { FOUNDER, absoluteUrl, founderJsonLd, SITE_URL } from "@/lib/seo";
+import FounderPortrait from "@/components/site/FounderPortrait";
+import Board from "@/components/about/Board";
+import PhotoPanels from "@/components/about/PhotoPanels";
+import { BOARD, BUDGET, PRODUCTS } from "@/components/about/geary";
+import Magnetic from "@/components/pages/Magnetic";
+import { PhotoEnd } from "@/components/pages/Parts";
+import { FOUNDER, FOUNDER_AUTHOR, RSS_FEED, SITE_URL, absoluteUrl, founderJsonLd } from "@/lib/seo";
+import { ABOUT_UPDATED } from "@/lib/sitemaps";
 import { SCHOOLS } from "@/lib/schools";
-import { STYLES } from "@/lib/styles";
+import p from "@/components/pages/styles";
 import css from "@/components/about/About.module.css";
 
 export const metadata: Metadata = {
   title: "About the Dorm Room Planner",
   description:
     "dormscape is a free dorm room planner built on real dorm dimensions from official housing data. See your exact room, set a budget, shop a list that fits.",
-  alternates: { canonical: "/about" },
+  alternates: { canonical: "/about", types: RSS_FEED },
   openGraph: {
     title: "About dormscape",
     description:
@@ -27,7 +30,7 @@ export const metadata: Metadata = {
     url: "/about",
     images: [
       {
-        url: "/og.png?v=christmas",
+        url: "/og.png?v=room-mark",
         width: 1200,
         height: 630,
         alt: "dormscape, the free AI dorm room planner",
@@ -40,30 +43,12 @@ export const metadata: Metadata = {
 const LAYOUTS = SCHOOLS.reduce((n, s) => n + s.dorms.reduce((m, d) => m + d.rooms.length, 0), 0);
 const fmt = (n: number) => n.toLocaleString("en-US");
 
-const STEPS = [
-  {
-    title: "Pick your school",
-    body: "We already have your building and room, pulled from official housing data.",
-  },
-  {
-    title: "Choose a vibe and budget",
-    body: "Set the look you want and the number you can spend. The plan stays inside it.",
-  },
-  {
-    title: "Get a layout and list",
-    body: "A room arranged to the inch, plus real products with live links you can shop.",
-  },
-];
+const HALLS = SCHOOLS.reduce((n, s) => n + s.dorms.length, 0);
 
 export default function AboutPage() {
-  const stats = [
-    { label: "Schools supported", n: SCHOOLS.length },
-    { label: "Dorm layouts mapped", n: LAYOUTS },
-    { label: "Preset styles", n: STYLES.length },
-  ];
-
   return (
-    <PageShell navOverlay>
+    <PageShell navOverlay navBare navTone="dark" className={`${p.page} ${css.page}`}>
+      <Magnetic />
       <JsonLd
         data={[
           {
@@ -73,6 +58,10 @@ export default function AboutPage() {
             url: absoluteUrl("/about"),
             name: "The dorm planner that knows your dorm.",
             inLanguage: "en-US",
+            datePublished: "2026-07-22",
+            dateModified: ABOUT_UPDATED,
+            author: FOUNDER_AUTHOR,
+            publisher: { "@id": `${SITE_URL}/#organization` },
             isPartOf: { "@id": `${SITE_URL}/#website` },
             about: { "@id": `${SITE_URL}/#organization` },
             mainEntity: { "@id": `${SITE_URL}/#organization` },
@@ -80,255 +69,109 @@ export default function AboutPage() {
           founderJsonLd(),
         ]}
       />
-      <PageHero
-        bg="var(--ds-warm)"
-        size="md"
-        className={css.hero}
-        eyebrow="About dormscape"
-        lines={[
-          { text: "The dorm planner that", riso: true },
-          { text: "knows your dorm.", serif: true },
-        ]}
-        lede={
-          <p>
-            dormscape is a free dorm room planner. Pick your school and building, and you get your actual room: real
-            dimensions, a layout you can rearrange, and a shopping list that fits the space and the budget.
-          </p>
-        }
-        visual={
-          <dl className={css.stats}>
-            {stats.map((s) => (
-              <div key={s.label} className={css.stat}>
-                <dt>{s.label}</dt>
-                <dd className="ds-num" data-count={s.n} data-count-on="load">
-                  {fmt(s.n)}
-                </dd>
-              </div>
-            ))}
-          </dl>
-        }
-      />
+      <section className={`${css.hero} ${p.dark}`} aria-labelledby="page-title">
+        <Image className={css.photo} src="/pages/about-arms.webp" alt="Seen from the doorway: a student stands in an empty dorm double with both arms stretched out, trying to judge how wide the room is." fill loading="eager" fetchPriority="high" quality={70} sizes="(max-width: 767px) 145vw, 100vw" />
+        <svg className={css.span} viewBox="0 0 760 427.5" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          {["M400 146H263", "M400 146H537", "M263 137v18", "M537 137v18"].map((d) => <path key={d} pathLength="1" d={d} />)}
+        </svg>
+        <p className={css.tag}>one of me wide, maybe?</p>
+        <div className={`${p.wrap} ${css.heroG}`}>
+          <h1 className={p.h1} id="page-title">The dorm planner <span className={p.lb}>that knows your dorm.</span></h1>
+          <div className={css.side}>
+            <p>dormscape is a free dorm room planner. Pick your school and building, and you get your actual room: real dimensions, a layout you can rearrange, and a shopping list that fits the space and the budget.</p>
+            <p>
+              <span className={p.num}>{fmt(SCHOOLS.length)}</span> schools, <span className={p.num}>{fmt(HALLS)}</span> halls and{" "}
+              <span className={p.num}>{fmt(LAYOUTS)}</span> layouts mapped so far.
+            </p>
+            <PlanCta className="ds-btn ds-btn--blue" freeLabel="Plan my dorm free" paidLabel="Plan my dorm" />
+          </div>
+        </div>
+      </section>
 
-      <section className="ds-section" aria-labelledby="problem-title">
-        <div className="ds-wrap">
-          <p className={`ds-eyebrow ${css.eyebrow}`} data-reveal="">
-            The problem
-          </p>
-          <div className={css.problemHead}>
-            <Headline
-              id="problem-title"
-              className="ds-h2 ds-h2--inline"
-              lines={[{ text: "Buying" }, { text: "blind.", serif: true }]}
-            />
-            <div className={css.problemCopy} data-reveal="">
-              <p className="ds-lede">
-                Every fall, freshmen furnish a room they&rsquo;ve never stood in. The results are predictable.
-              </p>
-              <p>
-                The usual fix is a dozen browser tabs: a generic packing list, a housing PDF, three store carts, and a
-                group chat poll. Hours of work to still end up guessing.
-              </p>
+      <section className={`${css.prob} ${p.dark}`} aria-labelledby="problem-title">
+        <div className={p.wrap}>
+          <div className={css.top}>
+            <h2 className={p.h2} id="problem-title" data-headline="">Buying <span className={p.y}>blind.</span></h2>
+            <p className={p.lede}>Every fall, freshmen furnish a room they’ve never stood in. The results are predictable.</p>
+          </div>
+          <PhotoPanels />
+          <p className={css.usual}>The usual fix is a dozen browser tabs: a generic packing list, a housing PDF, three store carts, and a group chat poll. Hours of work to still end up guessing.</p>
+        </div>
+      </section>
+
+      <section className={css.note} id="founder" aria-labelledby="founder-title">
+        <div className={`${p.wrap} ${css.noteG}`}>
+          <div className={css.pic} data-see="">
+            <div className={css.frame} role="img" aria-label="A line drawing of Daksh, dormscape’s founder"><FounderPortrait className={p.portrait} /></div>
+            <p className={css.cap}>Daksh, founder</p>
+          </div>
+          <div className={css.txt}>
+            <h2 className={p.h2} id="founder-title" data-headline="">Nobody should have to guess the size of <span className={p.b}>their own room.</span></h2>
+            <p>I’m Daksh, and I build dormscape. It’s the tool I wish I’d had before move-in.</p>
+            <p>Most colleges do publish something about their rooms. It’s in a housing PDF, on a floor plan, or in a table nobody links to. So I started collecting it, hall by hall, and putting it in one place.</p>
+            <p>When a school gives a size, we use it and link the page it came from. When it doesn’t, we estimate from the same room type at schools that do, and we label it as an estimate. When there’s nothing to go on, we leave it blank.</p>
+            <p>That’s slower than making numbers up. It’s also why the planner can open on your room, not a sample one. If you find a size that’s wrong, tell me and I’ll fix it.</p>
+            <div className={css.sig}>
+              <b>{FOUNDER.name}</b>
+              <a className={p.lnk} href={FOUNDER.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <Link className={p.lnk} href="/methodology#corrections">Send a correction</Link>
+              <Link className={p.lnk} href="/contact">Get in touch</Link>
             </div>
           </div>
-          <BlindPlans />
         </div>
       </section>
 
-      <section className={`ds-section ${css.does}`} aria-labelledby="does-title">
-        <div className="ds-wrap">
-          <p className={`ds-eyebrow ${css.eyebrow}`} data-reveal="">
-            What dormscape does
-          </p>
-          <Headline
-            id="does-title"
-            className="ds-h2 ds-h2--inline"
-            lines={[{ text: "We do the tape-measure" }, { text: "homework.", serif: true }]}
-          />
-          <div className={css.doesCopy} data-reveal="">
-            <p className="ds-lede">
+      <section className={css.diff} aria-labelledby="does-title">
+        <div className={p.wrap}>
+          <div className={css.top}>
+            <h2 className={p.h2} id="does-title" data-headline="">We do the <span className={p.b}><span className={p.nw}>tape-measure</span> homework.</span></h2>
+            <p className={p.lede}>
               dormscape starts from your exact room, with dimensions pulled from official university housing data for{" "}
-              <Link href="/colleges" className="ds-link">
-                {SCHOOLS.length} schools
-              </Link>{" "}
-              and counting.
+              <Link className={p.lnk} href="/colleges">{SCHOOLS.length} schools and counting.</Link> Here’s one of them. Drag the rug and set a budget.
             </p>
+          </div>
+          <Board room={{ L: BOARD.L, W: BOARD.W, length: BOARD.length, width: BOARD.width }} pieces={BOARD.pieces} products={PRODUCTS} budget={BUDGET} />
+          <p className={css.src}>
+            Room and furniture sizes from <a className={p.lnk} href={BOARD.url} target="_blank" rel="noopener noreferrer">Penn State’s Geary Hall page</a>. The school doesn’t publish where the door and window go, so they’re left off. Products and prices are from our catalog.
+          </p>
+          <div className={css.why}>
+            <div>
+              <h3 className={p.h3}>Measured, not guessed.</h3>
+              <p>Room sizes come from official housing data, school by school. When a college doesn’t publish a size, we estimate it from the same room type at schools that do and label it estimated. <Link className={p.lnk} href="/methodology">How we measure</Link></p>
+            </div>
+            <div>
+              <h3 className={p.h3}>A room, not a list.</h3>
+              <p>You see your stuff in your floor plan before you buy any of it. The rug that doesn’t fit gets caught on screen, not on move-in day.</p>
+            </div>
+            <div>
+              <h3 className={p.h3}>Your number, respected.</h3>
+              <p>Set a budget up front and the plan stays inside it. Every item is a real product with a live link, not stock-photo inspiration.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className={css.who} aria-labelledby="who-title">
+        <div className={`${p.wrap} ${css.whoG}`}>
+          <h2 className={p.h2} id="who-title" data-headline="">Incoming freshmen, <span className={p.b}>mostly.</span></h2>
+          <div className={css.whoR}>
+            <p>If you just committed and the roommate group chat is already debating mini fridges, you’re exactly who we built this for.</p>
             <p>
-              From there you pick a style that feels like you, set a budget, and get a layout plus a list of real
-              products that fit it. Drag the furniture around, swap products, share the result. That&rsquo;s the pitch.
-              The proof is in{" "}
-              <Link href="/plan" className="ds-link">
-                the planner
-              </Link>
-              .
+              Students moving into first apartments are next on the list. Same idea, more rooms. School not on{" "}
+              <Link className={p.lnk} href="/colleges">the list</Link> yet? <Link className={p.lnk} href="/add-school">Add it and we’ll get measuring.</Link>
             </p>
-          </div>
-
-          <h3 className={`ds-eyebrow ${css.diffLabel}`} data-reveal="">
-            Why it&rsquo;s not another checklist
-          </h3>
-          <ul className={css.diffs}>
-            <li data-reveal="">
-              <div className={css.diff}>
-                <div className={css.diffArt} aria-hidden="true">
-                  <span className={css.tapeArt} data-draw="" />
-                </div>
-                <h4 className={css.diffTitle}>Real dimensions</h4>
-                <p className={css.diffSub}>Measured, not guessed.</p>
-                <p className={css.diffBody}>
-                  Room sizes come from official housing data, school by school. When a college doesn&rsquo;t publish a
-                  size, we estimate it from the same room type at schools that do and label it estimated. With nothing
-                  comparable, we leave it blank instead of inventing one.{" "}
-                  <Link href="/methodology" className="ds-link">
-                    How we measure
-                  </Link>
-                  .
-                </p>
-              </div>
-            </li>
-            <li data-reveal="" style={{ "--i": 1 } as React.CSSProperties}>
-              <div className={css.diff}>
-                <div className={css.diffArt} aria-hidden="true">
-                  <span className={css.layoutArt} data-grow="" style={{ "--i": 2 } as React.CSSProperties}>
-                    <span />
-                    <span />
-                    <span />
-                  </span>
-                </div>
-                <h4 className={css.diffTitle}>Visual layout</h4>
-                <p className={css.diffSub}>A room, not a list.</p>
-                <p className={css.diffBody}>
-                  You see your stuff in your floor plan before you buy any of it. The rug that doesn&rsquo;t fit gets
-                  caught on screen, not on move-in day.
-                </p>
-              </div>
-            </li>
-            <li data-reveal="" style={{ "--i": 2 } as React.CSSProperties}>
-              <div className={css.diff} data-tone="ink">
-                <div className={css.diffArt} aria-hidden="true">
-                  <span className={`ds-num ${css.budgetArt}`}>$650</span>
-                </div>
-                <h4 className={css.diffTitle}>Budget first</h4>
-                <p className={css.diffSub}>Your number, respected.</p>
-                <p className={css.diffBody}>
-                  Set a budget up front and the plan stays inside it. Every item is a real product with a live link, not
-                  stock-photo inspiration.
-                </p>
-              </div>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <section className={`ds-section ${css.who}`} aria-labelledby="who-title">
-        <div className="ds-wrap">
-          <p className={`ds-eyebrow ${css.eyebrow}`} data-reveal="">
-            Who it&rsquo;s for
-          </p>
-          <Headline id="who-title" className={`ds-h2 ${css.whoTitle}`} lines={[{ text: "Incoming freshmen, mostly." }]} />
-          <p className={css.whoQuote} data-reveal="">
-            If you just committed and the roommate group chat is already <mark>debating mini fridges</mark>,
-            you&rsquo;re exactly who we built this for.
-          </p>
-          <div className={css.whoMore} data-reveal="">
-            <p>Students moving into first apartments are next on the list. Same idea, more rooms.</p>
-            <p>
-              School not on{" "}
-              <Link href="/colleges" className="ds-link">
-                the list
-              </Link>{" "}
-              yet?{" "}
-              <Link href="/add-school" className="ds-link">
-                Add it
-              </Link>{" "}
-              and we&rsquo;ll get measuring.
+            <p id="free-title">
+              Start planning without an account. A free account gets you your first generated room plan and unlimited saving. Some shopping links are affiliate links, which pay us a small commission at no extra cost to you.{" "}
+              <Link className={p.lnk} href="/pricing">Plus and Pro</Link> are optional one-time upgrades for more plans and tools, including exports, custom vibes, and 3D room building and planning.
             </p>
           </div>
         </div>
       </section>
 
-      <section id="founder" className={`ds-section ${css.founder}`} aria-labelledby="founder-title">
-        <div className="ds-wrap">
-          <p className={`ds-eyebrow ${css.eyebrow}`} data-reveal="">
-            Who makes it
-          </p>
-          <Headline
-            id="founder-title"
-            className="ds-h2 ds-h2--inline"
-            lines={[{ text: "Made by" }, { text: `${FOUNDER.name}.`, serif: true }]}
-          />
-          <p className={css.founderBody} data-reveal="">
-            dormscape is built by its founder, {FOUNDER.name}. Room sizes come from each school&rsquo;s own housing
-            pages, estimates are labelled as estimates, and every college page links the source its sizes came from.
-            Find {FOUNDER.name.split(" ")[0]} on{" "}
-            <a href={FOUNDER.linkedin} className="ds-link" target="_blank" rel="noopener noreferrer">
-              LinkedIn
-            </a>
-            . Spot something off?{" "}
-            <Link href="/methodology#corrections" className="ds-link">
-              Send a correction
-            </Link>{" "}
-            or{" "}
-            <Link href="/contact" className="ds-link">
-              get in touch
-            </Link>
-            .
-          </p>
-        </div>
-      </section>
-
-      <section className="ds-section" aria-label="How it works and pricing">
-        <div className={`ds-wrap ${css.howGrid}`}>
-          <div>
-            <Headline
-              id="how-title"
-              className="ds-h2 ds-h2--inline"
-              lines={[{ text: "How it" }, { text: "works.", serif: true }]}
-            />
-            <ol className={css.steps}>
-              {STEPS.map((step, i) => (
-                <li key={step.title} className={css.step} data-reveal="" style={{ "--i": i } as React.CSSProperties}>
-                  <span className={css.stepRule} data-draw="" style={{ "--i": i } as React.CSSProperties} aria-hidden="true" />
-                  <span className={css.stepNum}>Step {i + 1}</span>
-                  <h3 className={css.stepTitle}>{step.title}</h3>
-                  <p className={css.stepBody}>{step.body}</p>
-                </li>
-              ))}
-            </ol>
-          </div>
-          <div className={css.free} data-reveal="">
-            <Headline
-              id="free-title"
-              className="ds-h3 ds-h2--inline"
-              lines={[{ text: "Start" }, { text: "free.", serif: true }]}
-            />
-            <p>
-              Start planning without an account. A free account gets you your first generated room plan and unlimited saving. Some shopping
-              links are affiliate links, which pay us a small commission at no extra cost to you.{" "}
-              <Link href="/pricing" className="ds-link">
-                Plus and Pro
-              </Link>{" "}
-              are optional one-time upgrades for more plans and tools, including exports, custom vibes, and 3D room
-              building and planning.
-            </p>
-          </div>
-        </div>
-        <p className={`ds-wrap ${css.credits}`}>
-          Credits: the homepage&rsquo;s live-call chip, scroll progress bar, headline and picture reveals, card stack and
-          feature stepper are inspired by free components from{" "}
-          <a href="https://skiper-ui.com" className="ds-link" target="_blank" rel="noopener noreferrer">
-            Skiper UI
-          </a>
-          .
-        </p>
-      </section>
-
-      <CtaBand tone="amber" lead="Your next room" tail="starts here." note="One free plan · Make it yours">
-        <PlanCta
-          className="ds-btn ds-btn--ink-yellow ds-btn--lg"
-          freeLabel="Plan my room for free"
-          icon={<ArrowRight size={20} />}
-        />
-      </CtaBand>
+      <PhotoEnd id="go" src="/pages/about-key.webp" alt="An oak dorm door standing ajar with morning light coming through, a key and blue lanyard hanging from the lock.">
+        <h2 className={p.h2} id="go" data-headline="">Your next room <br /><span className={p.y}>starts here.</span></h2>
+        <PlanCta className={`ds-btn ds-btn--blue ${css.goBtn}`} freeLabel="Plan my room for free" />
+      </PhotoEnd>
     </PageShell>
   );
 }

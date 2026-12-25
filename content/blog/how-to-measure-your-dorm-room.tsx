@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { BlogPost } from "./types";
 import {
   Lead,
@@ -5,7 +6,6 @@ import {
   P,
   Ul,
   Li,
-  Callout,
   EndCTA,
   TextLink,
 } from "@/components/blog/Prose";
@@ -15,10 +15,11 @@ function Body() {
   return (
     <>
       <Lead>
-        Before you buy anything for a dorm, get six numbers: the room’s length
+        Before you buy anything for a dorm, get eight numbers: the room’s length
         and width, the usable length of each wall, the ceiling height, the
-        under-bed clearance, the window size, and the door width. The trap is
-        that a furnished dorm gives you far less open floor than the footprint
+        under-bed clearance, the window size, the door width, the closet size,
+        and the footprint of the furniture that stays. The trap is that a
+        furnished dorm gives you far less open floor than the footprint
         suggests, so measure the space that’s actually left after the bed, desk,
         and dresser are in it. That one habit is what separates a rug that lies
         flat from the one you’re rolling back up on move-in day.
@@ -40,26 +41,21 @@ function Body() {
         printed in the housing brochure. It’s the open floor and wall space left
         once the built-ins are where they’re going to stay.
       </P>
-      <P>
-        Curious what’s normal first? Here’s the{" "}
-        <TextLink href="/dorm-room-size">average dorm room size</TextLink> for
-        singles, doubles and triples, from the sizes colleges publish.
-      </P>
 
       <H2>What you need</H2>
-      <Ul>
+      <Ul leads>
         <Li>
-          A 25-foot tape measure. Dorm rooms are small, but a 12-foot tape runs
+          <strong>A 25-foot tape measure.</strong> Dorm rooms are small, but a 12-foot tape runs
           out exactly when you need the diagonal.
         </Li>
-        <Li>Your phone, for photos of every wall and a place to jot numbers.</Li>
+        <Li><strong>Your phone,</strong> for photos of every wall and a place to jot numbers.</Li>
         <Li>
-          Painter’s tape. Mark a rug or a rug-sized rectangle on the floor and
+          <strong>Painter’s tape.</strong> Mark a rug or a rug-sized rectangle on the floor and
           you’ll see the fit before you spend a cent.
         </Li>
-        <Li>Graph paper or a notes app to sketch the room roughly to scale.</Li>
+        <Li><strong>Graph paper or a notes app</strong> to sketch the room roughly to scale.</Li>
         <Li>
-          A second person. One holds the tape, one reads it, and the numbers
+          <strong>A second person.</strong> One holds the tape, one reads it, and the numbers
           stop being guesses.
         </Li>
       </Ul>
@@ -68,7 +64,7 @@ function Body() {
         ten minutes get you everything below.
       </P>
 
-      <H2>The measurements that matter</H2>
+      <H2 tail="that matter">The measurements that matter</H2>
       <PlanChecklist
         spots={["room", "walls", "ceiling", "underbed", "window", "door", "closet", "furniture"]}
       >
@@ -118,31 +114,31 @@ function Body() {
         </Li>
       </PlanChecklist>
 
-      <H2>The mistakes that cost you a return trip</H2>
+      <H2 tail="a return trip">The mistakes that cost you a return trip</H2>
       <Ul>
         <Li>
-          Measuring the room instead of the open floor. The footprint looks
+          <strong>Measuring the room instead of the open floor.</strong> The footprint looks
           roomy until the furniture is in it.
         </Li>
         <Li>
-          Forgetting vertical space. Half of a small room’s storage lives under
+          <strong>Forgetting vertical space.</strong> Half of a small room’s storage lives under
           a lofted bed and above the closet, and both need real numbers.
         </Li>
         <Li>
-          Buying a rug to the full room dimension. Once the bed and desk sit on
+          <strong>Buying a rug to the full room dimension.</strong> Once the bed and desk sit on
           the floor, a 5-by-7 usually reads better than an 8-by-10 that
           disappears under everything.
         </Li>
         <Li>
-          Ignoring the door swing and the radiator. Both eat a corner you were
+          <strong>Ignoring the door swing and the radiator.</strong> Both eat a corner you were
           counting on.
         </Li>
         <Li>
-          Trusting a brochure photo instead of a number. Wide-angle lenses make
+          <strong>Trusting a brochure photo instead of a number.</strong> Wide-angle lenses make
           every dorm look twice its size.
         </Li>
         <Li>
-          Leaving it all until move-in day, when nothing is returnable and every
+          <strong>Leaving it all until move-in day,</strong> when nothing is returnable and every
           store is empty.
         </Li>
       </Ul>
@@ -168,17 +164,19 @@ function Body() {
         the free <TextLink href="/">dorm room planner</TextLink>.
       </P>
 
-      <Callout label="dormscape shortcut">
-        <p>
-          If your school is in our database, the six measurements above are
-          already done for your room type. You pick the building, we show the
-          dimensions, and you go straight to the layout. If it isn’t,{" "}
-          <TextLink href="/add-school">add your school</TextLink> and we’ll get
-          measuring.
-        </p>
-      </Callout>
-
-      <EndCTA>Your room has a real size. Plan around it, not around a guess.</EndCTA>
+      <EndCTA
+        note={
+          <>
+            If your school is in our database, we’ve already collected its room
+            sizes. You pick the building, we show the dimensions, and you go
+            straight to the layout. If it isn’t,{" "}
+            <Link href="/add-school">add your school</Link> and we’ll get
+            measuring.
+          </>
+        }
+      >
+        Your room has a real size. Plan around it, not around a guess.
+      </EndCTA>
     </>
   );
 }
@@ -188,11 +186,11 @@ const post: BlogPost = {
   title: "How to measure your dorm room before you move in",
   metaTitle: "How to Measure Your Dorm Room Before You Buy",
   description:
-    "A practical guide to measuring a dorm room: the six numbers that matter, the tools you need, and the mistakes that cost you a return trip on move-in day.",
+    "A practical guide to measuring a dorm room: the eight numbers that matter, the tools you need, and the mistakes that cost you a return trip on move-in day.",
   excerpt:
-    "The six numbers to get before you buy anything, the tools you actually need, and the measuring mistakes that end in a return trip during move-in week.",
+    "The eight numbers to get before you buy anything, the tools you actually need, and the measuring mistakes that end in a return trip during move-in week.",
   date: "2026-07-27",
-  updated: "2026-07-27",
+  updated: "2026-12-24",
   readingTimeMin: 7,
   faqTopic: "Measuring your room",
   faqs: [

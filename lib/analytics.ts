@@ -138,7 +138,7 @@ function ensureInit(): boolean {
   if (!initialized) {
     posthog.init(key, {
       api_host: process.env.NEXT_PUBLIC_POSTHOG_HOST ?? "https://us.i.posthog.com",
-      capture_pageview: true,
+      capture_pageview: "history_change", // the first page, then each page opened inside the app
       disable_capture_url_hashes: true,
       disable_session_recording: true,
       before_send: (event) => {
@@ -146,12 +146,26 @@ function ensureInit(): boolean {
         const privatePath = (value: unknown) => {
           try { return PRIVATE_PATH.test(new URL(String(value), location.origin).pathname); } catch { return false; }
         };
-        return privatePath(location.href) || privatePath(event.properties?.$current_url) || privatePath(event.properties?.$referrer) ? null : event;
+        if (privatePath(location.href) || privatePath(event.properties?.$current_url) || privatePath(event.properties?.$referrer)) return null;
+        // PostHog also remembers earlier pages (the previous path, the session's first URL): drop any that were private.
+        for (const bag of [event.properties, event.$set, event.$set_once])
+          for (const [k, v] of Object.entries(bag ?? {})) if (typeof v === "string" && /^(\/|https?:)/.test(v) && privatePath(v)) delete bag![k];
+        return event;
       },
     });
     initialized = true;
   }
   return true;
+}
+
+/**
+ * Start PostHog without waiting for the first event, so a visit with no clicks is still a page view.
+ * Waits for a page analytics may see, and for consent (the CONSENT_EVENT listener below calls it again).
+ */
+export function startAnalytics(): void {
+  if (PRIVATE_PATH.test(window.location.pathname)) return;
+  if (analyticsAllowed() === null) void resolveRegion();
+  else ensureInit();
 }
 
 // Events tracked while the visitor's consent region is still being looked up
@@ -175,6 +189,7 @@ if (typeof window !== "undefined") {
     if (allowed === null) return;
     const queued = waiting.splice(0);
     if (allowed) {
+      startAnalytics();
       for (const [event, props] of queued) track(event, props);
     } else if (initialized) {
       // Reject mid-visit: stop now (autocapture included), not on the next load.

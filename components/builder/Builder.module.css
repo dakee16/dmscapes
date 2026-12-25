@@ -7,13 +7,8 @@
 .page:global(.ds) { background: var(--ds-night); }
 
 .hero :global(.ds-eyebrow) { color: #8fb2ff; }
-.hero :global(.ds-h1 .ds-display) {
-  font-size: clamp(60px, 8.6vw, 124px);
-  line-height: 0.9;
-  font-weight: 900;
-  font-stretch: 86%;
-  letter-spacing: -0.045em;
-}
+.hero :global(.ds-h1) { font-size: clamp(60px, 8.6vw, 124px); line-height: 0.9; }
+.hero :global(.ds-h1 .ds-display) { font-weight: 900; font-stretch: 86%; letter-spacing: -0.045em; }
 .hero :global(.ds-h1 .ds-serif) { font-size: clamp(44px, 6.4vw, 92px); line-height: 1; color: #8fb2ff; }
 .hero :global(.ds-lede) { color: #c9cee6; }
 /* the render's own vignette is darker than the night ground: feather its edges in */

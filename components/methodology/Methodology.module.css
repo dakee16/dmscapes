@@ -3,7 +3,8 @@
 .eyebrow { margin-bottom: 18px; }
 
 /* ---------- Hero ---------- */
-.hero :global(.ds-h1 .ds-display) { font-size: clamp(56px, 6.7vw, 96px); line-height: 0.92; font-stretch: 86%; }
+.hero :global(.ds-h1) { font-size: clamp(56px, 6.7vw, 96px); line-height: 0.92; }
+.hero :global(.ds-h1 .ds-display) { font-stretch: 86%; }
 .hero :global(.ds-h1 .ds-serif) { font-size: clamp(54px, 7.5vw, 108px); line-height: 1; }
 .hero :global(.ds-lede) { max-width: 620px; }
 
@@ -85,7 +86,8 @@
 
 /* ---------- How a room is recorded ---------- */
 .record { background: var(--ds-sky); }
-.record :global(.ds-h2 .ds-display) { font-size: clamp(38px, 4.5vw, 64px); font-weight: 850; letter-spacing: -0.04em; }
+.record :global(.ds-h2) { font-size: clamp(38px, 4.5vw, 64px); }
+.record :global(.ds-h2 .ds-display) { font-weight: 850; letter-spacing: -0.04em; }
 .rules {
   margin: 44px 0 0;
   padding: 0;
@@ -233,7 +235,8 @@
 
 /* ---------- How layouts are generated ---------- */
 .layouts { background: var(--ds-warm); }
-.layouts :global(.ds-h2 .ds-display) { font-size: clamp(38px, 4.5vw, 64px); font-weight: 850; letter-spacing: -0.04em; }
+.layouts :global(.ds-h2) { font-size: clamp(38px, 4.5vw, 64px); }
+.layouts :global(.ds-h2 .ds-display) { font-weight: 850; letter-spacing: -0.04em; }
 .layoutsGrid {
   display: grid;
   grid-template-columns: minmax(0, 560px) minmax(0, 696px);
@@ -268,7 +271,8 @@
 
 /* ---------- Limits ---------- */
 .limits { background: var(--ds-ink); color: #f4f2ec; }
-.limits :global(.ds-h2 .ds-display) { font-size: clamp(38px, 4.5vw, 64px); font-weight: 900; letter-spacing: -0.04em; }
+.limits :global(.ds-h2) { font-size: clamp(38px, 4.5vw, 64px); }
+.limits :global(.ds-h2 .ds-display) { font-weight: 900; letter-spacing: -0.04em; }
 .limitGrid {
   margin: 44px 0 0;
   padding: 0;
