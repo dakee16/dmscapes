@@ -10,7 +10,7 @@ import { shortName } from "@/lib/school-names";
 import { MAX_SQFT_PER_PERSON, MIN_SCHOOL_ROOMS, type TypeStats } from "@/lib/dorm-sizes";
 import { ft } from "@/lib/room-preview";
 import { ROOM_NAME, SIZE_STATS, TYPICAL_DOUBLE, TYPICAL_ROOMS } from "@/lib/typical-room";
-import { pageMetadata, fitDescription, breadcrumbJsonLd, absoluteUrl, DATA_LICENSE, SITE_NAME, SITE_URL } from "@/lib/seo";
+import { pageMetadata, fitDescription, breadcrumbJsonLd, absoluteUrl, DATA_LICENSE, FOUNDER_AUTHOR, SITE_NAME, SITE_URL } from "@/lib/seo";
 import { faqPageJsonLd } from "@/lib/blog";
 import { shortDate } from "@/components/blog/topics";
 import SCHOOL_DATES from "@/lib/school-dates.json";
@@ -139,6 +139,8 @@ export default function DormRoomSizePage() {
             description: `Length, width and floor area of ${fmt(S.rooms)} single, double and triple dorm room types, as published by the housing offices of ${S.schools} US colleges, with typical sizes by room type and by college.`,
             url: absoluteUrl(PATH),
             creator: { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: SITE_NAME, url: SITE_URL },
+            author: FOUNDER_AUTHOR,
+            datePublished: "2026-10-13",
             license: DATA_LICENSE,
             dateModified: UPDATED,
             isAccessibleForFree: true,

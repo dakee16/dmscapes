@@ -36,7 +36,7 @@ export default function PlanChecklistClient({ items }: { items: { title: ReactNo
               </svg>
             </div>
             <div className={css.mcT}>
-              <h3><span className={p.num}>{i + 1}</span><span id={`measure-${it.spot}`}>{it.title}</span></h3>
+              <h3><span className={p.num}>{i + 1}</span>{" "}<span id={`measure-${it.spot}`}>{it.title}</span></h3>
               <p>{it.body}</p>
               <label className={css.tick}>
                 <input type="checkbox" checked={done.includes(it.spot)} onChange={(e) => tick(it.spot, e.target.checked)} aria-describedby={`measure-${it.spot}`} />

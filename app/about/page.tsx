@@ -10,7 +10,8 @@ import PhotoPanels from "@/components/about/PhotoPanels";
 import { BOARD, BUDGET, PRODUCTS } from "@/components/about/geary";
 import Magnetic from "@/components/pages/Magnetic";
 import { PhotoEnd } from "@/components/pages/Parts";
-import { FOUNDER, SITE_URL, absoluteUrl, founderJsonLd } from "@/lib/seo";
+import { FOUNDER, FOUNDER_AUTHOR, RSS_FEED, SITE_URL, absoluteUrl, founderJsonLd } from "@/lib/seo";
+import { ABOUT_UPDATED } from "@/lib/sitemaps";
 import { SCHOOLS } from "@/lib/schools";
 import p from "@/components/pages/styles";
 import css from "@/components/about/About.module.css";
@@ -19,7 +20,7 @@ export const metadata: Metadata = {
   title: "About the Dorm Room Planner",
   description:
     "dormscape is a free dorm room planner built on real dorm dimensions from official housing data. See your exact room, set a budget, shop a list that fits.",
-  alternates: { canonical: "/about" },
+  alternates: { canonical: "/about", types: RSS_FEED },
   openGraph: {
     title: "About dormscape",
     description:
@@ -57,6 +58,10 @@ export default function AboutPage() {
             url: absoluteUrl("/about"),
             name: "The dorm planner that knows your dorm.",
             inLanguage: "en-US",
+            datePublished: "2026-07-22",
+            dateModified: ABOUT_UPDATED,
+            author: FOUNDER_AUTHOR,
+            publisher: { "@id": `${SITE_URL}/#organization` },
             isPartOf: { "@id": `${SITE_URL}/#website` },
             about: { "@id": `${SITE_URL}/#organization` },
             mainEntity: { "@id": `${SITE_URL}/#organization` },

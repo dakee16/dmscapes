@@ -11,7 +11,7 @@ import PreferredSource from "@/components/site/PreferredSource";
 import OpenFloor from "@/components/blog/OpenFloor";
 import ReadingBar from "@/components/blog/ReadingBar";
 import PostCard from "@/components/blog/PostCard";
-import PostCover from "@/components/blog/PostCover";
+import PostCover, { coverImage } from "@/components/blog/PostCover";
 import { outlineOf } from "@/components/blog/outline";
 import { shortDate, splitTitle, summarize, topicOf } from "@/components/blog/topics";
 import LiveLoops from "@/components/pages/LiveLoops";
@@ -118,7 +118,7 @@ export default async function BlogPostPage(props: {
 
   return (
     <PageShell navOverlay navBare className={p.page}>
-      <JsonLd data={[articleJsonLd(post), breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Blog", path: "/blog" }, { name: post.title, path: `/blog/${post.slug}` }])]} />
+      <JsonLd data={[articleJsonLd(post, coverImage(post.slug)), breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Blog", path: "/blog" }, { name: post.title, path: `/blog/${post.slug}` }])]} />
       <ReadingBar targetId="post-body" />
       <Magnetic />
       <LiveLoops />

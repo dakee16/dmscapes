@@ -21,6 +21,12 @@ const PHOTOS: Record<string, Photo> = {
   "how-to-pick-a-dorm-room-style": { file: "guide-style", w: 1248, h: 832, alt: "Hands choosing between folded fabric in sage, rust, cream, navy and mustard on a striped mattress." },
 };
 
+/** A guide's cover photograph for its structured data; drawn covers have no image file. */
+export function coverImage(slug: string) {
+  const photo = PHOTOS[slug];
+  return photo && { path: `/pages/${photo.file}.webp`, width: photo.w, height: photo.h };
+}
+
 /* ---- drawn covers: every one is finished without its loop ---- */
 const Art = ({ look, children }: { look: string; children: ReactNode }) => (
   <div className={`${css.cv} ${cx(...look.split(" "))}`} data-live="" aria-hidden="true">{children}</div>

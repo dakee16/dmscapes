@@ -13,7 +13,7 @@ import { dormSizeStats } from "@/lib/dorm-sizes";
 import { PILOT_SCHOOLS } from "@/lib/hall-finder";
 import { fitRoom, furnitureSqFt } from "@/lib/room-preview";
 import { SCHOOLS } from "@/lib/schools";
-import { FOUNDER_AUTHOR, SITE_URL, absoluteUrl } from "@/lib/seo";
+import { FOUNDER_AUTHOR, RSS_FEED, SITE_URL, absoluteUrl } from "@/lib/seo";
 import p from "@/components/pages/styles";
 import css from "@/components/faq/Faq.module.css";
 
@@ -23,7 +23,7 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   title: "Dorm Room Planning FAQ",
   description: DESCRIPTION,
-  alternates: { canonical: "/faq" },
+  alternates: { canonical: "/faq", types: RSS_FEED },
   openGraph: {
     title: "Dorm FAQ",
     description: DESCRIPTION,
