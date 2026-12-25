@@ -1719,6 +1719,48 @@
       }
     ]
   },
+  "mississippi-state": {
+    "halls": 17,
+    "places": [
+      {
+        "placeId": "carpenter-hall",
+        "days": 21
+      },
+      {
+        "placeId": "mccool-hall",
+        "days": 10
+      },
+      {
+        "placeId": "lee-hall",
+        "days": 21
+      },
+      {
+        "placeId": "simrall-hall",
+        "days": 10
+      },
+      {
+        "placeId": "hand-lab",
+        "days": 5
+      }
+    ],
+    "top": [
+      {
+        "dormId": "herbert-hall",
+        "name": "Herbert Hall",
+        "weekly": 113.6
+      },
+      {
+        "dormId": "hull-hall",
+        "name": "Hull Hall",
+        "weekly": 135
+      },
+      {
+        "dormId": "mckee-hall",
+        "name": "McKee Hall",
+        "weekly": 155.4
+      }
+    ]
+  },
   "mit": {
     "halls": 16,
     "places": [

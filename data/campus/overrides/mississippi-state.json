@@ -1,0 +1,142 @@
+{
+ "halls": {
+  "azalea-hall": {
+   "pin": [
+    -88.788661,
+    33.45722
+   ]
+  }
+ },
+ "places": {
+  "perry-cafeteria": {
+   "kind": "dining",
+   "short": "Perry Food Hall"
+  },
+  "fresh-food-company": {
+   "kind": "dining"
+  },
+  "howell": {
+   "hide": true
+  },
+  "newell-grissom": {
+   "hide": true
+  },
+  "garner-hall": {
+   "hide": true
+  },
+  "roberts-building": {
+   "hide": true
+  },
+  "hampton": {
+   "hide": true
+  },
+  "courtyard": {
+   "hide": true
+  },
+  "chi-omega": {
+   "hide": true
+  },
+  "delta-gamma": {
+   "hide": true
+  },
+  "student-media-center": {
+   "hide": true
+  },
+  "bedenbaugh-animal-science-lab": {
+   "hide": true
+  },
+  "visual-arts-center": {
+   "hide": true
+  },
+  "visual-arts-center-2": {
+   "hide": true
+  },
+  "stennis-institute-for-government-annex": {
+   "hide": true
+  },
+  "center-for-international-security-and-strategic-studies": {
+   "hide": true
+  },
+  "building-c": {
+   "short": "Landscape Arch Studio A"
+  },
+  "building-b": {
+   "short": "Landscape Arch Studio B"
+  }
+ },
+ "codes": {
+  "GRNHS": "way/207662767"
+ },
+ "detours": [
+  {
+   "pairs": [
+    "cresswell-hall -> allen-hall",
+    "cresswell-hall -> jim-and-thomas-duff-center",
+    "cresswell-hall -> agriculture-and-biological-engineering-building"
+   ],
+   "maxRatio": 3.5,
+   "why": "Cresswell Hall (way/207672221) has no mapped entrance; its centre snaps to the end of the footway that leaves its north-west side westward (way/894789104), and the shortest mapped way on from there runs round the hall's south end. At the other end, Allen Hall (no mapped entrance) is reached by the footway along its east side, the Duff Center by the walk at its north-east corner, and the Agriculture and Biological Engineering Building by the service drive on its west side behind the University Greenhouses, through the parking lots west of the Fresh Food Company."
+  },
+  {
+   "pairs": [
+    "hathorn-hall -> rice-hall",
+    "oak-hall -> rice-hall"
+   ],
+   "maxRatio": 3.5,
+   "why": "Rice Hall (way/207883202) has no mapped entrance; its centre snaps to a short footway into it from its south side (way/809428281). Hathorn Hall (no mapped entrance) snaps to the walk on its west side, so walks east go round its north end. Oak Hall's centre snaps to the end of a footway that runs into the hall from the courtyard on its south-east side (way/567588392), so walks north go out to the courtyard and round the hall's south-west end."
+  },
+  {
+   "pairs": [
+    "herbert-hall -> middleton-hall"
+   ],
+   "maxRatio": 3,
+   "why": "The four Steam Plant buildings (way/202906873-202906876) and Patterson Engineering lie between them, with no mapped walk through the plant yard (the nearest walk is over 20 m from each plant building), so the walk goes north from Herbert's west side by the drive east of the plant and back down to Middleton Hall from the north."
+  },
+  {
+   "pairs": [
+    "hull-hall -> freeman-hall"
+   ],
+   "maxRatio": 3,
+   "why": "Hull Hall's one mapped entrance (node/11670315656, entrance=main) is on its south side, so walks north go round its east wing to Barr Avenue. Freeman Hall (way/218731191) has no mapped entrance and is reached by the footway round its north side to its west end."
+  },
+  {
+   "pairs": [
+    "moseley-hall -> richard-a-rula-engineering-and-science-complex"
+   ],
+   "maxRatio": 3,
+   "why": "Moseley Hall (way/207672034) has no mapped entrance; its centre snaps to the walk round the circle in the courtyard on its south-west side, and OSM maps no walk across the parking lot east of the hall (no walk within 25 m of its middle), so the walk goes west and north round McComas Hall and reaches Rula from the walk on its west side."
+  },
+  {
+   "pairs": [
+    "magnolia-hall -> animal-and-dairy-science-bldg",
+    "oak-hall -> animal-and-dairy-science-bldg"
+   ],
+   "maxRatio": 3,
+   "why": "Magnolia's centre snaps to the walk on its north side and Oak's into its courtyard, and OSM maps no walk from South Point down to Blackjack Road at the roundabout south of Magnolia (from Magnolia's snap the roundabout is 589 m walked for 114 m straight), so walks to the Animal and Dairy Science building go north to Morgan Avenue and round by Stone Boulevard."
+  }
+ ],
+ "notes": {
+  "azalea-hall": "Azalea Hall (595 Barr Ave., opened fall 2025) is not in OSM yet. MSU's campus map labels it at 33.457681, -88.78907 (services5.arcgis.com, BuildinglabelPoint FeatureServer/104, 'Azalea'), at the corner of Barr Avenue and George Perry Street where MSU's news release (msstate.edu/newsroom/article/2024/01) puts the hall. Esri World Imagery shows its footprint around that label, from George Perry Street east about 100 m and down to the north side of Barr Avenue. The pin is inside the footprint on the hall's Barr Avenue side (its address), about 25 m north of the street: at the label point it snapped to the path north of the hall, so walks to the classrooms south of Barr Avenue went round by Butler Hall.",
+  "perry-cafeteria": "OSM's Perry Cafeteria reopened in August 2025 as Perry Food Hall (1921 Café, Bark, The Beet Drop, Moe's, State Fountain Bakery, Starbucks): MSU's Maroon Memo, 'Big flavors, new spaces: MSU launches all-new dining for fall' (memo.msstate.edu/story.php?id=8067), and the 2024-25 catalog's University Dining Services page (catalog.msstate.edu).",
+  "fresh-food-company": "The Fresh Food Company is MSU's all-you-care-to-eat residential dining hall (2024-25 catalog, University Dining Services, catalog.msstate.edu). OSM tags it amenity=restaurant, so the build read it as a class building with no code. Azalea Marketplace is inside Azalea Hall, a hall, so it is not a separate place.",
+  "howell": "Howell (OSM alt name 'English Department'): no Fall 2026 or Spring 2027 Starkville section meets there (MSU Public Master Schedule), so it is not a class building. It stayed only because OSM gives it another name.",
+  "newell-grissom": "Newell-Grissom (OSM alt name 'Volleyball Stadium', the volleyball arena): no Fall 2026 or Spring 2027 Starkville section meets there (MSU Public Master Schedule), so it is not a class building. It stayed only because OSM gives it another name.",
+  "garner-hall": "Garner Hall (OSM alt name 'Financial Aid'; registrar and student offices): no Fall 2026 or Spring 2027 Starkville section meets there (MSU Public Master Schedule), so it is not a class building. It stayed only because OSM gives it another name.",
+  "roberts-building": "The Roberts Building (OSM alt names 'One Stop', \"Gooch's\"): no Fall 2026 or Spring 2027 Starkville section meets there (MSU Public Master Schedule), so it is not a class building. It stayed only because OSM gives it another name.",
+  "hampton": "OSM's 'Hampton' is the Hampton Inn & Suites, a hotel: no Fall 2026 or Spring 2027 Starkville section meets there (MSU Public Master Schedule), so it is not a class building. It stayed only because OSM gives it another name.",
+  "courtyard": "OSM's 'Courtyard' is the Courtyard by Marriott, a hotel: no Fall 2026 or Spring 2027 Starkville section meets there (MSU Public Master Schedule), so it is not a class building. It stayed only because OSM gives it another name.",
+  "chi-omega": "Chi Omega is a sorority house: no Fall 2026 or Spring 2027 Starkville section meets there (MSU Public Master Schedule), so it is not a class building. It stayed only because OSM gives it another name.",
+  "delta-gamma": "Delta Gamma is a sorority house: no Fall 2026 or Spring 2027 Starkville section meets there (MSU Public Master Schedule), so it is not a class building. It stayed only because OSM gives it another name.",
+  "student-media-center": "The Student Media Center (OSM alt names 'Mini Mall', 'Old Dairy'): no Fall 2026 or Spring 2027 Starkville section meets there (MSU Public Master Schedule), so it is not a class building. It stayed only because OSM gives it another name.",
+  "bedenbaugh-animal-science-lab": "The Bedenbaugh Animal Science Lab: no Fall 2026 or Spring 2027 Starkville section meets there (MSU Public Master Schedule), so it is not a class building. It stayed only because OSM gives it another name.",
+  "visual-arts-center": "The Visual Arts Center (OSM alt name 'University Drive Apartments'; MSU's art classes meet in the Hunter Henry Center, Freeman, Briscoe, Stafford and Old Main): no Fall 2026 or Spring 2027 Starkville section meets there (MSU Public Master Schedule), so it is not a class building. It stayed only because OSM gives it another name.",
+  "visual-arts-center-2": "Visual Arts Center 2 (OSM alt name 'University Drive Apartments'): no Fall 2026 or Spring 2027 Starkville section meets there (MSU Public Master Schedule), so it is not a class building. It stayed only because OSM gives it another name.",
+  "stennis-institute-for-government-annex": "The Stennis Institute for Government Annex (OSM alt name 'University Drive Apartments'): no Fall 2026 or Spring 2027 Starkville section meets there (MSU Public Master Schedule), so it is not a class building. It stayed only because OSM gives it another name.",
+  "center-for-international-security-and-strategic-studies": "The Center for International Security & Strategic Studies (OSM alt name 'Office of Institutional Effectiveness'): no Fall 2026 or Spring 2027 Starkville section meets there (MSU Public Master Schedule), so it is not a class building. It stayed only because OSM gives it another name.",
+  "building-c": "OSM names this footprint only 'Building C'. MSU's campus map footprint for LA-A (Landscape Arch Studio Bld A; 'Landscape Arch Administration', services5.arcgis.com Building_Simple FeatureServer/2) lands in it, so it takes the schedule's name as its short name.",
+  "building-b": "OSM names this footprint only 'Building B'. MSU's campus map footprint for LA-B (Landscape Arch Studio Bld B; 'Landscape Arch Freehand Studio') lands in it, so it takes the schedule's name as its short name.",
+  "GRNHS": "GRNHS (Greenhouse; 43 Fall 2026 and Spring 2027 sections) is MSU's Plant & Soil Sciences Greenhouses (campus map footprint, Building_Simple FeatureServer/2), whose point lands in OSM's University Greenhouses (way/207662767). The build skips any listed name with 'greenhouse' as an outbuilding, so the code is joined by hand.",
+  "EQUINE": "EQUINE (Horse Unit; 2 Fall 2026 sections) has no map link in the schedule, and neither MSU's campus map building layer (Building_Simple FeatureServer/2) nor OSM names a Horse Unit, so the code is left off.",
+  "FRANK": "FRANK (Franklin Center; 30 Fall 2026 and Spring 2027 sections): the schedule links it to campus-map building 104, which MSU's public building layer (Building_Simple FeatureServer/2) doesn't include, and OSM has no building by that name, so the code is left off."
+ }
+}

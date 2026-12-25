@@ -1,0 +1,339 @@
+{
+ "name": "Mississippi State University Public Master Schedule (mybanner.msstate.edu), building codes where Fall 2026 and Spring 2027 Starkville-campus sections meet, with building names from the schedule's Building list (Banner STVBLDG); points from MSU's campus map building footprints (services5.arcgis.com, Building_Simple FeatureServer/2, read 2026-12-24): the footprint each section's location links to, or for ADS, MEATSC, RICE and FPL (whose sections carry no map link) the footprint of that name (Animal and Dairy Science, Meat Science Lab, Rice Hall, Clapp Forest Products Lab). AZALEA, EQUINE, FRANK, HHC and PARTMS have no footprint in that layer and carry no point",
+ "url": "https://mybanner.msstate.edu/BannerExtensibility/customPage/page/msuPublicMasterSchedule",
+ "read": "2026-12-24",
+ "buildings": [
+  {
+   "code": "ACL",
+   "name": "Academic Computer Laboratory",
+   "lng": -88.786866,
+   "lat": 33.453669
+  },
+  {
+   "code": "ADS",
+   "name": "Animal & Dairy Science Bldg",
+   "lng": -88.796344,
+   "lat": 33.446747
+  },
+  {
+   "code": "AGENG",
+   "name": "Agricultural Engineering",
+   "lng": -88.793047,
+   "lat": 33.453019
+  },
+  {
+   "code": "ALLEN",
+   "name": "Allen Administration Building",
+   "lng": -88.790824,
+   "lat": 33.451986
+  },
+  {
+   "code": "AZALEA",
+   "name": "Azalea Hall"
+  },
+  {
+   "code": "BALLEW",
+   "name": "Ballew Hall",
+   "lng": -88.79583,
+   "lat": 33.453003
+  },
+  {
+   "code": "BOST",
+   "name": "Bost Coop Extension Building",
+   "lng": -88.795999,
+   "lat": 33.457373
+  },
+  {
+   "code": "BOWEN",
+   "name": "Bowen Hall",
+   "lng": -88.787214,
+   "lat": 33.453178
+  },
+  {
+   "code": "BOXBLD",
+   "name": "Barry Box Building",
+   "lng": -88.78693,
+   "lat": 33.450637
+  },
+  {
+   "code": "BRISCO",
+   "name": "Briscoe Hall",
+   "lng": -88.791997,
+   "lat": 33.457776
+  },
+  {
+   "code": "BUTLER",
+   "name": "Butler Hall",
+   "lng": -88.790316,
+   "lat": 33.457795
+  },
+  {
+   "code": "CARPEN",
+   "name": "Carpenter Engineering Building",
+   "lng": -88.788515,
+   "lat": 33.453546
+  },
+  {
+   "code": "COBB",
+   "name": "Cobb Archaeological",
+   "lng": -88.787579,
+   "lat": 33.45479
+  },
+  {
+   "code": "DUFF",
+   "name": "Duff Kinesiology",
+   "lng": -88.792774,
+   "lat": 33.452278
+  },
+  {
+   "code": "ENT",
+   "name": "Clay Lyle Entomology Building",
+   "lng": -88.801565,
+   "lat": 33.453624
+  },
+  {
+   "code": "EQUINE",
+   "name": "Horse Unit"
+  },
+  {
+   "code": "ETHRDG",
+   "name": "Etheredge Chemical Engineering",
+   "lng": -88.788073,
+   "lat": 33.453428
+  },
+  {
+   "code": "FPL",
+   "name": "Forest Product Laboratory",
+   "lng": -88.804845,
+   "lat": 33.45081
+  },
+  {
+   "code": "FRANK",
+   "name": "Franklin Center"
+  },
+  {
+   "code": "FREMAN",
+   "name": "Freeman Hall",
+   "lng": -88.791852,
+   "lat": 33.457358
+  },
+  {
+   "code": "GILES",
+   "name": "Giles Architecture Building",
+   "lng": -88.793212,
+   "lat": 33.458446
+  },
+  {
+   "code": "GRIFIS",
+   "name": "Griffis Hall",
+   "lng": -88.786804,
+   "lat": 33.458775
+  },
+  {
+   "code": "GRNHS",
+   "name": "Greenhouse",
+   "lng": -88.79447,
+   "lat": 33.453056
+  },
+  {
+   "code": "HAND",
+   "name": "Hand Chemical Lab",
+   "lng": -88.789038,
+   "lat": 33.451909
+  },
+  {
+   "code": "HARNED",
+   "name": "Harned Biology Building",
+   "lng": -88.788029,
+   "lat": 33.455798
+  },
+  {
+   "code": "HERZER",
+   "name": "Herzer Dairy Science Bldg",
+   "lng": -88.795587,
+   "lat": 33.453939
+  },
+  {
+   "code": "HHC",
+   "name": "Hunter Henry Center"
+  },
+  {
+   "code": "HILBUN",
+   "name": "Hilbun Hall",
+   "lng": -88.787106,
+   "lat": 33.455618
+  },
+  {
+   "code": "HILL",
+   "name": "Hill Agriculture",
+   "lng": -88.797334,
+   "lat": 33.454309
+  },
+  {
+   "code": "IED",
+   "name": "Industrial Education Building",
+   "lng": -88.786634,
+   "lat": 33.452451
+  },
+  {
+   "code": "LA-A",
+   "name": "Landscape Arch Studio Bld A",
+   "lng": -88.796675,
+   "lat": 33.452409
+  },
+  {
+   "code": "LA-B",
+   "name": "Landscape Arch Studio Bld B",
+   "lng": -88.79642,
+   "lat": 33.452562
+  },
+  {
+   "code": "LDRCKS",
+   "name": "Lloyd Ricks Building",
+   "lng": -88.792398,
+   "lat": 33.45471
+  },
+  {
+   "code": "LEE",
+   "name": "Lee Hall",
+   "lng": -88.788917,
+   "lat": 33.454903
+  },
+  {
+   "code": "LIBRAR",
+   "name": "Library",
+   "lng": -88.788591,
+   "lat": 33.452746
+  },
+  {
+   "code": "MCCAIN",
+   "name": "McCain Engineering Building",
+   "lng": -88.788234,
+   "lat": 33.454234
+  },
+  {
+   "code": "MCCOMA",
+   "name": "McComas Hall",
+   "lng": -88.790666,
+   "lat": 33.450675
+  },
+  {
+   "code": "MCCOOL",
+   "name": "McCool Hall",
+   "lng": -88.790509,
+   "lat": 33.453821
+  },
+  {
+   "code": "MEATSC",
+   "name": "Meat Sci & Muscle Biology Lab",
+   "lng": -88.797743,
+   "lat": 33.44684
+  },
+  {
+   "code": "MOORE",
+   "name": "Moore Hall",
+   "lng": -88.790835,
+   "lat": 33.457655
+  },
+  {
+   "code": "MOR-9",
+   "name": "Morrill 299-9",
+   "lng": -88.787867,
+   "lat": 33.450701
+  },
+  {
+   "code": "MOSELY",
+   "name": "Moseley Hall",
+   "lng": -88.790553,
+   "lat": 33.450027
+  },
+  {
+   "code": "MUSIC",
+   "name": "Music Building",
+   "lng": -88.788751,
+   "lat": 33.448671
+  },
+  {
+   "code": "OLMAIN",
+   "name": "Old Main Academic Center",
+   "lng": -88.789346,
+   "lat": 33.456409
+  },
+  {
+   "code": "PARTMS",
+   "name": "Partnership Middle School"
+  },
+  {
+   "code": "POULSC",
+   "name": "Poultry Science Laboratory",
+   "lng": -88.79668,
+   "lat": 33.447249
+  },
+  {
+   "code": "RICE",
+   "name": "Rice Residence Hall",
+   "lng": -88.791019,
+   "lat": 33.449511
+  },
+  {
+   "code": "ROTC",
+   "name": "Middleton ROTC Building",
+   "lng": -88.786761,
+   "lat": 33.454659
+  },
+  {
+   "code": "RULA",
+   "name": "Rula Civil Eng. Building",
+   "lng": -88.788474,
+   "lat": 33.450521
+  },
+  {
+   "code": "SILLS",
+   "name": "Sills Band Hall",
+   "lng": -88.789155,
+   "lat": 33.447969
+  },
+  {
+   "code": "SIMRAL",
+   "name": "Simrall Electrical Engineering",
+   "lng": -88.787554,
+   "lat": 33.452616
+  },
+  {
+   "code": "SNDRSN",
+   "name": "Sanderson Center",
+   "lng": -88.790407,
+   "lat": 33.461754
+  },
+  {
+   "code": "STAFFO",
+   "name": "Stafford Hall",
+   "lng": -88.79104,
+   "lat": 33.457277
+  },
+  {
+   "code": "SWALM",
+   "name": "Swalm Chemical Engineering",
+   "lng": -88.789866,
+   "lat": 33.45257
+  },
+  {
+   "code": "THMANX",
+   "name": "Thompson Hall Annex",
+   "lng": -88.796331,
+   "lat": 33.451185
+  },
+  {
+   "code": "THMPSN",
+   "name": "Thompson Hall",
+   "lng": -88.796331,
+   "lat": 33.451185
+  },
+  {
+   "code": "WALKER",
+   "name": "Walker Engineering Building",
+   "lng": -88.787797,
+   "lat": 33.454165
+  }
+ ]
+}

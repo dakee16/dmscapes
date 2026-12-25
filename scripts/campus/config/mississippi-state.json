@@ -1,0 +1,92 @@
+{
+  "collegeId": "mississippi-state",
+  "area": {
+    "osm": "way/895007900",
+    "bbox": [
+      33.4445,
+      -88.80566,
+      33.4665,
+      -88.77608
+    ]
+  },
+  "walkMarginM": 400,
+  "walkingSpeed": 1.35,
+  "codes": {
+    "file": "scripts/campus/config/mississippi-state.codes.json"
+  },
+  "areaNote": "OSM's Mississippi State University outline, way/895007900 (amenity=university, 75 B.S. Hood Road; about 33.4031-33.4748, -88.8057 to -88.7761, 11.6 km2), takes in the Starkville campus plus university farm land south to about 33.403 (MSU's GIS puts the Mississippi Horse Park/Agricenter there, at about 33.407) and research buildings in the north (the Center for Advanced Vehicular Systems, the Mississippi Technology Center and the NSPARC Data Center, about 33.471-33.474). The box keeps the outline's west and east edges and limits it north to south to where classes meet: every building code in the Fall 2026 and Spring 2027 Starkville schedules with a known place lies between the Animal and Dairy Science building (about 33.4467) and the MSU-SOCSD Partnership Middle School (OSM way/886092067, about 33.4652), and every 2026-27 hall between Magnolia Hall (about 33.4478) and Deavenport Hall (about 33.4590). The only other sections are two Fall 2026 ones at the Horse Unit (EQUINE), which the schedule doesn't map and which neither MSU's GIS building layer nor OSM names.",
+  "housing": {
+    "title": "Mississippi State University Housing and Residence Life: Residence Halls and hall pages (Adkerson-Dogwood is for upperclassmen; every other hall houses freshmen and upperclassmen)",
+    "url": "https://www.housing.msstate.edu/housing-options/residence-halls"
+  },
+  "years": {
+    "adkerson-dogwood-hall": {
+      "year": "upper",
+      "source": "https://www.housing.msstate.edu/residence-halls/adkerson-dogwood-hall"
+    },
+    "azalea-hall": {
+      "year": "any",
+      "source": "https://www.housing.msstate.edu/residence-halls/azalea-hall"
+    },
+    "cresswell-hall": {
+      "year": "any",
+      "source": "https://www.housing.msstate.edu/residence-halls/cresswell-hall"
+    },
+    "critz-hall": {
+      "year": "any",
+      "source": "https://www.housing.msstate.edu/residence-halls/critz-hall"
+    },
+    "deavenport-hall": {
+      "year": "any",
+      "source": "https://www.housing.msstate.edu/residence-halls/deavenport-hall"
+    },
+    "griffis-hall": {
+      "year": "any",
+      "source": "https://www.housing.msstate.edu/residence-halls/griffis-hall"
+    },
+    "hathorn-hall": {
+      "year": "any",
+      "source": "https://www.housing.msstate.edu/residence-halls/hathorn-hall"
+    },
+    "herbert-hall": {
+      "year": "any",
+      "source": "https://www.housing.msstate.edu/residence-halls/herbert-hall"
+    },
+    "hull-hall": {
+      "year": "any",
+      "source": "https://www.housing.msstate.edu/residence-halls/hull-hall"
+    },
+    "hurst-hall": {
+      "year": "any",
+      "source": "https://www.housing.msstate.edu/residence-halls/hurst-hall"
+    },
+    "magnolia-hall": {
+      "year": "any",
+      "source": "https://www.housing.msstate.edu/residence-halls/magnolia-hall"
+    },
+    "mckee-hall": {
+      "year": "any",
+      "source": "https://www.housing.msstate.edu/residence-halls/mckee-hall"
+    },
+    "moseley-hall": {
+      "year": "any",
+      "source": "https://www.housing.msstate.edu/residence-halls/moseley-hall"
+    },
+    "nunnelee-hall": {
+      "year": "any",
+      "source": "https://www.housing.msstate.edu/residence-halls/nunnelee-hall"
+    },
+    "oak-hall": {
+      "year": "any",
+      "source": "https://www.housing.msstate.edu/residence-halls/oak-hall"
+    },
+    "ruby-hall": {
+      "year": "any",
+      "source": "https://www.housing.msstate.edu/residence-halls/ruby-hall"
+    },
+    "sessums-hall": {
+      "year": "any",
+      "source": "https://www.housing.msstate.edu/residence-halls/sessums-hall"
+    }
+  }
+}

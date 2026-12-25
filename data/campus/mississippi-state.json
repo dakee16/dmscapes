@@ -1,0 +1,1288 @@
+{
+ "collegeId": "mississippi-state",
+ "generatedAt": "2026-12-25T01:53:46.749Z",
+ "sources": [
+  {
+   "name": "© OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "license": "ODbL-1.0",
+   "use": "building names, footprints and entrances; the walking network",
+   "fetched": "2026-12-25"
+  },
+  {
+   "name": "Mississippi State University Public Master Schedule (mybanner.msstate.edu), building codes where Fall 2026 and Spring 2027 Starkville-campus sections meet, with building names from the schedule's Building list (Banner STVBLDG); points from MSU's campus map building footprints (services5.arcgis.com, Building_Simple FeatureServer/2, read 2026-12-24): the footprint each section's location links to, or for ADS, MEATSC, RICE and FPL (whose sections carry no map link) the footprint of that name (Animal and Dairy Science, Meat Science Lab, Rice Hall, Clapp Forest Products Lab). AZALEA, EQUINE, FRANK, HHC and PARTMS have no footprint in that layer and carry no point",
+   "url": "https://mybanner.msstate.edu/BannerExtensibility/customPage/page/msuPublicMasterSchedule",
+   "use": "building codes",
+   "read": "2026-12-24"
+  },
+  {
+   "name": "Mississippi State University Housing and Residence Life: Residence Halls and hall pages (Adkerson-Dogwood is for upperclassmen; every other hall houses freshmen and upperclassmen)",
+   "url": "https://www.housing.msstate.edu/housing-options/residence-halls",
+   "use": "first-year and upper-year tags (each hall's yearSource)"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.housing.msstate.edu/residence-halls/adkerson-dogwood-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.housing.msstate.edu/residence-halls/azalea-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.housing.msstate.edu/residence-halls/cresswell-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.housing.msstate.edu/residence-halls/critz-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.housing.msstate.edu/residence-halls/deavenport-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.housing.msstate.edu/residence-halls/griffis-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.housing.msstate.edu/residence-halls/hathorn-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.housing.msstate.edu/residence-halls/herbert-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.housing.msstate.edu/residence-halls/hull-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.housing.msstate.edu/residence-halls/hurst-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.housing.msstate.edu/residence-halls/magnolia-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.housing.msstate.edu/residence-halls/mckee-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.housing.msstate.edu/residence-halls/moseley-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.housing.msstate.edu/residence-halls/nunnelee-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.housing.msstate.edu/residence-halls/oak-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.housing.msstate.edu/residence-halls/ruby-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Housing page",
+   "url": "https://www.housing.msstate.edu/residence-halls/sessums-hall",
+   "use": "year tag"
+  },
+  {
+   "name": "Manual fixes from the dev review page",
+   "url": "data/campus/overrides/mississippi-state.json",
+   "use": "manual pins, year tags, place codes and aliases"
+  }
+ ],
+ "bounds": [
+  -88.80496,
+  33.44675,
+  -88.78528,
+  33.46521
+ ],
+ "halls": [
+  {
+   "dormId": "adkerson-dogwood-hall",
+   "name": "Adkerson-Dogwood Hall",
+   "lng": -88.790613,
+   "lat": 33.458505,
+   "pin": "address",
+   "osm": "way/483114218",
+   "year": "upper",
+   "yearSource": "https://www.housing.msstate.edu/residence-halls/adkerson-dogwood-hall",
+   "near": {
+    "gym": {
+     "placeId": "sanderson-center",
+     "minutes": 6.3
+    },
+    "library": {
+     "placeId": "mitchell-memorial-library",
+     "minutes": 10.3
+    },
+    "dining": {
+     "placeId": "perry-cafeteria",
+     "minutes": 7.1
+    }
+   }
+  },
+  {
+   "dormId": "azalea-hall",
+   "name": "Azalea Hall",
+   "lng": -88.788661,
+   "lat": 33.45722,
+   "pin": "manual",
+   "osm": null,
+   "year": "any",
+   "yearSource": "https://www.housing.msstate.edu/residence-halls/azalea-hall",
+   "near": {
+    "gym": {
+     "placeId": "sanderson-center",
+     "minutes": 10.5
+    },
+    "library": {
+     "placeId": "mitchell-memorial-library",
+     "minutes": 8.4
+    },
+    "dining": {
+     "placeId": "perry-cafeteria",
+     "minutes": 5.6
+    }
+   }
+  },
+  {
+   "dormId": "cresswell-hall",
+   "name": "Cresswell Hall",
+   "lng": -88.791663,
+   "lat": 33.450929,
+   "pin": "name",
+   "osm": "way/207672221",
+   "year": "any",
+   "yearSource": "https://www.housing.msstate.edu/residence-halls/cresswell-hall",
+   "near": {
+    "gym": {
+     "placeId": "sanderson-center",
+     "minutes": 19.8
+    },
+    "library": {
+     "placeId": "mitchell-memorial-library",
+     "minutes": 7.2
+    },
+    "dining": {
+     "placeId": "fresh-food-company",
+     "minutes": 4
+    }
+   }
+  },
+  {
+   "dormId": "critz-hall",
+   "name": "Critz Hall",
+   "lng": -88.787331,
+   "lat": 33.457244,
+   "pin": "name",
+   "osm": "way/207682913",
+   "year": "any",
+   "yearSource": "https://www.housing.msstate.edu/residence-halls/critz-hall",
+   "near": {
+    "gym": {
+     "placeId": "sanderson-center",
+     "minutes": 11.1
+    },
+    "library": {
+     "placeId": "mitchell-memorial-library",
+     "minutes": 9.5
+    },
+    "dining": {
+     "placeId": "perry-cafeteria",
+     "minutes": 7.8
+    }
+   }
+  },
+  {
+   "dormId": "deavenport-hall",
+   "name": "Deavenport Hall",
+   "lng": -88.791444,
+   "lat": 33.459009,
+   "pin": "name",
+   "osm": "way/483114217",
+   "year": "any",
+   "yearSource": "https://www.housing.msstate.edu/residence-halls/deavenport-hall",
+   "near": {
+    "gym": {
+     "placeId": "sanderson-center",
+     "minutes": 6.4
+    },
+    "library": {
+     "placeId": "mitchell-memorial-library",
+     "minutes": 11.4
+    },
+    "dining": {
+     "placeId": "perry-cafeteria",
+     "minutes": 8
+    }
+   }
+  },
+  {
+   "dormId": "griffis-hall",
+   "name": "Griffis Hall",
+   "lng": -88.786812,
+   "lat": 33.458789,
+   "pin": "name",
+   "osm": "way/207766583",
+   "year": "any",
+   "yearSource": "https://www.housing.msstate.edu/residence-halls/griffis-hall",
+   "near": {
+    "gym": {
+     "placeId": "sanderson-center",
+     "minutes": 8.2
+    },
+    "library": {
+     "placeId": "mitchell-memorial-library",
+     "minutes": 11.2
+    },
+    "dining": {
+     "placeId": "perry-cafeteria",
+     "minutes": 9.3
+    }
+   }
+  },
+  {
+   "dormId": "hathorn-hall",
+   "name": "Hathorn Hall",
+   "lng": -88.791955,
+   "lat": 33.450169,
+   "pin": "name",
+   "osm": "way/207672258",
+   "year": "any",
+   "yearSource": "https://www.housing.msstate.edu/residence-halls/hathorn-hall",
+   "near": {
+    "gym": {
+     "placeId": "sanderson-center",
+     "minutes": 19.6
+    },
+    "library": {
+     "placeId": "mitchell-memorial-library",
+     "minutes": 7
+    },
+    "dining": {
+     "placeId": "fresh-food-company",
+     "minutes": 3.9
+    }
+   }
+  },
+  {
+   "dormId": "herbert-hall",
+   "name": "Herbert Hall",
+   "lng": -88.786257,
+   "lat": 33.453239,
+   "pin": "name",
+   "osm": "way/202763744",
+   "year": "any",
+   "yearSource": "https://www.housing.msstate.edu/residence-halls/herbert-hall",
+   "near": {
+    "gym": {
+     "placeId": "sanderson-center",
+     "minutes": 17.5
+    },
+    "library": {
+     "placeId": "mitchell-memorial-library",
+     "minutes": 4.7
+    },
+    "dining": {
+     "placeId": "perry-cafeteria",
+     "minutes": 6.1
+    }
+   }
+  },
+  {
+   "dormId": "hull-hall",
+   "name": "Hull Hall",
+   "lng": -88.791334,
+   "lat": 33.456219,
+   "pin": "name",
+   "osm": "way/207653190",
+   "year": "any",
+   "yearSource": "https://www.housing.msstate.edu/residence-halls/hull-hall",
+   "near": {
+    "gym": {
+     "placeId": "sanderson-center",
+     "minutes": 10.6
+    },
+    "library": {
+     "placeId": "mitchell-memorial-library",
+     "minutes": 6.7
+    },
+    "dining": {
+     "placeId": "perry-cafeteria",
+     "minutes": 3.1
+    }
+   }
+  },
+  {
+   "dormId": "hurst-hall",
+   "name": "Hurst Hall",
+   "lng": -88.787607,
+   "lat": 33.458185,
+   "pin": "name",
+   "osm": "way/207767869",
+   "year": "any",
+   "yearSource": "https://www.housing.msstate.edu/residence-halls/hurst-hall",
+   "near": {
+    "gym": {
+     "placeId": "sanderson-center",
+     "minutes": 9
+    },
+    "library": {
+     "placeId": "mitchell-memorial-library",
+     "minutes": 10.1
+    },
+    "dining": {
+     "placeId": "perry-cafeteria",
+     "minutes": 7.6
+    }
+   }
+  },
+  {
+   "dormId": "magnolia-hall",
+   "name": "Magnolia Hall",
+   "lng": -88.791643,
+   "lat": 33.447765,
+   "pin": "name",
+   "osm": "way/223421489",
+   "year": "any",
+   "yearSource": "https://www.housing.msstate.edu/residence-halls/magnolia-hall",
+   "near": {
+    "gym": {
+     "placeId": "sanderson-center",
+     "minutes": 23.6
+    },
+    "library": {
+     "placeId": "mitchell-memorial-library",
+     "minutes": 10.6
+    },
+    "dining": {
+     "placeId": "fresh-food-company",
+     "minutes": 8.9
+    }
+   }
+  },
+  {
+   "dormId": "mckee-hall",
+   "name": "McKee Hall",
+   "lng": -88.78528,
+   "lat": 33.455242,
+   "pin": "name",
+   "osm": "way/202907047",
+   "year": "any",
+   "yearSource": "https://www.housing.msstate.edu/residence-halls/mckee-hall",
+   "near": {
+    "gym": {
+     "placeId": "sanderson-center",
+     "minutes": 14.9
+    },
+    "library": {
+     "placeId": "mitchell-memorial-library",
+     "minutes": 7.1
+    },
+    "dining": {
+     "placeId": "perry-cafeteria",
+     "minutes": 7.7
+    }
+   }
+  },
+  {
+   "dormId": "moseley-hall",
+   "name": "Moseley Hall",
+   "lng": -88.790593,
+   "lat": 33.450012,
+   "pin": "name",
+   "osm": "way/207672034",
+   "year": "any",
+   "yearSource": "https://www.housing.msstate.edu/residence-halls/moseley-hall",
+   "near": {
+    "gym": {
+     "placeId": "sanderson-center",
+     "minutes": 20.2
+    },
+    "library": {
+     "placeId": "mitchell-memorial-library",
+     "minutes": 7.2
+    },
+    "dining": {
+     "placeId": "fresh-food-company",
+     "minutes": 5.5
+    }
+   }
+  },
+  {
+   "dormId": "nunnelee-hall",
+   "name": "Nunnelee Hall",
+   "lng": -88.78621,
+   "lat": 33.457961,
+   "pin": "name",
+   "osm": "way/207768555",
+   "year": "any",
+   "yearSource": "https://www.housing.msstate.edu/residence-halls/nunnelee-hall",
+   "near": {
+    "gym": {
+     "placeId": "sanderson-center",
+     "minutes": 9.8
+    },
+    "library": {
+     "placeId": "mitchell-memorial-library",
+     "minutes": 9.9
+    },
+    "dining": {
+     "placeId": "perry-cafeteria",
+     "minutes": 8.8
+    }
+   }
+  },
+  {
+   "dormId": "oak-hall",
+   "name": "Oak Hall",
+   "lng": -88.791857,
+   "lat": 33.448565,
+   "pin": "name",
+   "osm": "way/223417984",
+   "year": "any",
+   "yearSource": "https://www.housing.msstate.edu/residence-halls/oak-hall",
+   "near": {
+    "gym": {
+     "placeId": "sanderson-center",
+     "minutes": 24
+    },
+    "library": {
+     "placeId": "mitchell-memorial-library",
+     "minutes": 11
+    },
+    "dining": {
+     "placeId": "fresh-food-company",
+     "minutes": 9.3
+    }
+   }
+  },
+  {
+   "dormId": "ruby-hall",
+   "name": "Ruby Hall",
+   "lng": -88.788667,
+   "lat": 33.458471,
+   "pin": "name",
+   "osm": "way/207755188",
+   "year": "any",
+   "yearSource": "https://www.housing.msstate.edu/residence-halls/ruby-hall",
+   "near": {
+    "gym": {
+     "placeId": "sanderson-center",
+     "minutes": 7.4
+    },
+    "library": {
+     "placeId": "mitchell-memorial-library",
+     "minutes": 11.4
+    },
+    "dining": {
+     "placeId": "perry-cafeteria",
+     "minutes": 8.4
+    }
+   }
+  },
+  {
+   "dormId": "sessums-hall",
+   "name": "Sessums Hall",
+   "lng": -88.785799,
+   "lat": 33.455747,
+   "pin": "name",
+   "osm": "way/207652356",
+   "year": "any",
+   "yearSource": "https://www.housing.msstate.edu/residence-halls/sessums-hall",
+   "near": {
+    "gym": {
+     "placeId": "sanderson-center",
+     "minutes": 15
+    },
+    "library": {
+     "placeId": "mitchell-memorial-library",
+     "minutes": 7.3
+    },
+    "dining": {
+     "placeId": "perry-cafeteria",
+     "minutes": 7.7
+    }
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "sanderson-center",
+   "name": "Sanderson Center",
+   "short": "Sanderson Center",
+   "kind": "gym",
+   "codes": [
+    "SNDRSN"
+   ],
+   "aliases": [],
+   "lng": -88.790413,
+   "lat": 33.4618,
+   "osm": "way/202623197"
+  },
+  {
+   "id": "msu-socsd-partnership-middle-school",
+   "name": "MSU-SOCSD Partnership Middle School",
+   "short": "MSU-SOCSD Partnership Middle School",
+   "kind": "academic",
+   "codes": [
+    "PARTMS"
+   ],
+   "aliases": [
+    "Partnership Middle School"
+   ],
+   "lng": -88.787688,
+   "lat": 33.465214,
+   "osm": "way/886092067"
+  },
+  {
+   "id": "mitchell-memorial-library",
+   "name": "Mitchell Memorial Library",
+   "short": "Mitchell Memorial Library",
+   "kind": "library",
+   "codes": [
+    "LIBRAR"
+   ],
+   "aliases": [
+    "Library"
+   ],
+   "lng": -88.788612,
+   "lat": 33.452743,
+   "osm": "way/200661865"
+  },
+  {
+   "id": "mccool-hall",
+   "name": "McCool Hall",
+   "short": "McCool Hall",
+   "kind": "academic",
+   "codes": [
+    "MCCOOL"
+   ],
+   "aliases": [],
+   "lng": -88.790529,
+   "lat": 33.453831,
+   "osm": "way/201854686"
+  },
+  {
+   "id": "allen-hall",
+   "name": "Allen Hall",
+   "short": "Allen Hall",
+   "kind": "academic",
+   "codes": [
+    "ALLEN"
+   ],
+   "aliases": [
+    "Allen Administration Building"
+   ],
+   "lng": -88.790847,
+   "lat": 33.451989,
+   "osm": "way/201854589"
+  },
+  {
+   "id": "herzer-dairy-science-building",
+   "name": "Herzer Dairy Science Building",
+   "short": "Herzer Dairy Science Building",
+   "kind": "academic",
+   "codes": [
+    "HERZER"
+   ],
+   "aliases": [
+    "MAFES Cheese Store",
+    "Herzer Dairy Science Bldg"
+   ],
+   "lng": -88.795586,
+   "lat": 33.45396,
+   "osm": "way/207810715"
+  },
+  {
+   "id": "bost-extension-center",
+   "name": "Bost Extension Center",
+   "short": "Bost Extension Center",
+   "kind": "academic",
+   "codes": [
+    "BOST"
+   ],
+   "aliases": [
+    "Bost Coop Extension Building"
+   ],
+   "lng": -88.795898,
+   "lat": 33.457375,
+   "osm": "way/207749059"
+  },
+  {
+   "id": "hunter-henry-center",
+   "name": "Hunter Henry Center",
+   "short": "Hunter Henry Center",
+   "kind": "academic",
+   "codes": [
+    "HHC"
+   ],
+   "aliases": [
+    "Alumni Center"
+   ],
+   "lng": -88.797516,
+   "lat": 33.458802,
+   "osm": "way/207761628"
+  },
+  {
+   "id": "thompson-hall",
+   "name": "Thompson Hall",
+   "short": "Thompson Hall",
+   "kind": "academic",
+   "codes": [
+    "THMANX",
+    "THMPSN"
+   ],
+   "aliases": [
+    "College of Forestry",
+    "Thompson Hall Annex"
+   ],
+   "lng": -88.79634,
+   "lat": 33.451209,
+   "osm": "way/218730597"
+  },
+  {
+   "id": "old-main-academic-center",
+   "name": "Old Main Academic Center",
+   "short": "Old Main Academic Center",
+   "kind": "academic",
+   "codes": [
+    "OLMAIN"
+   ],
+   "aliases": [],
+   "lng": -88.789345,
+   "lat": 33.456444,
+   "osm": "way/533194879"
+  },
+  {
+   "id": "clay-lyle-entomology-lab",
+   "name": "Clay Lyle Entomology Lab",
+   "short": "Clay Lyle Entomology Lab",
+   "kind": "academic",
+   "codes": [
+    "ENT"
+   ],
+   "aliases": [
+    "Electron Microscope Center",
+    "Clay Lyle Entomology Building"
+   ],
+   "lng": -88.80158,
+   "lat": 33.453612,
+   "osm": "way/219538125"
+  },
+  {
+   "id": "simrall-hall",
+   "name": "Simrall Hall",
+   "short": "Simrall Hall",
+   "kind": "academic",
+   "codes": [
+    "SIMRAL"
+   ],
+   "aliases": [
+    "Simrall Electrical Engineering"
+   ],
+   "lng": -88.78756,
+   "lat": 33.452618,
+   "osm": "way/37254554"
+  },
+  {
+   "id": "giles-hall",
+   "name": "Giles Hall",
+   "short": "Giles Hall",
+   "kind": "academic",
+   "codes": [
+    "GILES"
+   ],
+   "aliases": [
+    "Giles Architecture Building"
+   ],
+   "lng": -88.793231,
+   "lat": 33.458449,
+   "osm": "way/207674515"
+  },
+  {
+   "id": "jim-and-thomas-duff-center",
+   "name": "Jim and Thomas Duff Center",
+   "short": "Jim and Thomas Duff Center",
+   "kind": "academic",
+   "codes": [
+    "DUFF"
+   ],
+   "aliases": [
+    "Duff Kinesiology"
+   ],
+   "lng": -88.792778,
+   "lat": 33.452304,
+   "osm": "way/1486142199"
+  },
+  {
+   "id": "richard-a-rula-engineering-and-science-complex",
+   "name": "Richard A. Rula Engineering and Science Complex",
+   "short": "Richard A. Rula Engineering and Science Complex",
+   "kind": "academic",
+   "codes": [
+    "RULA"
+   ],
+   "aliases": [
+    "Rula Civil Eng. Building"
+   ],
+   "lng": -88.788502,
+   "lat": 33.450551,
+   "osm": "way/886057177"
+  },
+  {
+   "id": "perry-cafeteria",
+   "name": "Perry Cafeteria",
+   "short": "Perry Food Hall",
+   "kind": "dining",
+   "codes": [],
+   "aliases": [],
+   "lng": -88.791122,
+   "lat": 33.454636,
+   "osm": "way/202040711"
+  },
+  {
+   "id": "hand-lab",
+   "name": "Hand Lab",
+   "short": "Hand Lab",
+   "kind": "academic",
+   "codes": [
+    "HAND"
+   ],
+   "aliases": [
+    "Hand Chemical Lab"
+   ],
+   "lng": -88.789064,
+   "lat": 33.451901,
+   "osm": "way/201222458"
+  },
+  {
+   "id": "mccomas-hall",
+   "name": "McComas Hall",
+   "short": "McComas Hall",
+   "kind": "academic",
+   "codes": [
+    "MCCOMA"
+   ],
+   "aliases": [],
+   "lng": -88.790672,
+   "lat": 33.450707,
+   "osm": "way/207736020"
+  },
+  {
+   "id": "music-building",
+   "name": "Music Building",
+   "short": "Music Building",
+   "kind": "academic",
+   "codes": [
+    "MUSIC"
+   ],
+   "aliases": [],
+   "lng": -88.788725,
+   "lat": 33.448668,
+   "osm": "way/886057178"
+  },
+  {
+   "id": "lee-hall",
+   "name": "Lee Hall",
+   "short": "Lee Hall",
+   "kind": "academic",
+   "codes": [
+    "LEE"
+   ],
+   "aliases": [],
+   "lng": -88.788947,
+   "lat": 33.454915,
+   "osm": "way/201222327"
+  },
+  {
+   "id": "fresh-food-company",
+   "name": "Fresh Food Company",
+   "short": "Fresh Food Company",
+   "kind": "dining",
+   "codes": [],
+   "aliases": [],
+   "lng": -88.793644,
+   "lat": 33.451455,
+   "osm": "way/37138326"
+  },
+  {
+   "id": "industrial-education",
+   "name": "Industrial Education",
+   "short": "Industrial Education",
+   "kind": "academic",
+   "codes": [
+    "IED"
+   ],
+   "aliases": [
+    "Industrial Education Building"
+   ],
+   "lng": -88.78665,
+   "lat": 33.45246,
+   "osm": "way/202043955"
+  },
+  {
+   "id": "swalm-chemical-engineering-building",
+   "name": "Swalm Chemical Engineering Building",
+   "short": "Swalm Chemical Engineering Building",
+   "kind": "academic",
+   "codes": [
+    "SWALM"
+   ],
+   "aliases": [
+    "Swalm Chemical Engineering"
+   ],
+   "lng": -88.78988,
+   "lat": 33.452559,
+   "osm": "way/200864964"
+  },
+  {
+   "id": "harned-hall",
+   "name": "Harned Hall",
+   "short": "Harned Hall",
+   "kind": "academic",
+   "codes": [
+    "HARNED"
+   ],
+   "aliases": [
+    "Harned Biology Building"
+   ],
+   "lng": -88.788151,
+   "lat": 33.455809,
+   "osm": "way/207650462"
+  },
+  {
+   "id": "mccain-hall",
+   "name": "McCain Hall",
+   "short": "McCain Hall",
+   "kind": "academic",
+   "codes": [
+    "MCCAIN"
+   ],
+   "aliases": [
+    "McCain Engineering Building"
+   ],
+   "lng": -88.788254,
+   "lat": 33.454234,
+   "osm": "way/200679175"
+  },
+  {
+   "id": "hilbun-hall",
+   "name": "Hilbun Hall",
+   "short": "Hilbun Hall",
+   "kind": "academic",
+   "codes": [
+    "HILBUN"
+   ],
+   "aliases": [],
+   "lng": -88.787139,
+   "lat": 33.455634,
+   "osm": "way/207651866"
+  },
+  {
+   "id": "university-greenhouses",
+   "name": "University Greenhouses",
+   "short": "University Greenhouses",
+   "kind": "academic",
+   "codes": [
+    "GRNHS"
+   ],
+   "aliases": [
+    "Greenhouse"
+   ],
+   "lng": -88.794413,
+   "lat": 33.453071,
+   "osm": "way/207662767"
+  },
+  {
+   "id": "kent-sills-band-hall",
+   "name": "Kent Sills Band Hall",
+   "short": "Kent Sills Band Hall",
+   "kind": "academic",
+   "codes": [
+    "SILLS"
+   ],
+   "aliases": [
+    "New Band Hall",
+    "Sills Band Hall"
+   ],
+   "lng": -88.789134,
+   "lat": 33.448013,
+   "osm": "way/207802233"
+  },
+  {
+   "id": "lloyd-ricks-watson-building",
+   "name": "Lloyd-Ricks-Watson Building",
+   "short": "Lloyd-Ricks-Watson Building",
+   "kind": "academic",
+   "codes": [
+    "LDRCKS"
+   ],
+   "aliases": [
+    "Lloyd Ricks Building"
+   ],
+   "lng": -88.792421,
+   "lat": 33.454724,
+   "osm": "way/203315356"
+  },
+  {
+   "id": "walker-hall",
+   "name": "Walker Hall",
+   "short": "Walker Hall",
+   "kind": "academic",
+   "codes": [
+    "WALKER"
+   ],
+   "aliases": [
+    "Walker Engineering Building"
+   ],
+   "lng": -88.787817,
+   "lat": 33.454187,
+   "osm": "way/200861292"
+  },
+  {
+   "id": "rice-hall",
+   "name": "Rice Hall",
+   "short": "Rice Hall",
+   "kind": "academic",
+   "codes": [
+    "RICE"
+   ],
+   "aliases": [
+    "Rice Residence Hall"
+   ],
+   "lng": -88.791051,
+   "lat": 33.449511,
+   "osm": "way/207883202"
+  },
+  {
+   "id": "bowen-hall",
+   "name": "Bowen Hall",
+   "short": "Bowen Hall",
+   "kind": "academic",
+   "codes": [
+    "BOWEN"
+   ],
+   "aliases": [],
+   "lng": -88.787235,
+   "lat": 33.453186,
+   "osm": "way/201527341"
+  },
+  {
+   "id": "etheredge-hall",
+   "name": "Etheredge Hall",
+   "short": "Etheredge Hall",
+   "kind": "academic",
+   "codes": [
+    "ETHRDG"
+   ],
+   "aliases": [
+    "Etheredge Chemical Engineering"
+   ],
+   "lng": -88.78808,
+   "lat": 33.453433,
+   "osm": "way/201764594"
+  },
+  {
+   "id": "butler-hall",
+   "name": "Butler Hall",
+   "short": "Butler Hall",
+   "kind": "academic",
+   "codes": [
+    "BUTLER"
+   ],
+   "aliases": [
+    "Computer Science Engineering"
+   ],
+   "lng": -88.790322,
+   "lat": 33.457784,
+   "osm": "way/207682518"
+  },
+  {
+   "id": "ballew-hall",
+   "name": "Ballew Hall",
+   "short": "Ballew Hall",
+   "kind": "academic",
+   "codes": [
+    "BALLEW"
+   ],
+   "aliases": [
+    "Agriculture Info Science"
+   ],
+   "lng": -88.795854,
+   "lat": 33.453013,
+   "osm": "way/208863912"
+  },
+  {
+   "id": "carpenter-hall",
+   "name": "Carpenter Hall",
+   "short": "Carpenter Hall",
+   "kind": "academic",
+   "codes": [
+    "CARPEN"
+   ],
+   "aliases": [
+    "Carpenter Engineering Building"
+   ],
+   "lng": -88.788542,
+   "lat": 33.453557,
+   "osm": "way/200858693"
+  },
+  {
+   "id": "agriculture-and-biological-engineering-building",
+   "name": "Agriculture and Biological Engineering Building",
+   "short": "Agriculture and Biological Engineering Building",
+   "kind": "academic",
+   "codes": [
+    "AGENG"
+   ],
+   "aliases": [
+    "Agricultural Engineering"
+   ],
+   "lng": -88.793088,
+   "lat": 33.453037,
+   "osm": "way/201526349"
+  },
+  {
+   "id": "briscoe-hall",
+   "name": "Briscoe Hall",
+   "short": "Briscoe Hall",
+   "kind": "academic",
+   "codes": [
+    "BRISCO"
+   ],
+   "aliases": [],
+   "lng": -88.791991,
+   "lat": 33.457761,
+   "osm": "way/218731189"
+  },
+  {
+   "id": "building-c",
+   "name": "Building C",
+   "short": "Landscape Arch Studio A",
+   "kind": "academic",
+   "codes": [
+    "LA-A"
+   ],
+   "aliases": [
+    "Landscape Arch Studio Bld A"
+   ],
+   "lng": -88.796691,
+   "lat": 33.452417,
+   "osm": "way/218730615"
+  },
+  {
+   "id": "cobb-institute-of-archaeology",
+   "name": "Cobb Institute of Archaeology",
+   "short": "Cobb Institute of Archaeology",
+   "kind": "academic",
+   "codes": [
+    "COBB"
+   ],
+   "aliases": [
+    "Cobb Archaeological"
+   ],
+   "lng": -88.787561,
+   "lat": 33.454798,
+   "osm": "way/201592632"
+  },
+  {
+   "id": "moore-hall",
+   "name": "Moore Hall",
+   "short": "Moore Hall",
+   "kind": "academic",
+   "codes": [
+    "MOORE"
+   ],
+   "aliases": [],
+   "lng": -88.790841,
+   "lat": 33.457645,
+   "osm": "way/218731190"
+  },
+  {
+   "id": "freeman-hall",
+   "name": "Freeman Hall",
+   "short": "Freeman Hall",
+   "kind": "academic",
+   "codes": [
+    "FREMAN"
+   ],
+   "aliases": [],
+   "lng": -88.791861,
+   "lat": 33.457349,
+   "osm": "way/218731191"
+  },
+  {
+   "id": "stafford-hall",
+   "name": "Stafford Hall",
+   "short": "Stafford Hall",
+   "kind": "academic",
+   "codes": [
+    "STAFFO"
+   ],
+   "aliases": [],
+   "lng": -88.791046,
+   "lat": 33.457265,
+   "osm": "way/218731192"
+  },
+  {
+   "id": "middleton-hall",
+   "name": "Middleton Hall",
+   "short": "Middleton Hall",
+   "kind": "academic",
+   "codes": [
+    "ROTC"
+   ],
+   "aliases": [
+    "ROTC",
+    "Middleton ROTC Building"
+   ],
+   "lng": -88.78677,
+   "lat": 33.454658,
+   "osm": "way/207686311"
+  },
+  {
+   "id": "academic-computer-laboratory",
+   "name": "Academic Computer Laboratory",
+   "short": "Academic Computer Laboratory",
+   "kind": "academic",
+   "codes": [
+    "ACL"
+   ],
+   "aliases": [
+    "Academic Computing Center",
+    "Old Band Hall"
+   ],
+   "lng": -88.786886,
+   "lat": 33.453688,
+   "osm": "way/207686064"
+  },
+  {
+   "id": "building-b",
+   "name": "Building B",
+   "short": "Landscape Arch Studio B",
+   "kind": "academic",
+   "codes": [
+    "LA-B"
+   ],
+   "aliases": [
+    "Landscape Arch Studio Bld B"
+   ],
+   "lng": -88.796393,
+   "lat": 33.452574,
+   "osm": "way/218730614"
+  },
+  {
+   "id": "animal-and-dairy-science-bldg",
+   "name": "Animal & Dairy Science Bldg",
+   "short": "Animal & Dairy Science Bldg",
+   "kind": "academic",
+   "codes": [
+    "ADS"
+   ],
+   "aliases": [],
+   "lng": -88.796393,
+   "lat": 33.446752,
+   "osm": "way/886309700"
+  },
+  {
+   "id": "barry-box-building",
+   "name": "Barry Box Building",
+   "short": "Barry Box Building",
+   "kind": "academic",
+   "codes": [
+    "BOXBLD"
+   ],
+   "aliases": [],
+   "lng": -88.786937,
+   "lat": 33.450643,
+   "osm": "way/218730622"
+  },
+  {
+   "id": "forest-product-laboratory",
+   "name": "Forest Product Laboratory",
+   "short": "Forest Product Laboratory",
+   "kind": "academic",
+   "codes": [
+    "FPL"
+   ],
+   "aliases": [],
+   "lng": -88.804964,
+   "lat": 33.450862,
+   "osm": "way/220622958"
+  },
+  {
+   "id": "hill-agriculture",
+   "name": "Hill Agriculture",
+   "short": "Hill Agriculture",
+   "kind": "academic",
+   "codes": [
+    "HILL"
+   ],
+   "aliases": [],
+   "lng": -88.797378,
+   "lat": 33.454303,
+   "osm": "way/218730611"
+  },
+  {
+   "id": "meat-sci-and-muscle-biology-lab",
+   "name": "Meat Sci & Muscle Biology Lab",
+   "short": "Meat Sci & Muscle Biology Lab",
+   "kind": "academic",
+   "codes": [
+    "MEATSC"
+   ],
+   "aliases": [],
+   "lng": -88.797757,
+   "lat": 33.446836,
+   "osm": "way/886309701"
+  },
+  {
+   "id": "morrill-299-9",
+   "name": "Morrill 299-9",
+   "short": "Morrill 299-9",
+   "kind": "academic",
+   "codes": [
+    "MOR-9"
+   ],
+   "aliases": [],
+   "lng": -88.787876,
+   "lat": 33.450706,
+   "osm": "way/218730605"
+  },
+  {
+   "id": "poultry-science-laboratory",
+   "name": "Poultry Science Laboratory",
+   "short": "Poultry Science Laboratory",
+   "kind": "academic",
+   "codes": [
+    "POULSC"
+   ],
+   "aliases": [],
+   "lng": -88.796825,
+   "lat": 33.447294,
+   "osm": "way/886309698"
+  }
+ ]
+}
