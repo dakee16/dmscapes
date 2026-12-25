@@ -13,7 +13,6 @@ import { searchNames } from "@/lib/school-names";
 import { ALLOWED_LABEL, YES_NO_LABEL, BED_RULES_CHECKED, bedRuleFor, checkedLabel, type Allowed } from "@/lib/bed-rules";
 import { pageMetadata, fitDescription, fitTitle, breadcrumbJsonLd, absoluteUrl, guidePageJsonLd, DATA_LICENSE, SITE_NAME, SITE_URL } from "@/lib/seo";
 import { BED_RULE_FAQS, R } from "@/lib/guide-bed-rules";
-import { curly } from "@/components/pages/QaCard";
 import p from "@/components/pages/styles";
 import css from "@/components/guides/Rules.module.css";
 
@@ -32,12 +31,13 @@ const rows = SCHOOLS.map((s) => {
     risersRule: rule?.risers ?? "unknown",
     kitsRule: rule?.own_loft_kits ?? "unknown",
     risers: `${YES_NO_LABEL[rule?.risers ?? "unknown"]}${rule?.risers === "yes" && rule.riser_max_in ? ` (up to ${rule.riser_max_in} in)` : ""}`,
-    how: rule?.how ? curly(rule.how) : null,
-    notes: rule?.notes ? curly(rule.notes) : null,
     source: rule?.sources[0]?.url ?? null,
   };
 }).sort((a, b) => a.name.localeCompare(b.name));
 const FIRST = 12;
+/** The school the card opens on. */
+const START = "penn-state";
+const startRule = bedRuleFor(START);
 const howMany = (v: Allowed) => rows.filter((r) => r.loft === v).length;
 
 const DESCRIPTION = fitDescription(
@@ -92,8 +92,9 @@ export default function DormBedRulesPage() {
       />
       <section className={css.top} aria-labelledby="page-title">
         <RuleFinder
-          first="penn-state"
-          rules={rows.map((r) => ({ id: r.id, name: r.name, names: r.names, loft: r.loft, bunk: ALLOWED_LABEL[r.bunkRule], risers: r.risers, kits: YES_NO_LABEL[r.kitsRule], how: r.how, notes: r.notes, source: r.source }))}
+          first={START}
+          firstWords={{ how: startRule?.how, notes: startRule?.notes }}
+          rules={rows.map((r) => ({ id: r.id, name: r.name, names: r.names, loft: r.loft, bunk: ALLOWED_LABEL[r.bunkRule], risers: r.risers, kits: YES_NO_LABEL[r.kitsRule], source: r.source }))}
           title={
             <>
               <GuideCrumbs items={crumbs} />

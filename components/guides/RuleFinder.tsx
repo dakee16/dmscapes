@@ -1,13 +1,16 @@
 "use client";
 
-import { useState, type KeyboardEvent, type ReactNode } from "react";
+import { useEffect, useState, type KeyboardEvent, type ReactNode } from "react";
 import Link from "next/link";
 import p from "@/components/pages/styles";
+import { curly } from "@/components/pages/QaCard";
 import type { Allowed } from "@/lib/bed-rules";
 import css from "./Rules.module.css";
 
 /** Only what the card shows. `names` is what the search matches (lib/school-names searchNames). */
-export interface RuleCard { id: string; name: string; names: string; loft: Allowed; bunk: string; risers: string; kits: string; how: string | null; notes: string | null; source: string | null }
+export interface RuleCard { id: string; name: string; names: string; loft: Allowed; bunk: string; risers: string; kits: string; source: string | null }
+/** A school's rules in words. The page carries the first school's; the rest load once it's up. */
+type Words = { how?: string | null; notes?: string | null } | null;
 
 const VERDICT: Record<Allowed, string> = { yes: "Allowed.", some: "In some halls.", no: "Not allowed.", unknown: "Not published." };
 const GROUPS: { v: Allowed; title: string; says: string }[] = [
@@ -18,9 +21,16 @@ const GROUPS: { v: Allowed; title: string; says: string }[] = [
 ];
 
 /** The opening of /dorm-bed-rules: find a school, or pick its bed from the row, and read its rules. */
-export default function RuleFinder({ rules, first, title, lede, byline }: { rules: RuleCard[]; first: string; title: ReactNode; lede: ReactNode; byline: ReactNode }) {
+export default function RuleFinder({ rules, first, firstWords, title, lede, byline }: { rules: RuleCard[]; first: string; firstWords: Words; title: ReactNode; lede: ReactNode; byline: ReactNode }) {
   const [id, setId] = useState(first);
+  const [wordsFor, setWordsFor] = useState<Record<string, Words>>({ [first]: firstWords });
   const r = rules.find((x) => x.id === id) ?? rules[0];
+  const words = wordsFor[r.id];
+
+  useEffect(() => {
+    // If this fails, the card still has every verdict and the link to the full rules.
+    import("@/lib/bed-rules").then((m) => setWordsFor(Object.fromEntries(m.allBedRules()))).catch(() => {});
+  }, []);
 
   const look = (text: string) => {
     const s = text.trim().toLowerCase();
@@ -68,8 +78,8 @@ export default function RuleFinder({ rules, first, title, lede, byline }: { rule
               <div><dt>Bed risers</dt><dd>{r.risers}</dd></div>
               <div><dt>Own loft kit</dt><dd>{r.kits}</dd></div>
             </dl>
-            <p className={css.how}>{r.how ?? (r.source ? "" : "We couldn’t find this on an official page, so ask your housing office.")}</p>
-            <p className={css.how}>{r.notes}</p>
+            <p className={css.how}>{words?.how ? curly(words.how) : (r.source ? "" : "We couldn’t find this on an official page, so ask your housing office.")}</p>
+            <p className={css.how}>{words?.notes && curly(words.notes)}</p>
             <p className={css.links}>
               <Link className={p.lnk} href={`/colleges/${r.id}#bed-rules`} prefetch={false}>See the full rules</Link>
               {r.source && <a className={p.lnk} href={r.source} target="_blank" rel="noopener noreferrer">Housing’s own page</a>}
