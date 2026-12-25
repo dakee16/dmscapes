@@ -19,8 +19,10 @@
 <path d="M72 -179L102 -178L98 -39L68 -40L72 -179Z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M667 580l6 0 59-1 0 13-3 0 0 14 76-1 0 9 4 0 1 11-5 0-85 3 0-3-12 1 0-19-35 1 0-3-4 0 0-12-2-13z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M733 606l-29 27-23-2-4 11-120-4-4-5-34-2-25-23-15-32-18-18-16-7 1-11-24 7-7-14-13-112" stroke="#fff" stroke-width="13"/><path d="M733 606l-29 27-23-2-4 11-120-4-4-5-34-2-25-23-15-32-18-18-16-7-47 2-13-7-28-43-41-39-18-55-30-2" stroke="#fff" stroke-width="13"/><path d="M733 606l-29 27-23-2-4 11-120-4-4-5-34-2-25-23-15-32-18-18-16-7 1-11-24 7-7-14-13-112" stroke="#2449FF" stroke-width="6"/><path d="M733 606l-29 27-23-2-4 11-120-4-4-5-34-2-25-23-15-32-18-18-16-7-47 2-13-7-28-43-41-39-18-55-30-2" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="607" y="539" width="250" height="34" rx="17" fill="#16161D"/><text x="732" y="564" font-size="22" fill="#FFD83D" text-anchor="middle">Shirley Hilger Hall</text>
-<rect x="401" y="375" width="341" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="411" y="401" font-size="22" fill="#16161D">Todd Wehr Memorial Library</text><circle cx="377" cy="394" r="21" fill="#16161D"/><text x="377" y="402" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="1" y="387" width="242" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="11" y="414" font-size="22" fill="#16161D">Ganfield Gymnasium</text><circle cx="268" cy="407" r="21" fill="#16161D"/><text x="268" y="415" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="422" y="541" width="78" height="34" rx="17" fill="#16161D"/><text x="461" y="566" font-size="22" fill="#FFD83D" text-anchor="middle">4 min</text>
+<rect x="623" y="538" width="218" height="39" rx="19.5" fill="#16161D"/><text x="732" y="565" font-size="22" fill="#FFD83D" text-anchor="middle">Shirley Hilger Hall</text>
+<rect x="401" y="375" width="319" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="561" y="402" font-size="22" fill="#16161D" text-anchor="middle">Todd Wehr Memorial Library</text>
+<rect x="147" y="431" width="241" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="268" y="458" font-size="22" fill="#16161D" text-anchor="middle">Ganfield Gymnasium</text>
+<circle cx="377" cy="394" r="21" fill="#16161D"/><text x="377" y="402" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="268" cy="407" r="21" fill="#16161D"/><text x="268" y="414" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<rect x="373" y="514" width="84" height="39" rx="19.5" fill="#16161D"/><text x="415" y="541" font-size="22" fill="#FFD83D" text-anchor="middle">4 min</text>
 </svg>

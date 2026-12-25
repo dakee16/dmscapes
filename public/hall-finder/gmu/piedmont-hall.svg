@@ -14,8 +14,10 @@
 <path d="M613 596l-7-13 17-13 3 4 12-7 11 17-4 1 17 36-61 32-2 2-15-18 3-3-1-2 5-4-3-4-11 7-6 6-4-7 2-5 1-4 5-6 9-3 29-16z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M497 452l10 20 6-3 3 8 30-15 6 13 16-7-9-14-3-10 35-18-15-29-53 27 5 11-31 17z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M545 439l-35-22-32 18 74 142-75-16-47 8-17-57" stroke="#fff" stroke-width="13"/><path d="M545 439l-35-22-32 18 83 160 39-19-14-16" stroke="#fff" stroke-width="13"/><path d="M545 439l-35-22-32 18 74 142-75-16-47 8-17-57" stroke="#2449FF" stroke-width="6"/><path d="M545 439l-35-22-32 18 83 160 39-19-14-16" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="457" y="373" width="176" height="34" rx="17" fill="#16161D"/><text x="545" y="397" font-size="22" fill="#FFD83D" text-anchor="middle">Piedmont Hall</text>
-<rect x="438" y="493" width="205" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="448" y="520" font-size="22" fill="#16161D">Fenwick Library</text><circle cx="413" cy="512" r="21" fill="#16161D"/><text x="413" y="520" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="611" y="542" width="205" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="622" y="568" font-size="22" fill="#16161D">Skyline Fitness</text><circle cx="587" cy="561" r="21" fill="#16161D"/><text x="587" y="569" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="438" y="544" width="78" height="34" rx="17" fill="#16161D"/><text x="477" y="569" font-size="22" fill="#FFD83D" text-anchor="middle">3 min</text>
+<rect x="457" y="372" width="176" height="39" rx="19.5" fill="#16161D"/><text x="545" y="399" font-size="22" fill="#FFD83D" text-anchor="middle">Piedmont Hall</text>
+<rect x="201" y="493" width="188" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="295" y="520" font-size="22" fill="#16161D" text-anchor="middle">Fenwick Library</text>
+<rect x="611" y="542" width="181" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="702" y="568" font-size="22" fill="#16161D" text-anchor="middle">Skyline Fitness</text>
+<circle cx="413" cy="512" r="21" fill="#16161D"/><text x="413" y="520" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="587" cy="561" r="21" fill="#16161D"/><text x="587" y="568" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<rect x="472" y="550" width="84" height="39" rx="19.5" fill="#16161D"/><text x="514" y="577" font-size="22" fill="#FFD83D" text-anchor="middle">3 min</text>
 </svg>

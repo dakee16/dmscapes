@@ -17,9 +17,11 @@
 <path d="M641 509l3 3-24 24-2 2-2 2-3-3-2-2-4-4 24-24 5-4 5 6z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M567 513l-5-5-30 29 8 8 8-7 24 25-8 8 5 5 4 5 6-5 10-11 14-13-3-3-2-2-4-5-13 13-22-23 13-13-4-4-1-2z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M567 545l23-21 37 40 4-2-3 3 16 29 149-49 11 38-15 4" stroke="#fff" stroke-width="13"/><path d="M567 545l23-21-26-25-39 35-15-15-6 5-145-154-86 82-6-7-15 14-24-28 22-40" stroke="#fff" stroke-width="13"/><path d="M567 545l23-21 37 40 4-2-3 3 16 29 149-49 11 38-15 4" stroke="#2449FF" stroke-width="6"/><path d="M567 545l23-21-26-25-39 35-15-15-6 5-145-154-86 82-6-7-15 14-24-28 22-40" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="485" y="478" width="164" height="34" rx="17" fill="#16161D"/><text x="567" y="503" font-size="22" fill="#FFD83D" text-anchor="middle">Holland Hall</text>
-<rect x="775" y="590" width="205" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="785" y="616" font-size="22" fill="#16161D">Hillman Library</text><circle cx="750" cy="609" r="21" fill="#16161D"/><text x="750" y="617" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="275" y="372" width="390" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="285" y="398" font-size="22" fill="#16161D">Recreation and Wellness Center</text><circle cx="250" cy="391" r="21" fill="#16161D"/><text x="250" y="399" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="605" y="577" width="78" height="34" rx="17" fill="#16161D"/><text x="644" y="602" font-size="22" fill="#FFD83D" text-anchor="middle">4 min</text>
-<rect x="234" y="435" width="78" height="34" rx="17" fill="#16161D"/><text x="273" y="460" font-size="22" fill="#FFD83D" text-anchor="middle">6 min</text>
+<rect x="489" y="477" width="156" height="39" rx="19.5" fill="#16161D"/><text x="567" y="504" font-size="22" fill="#FFD83D" text-anchor="middle">Holland Hall</text>
+<rect x="660" y="634" width="181" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="750" y="661" font-size="22" fill="#16161D" text-anchor="middle">Hillman Library</text>
+<rect x="154" y="303" width="192" height="63" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="250" y="330" font-size="22" fill="#16161D" text-anchor="middle">Recreation and</text><text x="250" y="355" font-size="22" fill="#16161D" text-anchor="middle">Wellness Center</text>
+<circle cx="750" cy="609" r="21" fill="#16161D"/><text x="750" y="617" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="250" cy="391" r="21" fill="#16161D"/><text x="250" y="399" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<rect x="637" y="564" width="84" height="39" rx="19.5" fill="#16161D"/><text x="678" y="591" font-size="22" fill="#FFD83D" text-anchor="middle">4 min</text>
+<rect x="341" y="377" width="84" height="39" rx="19.5" fill="#16161D"/><text x="383" y="404" font-size="22" fill="#FFD83D" text-anchor="middle">6 min</text>
 </svg>

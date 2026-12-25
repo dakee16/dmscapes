@@ -1,6 +1,8 @@
 // Draws Hall Finder's static maps from the campus data: real footprints, streets and walking
 // routes, as SVG (no MapLibre, no raster).
 //   node scripts/campus/sketch.mjs [collegeId ...]     default: every pilot
+//   node scripts/campus/sketch.mjs --labels [id ...]   redo only the labels on the maps already
+//                                          saved; needs no fetch cache and leaves the map as it is
 // Reads data/campus/<id>.json, its minutes and paths, and the fetch cache (gitignored).
 // Writes, per school:
 //   public/hall-finder/<id>.svg            the card for the homepage, college band and planner:
@@ -11,10 +13,13 @@
 //                                          with their weekly minutes, so the card matches the finder
 // Every SVG goes through svg-slim.mjs on the way out: the same pixels in about half the bytes.
 import fs from "node:fs";
+import { CARD_LEAN, CARD_SAFE, HALL_SAFE, drawLabels } from "./labels.mjs";
 import { slimSvg } from "./svg-slim.mjs";
 
 const read = (p) => JSON.parse(fs.readFileSync(p, "utf8"));
-const ids = process.argv.slice(2).length ? process.argv.slice(2) : read("data/campus/index.json");
+const LABELS = process.argv.includes("--labels");
+const args = process.argv.slice(2).filter((a) => !a.startsWith("--"));
+const ids = args.length ? args : read("data/campus/index.json");
 const SKETCH = "data/campus/sketch.json";
 const out = fs.existsSync(SKETCH) ? read(SKETCH) : {};
 const INK = "#16161D";
@@ -56,16 +61,21 @@ function shade(t) {
   return `#${a.map((v, j) => Math.round(v + (b[j] - v) * k).toString(16).padStart(2, "0")).join("")}`;
 }
 
-const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
-// Archivo is narrow; ~0.56 em a character is a safe box width at these sizes.
-const textWidth = (s, size) => s.length * size * 0.56;
 const kb = (f) => `${(fs.statSync(f).size / 1024).toFixed(1)} KB`;
+/** Saves a map. With --labels, only the labels: they are everything after the map's last group. */
+function save(file, map) {
+  if (!LABELS) return fs.writeFileSync(file, slimSvg(map.svg));
+  const old = fs.readFileSync(file, "utf8");
+  const end = old.lastIndexOf("</g>\n");
+  if (end < 0) fail(`${file}: no routes group to put the labels after`);
+  fs.writeFileSync(file, `${old.slice(0, end)}</g>\n${map.labels}`);
+}
 
 for (const id of ids) {
   const campus = read(`data/campus/${id}.json`);
   const minutes = read(`data/campus/${id}.minutes.json`);
   const cache = `scripts/campus/cache/${id}`;
-  if (!fs.existsSync(`${cache}/buildings.json`)) throw new Error(`no cache for ${id}; run node scripts/campus/fetch.mjs ${id}`);
+  if (!LABELS && !fs.existsSync(`${cache}/buildings.json`)) throw new Error(`no cache for ${id}; run node scripts/campus/fetch.mjs ${id}`);
 
   const [W, S, E, N] = campus.bounds;
   const LAT0 = (S + N) / 2, LNG0 = (W + E) / 2;
@@ -74,7 +84,7 @@ for (const id of ids) {
   const dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]);
 
   // The map layers, projected to metres once: building footprints and walkable streets.
-  const buildings = read(`${cache}/buildings.json`).elements
+  const buildings = (LABELS ? [] : read(`${cache}/buildings.json`).elements)
     .filter((e) => e.tags?.building)
     .map((e) => ({
       key: `${e.type}/${e.id}`,
@@ -83,7 +93,7 @@ for (const id of ids) {
         .map((g) => g.map((p) => xy([p.lon, p.lat]))),
     }))
     .filter((b) => b.rings.length);
-  const walk = read(`${cache}/walk.json`).elements;
+  const walk = LABELS ? [] : read(`${cache}/walk.json`).elements;
   const nodeAt = new Map(walk.filter((e) => e.type === "node").map((e) => [e.id, xy([e.lon, e.lat])]));
   // Drawn widths in metres (wider than life so they read at card size).
   const WIDTH = { primary: 30, secondary: 30, tertiary: 26, residential: 22, unclassified: 22, living_street: 18, service: 12, pedestrian: 9, footway: 5, path: 5, steps: 5 };
@@ -140,47 +150,16 @@ for (const id of ids) {
       else plain.push(path);
     }
 
-    // Labels skip (minute pills) or flip left (place names) rather than overlap one another.
-    const boxes = [];
-    const free = (x, y, w, h) => boxes.every((b) => x + w < b[0] || b[0] + b[2] < x || y + h < b[1] || b[1] + b[3] < y);
-    const pill = (x, y, text) => {
-      const w = textWidth(text, size) + 16, h = size + 12;
-      boxes.push([x - w / 2, y - h / 2, w, h]);
-      return `<rect x="${Math.round(x - w / 2)}" y="${Math.round(y - h / 2)}" width="${Math.round(w)}" height="${h}" rx="${h / 2}" fill="${INK}"/>` +
-        `<text x="${Math.round(x)}" y="${Math.round(y + size * 0.36)}" font-size="${size}" fill="#FFD83D" text-anchor="middle">${esc(text)}</text>`;
-    };
-    const labels = [];
-    const [bx, by] = v(xy([hall.lng, hall.lat]));
-    labels.push(pill(bx, by - 34 * (size / 15), hallLabel));
-    for (const s of stops) {
-      const [x, y] = v(s.at);
-      boxes.push([x - 14, y - 14, 28, 28]);
-    }
-    // Label geometry scales with the type size (15 on the cards, larger on hall pages).
-    const u = size / 15;
-    stops.forEach((s, i) => {
-      const [x, y] = v(s.at);
-      const w = textWidth(s.label, size) + 14 * u, h = 26 * u, r = 14 * u;
-      const left = !free(x + r + 4, y - h / 2, w, h) && free(x - r - 4 - w, y - h / 2, w, h);
-      const lx = left ? x - r - 4 - w : x + r + 4;
-      boxes.push([lx, y - h / 2, w, h]);
-      labels.push(
-        `<rect x="${Math.round(lx)}" y="${Math.round(y - h / 2)}" width="${Math.round(w)}" height="${Math.round(h)}" rx="${Math.round(5 * u)}" fill="#fff" stroke="${INK}" stroke-width="1.5"/>` +
-        `<text x="${Math.round(lx + 7 * u)}" y="${Math.round(y + 5 * u)}" font-size="${size}" fill="${INK}">${esc(s.label)}</text>` +
-        `<circle cx="${Math.round(x)}" cy="${Math.round(y)}" r="${Math.round(r)}" fill="${INK}"/>` +
-        `<text x="${Math.round(x)}" y="${Math.round(y + 5.5 * u)}" font-size="${size}" fill="#fff" text-anchor="middle">${i + 1}</text>`,
-      );
-    });
-    for (const s of stops) {
-      if (s.route.length < 2 || s.minutes < 3) continue;
-      const [x, y] = v(s.route[Math.floor(s.route.length * 0.6)]);
-      const text = `${Math.round(s.minutes)} min`;
-      const w = textWidth(text, size) + 16 * u;
-      if (free(x - w / 2, y - 13.5 * u, w, 27 * u)) labels.push(pill(x, y, text));
-    }
+    const labels = `${drawLabels({
+      hall: v(xy([hall.lng, hall.lat])),
+      hallLabel,
+      stops: stops.map((s) => ({ at: v(s.at), label: s.label, minutes: s.minutes, route: s.route.map(v) })),
+      size,
+      ...(lean ? { safe: HALL_SAFE } : { safe: CARD_SAFE, lean: CARD_LEAN }),
+    }).join("\n")}\n</svg>\n`;
 
     const route = (color, width) => stops.filter((s) => s.route.length > 1).map((s) => `<path d="${d(s.route.map(v))}" stroke="${color}" stroke-width="${width}"/>`).join("");
-    return { k, svg: [
+    return { k, labels, svg: `${[
       `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" font-family="${SANS}" font-weight="700">`,
       `<rect width="1000" height="1000" fill="#EDEBE3"/>`,
       `<g fill="none" stroke="#FBFAF7" stroke-linecap="round" stroke-linejoin="round">`,
@@ -190,9 +169,7 @@ for (const id of ids) {
       `<path fill="#fff" stroke="${INK}" stroke-width="2.5" d="${places.join("")}"/>`,
       ...halls.reverse(),
       `<g fill="none" stroke-linecap="round" stroke-linejoin="round">${route("#fff", 13)}${route("#2449FF", 6)}</g>`,
-      ...labels,
-      `</svg>`,
-    ].join("\n") + "\n" };
+    ].join("\n")}\n${labels}` };
   }
 
   // ---- The school's card: the best hall for a sample week. The config's "sketch" place ids,
@@ -226,7 +203,7 @@ for (const id of ids) {
     hallFill: (dormId) => (rankOf.has(dormId) ? shade(rankOf.get(dormId) / Math.max(ranked.length - 1, 1)) : null),
   });
   fs.mkdirSync("public/hall-finder", { recursive: true });
-  fs.writeFileSync(`public/hall-finder/${id}.svg`, slimSvg(card.svg));
+  save(`public/hall-finder/${id}.svg`, card);
   out[id] = {
     halls: ranked.length,
     places: picked.map((p, i) => ({ placeId: p.id, days: WEEK[i] })),
@@ -237,7 +214,7 @@ for (const id of ids) {
   // ---- Each hall page's map: routes to its nearest dining hall, library and gym.
   const placeOf = new Map(campus.places.map((p) => [p.id, p]));
   const dir = `public/hall-finder/${id}`;
-  fs.rmSync(dir, { recursive: true, force: true });
+  if (!LABELS) fs.rmSync(dir, { recursive: true, force: true });
   fs.mkdirSync(dir, { recursive: true });
   let total = 0, count = 0;
   for (const hall of campus.halls) {
@@ -245,16 +222,17 @@ for (const id of ids) {
     const paths = read(`data/campus/paths/${id}/${hall.dormId}.json`);
     const stops = NEAR.filter((k) => hall.near[k]).map((k) => {
       const p = placeOf.get(hall.near[k].placeId);
-      // The full name when it fits: a short name can read as a residence hall ("Redifer Hall").
-      return { at: xy([p.lng, p.lat]), osm: p.osm, label: p.name.length <= 24 ? p.name : (p.short ?? p.name), minutes: hall.near[k].minutes, route: paths[p.id] ? decode(paths[p.id]).map(xy) : [] };
+      // The full name when it fits on a line: a short name can read as a residence hall ("Redifer
+      // Hall"). Past that, the short name if that fits, or else the full name on two lines.
+      return { at: xy([p.lng, p.lat]), osm: p.osm, label: p.name.length > 24 && p.short?.length <= 24 ? p.short : p.name, minutes: hall.near[k].minutes, route: paths[p.id] ? decode(paths[p.id]).map(xy) : [] };
     });
-    const map = draw({ hall, hallLabel: hall.name, stops, hallFill: null, lean: true, size: 22 });
-    const svg = slimSvg(map.svg);
-    fs.writeFileSync(`${dir}/${hall.dormId}.svg`, svg);
-    total += svg.length;
+    const map = draw({ hall, hallLabel: hall.name.replace(/\s*\([^)]*\)/g, "").trim() || hall.name, stops, hallFill: null, lean: true, size: 22 });
+    const file = `${dir}/${hall.dormId}.svg`;
+    save(file, map);
+    total += fs.statSync(file).size;
     count++;
   }
   console.log(`${id}: ${count} hall maps, ${(total / 1024 / Math.max(count, 1)).toFixed(1)} KB each on average`);
 }
 
-fs.writeFileSync(SKETCH, `${JSON.stringify(Object.fromEntries(Object.entries(out).sort()), null, 2)}\n`);
+if (!LABELS) fs.writeFileSync(SKETCH, `${JSON.stringify(Object.fromEntries(Object.entries(out).sort()), null, 2)}\n`);

@@ -20,8 +20,9 @@
 <path d="M128-86l31 1-4 139-31-1 4-139z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M641 500l28 1 43 0 0 16-2 8-69 0 0-14 0-11z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M676 513l19 41-97 0 0-11-16 0 0-4-22-7-60 4-39-4-3-17" stroke="#fff" stroke-width="13"/><path d="M676 513l19 41-97 0 0-11-16 0-5-7-25-4-70 4-78-9-39 11-11-36-30-2" stroke="#fff" stroke-width="13"/><path d="M676 513l19 41-97 0 0-11-16 0 0-4-22-7-60 4-39-4-3-17" stroke="#2449FF" stroke-width="6"/><path d="M676 513l19 41-97 0 0-11-16 0-5-7-25-4-70 4-78-9-39 11-11-36-30-2" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="600" y="446" width="152" height="34" rx="17" fill="#16161D"/><text x="676" y="471" font-size="22" fill="#FFD83D" text-anchor="middle">Steele Hall</text>
-<rect x="458" y="468" width="341" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="468" y="495" font-size="22" fill="#16161D">Todd Wehr Memorial Library</text><circle cx="433" cy="487" r="21" fill="#16161D"/><text x="433" y="495" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="57" y="481" width="242" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="68" y="507" font-size="22" fill="#16161D">Ganfield Gymnasium</text><circle cx="324" cy="500" r="21" fill="#16161D"/><text x="324" y="508" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="443" y="519" width="78" height="34" rx="17" fill="#16161D"/><text x="482" y="544" font-size="22" fill="#FFD83D" text-anchor="middle">4 min</text>
+<rect x="606" y="445" width="141" height="39" rx="19.5" fill="#16161D"/><text x="676" y="472" font-size="22" fill="#FFD83D" text-anchor="middle">Steele Hall</text>
+<rect x="274" y="425" width="319" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="433" y="452" font-size="22" fill="#16161D" text-anchor="middle">Todd Wehr Memorial Library</text>
+<rect x="92" y="525" width="241" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="212" y="551" font-size="22" fill="#16161D" text-anchor="middle">Ganfield Gymnasium</text>
+<circle cx="433" cy="487" r="21" fill="#16161D"/><text x="433" y="495" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="324" cy="500" r="21" fill="#16161D"/><text x="324" y="508" font-size="22" fill="#fff" text-anchor="middle">2</text>
 </svg>

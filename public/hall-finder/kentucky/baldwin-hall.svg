@@ -23,10 +23,13 @@
 <path d="M586 484l38 39-4 21 14 2 5-24-4-1-4-4 3-3-38-40-10 10z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M620 569l7 22-16 53 14 4 17-58-7-25-15 4z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M628 606l-14-2 3-15 1-18-4-44-40-51-3-17 13-11-26-29-25 23-27-16" stroke="#fff" stroke-width="13"/><path d="M628 606l-14-2 3-15 1-18-4-44-40-51-3-17 24-21-30-30 6-8-7-15 13-9-29-33 4-8 0-8-6-9 0-14 18-15-3-2" stroke="#fff" stroke-width="13"/><path d="M628 606l-14-2-13 44-33-9-10 3-9-3-12-10-21 11-63 59-6-5-18 3-19 10-10-1-9 5 1 4" stroke="#fff" stroke-width="13"/><path d="M628 606l-14-2 3-15 1-18-4-44-40-51-3-17 13-11-26-29-25 23-27-16" stroke="#2449FF" stroke-width="6"/><path d="M628 606l-14-2 3-15 1-18-4-44-40-51-3-17 24-21-30-30 6-8-7-15 13-9-29-33 4-8 0-8-6-9 0-14 18-15-3-2" stroke="#2449FF" stroke-width="6"/><path d="M628 606l-14-2-13 44-33-9-10 3-9-3-12-10-21 11-63 59-6-5-18 3-19 10-10-1-9 5 1 4" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="546" y="539" width="164" height="34" rx="17" fill="#16161D"/><text x="628" y="564" font-size="22" fill="#FFD83D" text-anchor="middle">Baldwin Hall</text>
-<rect x="531" y="407" width="94" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="541" y="433" font-size="22" fill="#16161D">The 90</text><circle cx="506" cy="426" r="21" fill="#16161D"/><text x="506" y="434" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="565" y="231" width="316" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="575" y="257" font-size="22" fill="#16161D">William T. Young Library</text><circle cx="540" cy="250" r="21" fill="#16161D"/><text x="540" y="258" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="397" y="731" width="193" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="407" y="757" font-size="22" fill="#16161D">Johnson Center</text><circle cx="372" cy="750" r="21" fill="#16161D"/><text x="372" y="758" font-size="22" fill="#fff" text-anchor="middle">3</text>
-<rect x="539" y="359" width="78" height="34" rx="17" fill="#16161D"/><text x="577" y="384" font-size="22" fill="#FFD83D" text-anchor="middle">6 min</text>
-<rect x="408" y="677" width="78" height="34" rx="17" fill="#16161D"/><text x="447" y="702" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
+<rect x="619" y="538" width="160" height="39" rx="19.5" fill="#16161D"/><text x="700" y="565" font-size="22" fill="#FFD83D" text-anchor="middle">Baldwin Hall</text>
+<rect x="391" y="407" width="90" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="436" y="434" font-size="22" fill="#16161D" text-anchor="middle">The 90</text>
+<rect x="565" y="231" width="278" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="704" y="258" font-size="22" fill="#16161D" text-anchor="middle">William T. Young Library</text>
+<rect x="397" y="731" width="188" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="491" y="758" font-size="22" fill="#16161D" text-anchor="middle">Johnson Center</text>
+<circle cx="506" cy="426" r="21" fill="#16161D"/><text x="506" y="434" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="540" cy="250" r="21" fill="#16161D"/><text x="540" y="258" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<circle cx="372" cy="750" r="21" fill="#16161D"/><text x="372" y="758" font-size="22" fill="#fff" text-anchor="middle">3</text>
+<rect x="538" y="404" width="84" height="39" rx="19.5" fill="#16161D"/><text x="580" y="431" font-size="22" fill="#FFD83D" text-anchor="middle">6 min</text>
+<rect x="447" y="646" width="84" height="39" rx="19.5" fill="#16161D"/><text x="489" y="673" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
 </svg>

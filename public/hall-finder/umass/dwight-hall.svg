@@ -41,10 +41,12 @@
 <path d="M712 173l-3 0-4 0-3-8 0-11 0-10 0-11 6-3 4 0 4 8 0 10 0 11 0 11-4 3z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M589 296l-16 7 1 3 3 5 9 22 8-4-1-3-8-17 8-5-3-7-1-1z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M575 307l-6 3 0 4 31 69 4 14-1 20-3 13-11 5-24 19 7 17 2 7 12-3" stroke="#fff" stroke-width="13"/><path d="M575 307l-6 3 0 4 31 69 4 14-1 20-3 13-11 5-17 14-39 18-42 30-47 38-10 11-14 20-12 29-4 23 0 21 6 27 13 29 1 12 12 39-22 7 0-3" stroke="#fff" stroke-width="13"/><path d="M575 307l-6 3-6-13-5 2-4-12 4-1-7-18" stroke="#fff" stroke-width="13"/><path d="M575 307l-6 3 0 4 31 69 4 14-1 20-3 13-11 5-24 19 7 17 2 7 12-3" stroke="#2449FF" stroke-width="6"/><path d="M575 307l-6 3 0 4 31 69 4 14-1 20-3 13-11 5-17 14-39 18-42 30-47 38-10 11-14 20-12 29-4 23 0 21 6 27 13 29 1 12 12 39-22 7 0-3" stroke="#2449FF" stroke-width="6"/><path d="M575 307l-6 3-6-13-5 2-4-12 4-1-7-18" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="509" y="246" width="152" height="34" rx="17" fill="#16161D"/><text x="584" y="271" font-size="22" fill="#FFD83D" text-anchor="middle">Dwight Hall</text>
-<rect x="610" y="456" width="230" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="620" y="482" font-size="22" fill="#16161D">Worcester Commons</text><circle cx="586" cy="475" r="21" fill="#16161D"/><text x="586" y="483" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="439" y="731" width="292" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="449" y="757" font-size="22" fill="#16161D">W.E.B. Du Bois Library</text><circle cx="414" cy="750" r="21" fill="#16161D"/><text x="414" y="758" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="563" y="231" width="144" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="573" y="257" font-size="22" fill="#16161D">Totman Gym</text><circle cx="538" cy="250" r="21" fill="#16161D"/><text x="538" y="258" font-size="22" fill="#fff" text-anchor="middle">3</text>
-<rect x="551" y="418" width="78" height="34" rx="17" fill="#16161D"/><text x="589" y="443" font-size="22" fill="#FFD83D" text-anchor="middle">4 min</text>
-<rect x="375" y="549" width="90" height="34" rx="17" fill="#16161D"/><text x="420" y="574" font-size="22" fill="#FFD83D" text-anchor="middle">10 min</text>
+<rect x="576" y="245" width="149" height="39" rx="19.5" fill="#16161D"/><text x="651" y="272" font-size="22" fill="#FFD83D" text-anchor="middle">Dwight Hall</text>
+<rect x="610" y="456" width="242" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="731" y="483" font-size="22" fill="#16161D" text-anchor="middle">Worcester Commons</text>
+<rect x="439" y="731" width="260" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="569" y="758" font-size="22" fill="#16161D" text-anchor="middle">W.E.B. Du Bois Library</text>
+<rect x="359" y="231" width="155" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="436" y="258" font-size="22" fill="#16161D" text-anchor="middle">Totman Gym</text>
+<circle cx="586" cy="475" r="21" fill="#16161D"/><text x="586" y="483" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="414" cy="750" r="21" fill="#16161D"/><text x="414" y="758" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<circle cx="538" cy="250" r="21" fill="#16161D"/><text x="538" y="258" font-size="22" fill="#fff" text-anchor="middle">3</text>
+<rect x="379" y="537" width="96" height="39" rx="19.5" fill="#16161D"/><text x="427" y="564" font-size="22" fill="#FFD83D" text-anchor="middle">10 min</text>
 </svg>

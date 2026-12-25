@@ -14,9 +14,11 @@
 <path d="M871 1030l5-11 49 22-10 23-11-4-2 5-12-6 2-5-7-3-2 5-12-6 2-4-7-4-2 5-13-5 2-5-7-3 4-8 3-4 18 8z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M286 267l24 10-36 82 12 6 6-13 10 4 4-8 31 14-4 9 4 2 34-80 26 12-44 100-43-19-7 16-19-8 3-7-45-20 44-100z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M316 347l20 92 247 114-38 89 14 7 57 5" stroke="#fff" stroke-width="13"/><path d="M316 347l20 92 381 176 32-69-12-13 0-14-53-30" stroke="#fff" stroke-width="13"/><path d="M316 347l20 92 247 114-38 89 14 7 57 5" stroke="#2449FF" stroke-width="6"/><path d="M316 347l20 92 381 176 32-69-12-13 0-14-53-30" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="240" y="280" width="152" height="34" rx="17" fill="#16161D"/><text x="316" y="304" font-size="22" fill="#FFD83D" text-anchor="middle">West Campus</text>
-<rect x="640" y="635" width="156" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="651" y="661" font-size="22" fill="#16161D">UTC Library</text><circle cx="616" cy="654" r="21" fill="#16161D"/><text x="616" y="662" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="708" y="469" width="230" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="719" y="496" font-size="22" fill="#16161D">UTC Maclellan Gym</text><circle cx="684" cy="489" r="21" fill="#16161D"/><text x="684" y="497" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="506" y="625" width="78" height="34" rx="17" fill="#16161D"/><text x="545" y="650" font-size="22" fill="#FFD83D" text-anchor="middle">4 min</text>
-<rect x="698" y="516" width="78" height="34" rx="17" fill="#16161D"/><text x="737" y="541" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
+<rect x="229" y="278" width="175" height="39" rx="19.5" fill="#16161D"/><text x="316" y="306" font-size="22" fill="#FFD83D" text-anchor="middle">West Campus</text>
+<rect x="640" y="635" width="146" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="713" y="662" font-size="22" fill="#16161D" text-anchor="middle">UTC Library</text>
+<rect x="571" y="426" width="226" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="684" y="453" font-size="22" fill="#16161D" text-anchor="middle">UTC Maclellan Gym</text>
+<circle cx="616" cy="654" r="21" fill="#16161D"/><text x="616" y="662" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="684" cy="489" r="21" fill="#16161D"/><text x="684" y="496" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<rect x="531" y="556" width="84" height="39" rx="19.5" fill="#16161D"/><text x="573" y="583" font-size="22" fill="#FFD83D" text-anchor="middle">4 min</text>
+<rect x="631" y="576" width="84" height="39" rx="19.5" fill="#16161D"/><text x="673" y="603" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
 </svg>

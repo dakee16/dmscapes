@@ -39,10 +39,14 @@
 <path d="M588 792l0 7 1 15 0 5-8-5 0-4 0-6 0-5 1-7 6 0z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M631 629l0 8-28 0 0-8 28 0z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M617 633l-1-6 9-1 5-4 1 19 4 1 0 8-9 0 0 11-4 3 0 5 0 43-5 6-5 1-1 16-4 0 0 14" stroke="#fff" stroke-width="13"/><path d="M617 633l-1-6-11-5-4 5 0 12-7 0-191 1-5 0 2-8-6 0" stroke="#fff" stroke-width="13"/><path d="M617 633l-1-6-11-5 3-11-6-3-21 1 0-88-8-87 0-92-4 0 0-5 19 0 1-17 15 0 0-48 4-5 1-20-12 3" stroke="#fff" stroke-width="13"/><path d="M617 633l-1-6 9-1 5-4 1 19 4 1 0 8-9 0 0 11-4 3 0 5 0 43-5 6-5 1-1 16-4 0 0 14" stroke="#2449FF" stroke-width="6"/><path d="M617 633l-1-6-11-5-4 5 0 12-7 0-191 1-5 0 2-8-6 0" stroke="#2449FF" stroke-width="6"/><path d="M617 633l-1-6-11-5 3-11-6-3-21 1 0-88-8-87 0-92-4 0 0-5 19 0 1-17 15 0 0-48 4-5 1-20-12 3" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="566" y="566" width="102" height="34" rx="17" fill="#16161D"/><text x="617" y="591" font-size="22" fill="#FFD83D" text-anchor="middle">Hopkins</text>
-<rect x="641" y="731" width="119" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="652" y="757" font-size="22" fill="#16161D">Brittain</text><circle cx="617" cy="750" r="21" fill="#16161D"/><text x="617" y="758" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="408" y="605" width="168" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="418" y="631" font-size="22" fill="#16161D">Library East</text><circle cx="383" cy="624" r="21" fill="#16161D"/><text x="383" y="632" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="621" y="231" width="230" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="632" y="257" font-size="22" fill="#16161D">O'Keefe Gymnasium</text><circle cx="597" cy="250" r="21" fill="#16161D"/><text x="597" y="258" font-size="22" fill="#fff" text-anchor="middle">3</text>
-<rect x="583" y="647" width="78" height="34" rx="17" fill="#16161D"/><text x="622" y="672" font-size="22" fill="#FFD83D" text-anchor="middle">3 min</text>
-<rect x="530" y="320" width="78" height="34" rx="17" fill="#16161D"/><text x="569" y="345" font-size="22" fill="#FFD83D" text-anchor="middle">9 min</text>
+<rect x="609" y="565" width="116" height="39" rx="19.5" fill="#16161D"/><text x="667" y="592" font-size="22" fill="#FFD83D" text-anchor="middle">Hopkins</text>
+<rect x="641" y="731" width="98" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="690" y="758" font-size="22" fill="#16161D" text-anchor="middle">Brittain</text>
+<rect x="211" y="605" width="148" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="285" y="632" font-size="22" fill="#16161D" text-anchor="middle">Library East</text>
+<rect x="621" y="231" width="235" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="739" y="258" font-size="22" fill="#16161D" text-anchor="middle">O'Keefe Gymnasium</text>
+<circle cx="617" cy="750" r="21" fill="#16161D"/><text x="617" y="758" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="383" cy="624" r="21" fill="#16161D"/><text x="383" y="632" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<circle cx="597" cy="250" r="21" fill="#16161D"/><text x="597" y="258" font-size="22" fill="#fff" text-anchor="middle">3</text>
+<rect x="580" y="660" width="84" height="39" rx="19.5" fill="#16161D"/><text x="622" y="688" font-size="22" fill="#FFD83D" text-anchor="middle">3 min</text>
+<rect x="445" y="621" width="84" height="39" rx="19.5" fill="#16161D"/><text x="486" y="648" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
+<rect x="531" y="357" width="84" height="39" rx="19.5" fill="#16161D"/><text x="573" y="384" font-size="22" fill="#FFD83D" text-anchor="middle">9 min</text>
 </svg>

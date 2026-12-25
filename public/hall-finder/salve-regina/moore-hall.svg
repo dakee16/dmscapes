@@ -19,11 +19,14 @@
 <path d="M534 660l1 37 12 0-1-18 16 0 1 18 11-1-1-37-22 1-17 0z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M564 754l0-9 2-11-5 0 0 4-14 0 0 9-4 0-1-5-9 0 0 6-7 1 0 3 4 0 0 9 23 0 6 0 3-1 1-5 1-1z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M548 750l-2 22 8 5 134-45-34-250-56 11-4-6-20 12-26 0-25-9-11-13-11-21-8-27-38 8" stroke="#fff" stroke-width="13"/><path d="M548 750l-2 22 8 5 17-4 117-41-5-27-79 2-1-40 4 0 8-19 11-46-4-31-44-7-28-11-20-3-18 28" stroke="#fff" stroke-width="13"/><path d="M548 750l-2 22 8 5 134-45-54-391-144 6 0-130-10 0-28 33" stroke="#fff" stroke-width="13"/><path d="M548 750l-2 22 8 5 134-45-34-250-56 11-4-6-20 12-26 0-25-9-11-13-11-21-8-27-38 8" stroke="#2449FF" stroke-width="6"/><path d="M548 750l-2 22 8 5 17-4 117-41-5-27-79 2-1-40 4 0 8-19 11-46-4-31-44-7-28-11-20-3-18 28" stroke="#2449FF" stroke-width="6"/><path d="M548 750l-2 22 8 5 134-45-54-391-144 6 0-130-10 0-28 33" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="479" y="683" width="139" height="34" rx="17" fill="#16161D"/><text x="549" y="708" font-size="22" fill="#FFD83D" text-anchor="middle">Moore Hall</text>
-<rect x="480" y="418" width="131" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="491" y="444" font-size="22" fill="#16161D">Wakehurst</text><circle cx="456" cy="437" r="21" fill="#16161D"/><text x="456" y="445" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="537" y="559" width="218" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="547" y="585" font-size="22" fill="#16161D">McKillop Library</text><circle cx="512" cy="578" r="21" fill="#16161D"/><text x="512" y="586" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="476" y="231" width="329" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="486" y="257" font-size="22" fill="#16161D">Rodgers Recreation Center</text><circle cx="451" cy="250" r="21" fill="#16161D"/><text x="451" y="258" font-size="22" fill="#fff" text-anchor="middle">3</text>
-<rect x="509" y="482" width="78" height="34" rx="17" fill="#16161D"/><text x="548" y="507" font-size="22" fill="#FFD83D" text-anchor="middle">6 min</text>
-<rect x="576" y="631" width="78" height="34" rx="17" fill="#16161D"/><text x="615" y="656" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
-<rect x="451" y="330" width="78" height="34" rx="17" fill="#16161D"/><text x="490" y="355" font-size="22" fill="#FFD83D" text-anchor="middle">8 min</text>
+<rect x="478" y="779" width="142" height="39" rx="19.5" fill="#16161D"/><text x="549" y="807" font-size="22" fill="#FFD83D" text-anchor="middle">Moore Hall</text>
+<rect x="298" y="418" width="133" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="365" y="445" font-size="22" fill="#16161D" text-anchor="middle">Wakehurst</text>
+<rect x="295" y="559" width="193" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="391" y="586" font-size="22" fill="#16161D" text-anchor="middle">McKillop Library</text>
+<rect x="122" y="231" width="305" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="274" y="258" font-size="22" fill="#16161D" text-anchor="middle">Rodgers Recreation Center</text>
+<circle cx="456" cy="437" r="21" fill="#16161D"/><text x="456" y="445" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="512" cy="578" r="21" fill="#16161D"/><text x="512" y="586" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<circle cx="451" cy="250" r="21" fill="#16161D"/><text x="451" y="258" font-size="22" fill="#fff" text-anchor="middle">3</text>
+<rect x="578" y="469" width="84" height="39" rx="19.5" fill="#16161D"/><text x="620" y="496" font-size="22" fill="#FFD83D" text-anchor="middle">6 min</text>
+<rect x="569" y="638" width="84" height="39" rx="19.5" fill="#16161D"/><text x="611" y="666" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
+<rect x="597" y="357" width="84" height="39" rx="19.5" fill="#16161D"/><text x="639" y="384" font-size="22" fill="#FFD83D" text-anchor="middle">8 min</text>
 </svg>

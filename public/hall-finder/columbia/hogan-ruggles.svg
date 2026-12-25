@@ -22,6 +22,7 @@
 <path d="M401 583l-52-30 23-42 41 23 24-42 5 3 6 3-6 12-2 2-5 10-28 50-6 11z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M413 534l-41-23 5-9 11 4 4-7 4-7-10-5 10-18 41 23-24 42z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M392 500l-16-9 27-50 103 57 45-78 66 35-4 7" stroke="#fff" stroke-width="13"/><path d="M392 500l-16-9 27-50 103 57 45-78 66 35-4 7" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="244" y="435" width="324" height="34" rx="17" fill="#16161D"/><text x="406" y="460" font-size="22" fill="#FFD83D" text-anchor="middle">Hogan Hall &amp; Ruggles Hall</text>
-<rect x="618" y="479" width="193" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="629" y="505" font-size="22" fill="#16161D">Butler Library</text><circle cx="594" cy="498" r="21" fill="#16161D"/><text x="594" y="506" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<rect x="253" y="531" width="306" height="39" rx="19.5" fill="#16161D"/><text x="406" y="558" font-size="22" fill="#FFD83D" text-anchor="middle">Hogan Hall &amp; Ruggles Hall</text>
+<rect x="618" y="479" width="165" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="701" y="506" font-size="22" fill="#16161D" text-anchor="middle">Butler Library</text>
+<circle cx="594" cy="498" r="21" fill="#16161D"/><text x="594" y="506" font-size="22" fill="#fff" text-anchor="middle">1</text>
 </svg>

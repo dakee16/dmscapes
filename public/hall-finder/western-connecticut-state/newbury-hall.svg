@@ -13,9 +13,11 @@
 <path d="M425 714l-8 1-4 1-18-1-5 2-4 0-5 0-18-1-4 1-8-1-6 0 0-7-17 0-1-47 19 0 0 36 5-1 0-5 7 0 0 4 22 0 13-1 32 0 5 1 0 18-5 0z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M744 603l0 16-1 39-1 5-10 0 0-4-8 0-1-37-11 0 0-16-2-6 7-3-19-32-4-8 7-4 2 3 8-4 2 3 29 46 2 2z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M724 607l44 5-54-89-43 23-7-5-64 37-113 6-10-6-4-96-44-57-37 0-13-32" stroke="#fff" stroke-width="13"/><path d="M724 607l44 5 34 55-338 2 0-12-91 0-63-89-82 0-4-77 52 0" stroke="#fff" stroke-width="13"/><path d="M724 607l44 5-54-89-43 23-7-5-64 37-113 6-10-6-4-96-44-57-37 0-13-32" stroke="#2449FF" stroke-width="6"/><path d="M724 607l44 5 34 55-338 2 0-12-91 0-63-89-82 0-4-77 52 0" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="643" y="540" width="164" height="34" rx="17" fill="#16161D"/><text x="725" y="565" font-size="22" fill="#FFD83D" text-anchor="middle">Newbury Hall</text>
-<rect x="403" y="374" width="193" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="413" y="401" font-size="22" fill="#16161D">Berkshire Hall</text><circle cx="378" cy="393" r="21" fill="#16161D"/><text x="378" y="401" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="300" y="473" width="168" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="310" y="499" font-size="22" fill="#16161D">Haas Library</text><circle cx="275" cy="492" r="21" fill="#16161D"/><text x="275" y="500" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="439" y="561" width="78" height="34" rx="17" fill="#16161D"/><text x="477" y="586" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
-<rect x="272" y="551" width="78" height="34" rx="17" fill="#16161D"/><text x="310" y="576" font-size="22" fill="#FFD83D" text-anchor="middle">7 min</text>
+<rect x="717" y="539" width="169" height="39" rx="19.5" fill="#16161D"/><text x="801" y="566" font-size="22" fill="#FFD83D" text-anchor="middle">Newbury Hall</text>
+<rect x="403" y="374" width="168" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="487" y="401" font-size="22" fill="#16161D" text-anchor="middle">Berkshire Hall</text>
+<rect x="300" y="473" width="154" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="377" y="500" font-size="22" fill="#16161D" text-anchor="middle">Haas Library</text>
+<circle cx="378" cy="393" r="21" fill="#16161D"/><text x="378" y="401" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="275" cy="492" r="21" fill="#16161D"/><text x="275" y="500" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<rect x="457" y="564" width="84" height="39" rx="19.5" fill="#16161D"/><text x="499" y="591" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
+<rect x="365" y="637" width="84" height="39" rx="19.5" fill="#16161D"/><text x="407" y="665" font-size="22" fill="#FFD83D" text-anchor="middle">7 min</text>
 </svg>

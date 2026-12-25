@@ -19,9 +19,10 @@
 <path d="M588 195l0-32 1-2 3-2 3 1 2 3-1 30 4 0 1 4 0 9 0 3-2-3-6 4-5-2-2-4 2-5 0-4z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M520 223l20 1-1 51-20 2 0-8 1-46z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M530 250l14-1 0 28-6 7-18-2-3 12-5 0-3 58-2 226-5 0 0 8-4 0 0 22" stroke="#fff" stroke-width="13"/><path d="M530 250l14-1 0 28-6 7-18-2-3 12-5 0-3 58-2 226-5 0-3 77 1 53-2 9-1 65-3 1-26 0-3-2 5-31" stroke="#fff" stroke-width="13"/><path d="M530 250l14-1 0 28-6 7-18-2-3 12-5 0-3 58-2 226-5 0 0 8-4 0 0 22" stroke="#2449FF" stroke-width="6"/><path d="M530 250l14-1 0 28-6 7-18-2-3 12-5 0-3 58-2 226-5 0-3 77 1 53-2 9-1 65-3 1-26 0-3-2 5-31" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="448" y="183" width="164" height="34" rx="17" fill="#16161D"/><text x="529" y="208" font-size="22" fill="#FFD83D" text-anchor="middle">Catlett Hall</text>
-<rect x="497" y="587" width="168" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="507" y="613" font-size="22" fill="#16161D">Main Library</text><circle cx="472" cy="606" r="21" fill="#16161D"/><text x="472" y="614" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="495" y="731" width="476" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="505" y="757" font-size="22" fill="#16161D">Campus Recreation and Wellness Center</text><circle cx="471" cy="750" r="21" fill="#16161D"/><text x="471" y="758" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="470" y="335" width="78" height="34" rx="17" fill="#16161D"/><text x="509" y="359" font-size="22" fill="#FFD83D" text-anchor="middle">9 min</text>
-<rect x="454" y="638" width="90" height="34" rx="17" fill="#16161D"/><text x="499" y="663" font-size="22" fill="#FFD83D" text-anchor="middle">14 min</text>
+<rect x="457" y="182" width="144" height="39" rx="19.5" fill="#16161D"/><text x="529" y="209" font-size="22" fill="#FFD83D" text-anchor="middle">Catlett Hall</text>
+<rect x="296" y="587" width="151" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="372" y="614" font-size="22" fill="#16161D" text-anchor="middle">Main Library</text>
+<rect x="209" y="718" width="237" height="63" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="328" y="745" font-size="22" fill="#16161D" text-anchor="middle">Campus Recreation</text><text x="328" y="770" font-size="22" fill="#16161D" text-anchor="middle">and Wellness Center</text>
+<circle cx="472" cy="606" r="21" fill="#16161D"/><text x="472" y="614" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="471" cy="750" r="21" fill="#16161D"/><text x="471" y="758" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<rect x="451" y="636" width="96" height="39" rx="19.5" fill="#16161D"/><text x="499" y="663" font-size="22" fill="#FFD83D" text-anchor="middle">14 min</text>
 </svg>

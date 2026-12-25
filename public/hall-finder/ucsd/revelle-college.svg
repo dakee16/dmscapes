@@ -15,9 +15,13 @@
 <path d="M175 49l1 32-7 0-8 0 0-8-11 0-3 0 0 9-15 0-1-32 14 0 1 8 16 0-1-9 14 0z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M310 569l-39 1 1 29 0 11 39-1 0-7-1-33z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M294 590l17 13 0 7-39 0 0-11-6 0 0 21-16-2" stroke="#fff" stroke-width="13"/><path d="M294 590l17 13 14 0 0-5-6 0 0-13 67-1 1 30 11 0 0-20 12-15 53 1 36 4 25-1 57-30 7 4 33 1 23-14 24-7 24 10 21 17 15 42 45-1-1-59-22-1" stroke="#fff" stroke-width="13"/><path d="M294 590l19 13 0-33 12-1 32-42 15 0-1-150-3-14-68 0 18 20" stroke="#fff" stroke-width="13"/><path d="M294 590l17 13 0 7-39 0 0-11-6 0 0 21-16-2" stroke="#2449FF" stroke-width="6"/><path d="M294 590l17 13 14 0 0-5-6 0 0-13 67-1 1 30 11 0 0-20 12-15 53 1 36 4 25-1 57-30 7 4 33 1 23-14 24-7 24 10 21 17 15 42 45-1-1-59-22-1" stroke="#2449FF" stroke-width="6"/><path d="M294 590l19 13 0-33 12-1 32-42 15 0-1-150-3-14-68 0 18 20" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="64" y="523" width="460" height="34" rx="17" fill="#16161D"/><text x="294" y="548" font-size="22" fill="#FFD83D" text-anchor="middle">Revelle College (Blake &amp; Argo Halls)</text>
-<rect x="275" y="598" width="144" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="285" y="625" font-size="22" fill="#16161D">64 Degrees</text><circle cx="250" cy="617" r="21" fill="#16161D"/><text x="250" y="625" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="775" y="526" width="230" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="785" y="553" font-size="22" fill="#16161D">WongAvery Library</text><circle cx="750" cy="546" r="21" fill="#16161D"/><text x="750" y="554" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="343" y="364" width="107" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="353" y="390" font-size="22" fill="#16161D">Rec Gym</text><circle cx="318" cy="383" r="21" fill="#16161D"/><text x="318" y="391" font-size="22" fill="#fff" text-anchor="middle">3</text>
-<rect x="549" y="540" width="78" height="34" rx="17" fill="#16161D"/><text x="588" y="565" font-size="22" fill="#FFD83D" text-anchor="middle">8 min</text>
+<rect x="110" y="522" width="192" height="39" rx="19.5" fill="#16161D"/><text x="206" y="549" font-size="22" fill="#FFD83D" text-anchor="middle">Revelle College</text>
+<rect x="88" y="598" width="138" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="157" y="625" font-size="22" fill="#16161D" text-anchor="middle">64 Degrees</text>
+<rect x="638" y="483" width="223" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="750" y="510" font-size="22" fill="#16161D" text-anchor="middle">WongAvery Library</text>
+<rect x="178" y="364" width="116" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="236" y="391" font-size="22" fill="#16161D" text-anchor="middle">Rec Gym</text>
+<circle cx="250" cy="617" r="21" fill="#16161D"/><text x="250" y="625" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="750" cy="546" r="21" fill="#16161D"/><text x="750" y="553" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<circle cx="318" cy="383" r="21" fill="#16161D"/><text x="318" y="391" font-size="22" fill="#fff" text-anchor="middle">3</text>
+<rect x="557" y="538" width="84" height="39" rx="19.5" fill="#16161D"/><text x="599" y="565" font-size="22" fill="#FFD83D" text-anchor="middle">8 min</text>
+<rect x="330" y="415" width="84" height="39" rx="19.5" fill="#16161D"/><text x="372" y="443" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
 </svg>

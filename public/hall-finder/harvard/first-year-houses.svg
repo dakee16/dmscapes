@@ -15,10 +15,13 @@
 <path d="M453 370l-14-3 7-32 14 3-7 32z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M512 495l-16-3 1-7 1-9 5-11 0-8 3-7 15 3-2 7 0 9-4 10 0 10-3 6z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M509 473l-9 0-2-44 24-108 13-9 13 2 20-12 6-39 82 15 17-11" stroke="#fff" stroke-width="13"/><path d="M509 473l-9 0-2-36 16 4 10-4 4 17 26 12 17 4-3 13" stroke="#fff" stroke-width="13"/><path d="M509 473l-9 0-20 23-15 61-8-4-7 19-4-2-46 106-3-2-8 17-4-2-33 75-23-14" stroke="#fff" stroke-width="13"/><path d="M509 473l-9 0-2-44 24-108 13-9 13 2 20-12 6-39 82 15 17-11" stroke="#2449FF" stroke-width="6"/><path d="M509 473l-9 0-2-36 16 4 10-4 4 17 26 12 17 4-3 13" stroke="#2449FF" stroke-width="6"/><path d="M509 473l-9 0-20 23-15 61-8-4-7 19-4-2-46 106-3-2-8 17-4-2-33 75-23-14" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="298" y="407" width="423" height="34" rx="17" fill="#16161D"/><text x="509" y="432" font-size="22" fill="#FFD83D" text-anchor="middle">First-Year &amp; Undergraduate Houses</text>
-<rect x="696" y="231" width="181" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="706" y="257" font-size="22" fill="#16161D">Memorial Hall</text><circle cx="671" cy="250" r="21" fill="#16161D"/><text x="671" y="258" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="584" y="503" width="205" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="594" y="529" font-size="22" fill="#16161D">Widener Library</text><circle cx="560" cy="522" r="21" fill="#16161D"/><text x="560" y="530" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="353" y="731" width="292" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="363" y="757" font-size="22" fill="#16161D">Malkin Athletic Center</text><circle cx="329" cy="750" r="21" fill="#16161D"/><text x="329" y="758" font-size="22" fill="#fff" text-anchor="middle">3</text>
-<rect x="529" y="285" width="78" height="34" rx="17" fill="#16161D"/><text x="568" y="310" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
-<rect x="361" y="659" width="78" height="34" rx="17" fill="#16161D"/><text x="400" y="683" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
+<rect x="501" y="381" width="271" height="64" rx="25" fill="#16161D"/><text x="636" y="408" font-size="22" fill="#FFD83D" text-anchor="middle">First-Year &amp;</text><text x="636" y="433" font-size="22" fill="#FFD83D" text-anchor="middle">Undergraduate Houses</text>
+<rect x="696" y="231" width="164" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="778" y="258" font-size="22" fill="#16161D" text-anchor="middle">Memorial Hall</text>
+<rect x="584" y="503" width="188" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="678" y="530" font-size="22" fill="#16161D" text-anchor="middle">Widener Library</text>
+<rect x="203" y="775" width="252" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="329" y="801" font-size="22" fill="#16161D" text-anchor="middle">Malkin Athletic Center</text>
+<circle cx="671" cy="250" r="21" fill="#16161D"/><text x="671" y="258" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="560" cy="522" r="21" fill="#16161D"/><text x="560" y="530" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<circle cx="329" cy="750" r="21" fill="#16161D"/><text x="329" y="758" font-size="22" fill="#fff" text-anchor="middle">3</text>
+<rect x="526" y="282" width="84" height="39" rx="19.5" fill="#16161D"/><text x="568" y="310" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
+<rect x="367" y="635" width="84" height="39" rx="19.5" fill="#16161D"/><text x="409" y="662" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
 </svg>

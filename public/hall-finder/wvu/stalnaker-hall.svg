@@ -14,7 +14,8 @@
 <path d="M640 574l77 50-11 17-23-15-8 11 23 16-9 14-78-51 8-12 30 20 10-16-28-19 9-15z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M678 417l-29 13-42-97-8-19-8 3-8-18 7-3-12-29 0-19 0-39 0-30 27 0-1 58 13 34 61 146z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M617 309l-7 23 55 137-3 44-98 155-99-60-29 48-26-15-27 52" stroke="#fff" stroke-width="13"/><path d="M617 309l-7 23 55 137-3 44-98 155-99-60-29 48-26-15-27 52" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="523" y="241" width="188" height="34" rx="17" fill="#16161D"/><text x="618" y="266" font-size="22" fill="#FFD83D" text-anchor="middle">Stalnaker Hall</text>
-<rect x="407" y="673" width="168" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="417" y="700" font-size="22" fill="#16161D">Wise Library</text><circle cx="382" cy="692" r="21" fill="#16161D"/><text x="382" y="700" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="426" y="591" width="78" height="34" rx="17" fill="#16161D"/><text x="465" y="615" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
+<rect x="530" y="240" width="175" height="39" rx="19.5" fill="#16161D"/><text x="618" y="267" font-size="22" fill="#FFD83D" text-anchor="middle">Stalnaker Hall</text>
+<rect x="407" y="673" width="153" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="483" y="700" font-size="22" fill="#16161D" text-anchor="middle">Wise Library</text>
+<circle cx="382" cy="692" r="21" fill="#16161D"/><text x="382" y="700" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<rect x="542" y="618" width="84" height="39" rx="19.5" fill="#16161D"/><text x="584" y="645" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
 </svg>

@@ -24,9 +24,11 @@
 <path d="M340 356l7-9-6-4-11-9-2 3-3-3 3-3-5-4-10-7 2-3-25-19-4 5-3 3 4 3-3 4-14 13-8 6-4 3 4 4 2 3 5 3 4-4 5-8 8-6 5-9-3-2 2-3 10 7 7 7 6 3-7 10-7 7-5 8-4 3 11 9 3-4 16-23 3 2 17 14z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M242 646l9-4 8 10-10 8-8-10 1-4z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M250 651l4 9 10-4-7-14 10-6-7-18-11-29 416-277 8-1 8-4 6 5 37 12 17-7 12 27-3 4" stroke="#fff" stroke-width="13"/><path d="M250 651l4 9 18-7 3 7 9 5 168-77 1-5 59-26-7-15 43-20-20-41 57-27-3-6 31-15-2-4" stroke="#fff" stroke-width="13"/><path d="M250 651l4 9 10-4-7-14 10-6-7-18-11-29 416-277 8-1 8-4 6 5 37 12 17-7 12 27-3 4" stroke="#2449FF" stroke-width="6"/><path d="M250 651l4 9 18-7 3 7 9 5 168-77 1-5 59-26-7-15 43-20-20-41 57-27-3-6 31-15-2-4" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="14" y="585" width="472" height="34" rx="17" fill="#16161D"/><text x="250" y="610" font-size="22" fill="#FFD83D" text-anchor="middle">Westgate Apartments (Graduate/Family)</text>
-<rect x="775" y="329" width="218" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="785" y="356" font-size="22" fill="#16161D">7A Rotch Library</text><circle cx="750" cy="349" r="21" fill="#16161D"/><text x="750" y="357" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="647" y="383" width="452" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="657" y="409" font-size="22" fill="#16161D">W35 Zesiger Sports &amp; Fitness Center</text><circle cx="623" cy="402" r="21" fill="#16161D"/><text x="623" y="410" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="636" y="290" width="90" height="34" rx="17" fill="#16161D"/><text x="681" y="315" font-size="22" fill="#FFD83D" text-anchor="middle">15 min</text>
-<rect x="460" y="525" width="90" height="34" rx="17" fill="#16161D"/><text x="505" y="550" font-size="22" fill="#FFD83D" text-anchor="middle">11 min</text>
+<rect x="122" y="681" width="255" height="39" rx="19.5" fill="#16161D"/><text x="250" y="708" font-size="22" fill="#FFD83D" text-anchor="middle">Westgate Apartments</text>
+<rect x="651" y="373" width="198" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="750" y="400" font-size="22" fill="#16161D" text-anchor="middle">7A Rotch Library</text>
+<rect x="614" y="427" width="226" height="63" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="727" y="453" font-size="22" fill="#16161D" text-anchor="middle">W35 Zesiger Sports</text><text x="727" y="479" font-size="22" fill="#16161D" text-anchor="middle">&amp; Fitness Center</text>
+<circle cx="750" cy="349" r="21" fill="#16161D"/><text x="750" y="356" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="623" cy="402" r="21" fill="#16161D"/><text x="623" y="410" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<rect x="478" y="385" width="96" height="39" rx="19.5" fill="#16161D"/><text x="526" y="412" font-size="22" fill="#FFD83D" text-anchor="middle">15 min</text>
+<rect x="464" y="538" width="96" height="39" rx="19.5" fill="#16161D"/><text x="512" y="565" font-size="22" fill="#FFD83D" text-anchor="middle">11 min</text>
 </svg>

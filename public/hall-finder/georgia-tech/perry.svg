@@ -39,10 +39,14 @@
 <path d="M581 792l0 7 1 15 0 5-8-5 0-4 0-6 0-5 1-7 6 0z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M612 596l25 0 0 8-18 0 0 3-3 2-2-2 0-3-2 0z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M624 600l-5 11 4 5 2 25 3 1 0 8-9 0 0 11-3 3 0 5 0 43-5 6-6 1-1 16-4 0 0 14" stroke="#fff" stroke-width="13"/><path d="M624 600l-5 11-16-3-2 3-3 11-4 5 0 12-7 0-190 1-5 0 1-8-5 0" stroke="#fff" stroke-width="13"/><path d="M624 600l-5 11-16-3-2 3-5-3-22 1 0-88-8-87 0-92-4 0 0-5 19 0 1-17 15 0 0-48 5-5 0-20-12 3" stroke="#fff" stroke-width="13"/><path d="M624 600l-5 11 4 5 2 25 3 1 0 8-9 0 0 11-3 3 0 5 0 43-5 6-6 1-1 16-4 0 0 14" stroke="#2449FF" stroke-width="6"/><path d="M624 600l-5 11-16-3-2 3-3 11-4 5 0 12-7 0-190 1-5 0 1-8-5 0" stroke="#2449FF" stroke-width="6"/><path d="M624 600l-5 11-16-3-2 3-5-3-22 1 0-88-8-87 0-92-4 0 0-5 19 0 1-17 15 0 0-48 5-5 0-20-12 3" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="585" y="534" width="78" height="34" rx="17" fill="#16161D"/><text x="624" y="559" font-size="22" fill="#FFD83D" text-anchor="middle">Perry</text>
-<rect x="635" y="731" width="119" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="645" y="757" font-size="22" fill="#16161D">Brittain</text><circle cx="610" cy="750" r="21" fill="#16161D"/><text x="610" y="758" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="401" y="605" width="168" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="411" y="631" font-size="22" fill="#16161D">Library East</text><circle cx="376" cy="624" r="21" fill="#16161D"/><text x="376" y="632" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="615" y="231" width="230" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="625" y="257" font-size="22" fill="#16161D">O'Keefe Gymnasium</text><circle cx="590" cy="250" r="21" fill="#16161D"/><text x="590" y="258" font-size="22" fill="#fff" text-anchor="middle">3</text>
-<rect x="577" y="652" width="78" height="34" rx="17" fill="#16161D"/><text x="616" y="677" font-size="22" fill="#FFD83D" text-anchor="middle">3 min</text>
-<rect x="524" y="320" width="78" height="34" rx="17" fill="#16161D"/><text x="562" y="345" font-size="22" fill="#FFD83D" text-anchor="middle">9 min</text>
+<rect x="581" y="533" width="86" height="39" rx="19.5" fill="#16161D"/><text x="624" y="560" font-size="22" fill="#FFD83D" text-anchor="middle">Perry</text>
+<rect x="635" y="731" width="98" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="683" y="758" font-size="22" fill="#16161D" text-anchor="middle">Brittain</text>
+<rect x="204" y="605" width="148" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="278" y="632" font-size="22" fill="#16161D" text-anchor="middle">Library East</text>
+<rect x="615" y="231" width="235" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="732" y="258" font-size="22" fill="#16161D" text-anchor="middle">O'Keefe Gymnasium</text>
+<circle cx="610" cy="750" r="21" fill="#16161D"/><text x="610" y="758" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="376" cy="624" r="21" fill="#16161D"/><text x="376" y="632" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<circle cx="590" cy="250" r="21" fill="#16161D"/><text x="590" y="258" font-size="22" fill="#fff" text-anchor="middle">3</text>
+<rect x="574" y="660" width="84" height="39" rx="19.5" fill="#16161D"/><text x="616" y="688" font-size="22" fill="#FFD83D" text-anchor="middle">3 min</text>
+<rect x="450" y="621" width="84" height="39" rx="19.5" fill="#16161D"/><text x="492" y="648" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
+<rect x="524" y="357" width="84" height="39" rx="19.5" fill="#16161D"/><text x="566" y="384" font-size="22" fill="#FFD83D" text-anchor="middle">9 min</text>
 </svg>

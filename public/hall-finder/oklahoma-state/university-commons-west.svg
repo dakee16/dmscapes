@@ -33,10 +33,13 @@
 <path d="M378 765l0-12 36 0 6 0 0 7 0 5-42 0z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M396 348l0-5 0-13-12 0 0-7 0-8 12 0 0-13-17-3 0 5-11 0 0 5 0 27 0 3 11 0 0 9 17 0z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M382 323l3 0 0-4 14 0 0-4 57 0 19 4" stroke="#fff" stroke-width="13"/><path d="M382 323l3 0 0 4 14 0 0 3 57 0 0 34 57 0 2 3 86 0 2 106 5 0 2 86 4 2 1 83 32 0 0 6 8 0 0 26 3 3 39 0 13 2 6 5 7-2 0 16 35 1-8-21" stroke="#fff" stroke-width="13"/><path d="M382 323l3 0 0 4 14 0 0 24-38 16-14 0-2 17-28 26 0 23 3 0" stroke="#fff" stroke-width="13"/><path d="M382 323l3 0 0-4 14 0 0-4 57 0 19 4" stroke="#2449FF" stroke-width="6"/><path d="M382 323l3 0 0 4 14 0 0 3 57 0 0 34 57 0 2 3 86 0 2 106 5 0 2 86 4 2 1 83 32 0 0 6 8 0 0 26 3 3 39 0 13 2 6 5 7-2 0 16 35 1-8-21" stroke="#2449FF" stroke-width="6"/><path d="M382 323l3 0 0 4 14 0 0 24-38 16-14 0-2 17-28 26 0 23 3 0" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="232" y="256" width="299" height="34" rx="17" fill="#16161D"/><text x="382" y="281" font-size="22" fill="#FFD83D" text-anchor="middle">University Commons West</text>
-<rect x="499" y="300" width="230" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="510" y="327" font-size="22" fill="#16161D">North Dining Hall</text><circle cx="475" cy="319" r="21" fill="#16161D"/><text x="475" y="327" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="775" y="662" width="230" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="785" y="688" font-size="22" fill="#16161D">Edmon Low Library</text><circle cx="750" cy="681" r="21" fill="#16161D"/><text x="750" y="689" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="275" y="415" width="316" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="285" y="442" font-size="22" fill="#16161D">Colvin Recreation Center</text><circle cx="250" cy="434" r="21" fill="#16161D"/><text x="250" y="443" font-size="22" fill="#fff" text-anchor="middle">3</text>
-<rect x="602" y="633" width="90" height="34" rx="17" fill="#16161D"/><text x="647" y="658" font-size="22" fill="#FFD83D" text-anchor="middle">13 min</text>
-<rect x="308" y="350" width="78" height="34" rx="17" fill="#16161D"/><text x="347" y="375" font-size="22" fill="#FFD83D" text-anchor="middle">3 min</text>
+<rect x="228" y="255" width="308" height="39" rx="19.5" fill="#16161D"/><text x="382" y="282" font-size="22" fill="#FFD83D" text-anchor="middle">University Commons West</text>
+<rect x="499" y="300" width="200" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="600" y="327" font-size="22" fill="#16161D" text-anchor="middle">North Dining Hall</text>
+<rect x="637" y="705" width="226" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="750" y="732" font-size="22" fill="#16161D" text-anchor="middle">Edmon Low Library</text>
+<rect x="108" y="459" width="283" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="250" y="486" font-size="22" fill="#16161D" text-anchor="middle">Colvin Recreation Center</text>
+<circle cx="475" cy="319" r="21" fill="#16161D"/><text x="475" y="327" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="750" cy="681" r="21" fill="#16161D"/><text x="750" y="689" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<circle cx="250" cy="434" r="21" fill="#16161D"/><text x="250" y="442" font-size="22" fill="#fff" text-anchor="middle">3</text>
+<rect x="562" y="540" width="96" height="39" rx="19.5" fill="#16161D"/><text x="610" y="567" font-size="22" fill="#FFD83D" text-anchor="middle">13 min</text>
+<rect x="305" y="348" width="84" height="39" rx="19.5" fill="#16161D"/><text x="347" y="375" font-size="22" fill="#FFD83D" text-anchor="middle">3 min</text>
 </svg>

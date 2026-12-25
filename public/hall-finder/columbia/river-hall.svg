@@ -20,7 +20,8 @@
 <path d="M521 651l-53-30 24-42 41 24 24-43 5 3 6 3-6 12-2 2-5 10-28 50-6 11z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M306 436l-6-3-7 7-5 4 10 6-6 11-32-17 7-12 10 6 3-6 3-10-3-1-5-3 6-11 31 17-6 12z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M287 434l18-30 197 109 7-11 117 64 44-78 66 35-4 8" stroke="#fff" stroke-width="13"/><path d="M287 434l18-30 197 109 7-11 117 64 44-78 66 35-4 8" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="217" y="367" width="139" height="34" rx="17" fill="#16161D"/><text x="286" y="392" font-size="22" fill="#FFD83D" text-anchor="middle">River Hall</text>
-<rect x="738" y="547" width="193" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="748" y="573" font-size="22" fill="#16161D">Butler Library</text><circle cx="714" cy="566" r="21" fill="#16161D"/><text x="714" y="574" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="587" y="549" width="78" height="34" rx="17" fill="#16161D"/><text x="626" y="574" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
+<rect x="221" y="366" width="131" height="39" rx="19.5" fill="#16161D"/><text x="286" y="393" font-size="22" fill="#FFD83D" text-anchor="middle">River Hall</text>
+<rect x="738" y="547" width="165" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="820" y="574" font-size="22" fill="#16161D" text-anchor="middle">Butler Library</text>
+<circle cx="714" cy="566" r="21" fill="#16161D"/><text x="714" y="574" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<rect x="531" y="518" width="84" height="39" rx="19.5" fill="#16161D"/><text x="573" y="545" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
 </svg>

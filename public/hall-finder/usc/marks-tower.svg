@@ -16,9 +16,11 @@
 <path d="M127 902l64 0 0 42-7 0-45-1 0-5-5 0-7 0 0-36z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M763 734l-29-14 1-6 2-3 28 14 1 6-3 3z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M750 722l23-10-93-53-78-41-20 39 19 11" stroke="#fff" stroke-width="13"/><path d="M750 722l23-10-106-59-4-94 2-4-25-16 4-14-9-5-7-60-22-12 2-5-292-156-91-51-11 19 36 23" stroke="#fff" stroke-width="13"/><path d="M750 722l23-10-93-53-78-41-20 39 19 11" stroke="#2449FF" stroke-width="6"/><path d="M750 722l23-10-106-59-4-94 2-4-25-16 4-14-9-5-7-60-22-12 2-5-292-156-91-51-11 19 36 23" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="674" y="655" width="152" height="34" rx="17" fill="#16161D"/><text x="750" y="680" font-size="22" fill="#FFD83D" text-anchor="middle">Marks Tower</text>
-<rect x="98" y="661" width="501" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="108" y="687" font-size="22" fill="#16161D">Edward L Doheny Junior Memorial Library</text><circle cx="623" cy="680" r="21" fill="#16161D"/><text x="623" y="688" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="275" y="259" width="292" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="285" y="285" font-size="22" fill="#16161D">Lyon Recreation Center</text><circle cx="250" cy="278" r="21" fill="#16161D"/><text x="250" y="286" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="563" y="601" width="78" height="34" rx="17" fill="#16161D"/><text x="602" y="626" font-size="22" fill="#FFD83D" text-anchor="middle">4 min</text>
-<rect x="561" y="431" width="90" height="34" rx="17" fill="#16161D"/><text x="606" y="456" font-size="22" fill="#FFD83D" text-anchor="middle">13 min</text>
+<rect x="668" y="752" width="164" height="39" rx="19.5" fill="#16161D"/><text x="750" y="779" font-size="22" fill="#FFD83D" text-anchor="middle">Marks Tower</text>
+<rect x="319" y="648" width="280" height="63" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="459" y="675" font-size="22" fill="#16161D" text-anchor="middle">Edward L Doheny Junior</text><text x="459" y="700" font-size="22" fill="#16161D" text-anchor="middle">Memorial Library</text>
+<rect x="275" y="259" width="269" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="409" y="286" font-size="22" fill="#16161D" text-anchor="middle">Lyon Recreation Center</text>
+<circle cx="623" cy="680" r="21" fill="#16161D"/><text x="623" y="688" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="250" cy="278" r="21" fill="#16161D"/><text x="250" y="286" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<rect x="560" y="599" width="84" height="39" rx="19.5" fill="#16161D"/><text x="602" y="626" font-size="22" fill="#FFD83D" text-anchor="middle">4 min</text>
+<rect x="434" y="356" width="96" height="39" rx="19.5" fill="#16161D"/><text x="483" y="384" font-size="22" fill="#FFD83D" text-anchor="middle">13 min</text>
 </svg>

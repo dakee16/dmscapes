@@ -14,11 +14,14 @@
 <path d="M388 614l-10 26 5 3-1 3 16 8 2-4 5 2 11-25-5-3 2-4-17-7-2 4-6-3z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M352 408l-11 24-5-2-2 3-7-3 2-4-10-4 10-23 3 1 1-4 9-26 9 4-2 5 3-3 32 14 35 17-1 4 3 1 0-2 4 3 1 3 0 4-2 5 7 2-7 18-12-5-1 3-16-7 2-3-3-1 6-16-11-4-2 4-12-5-20-6-11-5-2 4 10 4z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M373 408l37-26 81 20 30 13 26 31-32 79 21 10 34-73 11-15 10 0 35-56" stroke="#fff" stroke-width="13"/><path d="M373 408l37-26 95 24 16 9 26 31-111 260 25 44" stroke="#fff" stroke-width="13"/><path d="M373 408l37-26-58-27 56-137 93 32" stroke="#fff" stroke-width="13"/><path d="M373 408l37-26 81 20 30 13 26 31-32 79 21 10 34-73 11-15 10 0 35-56" stroke="#2449FF" stroke-width="6"/><path d="M373 408l37-26 95 24 16 9 26 31-111 260 25 44" stroke="#2449FF" stroke-width="6"/><path d="M373 408l37-26-58-27 56-137 93 32" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="316" y="342" width="115" height="34" rx="17" fill="#16161D"/><text x="374" y="367" font-size="22" fill="#FFD83D" text-anchor="middle">Oak Hall</text>
-<rect x="651" y="371" width="316" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="661" y="398" font-size="22" fill="#16161D">Chavis University Center</text><circle cx="626" cy="390" r="21" fill="#16161D"/><text x="626" y="398" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="485" y="731" width="230" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="496" y="757" font-size="22" fill="#16161D">Livermore Library</text><circle cx="461" cy="750" r="21" fill="#16161D"/><text x="461" y="758" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="525" y="231" width="279" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="536" y="257" font-size="22" fill="#16161D">Jones Athletic Center</text><circle cx="501" cy="250" r="21" fill="#16161D"/><text x="501" y="258" font-size="22" fill="#fff" text-anchor="middle">3</text>
-<rect x="498" y="518" width="78" height="34" rx="17" fill="#16161D"/><text x="536" y="543" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
-<rect x="508" y="429" width="78" height="34" rx="17" fill="#16161D"/><text x="547" y="454" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
-<rect x="370" y="201" width="78" height="34" rx="17" fill="#16161D"/><text x="408" y="226" font-size="22" fill="#FFD83D" text-anchor="middle">4 min</text>
+<rect x="315" y="438" width="117" height="39" rx="19.5" fill="#16161D"/><text x="374" y="465" font-size="22" fill="#FFD83D" text-anchor="middle">Oak Hall</text>
+<rect x="486" y="328" width="281" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="626" y="355" font-size="22" fill="#16161D" text-anchor="middle">Chavis University Center</text>
+<rect x="485" y="731" width="208" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="589" y="758" font-size="22" fill="#16161D" text-anchor="middle">Livermore Library</text>
+<rect x="525" y="231" width="247" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="649" y="258" font-size="22" fill="#16161D" text-anchor="middle">Jones Athletic Center</text>
+<circle cx="626" cy="390" r="21" fill="#16161D"/><text x="626" y="398" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="461" cy="750" r="21" fill="#16161D"/><text x="461" y="758" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<circle cx="501" cy="250" r="21" fill="#16161D"/><text x="501" y="258" font-size="22" fill="#fff" text-anchor="middle">3</text>
+<rect x="484" y="511" width="84" height="39" rx="19.5" fill="#16161D"/><text x="526" y="538" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
+<rect x="449" y="556" width="84" height="39" rx="19.5" fill="#16161D"/><text x="491" y="584" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
+<rect x="348" y="245" width="84" height="39" rx="19.5" fill="#16161D"/><text x="390" y="272" font-size="22" fill="#FFD83D" text-anchor="middle">4 min</text>
 </svg>

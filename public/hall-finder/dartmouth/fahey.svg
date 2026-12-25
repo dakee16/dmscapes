@@ -51,9 +51,14 @@
 <path d="M590 641l33-9 9 36-11 3-7-24 1 13-8 2-3-12-10 3-4-12z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M235 390l0 10 14 0 15 0-1-3 3-5-3-3-7 0-15 0-3 0-3 1z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M250 394l-1 11 15 12-2 28 25-1 1 18 20 16-9 1 0 5-7 4 5 100-8 17" stroke="#fff" stroke-width="13"/><path d="M250 394l-1 11 124-5-2-50 13-11 45 5 10 22" stroke="#fff" stroke-width="13"/><path d="M250 394l-1 11 15 12 41-2 13 27 3 0 2 41 33-2 21 22 0 14 13-1 6-3 91 61 0 5 41-4 2 14 72 3 12 6 10 9 7-3 6 13 58-7 20 4 23-7 12 27" stroke="#fff" stroke-width="13"/><path d="M250 394l-1 11 15 12-2 28 25-1 1 18 20 16-9 1 0 5-7 4 5 100-8 17" stroke="#2449FF" stroke-width="6"/><path d="M250 394l-1 11 124-5-2-50 13-11 45 5 10 22" stroke="#2449FF" stroke-width="6"/><path d="M250 394l-1 11 15 12 41-2 13 27 3 0 2 41 33-2 21 22 0 14 13-1 6-3 91 61 0 5 41-4 2 14 72 3 12 6 10 9 7-3 6 13 58-7 20 4 23-7 12 27" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="211" y="328" width="78" height="34" rx="17" fill="#16161D"/><text x="250" y="353" font-size="22" fill="#FFD83D" text-anchor="middle">Fahey</text>
-<rect x="313" y="586" width="279" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="323" y="612" font-size="22" fill="#16161D">Class of 1953 Commons</text><circle cx="288" cy="605" r="21" fill="#16161D"/><text x="288" y="613" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="463" y="347" width="181" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="474" y="373" font-size="22" fill="#16161D">Berry Library</text><circle cx="439" cy="366" r="21" fill="#16161D"/><text x="439" y="374" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="775" y="615" width="218" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="785" y="641" font-size="22" fill="#16161D">Alumni Gymnasium</text><circle cx="750" cy="634" r="21" fill="#16161D"/><text x="750" y="642" font-size="22" fill="#fff" text-anchor="middle">3</text>
-<rect x="269" y="461" width="78" height="34" rx="17" fill="#16161D"/><text x="308" y="486" font-size="22" fill="#FFD83D" text-anchor="middle">4 min</text>
+<rect x="204" y="327" width="93" height="39" rx="19.5" fill="#16161D"/><text x="250" y="354" font-size="22" fill="#FFD83D" text-anchor="middle">Fahey</text>
+<rect x="151" y="629" width="275" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="288" y="656" font-size="22" fill="#16161D" text-anchor="middle">Class of 1953 Commons</text>
+<rect x="463" y="347" width="159" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="543" y="374" font-size="22" fill="#16161D" text-anchor="middle">Berry Library</text>
+<rect x="636" y="659" width="227" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="750" y="685" font-size="22" fill="#16161D" text-anchor="middle">Alumni Gymnasium</text>
+<circle cx="288" cy="605" r="21" fill="#16161D"/><text x="288" y="613" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="439" cy="366" r="21" fill="#16161D"/><text x="439" y="374" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<circle cx="750" cy="634" r="21" fill="#16161D"/><text x="750" y="642" font-size="22" fill="#fff" text-anchor="middle">3</text>
+<rect x="250" y="469" width="84" height="39" rx="19.5" fill="#16161D"/><text x="292" y="496" font-size="22" fill="#FFD83D" text-anchor="middle">4 min</text>
+<rect x="330" y="355" width="84" height="39" rx="19.5" fill="#16161D"/><text x="372" y="383" font-size="22" fill="#FFD83D" text-anchor="middle">4 min</text>
+<rect x="480" y="556" width="96" height="39" rx="19.5" fill="#16161D"/><text x="528" y="583" font-size="22" fill="#FFD83D" text-anchor="middle">10 min</text>
 </svg>

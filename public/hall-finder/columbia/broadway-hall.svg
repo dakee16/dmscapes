@@ -22,6 +22,8 @@
 <path d="M419 515l-41-24 5-9 11 4 4-7 4-7-11-5 10-18 42 23-24 43z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M407 563l-53-29 24-43 41 24 24-43 5 3 6 3-6 12-2 3-5 9-28 51-6 10z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M447 475l3-4-52-30 10-20 104 57 44-78 66 36-4 7" stroke="#fff" stroke-width="13"/><path d="M447 475l3-4-52-30 10-20 104 57 44-78 66 36-4 7" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="312" y="455" width="176" height="34" rx="17" fill="#16161D"/><text x="400" y="480" font-size="22" fill="#FFD83D" text-anchor="middle">Broadway Hall</text>
-<rect x="624" y="459" width="193" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="635" y="486" font-size="22" fill="#16161D">Butler Library</text><circle cx="600" cy="478" r="21" fill="#16161D"/><text x="600" y="486" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<rect x="310" y="551" width="181" height="39" rx="19.5" fill="#16161D"/><text x="400" y="578" font-size="22" fill="#FFD83D" text-anchor="middle">Broadway Hall</text>
+<rect x="624" y="459" width="165" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="707" y="486" font-size="22" fill="#16161D" text-anchor="middle">Butler Library</text>
+<circle cx="600" cy="478" r="21" fill="#16161D"/><text x="600" y="486" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<rect x="476" y="449" width="84" height="39" rx="19.5" fill="#16161D"/><text x="518" y="476" font-size="22" fill="#FFD83D" text-anchor="middle">3 min</text>
 </svg>

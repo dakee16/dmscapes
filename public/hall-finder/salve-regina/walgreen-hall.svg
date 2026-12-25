@@ -15,10 +15,13 @@
 <path d="M547 946l1 23 11 0 0-4 8 0 1 11 4-1 22 1 4-1 13-2 23 2 0-5 1-22-2-4-10 0 0-9 3 0 0-11-22 1 0 4-1 22 2 4 11 0 1 8-19 0-1-11-10 0 0 5-9 0 0-11-5 0-21-1-5 1z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M522 824l1 34 11-1-1-16 15 0 0 16 11-1-2-33-20 1-15 0z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M552 249l-35-24 85 6-7 135-98 6 4 169-8 0 1 38-9 16 1 21-35 7" stroke="#fff" stroke-width="13"/><path d="M552 249l-35-24 85 6 22-3-12 308-15 16-9 20 1 70-7 20-9 10-22 9-48 70" stroke="#fff" stroke-width="13"/><path d="M552 249l-35-24 85 6-7 135-98 6 0 10-24 2 1 41-26 30" stroke="#fff" stroke-width="13"/><path d="M552 249l-35-24 85 6-7 135-98 6 4 169-8 0 1 38-9 16 1 21-35 7" stroke="#2449FF" stroke-width="6"/><path d="M552 249l-35-24 85 6 22-3-12 308-15 16-9 20 1 70-7 20-9 10-22 9-48 70" stroke="#2449FF" stroke-width="6"/><path d="M552 249l-35-24 85 6-7 135-98 6 0 10-24 2 1 41-26 30" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="464" y="183" width="176" height="34" rx="17" fill="#16161D"/><text x="552" y="208" font-size="22" fill="#FFD83D" text-anchor="middle">Walgreen Hall</text>
-<rect x="476" y="604" width="131" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="487" y="630" font-size="22" fill="#16161D">Wakehurst</text><circle cx="452" cy="623" r="21" fill="#16161D"/><text x="452" y="631" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="527" y="731" width="218" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="537" y="757" font-size="22" fill="#16161D">McKillop Library</text><circle cx="503" cy="750" r="21" fill="#16161D"/><text x="503" y="758" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="472" y="436" width="329" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="483" y="462" font-size="22" fill="#16161D">Rodgers Recreation Center</text><circle cx="448" cy="455" r="21" fill="#16161D"/><text x="448" y="463" font-size="22" fill="#fff" text-anchor="middle">3</text>
-<rect x="454" y="524" width="78" height="34" rx="17" fill="#16161D"/><text x="493" y="549" font-size="22" fill="#FFD83D" text-anchor="middle">6 min</text>
-<rect x="459" y="365" width="78" height="34" rx="17" fill="#16161D"/><text x="497" y="390" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
+<rect x="465" y="182" width="175" height="39" rx="19.5" fill="#16161D"/><text x="552" y="209" font-size="22" fill="#FFD83D" text-anchor="middle">Walgreen Hall</text>
+<rect x="294" y="604" width="133" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="361" y="631" font-size="22" fill="#16161D" text-anchor="middle">Wakehurst</text>
+<rect x="527" y="731" width="193" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="624" y="758" font-size="22" fill="#16161D" text-anchor="middle">McKillop Library</text>
+<rect x="118" y="436" width="305" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="271" y="463" font-size="22" fill="#16161D" text-anchor="middle">Rodgers Recreation Center</text>
+<circle cx="452" cy="623" r="21" fill="#16161D"/><text x="452" y="631" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="503" cy="750" r="21" fill="#16161D"/><text x="503" y="758" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<circle cx="448" cy="455" r="21" fill="#16161D"/><text x="448" y="463" font-size="22" fill="#fff" text-anchor="middle">3</text>
+<rect x="456" y="389" width="84" height="39" rx="19.5" fill="#16161D"/><text x="498" y="416" font-size="22" fill="#FFD83D" text-anchor="middle">6 min</text>
+<rect x="571" y="481" width="84" height="39" rx="19.5" fill="#16161D"/><text x="613" y="509" font-size="22" fill="#FFD83D" text-anchor="middle">7 min</text>
 </svg>

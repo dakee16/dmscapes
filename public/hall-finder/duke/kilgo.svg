@@ -17,8 +17,13 @@
 <path d="M663 455l26 14 9 3 11 8-5 9-4-3-8-4-26-14-13 24-8-5 18-32z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M510 517l-6 10-23-13 6-10 23 13z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M496 516l5 14 12-23 14 8 37-60-22-12 7-11" stroke="#fff" stroke-width="13"/><path d="M496 516l5 14 12-23 14 8 151-254-13-34-12 23-36 0" stroke="#fff" stroke-width="13"/><path d="M496 516l5 14-8 1-47 73-10-6-55 100-15 20-26 45 18 10 25-23" stroke="#fff" stroke-width="13"/><path d="M496 516l5 14 12-23 14 8 37-60-22-12 7-11" stroke="#2449FF" stroke-width="6"/><path d="M496 516l5 14 12-23 14 8 151-254-13-34-12 23-36 0" stroke="#2449FF" stroke-width="6"/><path d="M496 516l5 14-8 1-47 73-10-6-55 100-15 20-26 45 18 10 25-23" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="427" y="449" width="139" height="34" rx="17" fill="#16161D"/><text x="496" y="474" font-size="22" fill="#FFD83D" text-anchor="middle">Kilgo Quad</text>
-<rect x="575" y="389" width="489" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="586" y="415" font-size="22" fill="#16161D">Richard H. Brodhead Center, West Union</text><circle cx="551" cy="408" r="21" fill="#16161D"/><text x="551" y="416" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="641" y="231" width="205" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="652" y="257" font-size="22" fill="#16161D">Perkins Library</text><circle cx="617" cy="250" r="21" fill="#16161D"/><text x="617" y="258" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="408" y="731" width="193" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="418" y="757" font-size="22" fill="#16161D">Card Gymnasium</text><circle cx="383" cy="750" r="21" fill="#16161D"/><text x="383" y="758" font-size="22" fill="#fff" text-anchor="middle">3</text>
+<rect x="358" y="448" width="147" height="39" rx="19.5" fill="#16161D"/><text x="431" y="475" font-size="22" fill="#FFD83D" text-anchor="middle">Kilgo Quad</text>
+<rect x="287" y="376" width="239" height="63" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="407" y="403" font-size="22" fill="#16161D" text-anchor="middle">Richard H. Brodhead</text><text x="407" y="428" font-size="22" fill="#16161D" text-anchor="middle">Center, West Union</text>
+<rect x="412" y="231" width="181" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="502" y="258" font-size="22" fill="#16161D" text-anchor="middle">Perkins Library</text>
+<rect x="408" y="731" width="203" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="509" y="758" font-size="22" fill="#16161D" text-anchor="middle">Card Gymnasium</text>
+<circle cx="551" cy="408" r="21" fill="#16161D"/><text x="551" y="416" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="617" cy="250" r="21" fill="#16161D"/><text x="617" y="258" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<circle cx="383" cy="750" r="21" fill="#16161D"/><text x="383" y="758" font-size="22" fill="#fff" text-anchor="middle">3</text>
+<rect x="594" y="313" width="84" height="39" rx="19.5" fill="#16161D"/><text x="636" y="340" font-size="22" fill="#FFD83D" text-anchor="middle">6 min</text>
+<rect x="350" y="659" width="84" height="39" rx="19.5" fill="#16161D"/><text x="392" y="686" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
 </svg>

@@ -16,9 +16,11 @@
 <path d="M694 558l2 2-13 12-7-2 13-12 2-2 3 2z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M342 407l-6-11-2-4-1 5 0 8-6 0-7 0 0-3-4 0-2-6 2-3 3-3-4 1-10 5-2-4-3-3-2-6 20-11 2 4 3-3 2-1 2 4-1 4 8 3 1-5 4-2 0 4 5 1 11 20-4 2-3 3-6 1z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M327 390l9 6-4 13 3 3 6 3-4 3 4 7-20 13-6 6-8 13 7 6 97 69 4 0-1 5 8 3 93 68 12 7 30 13 3-3 13 7 14-13 16 12 2-2 27 18 2-3 8 5 42-40 12-7 76-25 6 20-8 1" stroke="#fff" stroke-width="13"/><path d="M327 390l9 6-4 13-2-2-2 6-12 9-10 12 1 6-7 15 2 2-5 9-11 14-22 22 4 3 0 4-40 40 22 0" stroke="#fff" stroke-width="13"/><path d="M327 390l9 6-4 13 3 3 6 3-4 3 4 7-20 13-6 6-8 13 7 6 97 69 4 0-1 5 8 3 93 68 12 7 30 13 3-3 13 7 14-13 16 12 2-2 27 18 2-3 8 5 42-40 12-7 76-25 6 20-8 1" stroke="#2449FF" stroke-width="6"/><path d="M327 390l9 6-4 13-2-2-2 6-12 9-10 12 1 6-7 15 2 2-5 9-11 14-22 22 4 3 0 4-40 40 22 0" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="227" y="323" width="201" height="34" rx="17" fill="#16161D"/><text x="327" y="348" font-size="22" fill="#FFD83D" text-anchor="middle">Sutherland Hall</text>
-<rect x="775" y="591" width="205" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="785" y="617" font-size="22" fill="#16161D">Hillman Library</text><circle cx="750" cy="610" r="21" fill="#16161D"/><text x="750" y="618" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="275" y="530" width="292" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="285" y="556" font-size="22" fill="#16161D">Fitzgerald Field House</text><circle cx="250" cy="549" r="21" fill="#16161D"/><text x="250" y="557" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="515" y="608" width="90" height="34" rx="17" fill="#16161D"/><text x="560" y="633" font-size="22" fill="#FFD83D" text-anchor="middle">16 min</text>
-<rect x="263" y="440" width="78" height="34" rx="17" fill="#16161D"/><text x="302" y="465" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
+<rect x="232" y="322" width="191" height="39" rx="19.5" fill="#16161D"/><text x="327" y="349" font-size="22" fill="#FFD83D" text-anchor="middle">Sutherland Hall</text>
+<rect x="660" y="635" width="181" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="750" y="661" font-size="22" fill="#16161D" text-anchor="middle">Hillman Library</text>
+<rect x="122" y="573" width="255" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="250" y="600" font-size="22" fill="#16161D" text-anchor="middle">Fitzgerald Field House</text>
+<circle cx="750" cy="610" r="21" fill="#16161D"/><text x="750" y="618" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="250" cy="549" r="21" fill="#16161D"/><text x="250" y="557" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<rect x="512" y="606" width="96" height="39" rx="19.5" fill="#16161D"/><text x="560" y="633" font-size="22" fill="#FFD83D" text-anchor="middle">16 min</text>
+<rect x="229" y="476" width="84" height="39" rx="19.5" fill="#16161D"/><text x="271" y="503" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
 </svg>

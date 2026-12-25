@@ -22,9 +22,11 @@
 <path d="M895 305l-4 12 4 3-2 3 2 5 3 0 1 6-11 0 2-3-10-5-8-6 2-3 0-3 16-32 13 7-2 5-2 3-4 8z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M899 525l-5-3-7-6-2 4-8-5 2-2 2-4 2-3 2-3 3-7 21 11-4 8-1 2-4 7-1 1z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M686 750l-4-7 19-73-8-5 13-45 3-25-237-154 34-56-51-34 26-41-7-7 6-8-47-31 26-40 19 26" stroke="#fff" stroke-width="13"/><path d="M686 750l-4-7 2-11-22-12 15-55-248-160 3-3-139-90 21-26" stroke="#fff" stroke-width="13"/><path d="M686 750l-4-7 19-73-8-5 13-45 3-25-237-154 34-56-51-34 26-41-7-7 6-8-47-31 26-40 19 26" stroke="#2449FF" stroke-width="6"/><path d="M686 750l-4-7 2-11-22-12 15-55-248-160 3-3-139-90 21-26" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="598" y="683" width="176" height="34" rx="17" fill="#16161D"/><text x="686" y="708" font-size="22" fill="#FFD83D" text-anchor="middle">Second Street</text>
-<rect x="502" y="231" width="612" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="512" y="257" font-size="22" fill="#16161D">Weinstein Dining facilities and Sidestein Market</text><circle cx="478" cy="250" r="21" fill="#16161D"/><text x="478" y="258" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="339" y="367" width="341" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="349" y="394" font-size="22" fill="#16161D">Elmer Holmes Bobst Library</text><circle cx="314" cy="387" r="21" fill="#16161D"/><text x="314" y="395" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="436" y="293" width="90" height="34" rx="17" fill="#16161D"/><text x="481" y="317" font-size="22" fill="#FFD83D" text-anchor="middle">12 min</text>
-<rect x="391" y="488" width="78" height="34" rx="17" fill="#16161D"/><text x="429" y="513" font-size="22" fill="#FFD83D" text-anchor="middle">9 min</text>
+<rect x="597" y="779" width="177" height="39" rx="19.5" fill="#16161D"/><text x="686" y="807" font-size="22" fill="#FFD83D" text-anchor="middle">Second Street</text>
+<rect x="502" y="218" width="293" height="63" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="649" y="245" font-size="22" fill="#16161D" text-anchor="middle">Weinstein Dining facilities</text><text x="649" y="270" font-size="22" fill="#16161D" text-anchor="middle">and Sidestein Market</text>
+<rect x="339" y="368" width="316" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="497" y="394" font-size="22" fill="#16161D" text-anchor="middle">Elmer Holmes Bobst Library</text>
+<circle cx="478" cy="250" r="21" fill="#16161D"/><text x="478" y="258" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="314" cy="387" r="21" fill="#16161D"/><text x="314" y="394" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<rect x="430" y="411" width="96" height="39" rx="19.5" fill="#16161D"/><text x="479" y="438" font-size="22" fill="#FFD83D" text-anchor="middle">12 min</text>
+<rect x="417" y="505" width="84" height="39" rx="19.5" fill="#16161D"/><text x="459" y="532" font-size="22" fill="#FFD83D" text-anchor="middle">9 min</text>
 </svg>

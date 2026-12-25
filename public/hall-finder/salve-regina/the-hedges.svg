@@ -21,9 +21,13 @@
 <path d="M538 538l1 26 8 0 0-13 11 0 0 13 9-1-2-26-15 1-12 0z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M480 735l4 28-10 2-3-22 0-7 9-1z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M477 750l14 30-26-211-30-181 18-3-6-42 28-3 2 20 19-3 4 21-17 4" stroke="#fff" stroke-width="13"/><path d="M477 750l14 30-26-211 50-25 29-10 17-2 38-18 4-17-3-22-31-4-19-8-15-2-12 20" stroke="#fff" stroke-width="13"/><path d="M477 750l14 30-26-211-30-181 18-3-6-42 36-4 2-21 22 0 0-91-7 0-20 23" stroke="#fff" stroke-width="13"/><path d="M477 750l14 30-26-211-30-181 18-3-6-42 28-3 2 20 19-3 4 21-17 4" stroke="#2449FF" stroke-width="6"/><path d="M477 750l14 30-26-211 50-25 29-10 17-2 38-18 4-17-3-22-31-4-19-8-15-2-12 20" stroke="#2449FF" stroke-width="6"/><path d="M477 750l14 30-26-211-30-181 18-3-6-42 36-4 2-21 22 0 0-91-7 0-20 23" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="408" y="683" width="139" height="34" rx="17" fill="#16161D"/><text x="477" y="708" font-size="22" fill="#FFD83D" text-anchor="middle">The Hedges</text>
-<rect x="508" y="362" width="131" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="518" y="389" font-size="22" fill="#16161D">Wakehurst</text><circle cx="483" cy="381" r="21" fill="#16161D"/><text x="483" y="389" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="547" y="461" width="218" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="558" y="488" font-size="22" fill="#16161D">McKillop Library</text><circle cx="523" cy="480" r="21" fill="#16161D"/><text x="523" y="488" font-size="22" fill="#fff" text-anchor="middle">2</text>
-<rect x="505" y="231" width="329" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="515" y="257" font-size="22" fill="#16161D">Rodgers Recreation Center</text><circle cx="480" cy="250" r="21" fill="#16161D"/><text x="480" y="258" font-size="22" fill="#fff" text-anchor="middle">3</text>
-<rect x="436" y="323" width="78" height="34" rx="17" fill="#16161D"/><text x="475" y="348" font-size="22" fill="#FFD83D" text-anchor="middle">7 min</text>
+<rect x="400" y="779" width="154" height="39" rx="19.5" fill="#16161D"/><text x="477" y="807" font-size="22" fill="#FFD83D" text-anchor="middle">The Hedges</text>
+<rect x="508" y="362" width="133" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="574" y="389" font-size="22" fill="#16161D" text-anchor="middle">Wakehurst</text>
+<rect x="515" y="418" width="193" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="611" y="445" font-size="22" fill="#16161D" text-anchor="middle">McKillop Library</text>
+<rect x="150" y="231" width="305" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="303" y="258" font-size="22" fill="#16161D" text-anchor="middle">Rodgers Recreation Center</text>
+<circle cx="483" cy="381" r="21" fill="#16161D"/><text x="483" y="389" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<circle cx="523" cy="480" r="21" fill="#16161D"/><text x="523" y="488" font-size="22" fill="#fff" text-anchor="middle">2</text>
+<circle cx="480" cy="250" r="21" fill="#16161D"/><text x="480" y="258" font-size="22" fill="#fff" text-anchor="middle">3</text>
+<rect x="474" y="525" width="84" height="39" rx="19.5" fill="#16161D"/><text x="515" y="552" font-size="22" fill="#FFD83D" text-anchor="middle">6 min</text>
+<rect x="442" y="309" width="84" height="39" rx="19.5" fill="#16161D"/><text x="484" y="337" font-size="22" fill="#FFD83D" text-anchor="middle">9 min</text>
 </svg>

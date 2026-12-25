@@ -14,7 +14,8 @@
 <path d="M281 428l-1-7-1-6-1-7 7-1 5 0 2 13 2 6-13 2z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M246 422l6-1 2 7-1 5-5 1-1-6-1-6z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M250 427l8 5 113-19 3 5 70-11 5 24 57-9 3 18 64-9 9 1 1 6 59-10 1 5-2 8 2 11 40 37 82 85-11 12-4-13" stroke="#fff" stroke-width="13"/><path d="M250 427l8 5 113-19 3 5 70-11 5 24 57-9 3 18 64-9 9 1 1 6 59-10 1 5-2 8 2 11 40 37 82 85-11 12-4-13" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="94" y="360" width="312" height="34" rx="17" fill="#16161D"/><text x="250" y="385" font-size="22" fill="#FFD83D" text-anchor="middle">Edgar Degas (680 Sutter)</text>
-<rect x="775" y="554" width="242" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="785" y="580" font-size="22" fill="#16161D">180 New Montgomery</text><circle cx="750" cy="573" r="21" fill="#16161D"/><text x="750" y="581" font-size="22" fill="#fff" text-anchor="middle">1</text>
-<rect x="597" y="411" width="90" height="34" rx="17" fill="#16161D"/><text x="642" y="436" font-size="22" fill="#FFD83D" text-anchor="middle">18 min</text>
+<rect x="168" y="359" width="164" height="39" rx="19.5" fill="#16161D"/><text x="250" y="386" font-size="22" fill="#FFD83D" text-anchor="middle">Edgar Degas</text>
+<rect x="479" y="554" width="247" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="602" y="581" font-size="22" fill="#16161D" text-anchor="middle">180 New Montgomery</text>
+<circle cx="750" cy="573" r="21" fill="#16161D"/><text x="750" y="581" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<rect x="547" y="416" width="96" height="39" rx="19.5" fill="#16161D"/><text x="595" y="444" font-size="22" fill="#FFD83D" text-anchor="middle">18 min</text>
 </svg>

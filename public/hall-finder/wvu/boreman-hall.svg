@@ -14,6 +14,8 @@
 <path d="M664 273l-29 12-42-96-8-19-8 3-8-18 7-3-13-29 0-19 0-39 0-30 27 0 0 58 12 34 62 146z" fill="#F8F4EA" stroke="#16161D" stroke-opacity=".35" stroke-width="1.5"/>
 <path d="M626 430l76 50-11 17-23-15-7 11 23 16-9 14-78-51 8-12 30 20 10-16-29-19 10-15z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M632 451l-13-37-70 110-98-60-29 48-26-15-27 52" stroke="#fff" stroke-width="13"/><path d="M632 451l-13-37-70 110-98-60-29 48-26-15-27 52" stroke="#2449FF" stroke-width="6"/></g>
-<rect x="550" y="385" width="164" height="34" rx="17" fill="#16161D"/><text x="632" y="410" font-size="22" fill="#FFD83D" text-anchor="middle">Boreman Hall</text>
-<rect x="393" y="529" width="168" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="403" y="556" font-size="22" fill="#16161D">Wise Library</text><circle cx="368" cy="548" r="21" fill="#16161D"/><text x="368" y="556" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<rect x="546" y="384" width="171" height="39" rx="19.5" fill="#16161D"/><text x="632" y="411" font-size="22" fill="#FFD83D" text-anchor="middle">Boreman Hall</text>
+<rect x="393" y="529" width="153" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="469" y="556" font-size="22" fill="#16161D" text-anchor="middle">Wise Library</text>
+<circle cx="368" cy="548" r="21" fill="#16161D"/><text x="368" y="556" font-size="22" fill="#fff" text-anchor="middle">1</text>
+<rect x="438" y="462" width="84" height="39" rx="19.5" fill="#16161D"/><text x="480" y="490" font-size="22" fill="#FFD83D" text-anchor="middle">3 min</text>
 </svg>
