@@ -1,22 +1,21 @@
 import type { Metadata } from "next";
-import { Suspense } from "react";
 import Link from "next/link";
 import PageShell from "@/components/ds/PageShell";
-import ScrollTable from "@/components/ds/ScrollTable";
-import PageHero from "@/components/ds/PageHero";
-import Headline from "@/components/ds/Headline";
-import Crumbs from "@/components/ds/Crumbs";
-import CtaBand from "@/components/ds/CtaBand";
-import { ArrowRight } from "@/components/ds/Icons";
-import PlanCta from "@/components/site/PlanCta";
 import JsonLd from "@/components/site/JsonLd";
 import FounderLink from "@/components/site/FounderLink";
-import RugCalculator from "@/components/tools/RugCalculator";
+import { BlueClose } from "@/components/pages/Parts";
+import { Answers, GuideCrumbs, GuideTable } from "@/components/pages/Guide";
+import Magnetic from "@/components/pages/Magnetic";
+import RugTool from "@/components/guides/RugTool";
+import { footprint } from "@/components/canvas/geometry";
+import { isBunkBed } from "@/lib/bedding";
 import { ft } from "@/lib/room-preview";
-import { RUG_FAQS, S, double, doubleRug, presets, rows, rugText } from "@/lib/guide-rug-size";
+import { bestRug } from "@/lib/rug-fit";
+import { RUG_FAQS, S, double, doubleRug, fitOf, presets, rows, rugText } from "@/lib/guide-rug-size";
 import { pageMetadata, fitDescription, fitTitle, breadcrumbJsonLd, absoluteUrl, guidePageJsonLd } from "@/lib/seo";
 import { shortDate } from "@/components/blog/topics";
-import dsz from "@/components/dorm-size/DormSize.module.css";
+import p from "@/components/pages/styles";
+import css from "@/components/guides/Rug.module.css";
 
 // Rug sizes from the planner's own starting layouts for the room sizes colleges
 // publish; the numbers and answers live in lib/guide-rug-size.
@@ -38,9 +37,37 @@ const crumbs = [
   { name: "Dorm rug size", path: PATH },
 ];
 
+const KIND: Record<string, string> = { bed: css.fb, desk: css.fd, desk_chair: css.fc };
+const widest = Math.max(...rows.map((r) => r.l));
+
+/** A small plan of a room with its rug, drawn from the same layout as the calculator. */
+function Thumb({ l, w, o }: { l: number; w: number; o: number }) {
+  const fit = fitOf(l, w, o);
+  const rug = bestRug(fit);
+  return (
+    <span className={css.thumb}>
+      <svg viewBox={`-.3 -.3 ${fit.lengthFt + 0.6} ${fit.widthFt + 0.6}`} style={{ width: `${((l / widest) * 100).toFixed(1)}%` }} aria-hidden="true">
+        <rect width={fit.lengthFt} height={fit.widthFt} fill="#fff" />
+        {rug && <rect className={css.trug} x={rug.x} y={rug.y} width={rug.w} height={rug.l} />}
+        {fit.furniture.map((f, i) => {
+          const b = footprint(f);
+          return (
+            <g key={i}>
+              <rect className={KIND[f.type] ?? css.fw} x={b.x} y={b.y} width={b.w} height={b.h} rx=".15" />
+              {isBunkBed(f) && <rect x={b.x + 0.35} y={b.y + 0.35} width={b.w - 0.7} height={b.h - 0.7} fill="none" stroke="#16161d" strokeWidth=".12" />}
+            </g>
+          );
+        })}
+        <rect width={fit.lengthFt} height={fit.widthFt} fill="none" stroke="#16161d" strokeWidth=".32" />
+      </svg>
+    </span>
+  );
+}
+
 export default function DormRugSizePage() {
   return (
-    <PageShell navOverlay>
+    <PageShell navOverlay navBare className={p.page}>
+      <Magnetic />
       <JsonLd
         data={[
           breadcrumbJsonLd(crumbs),
@@ -62,109 +89,45 @@ export default function DormRugSizePage() {
           },
         ]}
       />
-      <PageHero
-        size="md"
-        bg="var(--ds-sky)"
-        crumbs={<Crumbs items={crumbs} />}
-        eyebrow={
-          <>
-            Free calculator · updated <time dateTime={UPDATED}>{shortDate(UPDATED)}</time> · by <FounderLink />
-          </>
-        }
-        lines={[
-          { text: "What size rug", riso: true },
-          { text: "fits your dorm?", serif: true },
-        ]}
-        lede={
-          <p>
-            In a typical {ft(double.lengthFt)} × {ft(double.widthFt)} ft double, a{" "}
-            <mark className="ds-marker" data-mark="load">
-              {doubleRug} rug
-            </mark>{" "}
-            fits the floor that&apos;s left once the beds, desks and dressers are in. Enter your room to see the biggest rug
-            that fits yours, drawn to scale.
+      <section className={css.wood} aria-labelledby="page-title">
+        <RugTool presets={presets}>
+          <GuideCrumbs items={crumbs} />
+          <h1 className={`${p.h1} ${css.h1}`} id="page-title">What size rug <span className={p.y}>fits your dorm?</span></h1>
+          <p className={`${p.lede} ${css.lede}`}>
+            In a typical {ft(double.lengthFt)} × {ft(double.widthFt)} ft double, a {doubleRug} rug fits the floor that’s left once the beds, desks and dressers are in. Enter your room to see the biggest rug that fits yours, drawn to scale.
           </p>
-        }
-      />
-
-      <section className="ds-section" aria-labelledby="calc-title">
-        <div className="ds-wrap">
-          <Headline id="calc-title" className="ds-h2 ds-h2--inline" lines={[{ text: "Your room," }, { text: "your rug.", serif: true }]} />
-          <Suspense fallback={null}>
-            <RugCalculator presets={presets} />
-          </Suspense>
-        </div>
+        </RugTool>
       </section>
 
-      <section className={`ds-section ${dsz.numbers}`} aria-labelledby="table-title">
-        <div className="ds-wrap">
-          <p className="ds-eyebrow" style={{ marginBottom: 18 }} data-reveal="">
-            Rug sizes for common dorm rooms
-          </p>
-          <Headline id="table-title" className="ds-h2 ds-h2--inline" lines={[{ text: "The rooms schools" }, { text: "publish most.", serif: true }]} />
-          <ScrollTable className={dsz.tableWrap} labelledBy="table-title" data-reveal="">
-            <table className="ds-table">
-              <thead>
-                <tr>
-                  <th scope="col">Room</th>
-                  <th scope="col">Size</th>
-                  <th scope="col">Biggest rug that fits</th>
-                  <th scope="col">Why this room</th>
-                </tr>
-              </thead>
-              <tbody>
-                {rows.map((r) => (
-                  <tr key={r.room}>
-                    <th scope="row">{r.room}</th>
-                    <td>
-                      {ft(r.l)} × {ft(r.w)} ft
-                    </td>
-                    <td>{rugText(r.l, r.w, r.o)}</td>
-                    <td>{r.note}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </ScrollTable>
-          <p className={dsz.caption}>
-            From {S.rooms.toLocaleString("en-US")} room sizes published by {S.schools} colleges, laid out the way the planner
-            starts them. See{" "}
-            <Link href="/dorm-room-size" className="ds-link">
-              dorm room sizes
-            </Link>{" "}
-            for the full numbers.
+      <section className={p.sec} aria-labelledby="table-title">
+        <div className={p.wrap}>
+          <h2 className={`${p.h2} ${css.tableH}`} id="table-title" data-headline="">The rooms schools <span className={p.b}>publish most.</span></h2>
+          <GuideTable
+            className={css.table}
+            caption="Rug sizes for common dorm rooms"
+            cols={[{ label: "Room", width: "40%" }, { label: "Size", width: "17%" }, { label: "Biggest rug that fits", width: "21%" }, { label: "Why this room", width: "22%" }]}
+            rows={rows.map((r) => ({
+              key: r.room,
+              head: <><Thumb l={r.l} w={r.w} o={r.o} /><span>{r.room}</span></>,
+              cells: [{ v: `${ft(r.l)} × ${ft(r.w)} ft`, num: true }, { v: <b>{rugText(r.l, r.w, r.o)}</b>, num: true }, { v: r.note }],
+            }))}
+          />
+          <p className={p.sm}>
+            From {S.rooms.toLocaleString("en-US")} room sizes published by {S.schools} colleges, laid out the way the planner starts them. See <Link href="/dorm-room-size" className={p.lnk}>dorm room sizes</Link> for the full numbers.
           </p>
         </div>
       </section>
 
-      <section className="ds-section" aria-labelledby="answers-title">
-        <div className="ds-wrap">
-          <Headline id="answers-title" className="ds-h2 ds-h2--inline" lines={[{ text: "Short answers," }, { text: "real rooms.", serif: true }]} />
-          <div className={dsz.answers}>
-            {RUG_FAQS.map(({ q, a }) => (
-              <div key={q} data-reveal="">
-                <h3>{q}</h3>
-                <p>{a}</p>
-              </div>
-            ))}
-          </div>
-          <p className={dsz.caption} style={{ marginTop: 32 }}>
-            Thinking about a loft?{" "}
-            <Link href="/loft-bed-clearance" className="ds-link">
-              See what fits under a lofted bed
-            </Link>{" "}
-            and{" "}
-            <Link href="/dorm-bed-rules" className="ds-link">
-              your school&apos;s loft and bunk rules
-            </Link>
-            .
-          </p>
-        </div>
-      </section>
+      <Answers title={<>Short answers, <span className={p.b}>real rooms.</span></>} faqs={RUG_FAQS} name="rug">
+        <p className={p.note}>
+          Thinking about a loft? See <Link href="/loft-bed-clearance" className={p.lnk}>what fits under a lofted bed</Link> and <Link href="/dorm-bed-rules" className={p.lnk}>your school’s loft and bunk rules</Link>.<br />
+          Updated <time dateTime={UPDATED}>{shortDate(UPDATED)}</time> by <FounderLink className={p.lnk} />.
+        </p>
+      </Answers>
 
-      <CtaBand lead="The rug is easy." tail="Plan the rest." note="Find your hall, see your room drawn to scale, and try a rug in your own layout.">
-        <PlanCta href="/plan" className="ds-btn ds-btn--yellow ds-btn--lg" freeLabel="Plan my room free" paidLabel="Plan my room" icon={<ArrowRight />} />
-      </CtaBand>
+      <BlueClose id="yours" title={<>The rug is easy. <span className={p.y}>Plan the rest.</span></>}>
+        Find your hall, see your room drawn to scale, and try a rug in your own layout.
+      </BlueClose>
     </PageShell>
   );
 }
