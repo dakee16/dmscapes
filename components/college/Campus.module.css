@@ -1,0 +1,85 @@
+/* Shared by /colleges, the college pages and the hall pages (design-handoff/secondary-round-5): the felt pennant,
+   rooms drawn to scale, the school's colours and the rows of halls. */
+
+/* ---- the pennant: one per school, in one of six felts (lib/pennant.ts) ---- */
+.pennant { position: relative; display: block; aspect-ratio: 100 / 37; container-type: inline-size; color: var(--l); filter: drop-shadow(0 1px 1px #0005) drop-shadow(0 14px 12px #0a08203d); font-style: normal; text-decoration: none; }
+.cloth { position: absolute; inset: 0; isolation: isolate; background: var(--p); clip-path: polygon(0 0,12% 5%,25% 12.6%,38% 18.4%,50% 24.4%,63% 31.8%,76% 38.2%,88% 43.2%,99.3% 48.6%,100% 50%,99.3% 51.6%,88% 55.4%,76% 62.2%,63% 69.2%,50% 74.6%,38% 80.6%,25% 87.9%,12% 93.6%,0 100%); }
+.cloth::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 6.2%; background: var(--b); box-shadow: 1px 0 2px #0006; }
+.cloth::after { content: ""; position: absolute; inset: 0; background: linear-gradient(94deg, #0000 0 6%, #00000030 9%, #ffffff26 20%, #0000 30%, #0000002b 43%, #ffffff24 55%, #0000 66%, #00000026 78%, #ffffff1c 90%), url(/pages/felt.webp) 0 0 / 300px; mix-blend-mode: hard-light; }
+.pennant i { position: absolute; font: 800 calc(var(--f) * 1cqw) / 1 var(--ds-sans); text-transform: uppercase; text-shadow: 0 1px 1px #0006; margin-top: -0.012em; transform-origin: 0 calc(50% + var(--o) * 1cqw); transform: translateY(-50%) perspective(calc(var(--d) * 1cqw)) rotateY(10deg); }
+/* It waves once: when `data-wave` is set, or as a mouse comes over one with the `waves` class. */
+@media (prefers-reduced-motion: no-preference) {
+  .pennant[data-wave] .cloth, .waves:hover .cloth { animation: wave 1.5s linear; }
+  .pennant[data-wave] i, .waves:hover i { animation: letter 1.5s linear calc(var(--x) * 0.0045s); }
+}
+@keyframes wave {
+  0%,100% { clip-path: polygon(0 0,12% 5%,25% 12.6%,38% 18.4%,50% 24.4%,63% 31.8%,76% 38.2%,88% 43.2%,99.3% 48.6%,100% 50%,99.3% 51.6%,88% 55.4%,76% 62.2%,63% 69.2%,50% 74.6%,38% 80.6%,25% 87.9%,12% 93.6%,0 100%) }
+  25% { clip-path: polygon(0 0,12% 7%,25% 9%,38% 14.4%,50% 25.4%,63% 36.3%,76% 41.2%,88% 40.2%,98.3% 44.6%,99% 46%,98.3% 47.6%,88% 52.4%,76% 65.2%,63% 73.7%,50% 75.6%,38% 76.6%,25% 84.3%,12% 95.6%,0 100%) }
+  55% { clip-path: polygon(0 0,12% 4%,25% 14.6%,38% 22.4%,50% 24.4%,63% 27.3%,76% 34.2%,88% 45.2%,98.6% 53.6%,99.3% 55%,98.6% 56.6%,88% 57.4%,76% 58.2%,63% 64.7%,50% 74.6%,38% 84.6%,25% 89.9%,12% 92.6%,0 100%) }
+  80% { clip-path: polygon(0 0,12% 5.5%,25% 11%,38% 16.4%,50% 25.8%,63% 33.3%,76% 36.2%,88% 41.2%,99% 49.6%,99.7% 51%,99% 52.6%,88% 53.4%,76% 60.2%,63% 70.7%,50% 76%,38% 78.6%,25% 86.3%,12% 94.1%,0 100%) }
+}
+@keyframes letter { 0%, 100% { translate: 0 0; } 25% { translate: 0 -4cqw; } 55% { translate: 0 3.4cqw; } 80% { translate: 0 -1.2cqw; } }
+
+/* ---- rooms drawn to scale, coloured by how many share them ---- */
+.rooms { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 6px; }
+.rooms i { display: block; width: calc(var(--w) * var(--s, 3.1px)); height: calc(var(--h) * var(--s, 3.1px)); border: 2px solid var(--ds-ink); background: var(--c); transition: opacity 0.2s; }
+.rooms i[data-est] { border-style: dashed; background: color-mix(in srgb, var(--c) 38%, #fff); }
+:is(.rooms, .chips) [data-m] { --c: #fff; }
+:is(.rooms, .chips) [data-m="Single"] { --c: var(--ds-yellow); }
+:is(.rooms, .chips) [data-m="Double"] { --c: var(--ds-blue); }
+:is(.rooms, .chips) [data-m="Triple"] { --c: #8fa6ff; }
+:is(.rooms, .chips) [data-m="Quad"] { --c: #ff6f5b; }
+:is(.rooms, .chips) [data-m="Suite"] { --c: #ffb3ce; }
+
+/* ---- a school's own ground (--g, --t and --p are set inline) ---- */
+.ground { position: relative; background: var(--g); color: var(--t); overflow: clip; }
+.ground :global(.pg-cr) { color: inherit; }
+.ground a:not(:global(.ds-btn)):not(.pennant) { color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1.5px; }
+.ground :global(.pg-cr) a:not(:global(.ds-btn)) { font-weight: 600; }
+.ground a:not(:global(.ds-btn)):hover { text-decoration-color: transparent; }
+.ground :focus-visible { outline-color: currentColor; }
+.ground .solid { background: var(--t); color: var(--g); box-shadow: 4px 4px 0 var(--p); }
+.ground .solid:hover { box-shadow: 6px 6px 0 var(--p); }
+.ground:not([data-k="0"]):not([data-k="4"]) .solid { color: #fff; }
+.ground .outline { background: none; color: inherit; box-shadow: inset 0 0 0 2px currentColor; }
+.ground .outline:hover { transform: none; background: color-mix(in srgb, currentColor 13%, #0000); box-shadow: inset 0 0 0 2px currentColor; }
+/* The blue ground would swallow the nav's blue button. */
+:global(.ds):has(.ground[data-k="0"]) :global(.ds-site-nav[data-tone="dark"]:not([data-scrolled="true"]) .ds-btn--ink) { background: var(--ds-yellow); color: var(--ds-ink); }
+
+/* ---- halls as rows ---- */
+.halls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(32px, 5vw, 72px); border-top: 2px solid var(--ds-ink); }
+.halls > li { display: flex; align-items: stretch; justify-content: space-between; gap: 20px 24px; padding: 20px 0 21px; border-bottom: 1.5px solid #16161d1f; }
+.halls > li[hidden] { display: none; }
+.halls > li > div { min-width: 0; flex: 1; }
+.halls h3 { font-weight: 800; font-size: clamp(21px, 1.75vw, 25px); line-height: 1.12; letter-spacing: -0.035em; text-wrap: balance; }
+.halls h3 a:hover { color: var(--ds-blue); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.halls p { display: grid; gap: 3px; margin: 9px 0 10px; font-weight: 500; font-size: 15.5px; line-height: 1.38; color: var(--ds-body); }
+.halls p b { font-size: 14.5px; font-weight: 600; color: var(--ds-ink); white-space: nowrap; word-spacing: -0.32em; }
+.halls .plan { display: inline-flex; align-items: center; min-height: 28px; font-size: 15.5px; }
+.halls .rooms { flex: none; align-self: flex-end; justify-content: flex-end; max-width: 46%; }
+.halls [data-dim] { opacity: 0.28; }
+
+.tools { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; margin-bottom: 26px; }
+.tools :global(.pg-fs) { flex: 0 1 320px; height: 52px; }
+.chips i { width: 16px; height: 12px; border: 2px solid var(--ds-ink); background: var(--c); }
+.chips [aria-pressed="true"] i { border-color: #fff; }
+.key { display: inline-flex; align-items: center; gap: 9px; margin-left: auto; font: 600 13.5px/1 var(--q-num); letter-spacing: -0.02em; }
+.key i { width: 31px; height: 8px; border: solid var(--ds-ink); border-width: 0 2px 2px; }
+.after { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 12px; margin-top: 28px; }
+.after:empty { display: none; }
+.after :global(.pg-embed) { margin-top: 0; }
+
+@media (max-width: 900px) { .halls { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 767px) {
+  .ground :global(.ds-btn) { width: 100%; }
+  .tools { display: grid; }
+  .tools > * { min-width: 0; }
+  .tools :global(.pg-fs) { max-width: none; }
+  .key { margin: 0; }
+  .key i { width: 23px; }
+  .halls > li { gap: 16px; padding: 18px 0 19px; }
+  .halls .rooms { --s: 2.3px; max-width: 42%; }
+  .halls h3 { font-size: 21px; }
+  .halls .plan { min-height: 44px; margin: -6px 0 -10px; }
+}
+@media (prefers-reduced-motion: reduce) { .rooms i { transition: none; } }

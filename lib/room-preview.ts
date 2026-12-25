@@ -13,6 +13,17 @@ export const sqFtOf = (r: RoomSummary): number | null =>
 
 export const roomName = (r: RoomSummary) => r.label || formatRoomType(r.type);
 
+/** The name shown on the school and hall pages. 74 of Penn State's labels still carry the heading of the table they were read from. */
+export function tidyName(name: string): string {
+  const s = name
+    .replace(/^Table \d+:\s*/, "")
+    .replace(/^Room Furnishing & Dimensions:\s*/, "")
+    .replace(/ & Furnishing Dimensions: Room$/, "")
+    .replace(/ Dimensions: (\w)/, (_, c: string) => `, ${c.toLowerCase()}`)
+    .replace(/^Room\s*- /, "");
+  return s[0].toUpperCase() + s.slice(1);
+}
+
 /** "Twin XL", "Full XL", … */
 export function bedName(b: RoomSummary["bed_size"]): string {
   return b === "twin_xl" ? "Twin XL" : b === "full_xl" ? "Full XL" : b === "full" ? "Full" : b === "queen" ? "Queen" : "Twin";
