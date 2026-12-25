@@ -15,6 +15,7 @@ export default function RollingNumber({ value, className = "" }: { value: string
       {chars.map((ch, i) =>
         /[0-9]/.test(ch) ? (
           <span key={chars.length - i} className={css.dc} aria-hidden="true">
+            <i>{ch}</i>
             <span style={{ transform: `translateY(${-Number(ch)}em)` }}>{DIGITS}</span>
           </span>
         ) : (
