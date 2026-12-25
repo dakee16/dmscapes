@@ -206,6 +206,8 @@ export default async function DormPage(props: {
   const nameLength = dorm.name.length;
   // The headline keeps the whole name; the breadcrumb and the closing line drop a very long one's bracketed part.
   const shownName = nameLength > 50 ? buttonHall : dorm.name;
+  // "Chandler/Lancaster" is wider than a phone, so a line may break after a slash.
+  const breakable = (name: string) => name.split("/").map((part, i) => (i ? <Fragment key={i}>/<wbr />{part}</Fragment> : part));
   const planCta = (className: string) => (
     <PlanCta href={planHref} className={className} freeLabel={planLabel} paidLabel={paidPlanLabel} icon={<ArrowRight size={19} />} />
   );
@@ -264,7 +266,7 @@ export default async function DormPage(props: {
                 <Pennant name={short} felt={felt} />
               </Link>
               <h1 className={p.h1} id="page-title" data-n={nameLength <= 16 ? 1 : nameLength <= 30 ? 2 : nameLength <= 50 ? 3 : 4}>
-                {dorm.name} <span>room dimensions.</span>
+                {breakable(dorm.name)} <span>room dimensions.</span>
               </h1>
             </div>
             <div className={css.about}>
@@ -470,7 +472,7 @@ export default async function DormPage(props: {
       <BlueClose
         id="end-title"
         long={nameLength > 50}
-        title={<>{shownName}, <span className={p.y}>furnished.</span></>}
+        title={<>{breakable(shownName)}, <span className={p.y}>furnished.</span></>}
         action={planCta("ds-btn ds-btn--ink")}
       >
         {published.length > 0
