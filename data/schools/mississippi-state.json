@@ -1,0 +1,2059 @@
+{
+ "college_id": "mississippi-state",
+ "college_name": "Mississippi State University",
+ "city": "Starkville",
+ "state": "MS",
+ "aliases": [
+  "mississippi state",
+  "mississippi state university",
+  "miss state",
+  "msstate",
+  "msu starkville",
+  "starkville",
+  "mississippi state bulldogs"
+ ],
+ "housing_url": "https://www.housing.msstate.edu/housing-options/residence-halls",
+ "data_collected": "2026-12-24",
+ "campus_notes": "Compiled 2026-12-24 from Mississippi State University Housing and Residence Life (housing.msstate.edu): the Residence Halls list and its 18 hall pages, the 2026-2027 Residence Hall Costs, each hall's Dimensions & Floor Plans downloads (MSU's room dimension sheets, room packages and floor plans), the Azalea Single Room Layout and Azalea Hall Welcome Guide, the Move-In page, the What to Bring lists, the FAQ and Policies & Procedures. MSU groups its halls by location, and that is the grouping used here: the Historic District on central campus (Critz, Herbert, Hull, McKee, Sessums), South Point on south campus (Cresswell, Hathorn, Magnolia, Moseley, Oak), and on north campus Victory Park (Adkerson-Dogwood, Deavenport), Zacharias Village (Griffis, Hurst, Nunnelee, Ruby) and the Azalea Neighborhood (Azalea Hall). MSU's styles: Classic halls (community bathrooms, a sink in each room), Contemporary halls (rooms with their own bathroom), and Azalea, the pod-single hall that opened in fall 2025. McKee is all-male; Cresswell, Hurst and Sessums are all-female; the rest are co-residential. Adkerson-Dogwood is for upperclassmen; every other hall takes freshmen and upperclassmen. All are air-conditioned. Sizes are the ones MSU publishes on its room dimension sheets and room packages (MSU notes the measurements are approximate), one plan per hall group: Cresswell/Hathorn 9.75 x 16.9 ft, Critz 11.5 x 15.5 ft, Herbert 14 x 12.33 ft, Hull 12 x 17.5 ft and McKee/Sessums 11.5 x 17 ft doubles; Azalea's 14'-3/4\" x 8'-1/4\" pod single; and the Deavenport/Dogwood quad-suite bedroom, 9'-0\" x 12'-10\". Contemporary rooms are measured with their own bathroom and entry, as MSU draws them, so those sizes stay on their rooms but are left out of other schools' estimates: the Griffis/Hurst/Nunnelee standard double (22 x 13 ft), the Griffis/Hurst/Nunnelee/Ruby deluxe double (27.5 x 13 ft), the Magnolia/Moseley/Oak deluxe double (24.9 x 14.2 ft), the Deavenport/Dogwood deluxe double (12 x 27 ft) and the Ruby single (12 x 20.9 ft). One room type has no MSU size and uses the site's estimate: Herbert Hall's single occupancy room. Beds are twin XL (bunkable wooden frames that adjust in height in most halls, fixed non-bunkable frames in Hull) except Azalea, where every room has a Full XL bed. Left out: College View, the apartment community on MSU's northwest edge that MSU's Residence Halls list links to. It is a public-private partnership built on leased university land and run by Greystar, with its own 12-month leases and monthly rent rather than MSU's 9-month housing contract, and it publishes no bedroom sizes. Also left out: MSU's Butler Guest House (Guest & Conference Services short-term lodging), fraternity and sorority houses, Aiken Village (demolished; College View stands on its site) and private off-campus apartments. MSU Housing and Residence Life lists no graduate or family housing for 2026-27.",
+ "dorms": [
+  {
+   "dorm_id": "adkerson-dogwood-hall",
+   "dorm_name": "Adkerson-Dogwood Hall",
+   "hall_url": "https://www.housing.msstate.edu/residence-halls/adkerson-dogwood-hall",
+   "housing_area": "Victory Park",
+   "address": "705 George Perry Street, Mississippi State, MS 39762",
+   "air_conditioning": true,
+   "building_type": "Contemporary residence hall (deluxe doubles with private bathrooms, quad suites)",
+   "population": 350,
+   "gender": "Co-ed",
+   "year_built": null,
+   "notes": "Contemporary-style hall in Victory Park (North Campus) for upperclassmen; 4 floors, 350 residents. Rooms have private bathrooms, individual temperature control, LVT floors, a refrigerator and microwave. Elevators, a community kitchen, laundry rooms, study rooms, parcel lockers and the P.O.D. Market at Dogwood. Student vehicles must be moved from the lots next to the hall for home football games.",
+   "rooms": [
+    {
+     "room_type": "double_private_bath",
+     "room_type_official": "Deluxe double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 27,
+      "width_ft": 12,
+      "ceiling_height_ft": null
+     },
+     "dims_whole_unit": true,
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 6.8,
+      "height_ft": 5.4
+     },
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7.13,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Bunkable wooden bed frame 85.5\" L x 38\" W with a metal frame inside it; the metal frame sets the bed height on pegs (22-32\" high). Mattress 36\" x 80\" x 7\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 42\" W x 24\" D x 30\" H with built-in drawers and two shelves above."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Three-drawer dresser 30\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "closet",
+       "count": 2,
+       "length_ft": 4.0,
+       "width_ft": 2.0,
+       "movable": false,
+       "notes": "Closet 4 ft W x 2 ft D with a shelf and hanging rod."
+      },
+      {
+       "type": "refrigerator",
+       "count": 1,
+       "length_ft": 2.04,
+       "width_ft": 1.83,
+       "movable": true,
+       "notes": "Refrigerator 24.5\" W x 22\" D x 59\" H; microwave 21.5\" W x 14.5\" D x 11\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Deavenport%26Dogwood%20Deluxe%20Double%20Room%20Package_0.pdf",
+     "data_source": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Deavenport%26Dogwood%20Deluxe%20Double%20Room%20Package_0.pdf",
+     "data_confidence": "high",
+     "notes": "Published: MSU's Deavenport & Dogwood Deluxe Double Room Package gives the room size as 12 ft W x 27 ft D and draws the room's own bathroom (a 4 ft counter with sink, a 3 ft x 2.9 ft shower and a toilet area with no separate door) inside that 27 ft depth, so the open bedroom floor is shorter. 2026-27 rate: Deluxe Double, $4,887 per semester."
+    },
+    {
+     "room_type": "single_suite",
+     "room_type_official": "Quad suite (private bedroom)",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 12.83,
+      "width_ft": 9,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 5.67,
+      "height_ft": 5.33
+     },
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 7.13,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Bunkable wooden bed frame 85.5\" L x 38\" W with a metal frame inside it; the metal frame sets the bed height on pegs (22-32\" high). Mattress 36\" x 80\" x 7\"."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 42\" W x 24\" D x 30\" H with built-in drawers and two shelves above."
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Three-drawer dresser 30\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "closet",
+       "count": 1,
+       "length_ft": 4.0,
+       "width_ft": 2.0,
+       "movable": false,
+       "notes": "Closet 4'-0\" W x 2'-0\" D with a shelf and hanging rod."
+      }
+     ],
+     "floor_plan_url": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Deavenport%26Dogwood%20Quad%20Suite%20Room%20Package_0.pdf",
+     "data_source": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Deavenport%26Dogwood%20Quad%20Suite%20Room%20Package_0.pdf",
+     "data_confidence": "high",
+     "notes": "Published: MSU's Deavenport & Dogwood Quad Suite Room Package gives each bedroom as 9'-0\" W x 12'-10\" D. Four private bedrooms share a suite of 29' W x 38'-2\" D with two bathrooms, a kitchenette (11'-0\" x 5'-2\") and a living room (11'-0\" x 14'-8\"). 2026-27 rate: Quad Suite, $5,191 per semester."
+    }
+   ]
+  },
+  {
+   "dorm_id": "azalea-hall",
+   "dorm_name": "Azalea Hall",
+   "hall_url": "https://www.housing.msstate.edu/residence-halls/azalea-hall",
+   "housing_area": "Azalea Neighborhood",
+   "address": "595 Barr Ave., Mississippi State, MS 39762",
+   "air_conditioning": true,
+   "building_type": "Pod-style residence hall (private single bedrooms, shared pod bathrooms)",
+   "population": 412,
+   "gender": "Co-ed",
+   "year_built": null,
+   "notes": "MSU's pod-single hall in the Azalea Neighborhood (North Campus), first opened in fall 2025 and home to the Luckyday Scholars Program; 5 floors, 412 freshmen and upperclassmen. Every room is a private bedroom with a Full XL bed, the only beds on campus larger than twin XL; floors are split into men's and women's wings with three pods each. The first floor holds the Azalea Dining Hall, the Maroon Market, the Luckyday offices, a storm shelter, a large community kitchen and the laundry room; gym space, lounges and study rooms on the upper floors.",
+   "rooms": [
+    {
+     "room_type": "single_pod",
+     "room_type_official": "Single occupancy (pod single)",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 14.06,
+      "width_ft": 8.02,
+      "ceiling_height_ft": 9.0
+     },
+     "floor_area_sqft": null,
+     "bed_size": "full_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 3.04,
+      "height_ft": 5.58
+     },
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 6.67,
+       "width_ft": 4.5,
+       "movable": true,
+       "notes": "Full XL bed 54\" x 80\" with a fixed-height frame and a headboard that can't be removed."
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Two two-drawer dressers 30\" W x 24\" D x 19\" H; they stack, or fit under the bed or in the closet."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 30\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "nightstand",
+       "count": 1,
+       "length_ft": 1.42,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Nightstand 17\" W x 24\" D x 30\" H with one drawer, on rollers."
+      },
+      {
+       "type": "closet",
+       "count": 1,
+       "length_ft": 3.0,
+       "width_ft": 2.17,
+       "movable": false,
+       "notes": "Closet beside the door, about 3' x 2'-2\" as drawn."
+      }
+     ],
+     "floor_plan_url": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2025-07/Updated%20-%20Azalea%20Room%20Layout.pdf",
+     "data_source": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2025-07/Updated%20-%20Azalea%20Room%20Layout.pdf",
+     "data_confidence": "high",
+     "notes": "Published: MSU's Azalea Single Room Layout draws the room 14' 3/4\" by 8' 1/4\", ceiling 9 ft, with a closet beside the door (window 36.5\" W x 67\" H). Every Azalea room is a private bedroom with a Full XL bed. Each wing's floor has 3 pods of 16-18 bedrooms; each pod shares 8 private bathroom rooms (shower-only, toilet-and-sink, and full), 4 open sinks and a kitchenette with a full-size refrigerator and microwave (Azalea Hall Welcome Guide). Residents may bring a mini refrigerator up to 4.6 cu ft but no microwave. 2026-27 rate: Single Occupancy, $5,465 per semester."
+    }
+   ]
+  },
+  {
+   "dorm_id": "cresswell-hall",
+   "dorm_name": "Cresswell Hall",
+   "hall_url": "https://www.housing.msstate.edu/residence-halls/cresswell-hall",
+   "housing_area": "South Point",
+   "address": "36 Magruder St., Mississippi State, MS 39762",
+   "air_conditioning": true,
+   "building_type": "Classic residence hall (double rooms with in-room sinks, community bathrooms)",
+   "population": 300,
+   "gender": "Female",
+   "year_built": null,
+   "notes": "Classic-style women's hall in South Point (South Campus); 5 floors, 300 residents, freshmen and upperclassmen, home to MSU's upper-division Greek Life (Panhellenic) community. Same room plan as Hathorn Hall. Elevators, a community kitchen, laundry room, gym space, lobby lounge and parcel lockers.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Standard double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 16.9,
+      "width_ft": 9.75,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 4.0,
+      "height_ft": 4.83
+     },
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7.13,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Bunkable wooden bed frame 85.5\" L x 38\" W with a metal frame inside it; the metal frame sets the bed height on pegs (22-36\" high). Mattress 35\" x 80\" x 7\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 2.83,
+       "width_ft": 2.25,
+       "movable": false,
+       "notes": "Built-in desk 34\" W x 27\" D with shelves, cabinets above and a pull-out keyboard tray."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.67,
+       "width_ft": 1.96,
+       "movable": true,
+       "notes": "One three-drawer dresser, 32\" W x 23.5\" D x 30\" H."
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "length_ft": 4.0,
+       "width_ft": 2.0,
+       "movable": false,
+       "notes": "Two built-in wardrobes, 48\" W x 24\" D x 70.5\" H, with a cabinet above."
+      },
+      {
+       "type": "refrigerator",
+       "count": 1,
+       "length_ft": 1.5,
+       "width_ft": 1.42,
+       "movable": true,
+       "notes": "Mini refrigerator 18\" W x 17\" D x 33\" H with the microwave stacked on top."
+      },
+      {
+       "type": "sink",
+       "count": 1,
+       "length_ft": 2.83,
+       "width_ft": 1.83,
+       "movable": false,
+       "notes": "In-room sink counter 34\" W x 22\" D with a mirror and cabinets."
+      }
+     ],
+     "floor_plan_url": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Hathorn.Cresswell%20Floorplan%20JPEG.jpg",
+     "data_source": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Cresswell%20%2B%20Hathorn%20Dimensions_1.pdf",
+     "data_confidence": "high",
+     "notes": "Published: MSU's Cresswell/Hathorn Room Dimensions sheet gives the room as 9.75 ft W x 16.9 ft L (MSU notes the measurements are approximate), and the Cresswell & Hathorn Room Package draws it with two beds, two built-in desks and wardrobes and a sink. The sheet's ceiling line reads \"8.5 in tall\" (most likely 8.5 ft). A light fixture runs along the wall opposite the wardrobes and desks, 6.7 ft from the floor. Window AC/heat unit 42\" W x 10\" D. Community bathrooms. 2026-27 rate: Standard, $3,764 per semester."
+    }
+   ]
+  },
+  {
+   "dorm_id": "critz-hall",
+   "dorm_name": "Critz Hall",
+   "hall_url": "https://www.housing.msstate.edu/residence-halls/critz-hall",
+   "housing_area": "Historic District",
+   "address": "685 Barr Ave., Mississippi State, MS 39762",
+   "air_conditioning": true,
+   "building_type": "Classic residence hall (double rooms with in-room sinks, community bathrooms)",
+   "population": 216,
+   "gender": "Co-ed",
+   "year_built": null,
+   "notes": "Classic-style hall in the Historic District (Central Campus); 3 floors, about 200-216 residents (MSU's page lists both), freshmen and upperclassmen. Community bathrooms, individual temperature control, LVT floors, a community kitchen, laundry rooms, a study room and parcel lockers.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Standard double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 15.5,
+      "width_ft": 11.5,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 4.0,
+      "height_ft": 5.5
+     },
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7.13,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Bunkable wooden bed frame 85.5\" L x 38\" W x 36\" H; mattress 35\" x 80\" x 7\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 42\" W x 24\" D x 29.5\" H, with a desk chair."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "closet",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 2.0,
+       "movable": false,
+       "notes": "Two built-in closets 42\" W x 24\" D x 64\" H, each with three built-in drawers and a cabinet above."
+      },
+      {
+       "type": "refrigerator",
+       "count": 1,
+       "length_ft": 1.79,
+       "width_ft": 1.83,
+       "movable": true,
+       "notes": "Refrigerator 21.5\" W x 22\" D x 60\" H; microwave 18\" W x 12\" D x 10\" H."
+      },
+      {
+       "type": "sink",
+       "count": 1,
+       "length_ft": 2.58,
+       "width_ft": 1.94,
+       "movable": false,
+       "notes": "In-room sink 31\" W x 23.25\" D with a cabinet under it."
+      }
+     ],
+     "floor_plan_url": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Critz%20Floorplan%20JPEG.jpg",
+     "data_source": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Critz%20Room%20Package1_0.pdf",
+     "data_confidence": "high",
+     "notes": "Published: MSU's Critz Room Package gives the room as 11.5 ft W x 15.5 ft L and draws two beds, two desks, two built-in closets by the door and a sink. Community bathrooms. 2026-27 rate: Standard Double, $3,764 per semester."
+    }
+   ]
+  },
+  {
+   "dorm_id": "deavenport-hall",
+   "dorm_name": "Deavenport Hall",
+   "hall_url": "https://www.housing.msstate.edu/residence-halls/deavenport-hall",
+   "housing_area": "Victory Park",
+   "address": "220 Bailey Howell Drive, Mississippi State, MS 39762",
+   "air_conditioning": true,
+   "building_type": "Contemporary residence hall (deluxe doubles with private bathrooms, quad suites)",
+   "population": 300,
+   "gender": "Co-ed",
+   "year_built": null,
+   "notes": "Contemporary-style hall in Victory Park (North Campus); 4 floors, 300 freshmen and upperclassmen, home to the Entrepreneurship community. Same room plans as Adkerson-Dogwood Hall. Private bathrooms, an elevator, a community kitchen, laundry rooms, study rooms and parcel lockers. Student vehicles must be moved from the lots next to the hall for home football games.",
+   "rooms": [
+    {
+     "room_type": "double_private_bath",
+     "room_type_official": "Deluxe double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 27,
+      "width_ft": 12,
+      "ceiling_height_ft": null
+     },
+     "dims_whole_unit": true,
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 6.8,
+      "height_ft": 5.4
+     },
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7.13,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Bunkable wooden bed frame 85.5\" L x 38\" W with a metal frame inside it; the metal frame sets the bed height on pegs (22-32\" high). Mattress 36\" x 80\" x 7\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 42\" W x 24\" D x 30\" H with built-in drawers and two shelves above."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Three-drawer dresser 30\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "closet",
+       "count": 2,
+       "length_ft": 4.0,
+       "width_ft": 2.0,
+       "movable": false,
+       "notes": "Closet 4 ft W x 2 ft D with a shelf and hanging rod."
+      },
+      {
+       "type": "refrigerator",
+       "count": 1,
+       "length_ft": 2.04,
+       "width_ft": 1.83,
+       "movable": true,
+       "notes": "Refrigerator 24.5\" W x 22\" D x 59\" H; microwave 21.5\" W x 14.5\" D x 11\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Deavenport%26Dogwood%20Deluxe%20Double%20Room%20Package_0.pdf",
+     "data_source": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Deavenport%26Dogwood%20Deluxe%20Double%20Room%20Package_0.pdf",
+     "data_confidence": "high",
+     "notes": "Published: MSU's Deavenport & Dogwood Deluxe Double Room Package gives the room size as 12 ft W x 27 ft D and draws the room's own bathroom (a 4 ft counter with sink, a 3 ft x 2.9 ft shower and a toilet area with no separate door) inside that 27 ft depth, so the open bedroom floor is shorter. 2026-27 rate: Deluxe Double, $4,887 per semester."
+    },
+    {
+     "room_type": "single_suite",
+     "room_type_official": "Quad suite (private bedroom)",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 12.83,
+      "width_ft": 9,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 5.67,
+      "height_ft": 5.33
+     },
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 7.13,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Bunkable wooden bed frame 85.5\" L x 38\" W with a metal frame inside it; the metal frame sets the bed height on pegs (22-32\" high). Mattress 36\" x 80\" x 7\"."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 42\" W x 24\" D x 30\" H with built-in drawers and two shelves above."
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Three-drawer dresser 30\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "closet",
+       "count": 1,
+       "length_ft": 4.0,
+       "width_ft": 2.0,
+       "movable": false,
+       "notes": "Closet 4'-0\" W x 2'-0\" D with a shelf and hanging rod."
+      }
+     ],
+     "floor_plan_url": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Deavenport%26Dogwood%20Quad%20Suite%20Room%20Package_0.pdf",
+     "data_source": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Deavenport%26Dogwood%20Quad%20Suite%20Room%20Package_0.pdf",
+     "data_confidence": "high",
+     "notes": "Published: MSU's Deavenport & Dogwood Quad Suite Room Package gives each bedroom as 9'-0\" W x 12'-10\" D. Four private bedrooms share a suite of 29' W x 38'-2\" D with two bathrooms, a kitchenette (11'-0\" x 5'-2\") and a living room (11'-0\" x 14'-8\"). 2026-27 rate: Quad Suite, $5,191 per semester."
+    }
+   ]
+  },
+  {
+   "dorm_id": "griffis-hall",
+   "dorm_name": "Griffis Hall",
+   "hall_url": "https://www.housing.msstate.edu/residence-halls/griffis-hall",
+   "housing_area": "Zacharias Village",
+   "address": "500 Bailey Howell Dr., Mississippi State, MS 39762",
+   "air_conditioning": true,
+   "building_type": "Contemporary residence hall (standard and deluxe doubles with private bathrooms)",
+   "population": 300,
+   "gender": "Co-ed",
+   "year_built": null,
+   "notes": "Contemporary-style hall in Zacharias Village (North Campus); 4 floors, 300 freshmen and upperclassmen. Shackouls Honors College students can choose Griffis or Nunnelee, and the Honors College offices are in the building. Private bathrooms, elevators, a community kitchen, laundry room, classrooms, a computer lab and the P.O.D. Market at Griffis.",
+   "rooms": [
+    {
+     "room_type": "double_private_bath",
+     "room_type_official": "Standard double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 22,
+      "width_ft": 13,
+      "ceiling_height_ft": 8.9
+     },
+     "dims_whole_unit": true,
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 3.23,
+      "height_ft": 5.04
+     },
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7.13,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Bunkable wooden bed frame 85.5\" L x 38\" W with a metal frame inside it; the metal frame sets the bed height on pegs (22-36\" high). Mattress 35\" x 80\" x 7\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 42\" W x 24\" D x 30\" H with built-in drawers and two shelves above."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Three-drawer dresser 30\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "wardrobe",
+       "count": 1,
+       "length_ft": 3.83,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Wardrobe 46\" W x 24\" D x 78\" H with a drawer at the bottom."
+      },
+      {
+       "type": "closet",
+       "count": 1,
+       "length_ft": 5.29,
+       "width_ft": 2.75,
+       "movable": false,
+       "notes": "Built-in closet 63.5\" W x 33\" D x 66\" H."
+      },
+      {
+       "type": "refrigerator",
+       "count": 1,
+       "length_ft": 2.29,
+       "width_ft": 1.83,
+       "movable": true,
+       "notes": "Refrigerator 27.5\" W x 22\" D x 59\" H; microwave 21.5\" W x 14.5\" D x 11\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Griffis%2C%20Hurst%2C%20Nunnelee%20Standard%20Double%20Package1_2.pdf",
+     "data_source": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Griffis%20%2B%20Hurst%20%2B%20Nunnelee%20%28formerly%20North%29%20Standard%20Double_1_2.pdf",
+     "data_confidence": "high",
+     "notes": "Published: MSU's Griffis/Hurst/Nunnelee (formerly North) Standard Double Room Dimensions sheet gives the room as 22 ft L x 13 ft W, ceiling 8.9 ft (MSU notes the measurements are approximate). The Standard Double Room Package draws the room's own bathroom (shower 32.5\" x 32.5\", toilet and a 47\"-wide sink counter), the built-in closet and a 3.11 ft entry hallway inside that 22 ft length, so the open bedroom floor is shorter. 2026-27 rate: Standard Double, $4,393 per semester."
+    },
+    {
+     "room_type": "double_private_bath",
+     "room_type_official": "Deluxe double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 27.5,
+      "width_ft": 13,
+      "ceiling_height_ft": 8.9
+     },
+     "dims_whole_unit": true,
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 3.23,
+      "height_ft": 5.04
+     },
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7.13,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Bunkable wooden bed frame 85.5\" L x 38\" W with a metal frame inside it; the metal frame sets the bed height on pegs (22-36\" high). Mattress 35\" x 80\" x 7\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 42\" W x 24\" D x 30\" H with built-in drawers and two shelves above."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Three-drawer dresser 30\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "wardrobe",
+       "count": 1,
+       "length_ft": 3.83,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Wardrobe 46\" W x 24\" D x 78\" H with a drawer at the bottom."
+      },
+      {
+       "type": "closet",
+       "count": 1,
+       "length_ft": 5.29,
+       "width_ft": 2.75,
+       "movable": false,
+       "notes": "Built-in closet 63.5\" W x 33\" D x 66\" H."
+      },
+      {
+       "type": "refrigerator",
+       "count": 1,
+       "length_ft": 2.29,
+       "width_ft": 1.83,
+       "movable": true,
+       "notes": "Refrigerator 27.5\" W x 22\" D x 59\" H; microwave 21.5\" W x 14.5\" D x 11\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Griffis%2C%20Hurst%2C%20Nunnelee%2C%20Ruby%20Deluxe%20Double%20Room%20Package1_4.pdf",
+     "data_source": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Griffis%20%2B%20Hurst%20%2B%20Nunnelee%20%28formerly%20North%29%20%2B%20Ruby%20Double%20Deluxe_2_5.pdf",
+     "data_confidence": "high",
+     "notes": "Published: MSU's Griffis/Hurst/Nunnelee (formerly North)/Ruby Double Deluxe Room Dimensions sheet gives the room as 13 ft W x 27.5 ft L, ceiling 8.9 ft (MSU notes the measurements are approximate). The Deluxe Double Room Package draws the room's own bathroom (shower 32.5\" x 32.5\", toilet and a 47\"-wide sink counter), the built-in closet and a 47\" entry hallway inside that 27.5 ft length, so the open bedroom floor is shorter. 2026-27 rate: Deluxe Double, $4,887 per semester."
+    }
+   ]
+  },
+  {
+   "dorm_id": "hathorn-hall",
+   "dorm_name": "Hathorn Hall",
+   "hall_url": "https://www.housing.msstate.edu/residence-halls/hathorn-hall",
+   "housing_area": "South Point",
+   "address": "76 Magruder St., Mississippi State, MS 39762",
+   "air_conditioning": true,
+   "building_type": "Classic residence hall (double rooms with in-room sinks, community bathrooms)",
+   "population": 274,
+   "gender": "Co-ed",
+   "year_built": null,
+   "notes": "Classic-style hall in South Point (South Campus); 5 floors, 274 freshmen and upperclassmen, home to the College of Forest Resources and Promise Scholars communities. Same room plan as Cresswell Hall. Elevator, community bathrooms and kitchen, laundry room, parcel lockers and the P.O.D. Market at Hathorn.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Standard double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 16.9,
+      "width_ft": 9.75,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 4.0,
+      "height_ft": 4.83
+     },
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7.13,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Bunkable wooden bed frame 85.5\" L x 38\" W with a metal frame inside it; the metal frame sets the bed height on pegs (22-36\" high). Mattress 35\" x 80\" x 7\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 2.83,
+       "width_ft": 2.25,
+       "movable": false,
+       "notes": "Built-in desk 34\" W x 27\" D with shelves, cabinets above and a pull-out keyboard tray."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.67,
+       "width_ft": 1.96,
+       "movable": true,
+       "notes": "One three-drawer dresser, 32\" W x 23.5\" D x 30\" H."
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "length_ft": 4.0,
+       "width_ft": 2.0,
+       "movable": false,
+       "notes": "Two built-in wardrobes, 48\" W x 24\" D x 70.5\" H, with a cabinet above."
+      },
+      {
+       "type": "refrigerator",
+       "count": 1,
+       "length_ft": 1.5,
+       "width_ft": 1.42,
+       "movable": true,
+       "notes": "Mini refrigerator 18\" W x 17\" D x 33\" H with the microwave stacked on top."
+      },
+      {
+       "type": "sink",
+       "count": 1,
+       "length_ft": 2.83,
+       "width_ft": 1.83,
+       "movable": false,
+       "notes": "In-room sink counter 34\" W x 22\" D with a mirror and cabinets."
+      }
+     ],
+     "floor_plan_url": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Hathorn.Cresswell%20Floorplan%20JPEG.jpg",
+     "data_source": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Cresswell%20%2B%20Hathorn%20Dimensions_1.pdf",
+     "data_confidence": "high",
+     "notes": "Published: MSU's Cresswell/Hathorn Room Dimensions sheet gives the room as 9.75 ft W x 16.9 ft L (MSU notes the measurements are approximate), and the Cresswell & Hathorn Room Package draws it with two beds, two built-in desks and wardrobes and a sink. The sheet's ceiling line reads \"8.5 in tall\" (most likely 8.5 ft). A light fixture runs along the wall opposite the wardrobes and desks, 6.7 ft from the floor. Window AC/heat unit 42\" W x 10\" D. Community bathrooms. 2026-27 rate: Standard, $3,764 per semester."
+    }
+   ]
+  },
+  {
+   "dorm_id": "herbert-hall",
+   "dorm_name": "Herbert Hall",
+   "hall_url": "https://www.housing.msstate.edu/residence-halls/herbert-hall",
+   "housing_area": "Historic District",
+   "address": "170 Herbert St., Mississippi State, MS 39762",
+   "air_conditioning": true,
+   "building_type": "Classic residence hall (double and single rooms, community bathrooms)",
+   "population": 120,
+   "gender": "Co-ed",
+   "year_built": null,
+   "notes": "Classic-style hall in the Historic District (Central Campus); 3 floors, 120 freshmen and upperclassmen. Heating and air conditioning, community bathrooms and kitchen, laundry room and study rooms. MSU's lowest double rate (with Hull Hall).",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Standard double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 14,
+      "width_ft": 12.33,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 4.58,
+      "height_ft": 5.67
+     },
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7.13,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Wooden bed frame 85.5\" L x 38\" W x 36\" H; mattress 35\" x 80\" x 7\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 1.96,
+       "movable": true,
+       "notes": "Desk 42\" W x 23.5\" D x 30\" H, with a desk chair."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 3.29,
+       "width_ft": 1.67,
+       "movable": true,
+       "notes": "Dresser 39.5\" W x 20\" D x 45\" H."
+      },
+      {
+       "type": "closet",
+       "count": 1,
+       "length_ft": 3.0,
+       "width_ft": 1.96,
+       "movable": false,
+       "notes": "Built-in closet 36\" W x 23.5\" D x 72\" H (the package draws two closet units beside the door)."
+      },
+      {
+       "type": "refrigerator",
+       "count": 1,
+       "length_ft": 1.54,
+       "width_ft": 1.5,
+       "movable": true,
+       "notes": "Mini refrigerator 18.5\" W x 18\" D x 44\" H; microwave 22.5\" W x 14.5\" D x 11\" H."
+      },
+      {
+       "type": "sink",
+       "count": 1,
+       "length_ft": 1.67,
+       "width_ft": 1.33,
+       "movable": false,
+       "notes": "In-room sink 20\" W x 16\" D."
+      }
+     ],
+     "floor_plan_url": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Herbert.Room%20Package.pdf",
+     "data_source": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Herbert.Room%20Package.pdf",
+     "data_confidence": "high",
+     "notes": "Published: MSU's Herbert Room Package gives the room \"from wall to wall: 14 ft W x 12.33 ft L\" and draws two beds under the window wall, two desks, a sink and closets by the door. Community bathrooms. 2026-27 rate: Standard Double, $2,883 per semester."
+    },
+    {
+     "room_type": "single",
+     "room_type_official": "Single occupancy",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": null,
+      "width_ft": null,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": null,
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 7.13,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Wooden bed frame 85.5\" L x 38\" W x 36\" H; mattress 35\" x 80\" x 7\" (Herbert Room Package)."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.5,
+       "width_ft": 1.96,
+       "movable": true,
+       "notes": "Desk 42\" W x 23.5\" D x 30\" H, with a desk chair (Herbert Room Package)."
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      }
+     ],
+     "floor_plan_url": null,
+     "data_source": "https://www.housing.msstate.edu/residence-halls/herbert-hall",
+     "data_confidence": "low",
+     "notes": "Herbert Hall lists a Single Occupancy room (2026-27 rate $3,347 per semester) and a single-room video tour, but MSU's only Herbert room drawing is the 14 ft x 12.33 ft double, and it doesn't say whether the single is that room or a smaller one. Its size is estimated from similar rooms and labelled \"Estimated based on similar rooms. Official size not published.\""
+    }
+   ]
+  },
+  {
+   "dorm_id": "hull-hall",
+   "dorm_name": "Hull Hall",
+   "hall_url": "https://www.housing.msstate.edu/residence-halls/hull-hall",
+   "housing_area": "Historic District",
+   "address": "85 Walker Rd., Mississippi State, MS 39762",
+   "air_conditioning": true,
+   "building_type": "Classic residence hall (double rooms with in-room sinks, community bathrooms)",
+   "population": 290,
+   "gender": "Co-ed",
+   "year_built": null,
+   "notes": "Classic-style hall in the Historic District (Central Campus) near Davis Wade Stadium, the Colvard Student Union and the Sanderson Center; 3 floors, 290 freshmen and upperclassmen. Front desk, a computer lab, community bathrooms and kitchen, heating and air conditioning and a laundry room. Student vehicles must be moved from the lots next to the hall for home football games.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Standard double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 17.5,
+      "width_ft": 12,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 4.75,
+      "height_ft": 5.83
+     },
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7.13,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Non-bunkable wooden bed frame 38\" W x 36\" H x 85.5\" L. MSU notes Hull's beds are not all the same: some adjust up to 32\" high, others sit 17.5\" off the floor."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 1.96,
+       "movable": true,
+       "notes": "Desk 42\" W x 23.5\" D x 30\" H, with a desk chair."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.5,
+       "width_ft": 1.67,
+       "movable": true,
+       "notes": "Five-drawer dresser 30\" W x 20\" D x 45\" H."
+      },
+      {
+       "type": "closet",
+       "count": 2,
+       "length_ft": 3.67,
+       "width_ft": 3.21,
+       "movable": false,
+       "notes": "Two built-in open closets 44\" W x 38.5\" D with a shelf at 75.5\"; no doors (a curtain rod can be added)."
+      },
+      {
+       "type": "refrigerator",
+       "count": 1,
+       "length_ft": 1.54,
+       "width_ft": 1.58,
+       "movable": true,
+       "notes": "Mini refrigerator 18.5\" W x 19\" D x 32.5\" H; microwave 18\" W x 23.5\" D x 9\" H."
+      },
+      {
+       "type": "sink",
+       "count": 1,
+       "length_ft": 1.42,
+       "width_ft": 3.21,
+       "movable": false,
+       "notes": "Built-in sink 17\" W x 38.5\" D with a mirror above."
+      }
+     ],
+     "floor_plan_url": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/HullRoomPackage1_0.pdf",
+     "data_source": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/HullRoomPackage1_0.pdf",
+     "data_confidence": "high",
+     "notes": "Published: MSU's Hull Room Package gives the room \"from wall to wall: 12 ft W x 17.5 ft L\" and draws two beds, two desks, a sink and two doorless built-in closets either side of the door (the sink and closets are built in and can't be moved). Community bathrooms. 2026-27 rate: Standard Double, $2,883 per semester."
+    }
+   ]
+  },
+  {
+   "dorm_id": "hurst-hall",
+   "dorm_name": "Hurst Hall",
+   "hall_url": "https://www.housing.msstate.edu/residence-halls/hurst-hall",
+   "housing_area": "Zacharias Village",
+   "address": "95 Hurst Lane, Mississippi State, MS 39762",
+   "air_conditioning": true,
+   "building_type": "Contemporary residence hall (standard and deluxe doubles with private bathrooms)",
+   "population": 250,
+   "gender": "Female",
+   "year_built": null,
+   "notes": "Contemporary-style women's hall in Zacharias Village (North Campus); 3 floors, 250 freshmen and upperclassmen. Same room plans as Griffis and Nunnelee. Front desk, an elevator, individual temperature control, a community kitchen and a laundry room.",
+   "rooms": [
+    {
+     "room_type": "double_private_bath",
+     "room_type_official": "Standard double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 22,
+      "width_ft": 13,
+      "ceiling_height_ft": 8.9
+     },
+     "dims_whole_unit": true,
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 3.23,
+      "height_ft": 5.04
+     },
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7.13,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Bunkable wooden bed frame 85.5\" L x 38\" W with a metal frame inside it; the metal frame sets the bed height on pegs (22-36\" high). Mattress 35\" x 80\" x 7\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 42\" W x 24\" D x 30\" H with built-in drawers and two shelves above."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Three-drawer dresser 30\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "wardrobe",
+       "count": 1,
+       "length_ft": 3.83,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Wardrobe 46\" W x 24\" D x 78\" H with a drawer at the bottom."
+      },
+      {
+       "type": "closet",
+       "count": 1,
+       "length_ft": 5.29,
+       "width_ft": 2.75,
+       "movable": false,
+       "notes": "Built-in closet 63.5\" W x 33\" D x 66\" H."
+      },
+      {
+       "type": "refrigerator",
+       "count": 1,
+       "length_ft": 2.29,
+       "width_ft": 1.83,
+       "movable": true,
+       "notes": "Refrigerator 27.5\" W x 22\" D x 59\" H; microwave 21.5\" W x 14.5\" D x 11\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Griffis%2C%20Hurst%2C%20Nunnelee%20Standard%20Double%20Package1_2.pdf",
+     "data_source": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Griffis%20%2B%20Hurst%20%2B%20Nunnelee%20%28formerly%20North%29%20Standard%20Double_1_2.pdf",
+     "data_confidence": "high",
+     "notes": "Published: MSU's Griffis/Hurst/Nunnelee (formerly North) Standard Double Room Dimensions sheet gives the room as 22 ft L x 13 ft W, ceiling 8.9 ft (MSU notes the measurements are approximate). The Standard Double Room Package draws the room's own bathroom (shower 32.5\" x 32.5\", toilet and a 47\"-wide sink counter), the built-in closet and a 3.11 ft entry hallway inside that 22 ft length, so the open bedroom floor is shorter. 2026-27 rate: Standard Double, $4,393 per semester."
+    },
+    {
+     "room_type": "double_private_bath",
+     "room_type_official": "Deluxe double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 27.5,
+      "width_ft": 13,
+      "ceiling_height_ft": 8.9
+     },
+     "dims_whole_unit": true,
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 3.23,
+      "height_ft": 5.04
+     },
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7.13,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Bunkable wooden bed frame 85.5\" L x 38\" W with a metal frame inside it; the metal frame sets the bed height on pegs (22-36\" high). Mattress 35\" x 80\" x 7\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 42\" W x 24\" D x 30\" H with built-in drawers and two shelves above."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Three-drawer dresser 30\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "wardrobe",
+       "count": 1,
+       "length_ft": 3.83,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Wardrobe 46\" W x 24\" D x 78\" H with a drawer at the bottom."
+      },
+      {
+       "type": "closet",
+       "count": 1,
+       "length_ft": 5.29,
+       "width_ft": 2.75,
+       "movable": false,
+       "notes": "Built-in closet 63.5\" W x 33\" D x 66\" H."
+      },
+      {
+       "type": "refrigerator",
+       "count": 1,
+       "length_ft": 2.29,
+       "width_ft": 1.83,
+       "movable": true,
+       "notes": "Refrigerator 27.5\" W x 22\" D x 59\" H; microwave 21.5\" W x 14.5\" D x 11\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Griffis%2C%20Hurst%2C%20Nunnelee%2C%20Ruby%20Deluxe%20Double%20Room%20Package1_4.pdf",
+     "data_source": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Griffis%20%2B%20Hurst%20%2B%20Nunnelee%20%28formerly%20North%29%20%2B%20Ruby%20Double%20Deluxe_2_5.pdf",
+     "data_confidence": "high",
+     "notes": "Published: MSU's Griffis/Hurst/Nunnelee (formerly North)/Ruby Double Deluxe Room Dimensions sheet gives the room as 13 ft W x 27.5 ft L, ceiling 8.9 ft (MSU notes the measurements are approximate). The Deluxe Double Room Package draws the room's own bathroom (shower 32.5\" x 32.5\", toilet and a 47\"-wide sink counter), the built-in closet and a 47\" entry hallway inside that 27.5 ft length, so the open bedroom floor is shorter. 2026-27 rate: Deluxe Double, $4,887 per semester."
+    }
+   ]
+  },
+  {
+   "dorm_id": "magnolia-hall",
+   "dorm_name": "Magnolia Hall",
+   "hall_url": "https://www.housing.msstate.edu/residence-halls/magnolia-hall",
+   "housing_area": "South Point",
+   "address": "377 Morgan Avenue, Mississippi State, MS 39762",
+   "air_conditioning": true,
+   "building_type": "Contemporary residence hall (deluxe doubles with private bathrooms)",
+   "population": 382,
+   "gender": "Co-ed",
+   "year_built": null,
+   "notes": "Contemporary-style hall in South Point (South Campus); 4 floors, 382 freshmen and upperclassmen. Same room plan as Moseley and Oak. Private bathrooms, individual temperature control, study rooms, front desk, an elevator, a community kitchen and laundry room.",
+   "rooms": [
+    {
+     "room_type": "double_private_bath",
+     "room_type_official": "Deluxe double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 24.9,
+      "width_ft": 14.2,
+      "ceiling_height_ft": 10.3
+     },
+     "dims_whole_unit": true,
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 3.88,
+      "height_ft": 7.88
+     },
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7.13,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Bunkable wooden bed frame 85.5\" L x 38\" W with a metal frame inside it; the metal frame sets the bed height on pegs (22-32\" high). Mattress 36\" x 80\" x 7\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 42\" W x 24\" D x 30\" H with built-in drawers and two shelves above."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Three-drawer dresser 30\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "length_ft": 5.08,
+       "width_ft": 2.25,
+       "movable": false,
+       "notes": "Two built-in wardrobes with doors, 61\" W x 27\" D x 68\" H; a full-length mirror between them."
+      },
+      {
+       "type": "refrigerator",
+       "count": 1,
+       "length_ft": 2.04,
+       "width_ft": 1.83,
+       "movable": true,
+       "notes": "Refrigerator 24.5\" W x 22\" D x 59\" H; microwave 21.5\" W x 14.5\" D x 11\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Magnolia.Moseley.Oak%20Floorplan%20JPEG_3_0.jpg",
+     "data_source": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Magnolia%20%2B%20Moseley%20%2B%20Oak%20Dimensions%20updated_1_0.pdf",
+     "data_confidence": "high",
+     "notes": "Published: MSU's Moseley/Magnolia/Oak Room Dimensions sheet gives the room as 14.2 ft W x 24.9 ft L, ceiling 10.3 ft (MSU notes the measurements are approximate). The Magnolia, Oak and Moseley Room Package draws the room's own bathroom (toilet room 30\" x 68\", a 62\"-wide counter with sink and a 32.5\" x 32.5\" shower) and the closets inside that 24.9 ft length, so the open bedroom floor is shorter. 2026-27 rate: Deluxe Double, $4,887 per semester."
+    }
+   ]
+  },
+  {
+   "dorm_id": "mckee-hall",
+   "dorm_name": "McKee Hall",
+   "hall_url": "https://www.housing.msstate.edu/residence-halls/mckee-hall",
+   "housing_area": "Historic District",
+   "address": "450 Lee Blvd., Mississippi State, MS 39762",
+   "air_conditioning": true,
+   "building_type": "Classic residence hall (double rooms with in-room sinks, community bathrooms)",
+   "population": 256,
+   "gender": "Male",
+   "year_built": null,
+   "notes": "Classic-style men's hall in the Historic District (Central Campus); 4 floors, 256 freshmen and upperclassmen. Same room plan as Sessums Hall. Front desk, community bathrooms and kitchen, laundry room and parcel lockers.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Standard double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 17,
+      "width_ft": 11.5,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 3.92,
+      "height_ft": 4.77
+     },
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 7.13,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "One bed on a wooden frame (38\" W x 36\" H x 85.5\" L) with a metal frame inside that adjusts 22-36\" high; mattress 35\" x 80\" x 7\". MSU says both beds are bunkable."
+      },
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 7.06,
+       "width_ft": 3.21,
+       "movable": true,
+       "notes": "One captain's bed with six built-in wooden drawers underneath, 38.5\" W x 20\" H x 84.75\" L; mattress 35\" x 80\" x 7\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.46,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 41.5\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "length_ft": 3.33,
+       "width_ft": 1.88,
+       "movable": false,
+       "notes": "Two built-in wardrobes with sliding doors, 40\" W x 22.5\" D x 52\" H, with two drawers inside and a cabinet above; 52\" between them in front of the window."
+      },
+      {
+       "type": "refrigerator",
+       "count": 1,
+       "length_ft": 2.04,
+       "width_ft": 1.83,
+       "movable": true,
+       "notes": "Refrigerator 24.5\" W x 22\" D x 60\" H; microwave 18\" W x 12\" D x 10\" H."
+      },
+      {
+       "type": "sink",
+       "count": 1,
+       "length_ft": 2.63,
+       "width_ft": 2.0,
+       "movable": false,
+       "notes": "In-room sink 31.5\" W x 24\" D with a mirror and two towel racks."
+      }
+     ],
+     "floor_plan_url": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/McKee%20and%20Sessums%20Room%20Package1_1.pdf",
+     "data_source": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/McKee%20and%20Sessums%20Room%20Package1_1.pdf",
+     "data_confidence": "high",
+     "notes": "Published: MSU's McKee & Sessums Room Package gives the room as 11.5 ft W x 17 ft L and draws two beds, two desks, two built-in wardrobes under the window and a sink by the door. Window AC/heat unit 42\" W x 10\" D. Community bathrooms. 2026-27 rate: Standard Double, $3,402 per semester."
+    }
+   ]
+  },
+  {
+   "dorm_id": "moseley-hall",
+   "dorm_name": "Moseley Hall",
+   "hall_url": "https://www.housing.msstate.edu/residence-halls/moseley-hall",
+   "housing_area": "South Point",
+   "address": "55 Magruder Street, Mississippi State, MS 39762",
+   "air_conditioning": true,
+   "building_type": "Contemporary residence hall (deluxe doubles with private bathrooms)",
+   "population": 350,
+   "gender": "Co-ed",
+   "year_built": null,
+   "notes": "Contemporary-style hall in South Point (South Campus); 4 floors, 350 freshmen and upperclassmen. Same room plan as Magnolia and Oak. Private bathrooms, individual temperature control, a community kitchen, laundry room, study rooms, a fitness area and parcel lockers.",
+   "rooms": [
+    {
+     "room_type": "double_private_bath",
+     "room_type_official": "Deluxe double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 24.9,
+      "width_ft": 14.2,
+      "ceiling_height_ft": 10.3
+     },
+     "dims_whole_unit": true,
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 3.88,
+      "height_ft": 7.88
+     },
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7.13,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Bunkable wooden bed frame 85.5\" L x 38\" W with a metal frame inside it; the metal frame sets the bed height on pegs (22-32\" high). Mattress 36\" x 80\" x 7\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 42\" W x 24\" D x 30\" H with built-in drawers and two shelves above."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Three-drawer dresser 30\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "length_ft": 5.08,
+       "width_ft": 2.25,
+       "movable": false,
+       "notes": "Two built-in wardrobes with doors, 61\" W x 27\" D x 68\" H; a full-length mirror between them."
+      },
+      {
+       "type": "refrigerator",
+       "count": 1,
+       "length_ft": 2.04,
+       "width_ft": 1.83,
+       "movable": true,
+       "notes": "Refrigerator 24.5\" W x 22\" D x 59\" H; microwave 21.5\" W x 14.5\" D x 11\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Magnolia.Moseley.Oak%20Floorplan%20JPEG_3_0.jpg",
+     "data_source": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Magnolia%20%2B%20Moseley%20%2B%20Oak%20Dimensions%20updated_1_0.pdf",
+     "data_confidence": "high",
+     "notes": "Published: MSU's Moseley/Magnolia/Oak Room Dimensions sheet gives the room as 14.2 ft W x 24.9 ft L, ceiling 10.3 ft (MSU notes the measurements are approximate). The Magnolia, Oak and Moseley Room Package draws the room's own bathroom (toilet room 30\" x 68\", a 62\"-wide counter with sink and a 32.5\" x 32.5\" shower) and the closets inside that 24.9 ft length, so the open bedroom floor is shorter. 2026-27 rate: Deluxe Double, $4,887 per semester."
+    }
+   ]
+  },
+  {
+   "dorm_id": "nunnelee-hall",
+   "dorm_name": "Nunnelee Hall",
+   "hall_url": "https://www.housing.msstate.edu/residence-halls/nunnelee-hall",
+   "housing_area": "Zacharias Village",
+   "address": "215 Hurst Lane, Mississippi State, MS 39762",
+   "air_conditioning": true,
+   "building_type": "Contemporary residence hall (standard and deluxe doubles with private bathrooms)",
+   "population": 250,
+   "gender": "Co-ed",
+   "year_built": null,
+   "notes": "Contemporary-style hall in Zacharias Village (North Campus), formerly North Hall; 3 floors, 250 freshmen and upperclassmen. Shackouls Honors College students can choose Griffis or Nunnelee, and honors students may room here with non-honors roommates. Same room plans as Griffis and Hurst. Individual temperature control, a community kitchen and laundry room. MSU's summer housing (Maymester and both summer terms) is in Nunnelee.",
+   "rooms": [
+    {
+     "room_type": "double_private_bath",
+     "room_type_official": "Standard double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 22,
+      "width_ft": 13,
+      "ceiling_height_ft": 8.9
+     },
+     "dims_whole_unit": true,
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 3.23,
+      "height_ft": 5.04
+     },
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7.13,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Bunkable wooden bed frame 85.5\" L x 38\" W with a metal frame inside it; the metal frame sets the bed height on pegs (22-36\" high). Mattress 35\" x 80\" x 7\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 42\" W x 24\" D x 30\" H with built-in drawers and two shelves above."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Three-drawer dresser 30\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "wardrobe",
+       "count": 1,
+       "length_ft": 3.83,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Wardrobe 46\" W x 24\" D x 78\" H with a drawer at the bottom."
+      },
+      {
+       "type": "closet",
+       "count": 1,
+       "length_ft": 5.29,
+       "width_ft": 2.75,
+       "movable": false,
+       "notes": "Built-in closet 63.5\" W x 33\" D x 66\" H."
+      },
+      {
+       "type": "refrigerator",
+       "count": 1,
+       "length_ft": 2.29,
+       "width_ft": 1.83,
+       "movable": true,
+       "notes": "Refrigerator 27.5\" W x 22\" D x 59\" H; microwave 21.5\" W x 14.5\" D x 11\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Griffis%2C%20Hurst%2C%20Nunnelee%20Standard%20Double%20Package1_2.pdf",
+     "data_source": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Griffis%20%2B%20Hurst%20%2B%20Nunnelee%20%28formerly%20North%29%20Standard%20Double_1_2.pdf",
+     "data_confidence": "high",
+     "notes": "Published: MSU's Griffis/Hurst/Nunnelee (formerly North) Standard Double Room Dimensions sheet gives the room as 22 ft L x 13 ft W, ceiling 8.9 ft (MSU notes the measurements are approximate). The Standard Double Room Package draws the room's own bathroom (shower 32.5\" x 32.5\", toilet and a 47\"-wide sink counter), the built-in closet and a 3.11 ft entry hallway inside that 22 ft length, so the open bedroom floor is shorter. 2026-27 rate: Standard Double, $4,393 per semester."
+    },
+    {
+     "room_type": "double_private_bath",
+     "room_type_official": "Deluxe double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 27.5,
+      "width_ft": 13,
+      "ceiling_height_ft": 8.9
+     },
+     "dims_whole_unit": true,
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 3.23,
+      "height_ft": 5.04
+     },
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7.13,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Bunkable wooden bed frame 85.5\" L x 38\" W with a metal frame inside it; the metal frame sets the bed height on pegs (22-36\" high). Mattress 35\" x 80\" x 7\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 42\" W x 24\" D x 30\" H with built-in drawers and two shelves above."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Three-drawer dresser 30\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "wardrobe",
+       "count": 1,
+       "length_ft": 3.83,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Wardrobe 46\" W x 24\" D x 78\" H with a drawer at the bottom."
+      },
+      {
+       "type": "closet",
+       "count": 1,
+       "length_ft": 5.29,
+       "width_ft": 2.75,
+       "movable": false,
+       "notes": "Built-in closet 63.5\" W x 33\" D x 66\" H."
+      },
+      {
+       "type": "refrigerator",
+       "count": 1,
+       "length_ft": 2.29,
+       "width_ft": 1.83,
+       "movable": true,
+       "notes": "Refrigerator 27.5\" W x 22\" D x 59\" H; microwave 21.5\" W x 14.5\" D x 11\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Griffis%2C%20Hurst%2C%20Nunnelee%2C%20Ruby%20Deluxe%20Double%20Room%20Package1_4.pdf",
+     "data_source": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Griffis%20%2B%20Hurst%20%2B%20Nunnelee%20%28formerly%20North%29%20%2B%20Ruby%20Double%20Deluxe_2_5.pdf",
+     "data_confidence": "high",
+     "notes": "Published: MSU's Griffis/Hurst/Nunnelee (formerly North)/Ruby Double Deluxe Room Dimensions sheet gives the room as 13 ft W x 27.5 ft L, ceiling 8.9 ft (MSU notes the measurements are approximate). The Deluxe Double Room Package draws the room's own bathroom (shower 32.5\" x 32.5\", toilet and a 47\"-wide sink counter), the built-in closet and a 47\" entry hallway inside that 27.5 ft length, so the open bedroom floor is shorter. 2026-27 rate: Deluxe Double, $4,887 per semester."
+    }
+   ]
+  },
+  {
+   "dorm_id": "oak-hall",
+   "dorm_name": "Oak Hall",
+   "hall_url": "https://www.housing.msstate.edu/residence-halls/oak-hall",
+   "housing_area": "South Point",
+   "address": "171 Magruder Street, Mississippi State, MS 39762",
+   "air_conditioning": true,
+   "building_type": "Contemporary residence hall (deluxe doubles with private bathrooms)",
+   "population": 382,
+   "gender": "Co-ed",
+   "year_built": null,
+   "notes": "Contemporary-style hall in South Point (South Campus); 4 floors, 382 freshmen and upperclassmen. Same room plan as Magnolia and Moseley. Private bathrooms, individual temperature control, classrooms, study rooms, an elevator, a community kitchen, laundry room and parcel lockers.",
+   "rooms": [
+    {
+     "room_type": "double_private_bath",
+     "room_type_official": "Deluxe double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 24.9,
+      "width_ft": 14.2,
+      "ceiling_height_ft": 10.3
+     },
+     "dims_whole_unit": true,
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 3.88,
+      "height_ft": 7.88
+     },
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7.13,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Bunkable wooden bed frame 85.5\" L x 38\" W with a metal frame inside it; the metal frame sets the bed height on pegs (22-32\" high). Mattress 36\" x 80\" x 7\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 42\" W x 24\" D x 30\" H with built-in drawers and two shelves above."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Three-drawer dresser 30\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "length_ft": 5.08,
+       "width_ft": 2.25,
+       "movable": false,
+       "notes": "Two built-in wardrobes with doors, 61\" W x 27\" D x 68\" H; a full-length mirror between them."
+      },
+      {
+       "type": "refrigerator",
+       "count": 1,
+       "length_ft": 2.04,
+       "width_ft": 1.83,
+       "movable": true,
+       "notes": "Refrigerator 24.5\" W x 22\" D x 59\" H; microwave 21.5\" W x 14.5\" D x 11\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Magnolia.Moseley.Oak%20Floorplan%20JPEG_3_0.jpg",
+     "data_source": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Magnolia%20%2B%20Moseley%20%2B%20Oak%20Dimensions%20updated_1_0.pdf",
+     "data_confidence": "high",
+     "notes": "Published: MSU's Moseley/Magnolia/Oak Room Dimensions sheet gives the room as 14.2 ft W x 24.9 ft L, ceiling 10.3 ft (MSU notes the measurements are approximate). The Magnolia, Oak and Moseley Room Package draws the room's own bathroom (toilet room 30\" x 68\", a 62\"-wide counter with sink and a 32.5\" x 32.5\" shower) and the closets inside that 24.9 ft length, so the open bedroom floor is shorter. 2026-27 rate: Deluxe Double, $4,887 per semester."
+    }
+   ]
+  },
+  {
+   "dorm_id": "ruby-hall",
+   "dorm_name": "Ruby Hall",
+   "hall_url": "https://www.housing.msstate.edu/residence-halls/ruby-hall",
+   "housing_area": "Zacharias Village",
+   "address": "75 Hurst Lane, Mississippi State, MS 39762",
+   "air_conditioning": true,
+   "building_type": "Contemporary residence hall (singles and deluxe doubles with private bathrooms)",
+   "population": 400,
+   "gender": "Co-ed",
+   "year_built": null,
+   "notes": "Contemporary-style hall in Zacharias Village (North Campus), next to the Sanderson Center and downhill from the Colvard Student Union; 3 floors, 400 freshmen and upperclassmen. Its deluxe double is the Griffis/Hurst/Nunnelee plan. Private bathrooms, individual temperature control, a computer lab, a community kitchen and laundry room.",
+   "rooms": [
+    {
+     "room_type": "single_private_bath",
+     "room_type_official": "Single occupancy",
+     "occupants": 1,
+     "dimensions": {
+      "length_ft": 20.9,
+      "width_ft": 12,
+      "ceiling_height_ft": 8.9
+     },
+     "dims_whole_unit": true,
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 3.23,
+      "height_ft": 5.04
+     },
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 7.13,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Bunkable wooden bed frame 85.5\" L x 38\" W with a metal frame inside it; the metal frame sets the bed height on pegs (22-36\" high). Mattress 35\" x 80\" x 7\"."
+      },
+      {
+       "type": "desk",
+       "count": 1,
+       "length_ft": 3.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 42\" W x 24\" D x 30\" H with built-in drawers and two shelves above."
+      },
+      {
+       "type": "desk_chair",
+       "count": 1,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 1,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Dresser 30\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "wardrobe",
+       "count": 1,
+       "length_ft": 3.83,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Wardrobe 46\" W x 24\" D x 78\" H."
+      },
+      {
+       "type": "closet",
+       "count": 1,
+       "length_ft": 4.33,
+       "width_ft": 2.75,
+       "movable": false,
+       "notes": "Built-in closet 52\" W x 33\" D."
+      },
+      {
+       "type": "refrigerator",
+       "count": 1,
+       "length_ft": 2.04,
+       "width_ft": 1.83,
+       "movable": true,
+       "notes": "Refrigerator 24.5\" W x 22\" D x 59\" H; microwave 21.5\" W x 14.5\" D x 11\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Ruby%20Single%20Room%20Package_0_0.pdf",
+     "data_source": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Ruby%20Single%20Dimensions_1_0.pdf",
+     "data_confidence": "high",
+     "notes": "Published: MSU's Ruby Single Occupancy Room Dimensions sheet gives the room as 12 ft W x 20.9 ft L, ceiling 8.9 ft (MSU notes the measurements are approximate). The room has its own bathroom (toilet room 48\" x 38\", a 34\" x 30.5\" shower with a frosted-glass door and a sink), which the Ruby Single Occupancy Room package draws inside that length, so the open bedroom floor is shorter. 2026-27 rate: Single Occupancy, $5,319 per semester."
+    },
+    {
+     "room_type": "double_private_bath",
+     "room_type_official": "Deluxe double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 27.5,
+      "width_ft": 13,
+      "ceiling_height_ft": 8.9
+     },
+     "dims_whole_unit": true,
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 3.23,
+      "height_ft": 5.04
+     },
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 2,
+       "length_ft": 7.13,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "Bunkable wooden bed frame 85.5\" L x 38\" W with a metal frame inside it; the metal frame sets the bed height on pegs (22-36\" high). Mattress 35\" x 80\" x 7\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 42\" W x 24\" D x 30\" H with built-in drawers and two shelves above."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "dresser",
+       "count": 2,
+       "length_ft": 2.5,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Three-drawer dresser 30\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "wardrobe",
+       "count": 1,
+       "length_ft": 3.83,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Wardrobe 46\" W x 24\" D x 78\" H with a drawer at the bottom."
+      },
+      {
+       "type": "closet",
+       "count": 1,
+       "length_ft": 5.29,
+       "width_ft": 2.75,
+       "movable": false,
+       "notes": "Built-in closet 63.5\" W x 33\" D x 66\" H."
+      },
+      {
+       "type": "refrigerator",
+       "count": 1,
+       "length_ft": 2.29,
+       "width_ft": 1.83,
+       "movable": true,
+       "notes": "Refrigerator 27.5\" W x 22\" D x 59\" H; microwave 21.5\" W x 14.5\" D x 11\" H."
+      }
+     ],
+     "floor_plan_url": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Griffis%2C%20Hurst%2C%20Nunnelee%2C%20Ruby%20Deluxe%20Double%20Room%20Package1_4.pdf",
+     "data_source": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Griffis%20%2B%20Hurst%20%2B%20Nunnelee%20%28formerly%20North%29%20%2B%20Ruby%20Double%20Deluxe_2_5.pdf",
+     "data_confidence": "high",
+     "notes": "Published: MSU's Griffis/Hurst/Nunnelee (formerly North)/Ruby Double Deluxe Room Dimensions sheet gives the room as 13 ft W x 27.5 ft L, ceiling 8.9 ft (MSU notes the measurements are approximate). The Deluxe Double Room Package draws the room's own bathroom (shower 32.5\" x 32.5\", toilet and a 47\"-wide sink counter), the built-in closet and a 47\" entry hallway inside that 27.5 ft length, so the open bedroom floor is shorter. 2026-27 rate: Deluxe Double, $4,887 per semester."
+    }
+   ]
+  },
+  {
+   "dorm_id": "sessums-hall",
+   "dorm_name": "Sessums Hall",
+   "hall_url": "https://www.housing.msstate.edu/residence-halls/sessums-hall",
+   "housing_area": "Historic District",
+   "address": "459 Lee Blvd., Mississippi State, MS 39762",
+   "air_conditioning": true,
+   "building_type": "Classic residence hall (double rooms with in-room sinks, community bathrooms)",
+   "population": 254,
+   "gender": "Female",
+   "year_built": null,
+   "notes": "Classic-style women's hall in the Historic District (Central Campus); 4 floors, 254 freshmen and upperclassmen. Same room plan as McKee Hall. Individual temperature control, front desk, study rooms, a community kitchen, laundry room and parcel lockers.",
+   "rooms": [
+    {
+     "room_type": "double",
+     "room_type_official": "Standard double",
+     "occupants": 2,
+     "dimensions": {
+      "length_ft": 17,
+      "width_ft": 11.5,
+      "ceiling_height_ft": null
+     },
+     "floor_area_sqft": null,
+     "bed_size": "twin_xl",
+     "door": null,
+     "window": {
+      "wall": null,
+      "position_from_left_ft": null,
+      "width_ft": 3.92,
+      "height_ft": 4.77
+     },
+     "closet": null,
+     "built_in_furniture": [
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 7.13,
+       "width_ft": 3.17,
+       "movable": true,
+       "notes": "One bed on a wooden frame (38\" W x 36\" H x 85.5\" L) with a metal frame inside that adjusts 22-36\" high; mattress 35\" x 80\" x 7\". MSU says both beds are bunkable."
+      },
+      {
+       "type": "bed_frame",
+       "count": 1,
+       "length_ft": 7.06,
+       "width_ft": 3.21,
+       "movable": true,
+       "notes": "One captain's bed with six built-in wooden drawers underneath, 38.5\" W x 20\" H x 84.75\" L; mattress 35\" x 80\" x 7\"."
+      },
+      {
+       "type": "desk",
+       "count": 2,
+       "length_ft": 3.46,
+       "width_ft": 2.0,
+       "movable": true,
+       "notes": "Desk 41.5\" W x 24\" D x 30\" H."
+      },
+      {
+       "type": "desk_chair",
+       "count": 2,
+       "movable": true
+      },
+      {
+       "type": "wardrobe",
+       "count": 2,
+       "length_ft": 3.33,
+       "width_ft": 1.88,
+       "movable": false,
+       "notes": "Two built-in wardrobes with sliding doors, 40\" W x 22.5\" D x 52\" H, with two drawers inside and a cabinet above; 52\" between them in front of the window."
+      },
+      {
+       "type": "refrigerator",
+       "count": 1,
+       "length_ft": 2.04,
+       "width_ft": 1.83,
+       "movable": true,
+       "notes": "Refrigerator 24.5\" W x 22\" D x 60\" H; microwave 18\" W x 12\" D x 10\" H."
+      },
+      {
+       "type": "sink",
+       "count": 1,
+       "length_ft": 2.63,
+       "width_ft": 2.0,
+       "movable": false,
+       "notes": "In-room sink 31.5\" W x 24\" D with a mirror and two towel racks."
+      }
+     ],
+     "floor_plan_url": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/McKee%20and%20Sessums%20Room%20Package1_1.pdf",
+     "data_source": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/McKee%20and%20Sessums%20Room%20Package1_1.pdf",
+     "data_confidence": "high",
+     "notes": "Published: MSU's McKee & Sessums Room Package gives the room as 11.5 ft W x 17 ft L and draws two beds, two desks, two built-in wardrobes under the window and a sink by the door. Window AC/heat unit 42\" W x 10\" D. Community bathrooms. 2026-27 rate: Standard Double, $3,402 per semester."
+    }
+   ]
+  }
+ ]
+}

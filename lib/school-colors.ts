@@ -45,6 +45,7 @@ export const SCHOOL_COLORS: Record<string, [string, string]> = {
   marquette: ["#003366", "#FFCC00"],
   "miami-ohio": ["#C3142D", "#FFFFFF"],
   "michigan-tech": ["#000000", "#FFCD00"],
+  "mississippi-state": ["#5D1725", "#FFFFFF"],
   mit: ["#A31F34", "#8A8B8C"],
   molloy: ["#960423", "#FFFFFF"],
   msu: ["#18453B", "#FFFFFF"],

@@ -912,6 +912,38 @@
     }
    ]
   },
+  "mississippi-state": {
+   "loft": "some",
+   "bunk": "some",
+   "how": "Most halls' wooden bed frames are bunkable and hold a metal frame that sets the bed height on pegs (22-36 in; 22-32 in in some halls). Residents may bunk their beds or bring their own loft if Maintenance and Facilities inspects and approves it after check-in: no room furniture may be removed, nothing may be bolted to the walls, and there must be at least 18 in between the bed and the ceiling.",
+   "own_loft_kits": "yes",
+   "risers": "no",
+   "riser_max_in": null,
+   "bed_height_in": {
+    "min": 22,
+    "max": 36
+   },
+   "deadline": null,
+   "notes": "Hull Hall's bed frames are not bunkable. Azalea Hall's Full XL beds have fixed frames: lofts are not allowed there, but its welcome guide lets residents use bed risers. In the other halls, cinder blocks or any device other than an approved loft used to raise a bed are prohibited, so risers are not allowed. Loft schematics can be tentatively approved by email to Housing before move-in.",
+   "sources": [
+    {
+     "url": "https://www.housing.msstate.edu/resources/policies-procedures",
+     "title": "Policies & Procedures | Housing and Residence Life"
+    },
+    {
+     "url": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/Griffis%20%2B%20Hurst%20%2B%20Nunnelee%20%28formerly%20North%29%20Standard%20Double_1_2.pdf",
+     "title": "Griffis/Hurst/Nunnelee (formerly North) Standard Double Room Dimensions (MSU Housing and Residence Life PDF)"
+    },
+    {
+     "url": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2022-10/HullRoomPackage1_0.pdf",
+     "title": "Hull | Room Package (MSU Housing and Residence Life PDF)"
+    },
+    {
+     "url": "https://www.housing.msstate.edu/sites/www.housing.msstate.edu/files/2025-08/Azalea%20Hall%20Welcome%20Guide_0.pdf",
+     "title": "Azalea Hall Welcome Guide (MSU Housing and Residence Life PDF, August 2025)"
+    }
+   ]
+  },
   "mit": {
    "loft": "some",
    "bunk": "some",
