@@ -1,12 +1,22 @@
-import { Children, isValidElement, type ComponentType, type ReactNode } from "react";
-import { H2, slugify } from "./Prose";
+import { Children, Fragment, isValidElement, type ComponentType, type ReactElement, type ReactNode } from "react";
+import { EndCTA, H2, slugify } from "./Prose";
 import PlanChecklist from "./PlanChecklist";
 
+export interface PostSection {
+  id?: string;
+  text: string;
+  heading: ReactElement;
+  body: ReactNode[];
+  /** holds the post's plan checklist, which is set across the page */
+  checklist?: boolean;
+}
+
 export interface PostOutline {
-  /** every linkable H2, in order: the post's contents list */
-  headings: { id: string; text: string }[];
-  /** the H2 that introduces the post's plan checklist, if it has one */
-  checklistId?: string;
+  /** everything before the first heading: it sits beside the contents list */
+  intro: ReactNode[];
+  sections: PostSection[];
+  /** the closing call to action, which the page sets after the article */
+  end?: ReactElement;
 }
 
 function text(node: ReactNode): string {
@@ -17,39 +27,26 @@ function text(node: ReactNode): string {
 }
 
 /**
- * Reads a post body's outline on the server, so the contents list ships in
- * the HTML. Post bodies are plain functions of the Prose primitives, so the
- * element tree can be walked without rendering it.
+ * A post body is a plain function returning a flat list of Prose pieces, so it can be read without rendering it. This
+ * groups that list by H2 for the page's heading-left, text-right layout; everything still ships in the HTML.
  */
 export function outlineOf(Body: ComponentType): PostOutline {
-  const out: PostOutline = { headings: [] };
-  let tree: ReactNode;
-  try {
-    tree = (Body as () => ReactNode)();
-  } catch {
-    return out;
+  const tree = (Body as () => ReactNode)();
+  const flat = isValidElement(tree) && tree.type === Fragment ? (tree.props as { children?: ReactNode }).children : tree;
+  const out: PostOutline = { intro: [], sections: [] };
+  for (const node of Children.toArray(flat)) {
+    const here = out.sections.at(-1);
+    if (!isValidElement(node)) {
+      (here?.body ?? out.intro).push(node);
+    } else if (node.type === H2) {
+      const { children, id } = node.props as { children?: ReactNode; id?: string };
+      out.sections.push({ id: id ?? (typeof children === "string" ? slugify(children) : undefined), text: text(children).trim(), heading: node, body: [] });
+    } else if (node.type === EndCTA) {
+      out.end = node;
+    } else {
+      if (here && node.type === PlanChecklist) here.checklist = true;
+      (here?.body ?? out.intro).push(node);
+    }
   }
-  let lastId: string | undefined;
-  const walk = (node: ReactNode) => {
-    Children.forEach(node, (child) => {
-      if (!isValidElement(child)) return;
-      const props = child.props as { children?: ReactNode; id?: string };
-      if (child.type === H2) {
-        const label = text(props.children).trim();
-        const id = props.id ?? (typeof props.children === "string" ? slugify(props.children) : undefined);
-        if (id && label) {
-          out.headings.push({ id, text: label });
-          lastId = id;
-        }
-        return;
-      }
-      if (child.type === PlanChecklist) {
-        out.checklistId ??= lastId;
-        return;
-      }
-      walk(props.children);
-    });
-  };
-  walk(tree);
   return out;
 }

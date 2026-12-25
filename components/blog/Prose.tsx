@@ -1,13 +1,13 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
 import PlanCta from "@/components/site/PlanCta";
-import { ArrowRight } from "@/components/ds/Icons";
+import { BlueClose } from "@/components/pages/Parts";
+import p from "@/components/pages/Pages.module.css";
 import css from "./Post.module.css";
 
 // Long-form primitives for blog posts. A post is almost pure content: import
-// these, write the words. The post page wraps the body in `.ds-prose`, which
-// carries the type; these add the few pieces it doesn't (lead, callout, the
-// closing call to action) and keep the deep-link ids on headings.
+// these, write the words. The post page groups them by H2 (outline.ts) and
+// sets each heading beside its text.
 
 export function slugify(s: string) {
   return s
@@ -23,11 +23,16 @@ export function Lead({ children }: { children: ReactNode }) {
 }
 
 /** Section heading. Auto-derives an id from plain-text children so sections are
- *  deep-linkable (and listed in the post's contents). */
-export function H2({ children, id }: { children: ReactNode; id?: string }) {
-  const anchor =
-    id ?? (typeof children === "string" ? slugify(children) : undefined);
-  return <h2 id={anchor}>{children}</h2>;
+ *  deep-linkable (and listed in the post's contents). `tail` is the end of the
+ *  heading, set in the second colour. */
+export function H2({ children, id, tail }: { children: ReactNode; id?: string; tail?: string }) {
+  const words = typeof children === "string" ? children : "";
+  const split = tail && words.endsWith(tail);
+  return (
+    <h2 id={id ?? (words ? slugify(words) : undefined)} data-headline="">
+      {split ? <>{words.slice(0, -tail.length)}<span>{tail}.</span></> : children}
+    </h2>
+  );
 }
 
 export function H3({ children }: { children: ReactNode }) {
@@ -38,12 +43,13 @@ export function P({ children }: { children: ReactNode }) {
   return <p>{children}</p>;
 }
 
-export function Ul({ children }: { children: ReactNode }) {
-  return <ul>{children}</ul>;
+/** `leads`: every item opens with a bold name, set in a column of its own. */
+export function Ul({ children, leads }: { children: ReactNode; leads?: boolean }) {
+  return <ul className={leads ? css.leads : css.bu}>{children}</ul>;
 }
 
 export function Ol({ children }: { children: ReactNode }) {
-  return <ol>{children}</ol>;
+  return <ol className={css.steps}>{children}</ol>;
 }
 
 export function Li({ children }: { children: ReactNode }) {
@@ -62,15 +68,33 @@ export function TextLink({
 }) {
   if (external) {
     return (
-      <a href={href} target="_blank" rel="noopener noreferrer">
+      <a href={href} className={p.lnk} target="_blank" rel="noopener noreferrer">
         {children}
       </a>
     );
   }
-  return <Link href={href}>{children}</Link>;
+  return <Link href={href} className={p.lnk}>{children}</Link>;
 }
 
-/** Index-card aside for tips and dormscape tie-ins. Children are paragraphs. */
+/** A table of figures: the first column names the row. On phones each row becomes a small card of labelled numbers. */
+export function Table({ caption, head, rows, foot }: { caption: string; head: string[]; rows: string[][]; foot?: string[] }) {
+  const row = ([name, ...cells]: string[]) => (
+    <tr key={name}>
+      <th scope="row">{name}</th>
+      {cells.map((c, i) => <td key={i} className={p.num} data-l={head[i + 1]}>{c}</td>)}
+    </tr>
+  );
+  return (
+    <table className={css.table}>
+      <caption className="ds-sr">{caption}</caption>
+      <thead><tr>{head.map((h) => <th key={h} scope="col">{h}</th>)}</tr></thead>
+      <tbody>{rows.map(row)}</tbody>
+      {foot && <tfoot>{row(foot)}</tfoot>}
+    </table>
+  );
+}
+
+/** Light blue card for tips and dormscape tie-ins. Children are paragraphs. */
 export function Callout({
   label,
   children,
@@ -79,44 +103,35 @@ export function Callout({
   children: ReactNode;
 }) {
   return (
-    <aside className={css.callout} data-labelled={label ? "" : undefined}>
-      {label ? <div className={css.calloutLabel}>{label}</div> : null}
-      <div className={css.calloutBody}>{children}</div>
+    <aside className={css.callout}>
+      {label && <b>{label}</b>}
+      {children}
     </aside>
   );
 }
 
-/** Closing call to action: an ink card under a strip of tape. */
+/** Closing call to action: the blue block the page sets after the article. A second sentence turns yellow. With a
+ *  `note`, a college search takes the button's place and the note goes under it. */
 export function EndCTA({
   children,
   href = "/plan",
   cta = "Plan my room for free",
+  note,
 }: {
-  children: ReactNode;
+  children: string;
   href?: string;
   cta?: string;
+  note?: ReactNode;
 }) {
+  const [, first, second] = children.trim().match(/^(.+?[.!?])\s+(.+)$/) ?? [, children.trim(), ""];
   return (
-    <div className={css.endCta}>
-      <div className={css.endCtaCopy}>
-        <p className={css.endCtaText}>{children}</p>
-        <PlanCta
-          href={href}
-          className="ds-btn ds-btn--yellow"
-          freeLabel={cta}
-          paidLabel={cta.replace(/\s*for free$/i, "")}
-          icon={<ArrowRight />}
-        />
-      </div>
-      <figure className={css.endCtaArt} aria-hidden="true">
-        <svg viewBox="0 0 96 100" focusable="false">
-          <rect x="1.5" y="1.5" width="93" height="93" fill="none" stroke="#fff" strokeWidth="3" />
-          <rect x="6" y="6" width="22" height="46" fill="#5B7CFF" />
-          <rect x="68" y="6" width="22" height="46" fill="#5B7CFF" />
-          <rect x="28" y="62" width="40" height="26" fill="#FFD83D" />
-        </svg>
-        <figcaption>To scale · furnished</figcaption>
-      </figure>
-    </div>
+    <BlueClose
+      id="yours"
+      tight
+      title={<>{first}{second && <> <span className={p.y}>{second}</span></>}</>}
+      action={note ? undefined : <PlanCta href={href} className="ds-btn ds-btn--ink" freeLabel={cta} paidLabel={cta.replace(/\s*for free$/i, "")} />}
+    >
+      {note}
+    </BlueClose>
   );
 }

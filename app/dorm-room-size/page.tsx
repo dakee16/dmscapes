@@ -7,8 +7,9 @@ import EmbedChart from "@/components/site/EmbedChart";
 import { dormSizeChart, embedSnippet } from "@/lib/embed";
 import { SCHOOLS } from "@/lib/schools";
 import { shortName } from "@/lib/school-names";
-import { dormSizeStats, MAX_SQFT_PER_PERSON, MIN_SCHOOL_ROOMS, type TypeStats } from "@/lib/dorm-sizes";
-import { fitRoom, furnitureSqFt, ft, type FittedRoom } from "@/lib/room-preview";
+import { MAX_SQFT_PER_PERSON, MIN_SCHOOL_ROOMS, type TypeStats } from "@/lib/dorm-sizes";
+import { ft } from "@/lib/room-preview";
+import { ROOM_NAME, SIZE_STATS, TYPICAL_DOUBLE, TYPICAL_ROOMS } from "@/lib/typical-room";
 import { pageMetadata, fitDescription, breadcrumbJsonLd, absoluteUrl, DATA_LICENSE, SITE_NAME, SITE_URL } from "@/lib/seo";
 import { faqPageJsonLd } from "@/lib/blog";
 import { shortDate } from "@/components/blog/topics";
@@ -23,32 +24,17 @@ import css from "@/components/dorm-size/Sizes.module.css";
 
 // Every number on this page comes from the published sizes in the school index
 // (lib/dorm-sizes); nothing is typed in by hand.
-const S = dormSizeStats(SCHOOLS);
+const S = SIZE_STATS;
 const [single, double, triple] = S.byType;
 
 const fmt = (n: number) => Math.round(n).toLocaleString("en-US");
-const NAME: Record<number, string> = { 1: "Single", 2: "Double", 3: "Triple" };
+const NAME = ROOM_NAME;
 const dims = (t: TypeStats) => `${ft(t.lengthFt)} × ${ft(t.widthFt)}\u00a0ft`;
 const twinXl = Math.round(S.twinXlShare * 100);
 
-// The typical room for each type, fitted with the planner's starting furniture.
-const typical = S.byType.map((t) => ({
-  t,
-  fit: fitRoom({
-    type: NAME[t.occupants].toLowerCase(),
-    label: NAME[t.occupants],
-    occupants: t.occupants,
-    length_ft: t.lengthFt,
-    width_ft: t.widthFt,
-    sqft: null,
-    bed_size: "twin_xl",
-    closet: null,
-  }) as FittedRoom,
-}));
+const typical = TYPICAL_ROOMS;
 // Open floor in the typical double once its built-in furniture is in.
-const doubleFit = typical[1].fit;
-const doubleArea = Math.round(doubleFit.lengthFt * doubleFit.widthFt);
-const doubleOpen = doubleArea - furnitureSqFt(doubleFit);
+const { fit: doubleFit, area: doubleArea, open: doubleOpen } = TYPICAL_DOUBLE;
 const [biggest, second, third] = S.doublesBySchool;
 const [smallest, nextSmallest] = [...S.doublesBySchool].reverse();
 const nameOf = (s: { schoolId: string; schoolName: string }) => shortName({ id: s.schoolId, name: s.schoolName });

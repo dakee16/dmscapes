@@ -18,9 +18,9 @@ export function PhotoEnd({ id, src, alt, children }: {
 }
 
 /** The blue block that closes a page: a heading, then the college search or whatever is passed as `action`. */
-export function BlueClose({ id, title, action, children }: { id: string; title: ReactNode; action?: ReactNode; children?: ReactNode }) {
+export function BlueClose({ id, title, action, tight, children }: { id: string; title: ReactNode; action?: ReactNode; tight?: boolean; children?: ReactNode }) {
   return (
-    <section className={`${css.close} ${css.dark}`} aria-labelledby={id}>
+    <section className={`${css.close} ${css.dark}`} data-tight={tight || undefined} aria-labelledby={id}>
       <div className={css.wrap}>
         <h2 className={`${css.h2} ${css.closeH}`} id={id} data-headline="">{title}</h2>
         {action ? <div className={css.closeBtn}>{action}</div> : (
