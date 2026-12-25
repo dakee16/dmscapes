@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import { useRouter } from "next/navigation";
 import CollegeSearch from "@/components/planner/CollegeSearch";
 import { searchSchools } from "@/lib/schools";
@@ -18,11 +18,14 @@ export default function SchoolSearch({
   button = "Plan my room free",
   placeholder = "Search your college",
   tone = "blue",
+  follow,
 }: {
   to?: "plan" | "college";
-  button?: string;
+  button?: ReactNode;
   placeholder?: string;
   tone?: "blue" | "ink";
+  /** See CollegeSearch. */
+  follow?: (school: SchoolSummary | null | undefined) => void;
 }) {
   const router = useRouter();
   const [picked, setPicked] = useState<SchoolSummary | null>(null);
@@ -61,6 +64,7 @@ export default function SchoolSearch({
           }}
           onNoMatches={() => router.push("/add-school")}
           placeholder={placeholder}
+          follow={follow}
         />
       </div>
       <button type="submit" className={`ds-btn ${tone === "ink" ? "ds-btn--ink-yellow" : "ds-btn--blue"}`}>

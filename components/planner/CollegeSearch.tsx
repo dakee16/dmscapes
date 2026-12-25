@@ -9,11 +9,15 @@ export default function CollegeSearch({
   onSelect,
   onNoMatches,
   placeholder = "Search your college…",
+  follow,
 }: {
   selectedName: string | null;
   onSelect: (school: SchoolSummary) => void;
   onNoMatches?: () => void;
   placeholder?: string;
+  /** For /colleges, whose pennant follows the search: told the highlighted school (null when nothing matches, undefined when nobody is searching).
+   *  The panel then waits for a letter, and shows five schools with their halls. */
+  follow?: (school: SchoolSummary | null | undefined) => void;
 }) {
   const [query, setQuery] = useState(selectedName ?? "");
   const [open, setOpen] = useState(false);
@@ -33,7 +37,11 @@ export default function CollegeSearch({
     return () => document.removeEventListener("mousedown", onDocClick);
   }, []);
 
-  const results = searchSchools(query).slice(0, 8);
+  const results = searchSchools(query).slice(0, follow ? 5 : 8);
+  const panel = open && (!follow || query.trim() !== "");
+
+  const highlighted = query.trim() ? results[activeIdx] ?? null : undefined;
+  useEffect(() => follow?.(highlighted), [highlighted]); // eslint-disable-line react-hooks/exhaustive-deps
 
   function choose(school: SchoolSummary) {
     onSelect(school);
@@ -80,10 +88,10 @@ export default function CollegeSearch({
           toolparamdescription="The college or university name, for example University of North Carolina at Chapel Hill"
           type="text"
           role="combobox"
-          aria-expanded={open}
+          aria-expanded={panel}
           aria-controls="college-results"
           aria-autocomplete="list"
-          aria-activedescendant={open && results[activeIdx] ? `college-option-${results[activeIdx].id}` : undefined}
+          aria-activedescendant={panel && results[activeIdx] ? `college-option-${results[activeIdx].id}` : undefined}
           autoComplete="off"
           placeholder={placeholder}
           value={query}
@@ -98,7 +106,7 @@ export default function CollegeSearch({
         />
       </div>
 
-      {open && (
+      {panel && (
         <ul
           id="college-results"
           role="listbox"
@@ -135,6 +143,7 @@ export default function CollegeSearch({
                   {school.city && (
                     <span className="shrink-0 text-xs text-ink-soft">
                       {school.city}, {school.state}
+                      {follow && ` · ${school.dorms.length} halls`}
                     </span>
                   )}
                 </button>
