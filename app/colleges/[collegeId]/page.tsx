@@ -1,3 +1,4 @@
+import { preload } from "react-dom";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -149,6 +150,8 @@ export default async function CollegePage(props: {
     />
   );
 
+  // The pennant is the first thing drawn, and only the stylesheet names its felt.
+  preload("/pages/felt.avif", { as: "image", type: "image/avif", fetchPriority: "high" });
   return (
     <PageShell navOverlay navBare navTone={felt.text === "#ffffff" ? "dark" : "light"} className={p.page}>
       <Magnetic />
