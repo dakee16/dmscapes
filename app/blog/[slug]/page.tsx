@@ -16,7 +16,6 @@ import { outlineOf } from "@/components/blog/outline";
 import { shortDate, splitTitle, summarize, topicOf } from "@/components/blog/topics";
 import LiveLoops from "@/components/pages/LiveLoops";
 import Magnetic from "@/components/pages/Magnetic";
-import { curly } from "@/components/pages/Parts";
 import { getPost, allPostSlugs, POSTS } from "@/content/blog";
 import { articleJsonLd } from "@/lib/blog";
 import { FOUNDER, RSS_FEED, breadcrumbJsonLd } from "@/lib/seo";
@@ -99,7 +98,7 @@ export default async function BlogPostPage(props: {
           {topic && <li><Link href={`/blog?topic=${topic.id}`}>{topic.label}</Link></li>}
         </ol>
       </nav>
-      <h1 id="page-title" className={css.title}>{curly(lead).split(/(\S+-\S+)/).map((w, i) => (i % 2 ? <span key={i} className={p.nw}>{w}</span> : w))}{tail && <> <span className={p.b}>{curly(tail)}</span></>}</h1>
+      <h1 id="page-title" className={css.title}>{lead.split(/(\S+-\S+)/).map((w, i) => (i % 2 ? <span key={i} className={p.nw}>{w}</span> : w))}{tail && <> <span className={p.b}>{tail}</span></>}</h1>
       <div className={css.by}>
         <span className={css.face}><FounderPortrait strokeWidth={9} /></span>
         <span>
