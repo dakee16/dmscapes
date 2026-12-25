@@ -8,6 +8,7 @@ import p from "@/components/pages/styles";
 import { getSchool } from "@/lib/schools";
 import { shortName } from "@/lib/school-names";
 import type { SchoolSummary } from "@/lib/types";
+import campus from "@/components/college/Campus.module.css";
 import css from "./CollegeIndex.module.css";
 
 /** Whose turn it is on the front pennant. The first is the one everybody sees before any script runs. */
@@ -64,7 +65,7 @@ export default function CampusWall({ count, intro, note, wall }: { count: number
       </div>
       <div className={css.wall} aria-hidden="true">
         {wall}
-        <Link ref={front} className={css.front} href={`/colleges/${school.id}`} tabIndex={-1} prefetch={false}>
+        <Link ref={front} className={css.front} href={`/colleges/${school.id}`} tabIndex={-1} prefetch={false} onPointerEnter={() => setWaves((n) => n + 1)}>
           {/* A new key plays the wave again from the start. */}
           <Pennant key={waves} name={shortName(school)} felt={feltFor(school.id)} wave={waves > 0} />
         </Link>
@@ -77,7 +78,7 @@ export default function CampusWall({ count, intro, note, wall }: { count: number
 export function HungPennant({ school, i, x, y, w, r }: { school: Pick<SchoolSummary, "id" | "name">; i: number; x: number; y: number; w: number; r: number }) {
   return (
     <Link className={css.hung} data-at={i} href={`/colleges/${school.id}`} tabIndex={-1} prefetch={false} style={{ "--X": x, "--Y": y, "--W": w, "--R": `${r}deg`, "--i": i } as CSSProperties}>
-      <Pennant name={shortName(school)} felt={feltFor(school.id)} />
+      <Pennant className={campus.waves} name={shortName(school)} felt={feltFor(school.id)} />
     </Link>
   );
 }
