@@ -1,29 +1,29 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import PageShell from "@/components/ds/PageShell";
-import ScrollTable from "@/components/ds/ScrollTable";
-import PageHero from "@/components/ds/PageHero";
-import Headline from "@/components/ds/Headline";
-import Crumbs from "@/components/ds/Crumbs";
-import TapeStats from "@/components/ds/TapeStats";
-import CtaBand from "@/components/ds/CtaBand";
 import SchoolSearch from "@/components/ds/SchoolSearch";
-import SectionRail from "@/components/ds/SectionRail";
-import { ArrowRight } from "@/components/ds/Icons";
 import PlanCta from "@/components/site/PlanCta";
 import JsonLd from "@/components/site/JsonLd";
 import FounderLink from "@/components/site/FounderLink";
 import Reviews from "@/components/site/Reviews";
-import ScalePlan from "@/components/hall/ScalePlan";
+import { QaCard, curly } from "@/components/pages/Parts";
+import { GuideCrumbs, GuideTable } from "@/components/pages/Guide";
+import LiveLoops from "@/components/pages/LiveLoops";
+import Magnetic from "@/components/pages/Magnetic";
+import BedHeights from "@/components/guides/BedHeights";
+import MiniPlanner, { type Piece } from "@/components/guides/MiniPlanner";
+import PlannerSteps from "@/components/guides/PlannerSteps";
+import { PHOTO_PLAN, TOOL_ART } from "@/components/guides/planner-art";
+import { footprint } from "@/components/canvas/geometry";
 import { HALL_COUNT, LAYOUT_COUNT, SCHOOL_COUNT } from "@/lib/home-data";
 import { ft } from "@/lib/room-preview";
-import { BED_MODES } from "@/lib/bed-config";
 import { MIN_REVIEWS_FOR_RATING, publicReviews } from "@/lib/reviews";
-import { PLANNER_FAQS, S, bedSqFt, desk, dims, double, doubleFit, doubleOpen, fmt, inches, rules } from "@/lib/guide-planner";
+import { PLANNER_FAQS, S, desk, dims, doubleFit, fmt, inches, rules } from "@/lib/guide-planner";
 import { pageMetadata, fitDescription, fitTitle, breadcrumbJsonLd, softwareApplicationJsonLd, absoluteUrl, guidePageJsonLd } from "@/lib/seo";
 import { shortDate } from "@/components/blog/topics";
-import dsz from "@/components/dorm-size/DormSize.module.css";
-import css from "@/components/planner-landing/Landing.module.css";
+import p from "@/components/pages/styles";
+import css from "@/components/guides/Planner.module.css";
 
 // The page for people searching "dorm room planner". Every number comes from the
 // school data, lib/plan or the planner's own furniture and bed settings; reviews
@@ -77,21 +77,28 @@ const TOOLS = [
   { href: "/compare", title: "Compare planners", text: "dormscape next to other dorm room planners, feature by feature." },
 ];
 
+/** The mini planner starts from the planner's own layout: beds, desks, chairs, then dressers. */
+const KIND: Record<string, Pick<Piece, "t" | "name">> = { bed: { t: "b", name: "Bed" }, desk: { t: "d", name: "Desk" }, desk_chair: { t: "c", name: "Chair" }, dresser: { t: "w", name: "Dresser" } };
+const cm = (n: number) => Math.round(n * 100) / 100;
+const start: Piece[] = Object.keys(KIND).flatMap((type) =>
+  doubleFit.furniture.filter((f) => f.type === type).map((f) => {
+    const b = footprint(f);
+    return { ...KIND[type], x: cm(b.x), y: cm(b.y), w: cm(b.w), h: cm(b.h) };
+  })
+);
+
+const NAMES = ["Single", "Double", "Triple"];
+const COLORS = ["#ffd83d", "#8fa6ff", "#f7f1e8"];
+const biggest = S.byType.reduce((a, t) => ({ l: Math.max(a.l, t.lengthFt), w: Math.max(a.w, t.widthFt) }), { l: 0, w: 0 });
+const tint = (c: string) => ({ "--c": c }) as React.CSSProperties;
+
 export default async function DormRoomPlannerPage() {
   const reviews = await publicReviews();
   const app = softwareApplicationJsonLd();
   return (
-    <PageShell navOverlay>
-      <SectionRail
-        sections={[
-          { id: "how-title", label: "How it works" },
-          { id: "beds-title", label: "Bed setups" },
-          { id: "sizes-title", label: "Real sizes" },
-          { id: "tools-title", label: "Tools" },
-          ...(reviews.count ? [{ id: "reviews-title", label: "Reviews" }] : []),
-          { id: "faq-title", label: "Questions" },
-        ]}
-      />
+    <PageShell navOverlay navBare navTone="dark" className={p.page}>
+      <Magnetic />
+      <LiveLoops />
       <JsonLd
         data={[
           breadcrumbJsonLd(crumbs),
@@ -113,191 +120,95 @@ export default async function DormRoomPlannerPage() {
           },
         ]}
       />
-      <PageHero
-        bg="var(--ds-sky)"
-        crumbs={<Crumbs items={crumbs} />}
-        eyebrow={
-          <>
-            {SCHOOL_COUNT} schools · {fmt(HALL_COUNT)} halls · free to start
-          </>
-        }
-        lines={[
-          { text: "Plan your dorm", riso: true },
-          { text: "in your real room.", serif: true },
-        ]}
-        lede={
-          <p>
-            Pick your school, residence hall and room type, and dormscape lays your room out to scale with the dimensions
-            your housing office publishes: beds, desks and dressers where they fit, and a shopping list that fits your
-            budget. Free to start, no account needed.
-          </p>
-        }
-        visual={
-          <figure className={dsz.heroPlan}>
-            <ScalePlan
-              uid="planner-hero"
-              draw="load"
-              room={doubleFit}
-              title={`A typical double dorm room, ${ft(double.lengthFt)} by ${ft(double.widthFt)} feet, laid out the way the planner starts it`}
-              className={dsz.plan}
-            />
-            <figcaption>
-              <span>
-                Typical double · {dims(double)} · about {fmt(doubleOpen)} sq ft open
-              </span>
-              <span className="ds-mono">1 square = 1 ft</span>
-            </figcaption>
-          </figure>
-        }
-      >
-        <div className={css.start}>
-          <SchoolSearch to="plan" button="Plan my room" placeholder={`Search ${SCHOOL_COUNT} schools`} />
-          <p className={css.startLinks}>
-            <Link href="/plan/draw" className="ds-link">
-              School not listed? Draw your room
-            </Link>
-            <Link href="/plan?typical=2" className="ds-link">
-              No room yet? Start with a typical double
-            </Link>
-          </p>
-        </div>
-      </PageHero>
-
-      <TapeStats
-        label="What the planner knows"
-        items={[
-          <>{SCHOOL_COUNT} schools</>,
-          <>{fmt(HALL_COUNT)} residence halls</>,
-          <>{fmt(LAYOUT_COUNT)} room types</>,
-          <>Typical double · {fmt(double.sqft)} sq ft</>,
-        ]}
-      />
-
-      <section className="ds-section" aria-labelledby="how-title">
-        <div className="ds-wrap">
-          <p className="ds-eyebrow" style={{ marginBottom: 18 }} data-reveal="">
-            How the dorm room planner works
-          </p>
-          <Headline id="how-title" className="ds-h2 ds-h2--inline" lines={[{ text: "Four steps," }, { text: "one real room.", serif: true }]} />
-          <ol className={css.steps}>
-            {STEPS.map((s) => (
-              <li key={s.name} data-reveal="">
-                <h3>{s.name}</h3>
-                <p>{s.text}</p>
-              </li>
-            ))}
-          </ol>
+      <section className={`${css.top} ${p.dark}`} aria-labelledby="page-title">
+        <div className={`${p.wrap} ${css.grid}`}>
+          <div>
+            <GuideCrumbs items={crumbs} />
+            <h1 className={`${p.h1} ${css.h1}`} id="page-title">Plan your dorm <span className={p.lb}>in your real room.</span></h1>
+            <p className={`${p.lede} ${css.lede}`}>
+              Pick your school, residence hall and room type, and dormscape lays your room out to scale with the dimensions your housing office publishes: beds, desks and dressers where they fit, and a shopping list that fits your budget. Free to start, no account needed.
+            </p>
+            <div className={`${p.find} ${css.find}`}>
+              <SchoolSearch to="plan" button="Plan my room" placeholder={`Search ${SCHOOL_COUNT} schools`} />
+            </div>
+            <p className={css.links}>
+              <Link href="/plan/draw">School not listed? Draw your room</Link>
+              <Link href="/plan?typical=2">No room yet? Start with a typical double</Link>
+            </p>
+            <p className={`${p.meta} ${css.meta}`}>
+              <span className={p.num}>{SCHOOL_COUNT}</span> schools, <span className={p.num}>{fmt(HALL_COUNT)}</span> halls and <span className={p.num}>{fmt(LAYOUT_COUNT)}</span> room types.
+            </p>
+          </div>
+          <MiniPlanner L={doubleFit.lengthFt} W={doubleFit.widthFt} start={start} />
         </div>
       </section>
 
-      <section className={`ds-section ${dsz.numbers}`} aria-labelledby="beds-title">
-        <div className="ds-wrap">
-          <p className="ds-eyebrow" style={{ marginBottom: 18 }} data-reveal="">
-            Dorm room layout ideas
-          </p>
-          <Headline id="beds-title" className="ds-h2 ds-h2--inline" lines={[{ text: "Decide the beds" }, { text: "first.", serif: true }]} />
-          <p className={dsz.caption} data-reveal="">
-            The bed is the biggest thing in the room, so its height decides what fits around it. These are the setups you can
-            give any bed in a dormscape workspace, with the space the planner leaves underneath.
-          </p>
-          <ul className={css.setups}>
-            <li data-reveal="">
-              <b>{BED_MODES.standard.label}</b>
-              <strong>~{inches(BED_MODES.standard.underside)} in</strong>
-              <p>Under the bed: flat storage bins. Both beds on the floor, usually along opposite walls in a double.</p>
-            </li>
-            <li data-reveal="">
-              <b>{BED_MODES.raised.label}</b>
-              <strong>~{inches(BED_MODES.raised.underside)} in</strong>
-              <p>Raised on its frame or risers for taller storage underneath, where your hall allows it.</p>
-            </li>
-            <li data-reveal="">
-              <b>{BED_MODES.lofted.label}</b>
-              <strong>~{inches(BED_MODES.lofted.underside)} in</strong>
-              <p>
-                High enough for a {inches(desk.h)}-inch desk underneath, which gives the floor back. Check{" "}
-                <Link href="/loft-bed-clearance" className="ds-link">
-                  what fits under a loft
-                </Link>
-                .
-              </p>
-            </li>
-            <li data-reveal="">
-              <b>{BED_MODES.bunked.label}</b>
-              <strong>+{bedSqFt} sq ft</strong>
-              <p>Two beds stacked frees a whole Twin XL footprint of floor, often enough for a rug or a second chair.</p>
-            </li>
-          </ul>
-          <div className={css.rules} data-reveal="">
+      <section className={p.sec} aria-labelledby="how-title">
+        <div className={p.wrap}>
+          <h2 className={`${p.h2} ${css.how}`} id="how-title" data-headline="">Four steps, <span className={p.b}>one real room.</span></h2>
+          <PlannerSteps steps={STEPS} />
+        </div>
+      </section>
+
+      <section className={p.sec} data-flush="" aria-labelledby="beds-title">
+        <div className={p.wrap}>
+          <div className={p.hd}>
+            <h2 className={p.h2} id="beds-title" data-headline="">Decide <span className={p.b}>the beds first.</span></h2>
+            <p className={p.lede}>The bed is the biggest thing in the room, so its height decides what fits around it. These are the setups you can give any bed in a dormscape workspace, with the space the planner leaves underneath.</p>
+          </div>
+          <BedHeights
+            text={{
+              standard: "Under the bed: flat storage bins. Both beds on the floor, usually along opposite walls in a double.",
+              raised: "Raised on its frame or risers for taller storage underneath, where your hall allows it.",
+              lofted: <>High enough for a {inches(desk.h)}-inch desk underneath, which gives the floor back. Check <Link href="/loft-bed-clearance" className={p.lnk}>what fits under a loft</Link>.</>,
+              bunked: "Two beds stacked frees a whole Twin XL footprint of floor, often enough for a rug or a second chair.",
+            }}
+          />
+          <div className={css.rule}>
             <p>
               {rules.schools
-                ? `Your hall decides which of these you can have. Of the ${rules.schools} schools whose rules we've collected from their housing pages, ${rules.loft.yes} allow lofting and ${rules.bunk.yes} allow bunking, and more allow them only in some halls.`
-                : "Your hall decides which of these you can have, so check your housing office's furniture rules before you plan around a loft or bunks."}
+                ? `Your hall decides which of these you can have. Of the ${rules.schools} schools whose rules we’ve collected from their housing pages, ${rules.loft.yes} allow lofting and ${rules.bunk.yes} allow bunking, and more allow them only in some halls.`
+                : "Your hall decides which of these you can have, so check your housing office’s furniture rules before you plan around a loft or bunks."}
             </p>
-            <Link href="/dorm-bed-rules" className="ds-btn ds-btn--ink ds-btn--sm">
-              Loft & bunk rules by school <ArrowRight />
-            </Link>
+            <Link href="/dorm-bed-rules" className="ds-btn ds-btn--ink">Loft & bunk rules by school</Link>
           </div>
         </div>
       </section>
 
-      <section className="ds-section" aria-labelledby="sizes-title">
-        <div className="ds-wrap">
-          <p className="ds-eyebrow" style={{ marginBottom: 18 }} data-reveal="">
-            Dorm room dimensions
-          </p>
-          <Headline id="sizes-title" className="ds-h2 ds-h2--inline" lines={[{ text: "Real sizes," }, { text: "not guesses.", serif: true }]} />
-          <ScrollTable className={dsz.tableWrap} labelledBy="sizes-title" data-reveal="">
-            <table className="ds-table">
-              <thead>
-                <tr>
-                  <th scope="col">Room</th>
-                  <th scope="col">Typical size</th>
-                  <th scope="col">Floor area</th>
-                  <th scope="col">Most rooms</th>
-                  <th scope="col">Per person</th>
-                </tr>
-              </thead>
-              <tbody>
-                {S.byType.map((t) => (
-                  <tr key={t.occupants}>
-                    <th scope="row">{t.occupants === 1 ? "Single" : t.occupants === 2 ? "Double" : "Triple"}</th>
-                    <td>{dims(t)}</td>
-                    <td>{fmt(t.sqft)} sq ft</td>
-                    <td>
-                      {fmt(t.p25)}–{fmt(t.p75)} sq ft
-                    </td>
-                    <td>{fmt(t.perPerson)} sq ft</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </ScrollTable>
-          <p className={dsz.caption}>
-            Medians of {fmt(S.rooms)} room sizes published by the housing offices of {S.schools}{" "}colleges. Your room can be
-            different: the planner uses your own hall&apos;s published size, and{" "}
-            <Link href="/dorm-room-size" className="ds-link">
-              dorm room sizes
-            </Link>{" "}
-            breaks them down by school.
+      <section className={`${p.sec} ${p.dk} ${p.dark} ${css.dk}`} aria-labelledby="sizes-title">
+        <div className={p.wrap}>
+          <h2 className={`${p.h2} ${css.sizesH}`} id="sizes-title" data-headline="">Real sizes, <span className={p.y}>not guesses.</span></h2>
+          <div className={css.sizes}>
+            <div className={css.nest} data-see="" role="img" aria-label="A typical triple, double and single drawn over each other at one scale, sharing a corner" style={{ width: `${biggest.l}em`, height: `${biggest.w}em` }}>
+              {S.byType.map((t, i) => (
+                <div key={t.occupants} style={{ ...tint(COLORS[i]), "--i": i, width: `${t.lengthFt}em`, height: `${t.widthFt}em`, zIndex: S.byType.length - i, background: i ? undefined : "#ffd83d14" } as React.CSSProperties}>
+                  <span>{ft(t.lengthFt)} × {ft(t.widthFt)}</span>
+                </div>
+              ))}
+            </div>
+            <GuideTable
+              className={css.table}
+              caption="Typical dorm room dimensions"
+              cols={[{ label: "Room", width: "23%" }, { label: "Typical size", width: "21%" }, { label: "Floor area", width: "18%" }, { label: "Most rooms", width: "21%" }, { label: "Per person", width: "17%" }]}
+              rows={S.byType.map((t, i) => ({
+                key: NAMES[i],
+                head: <><i style={tint(COLORS[i])} aria-hidden="true" />{NAMES[i]}</>,
+                cells: [dims(t), `${fmt(t.sqft)} sq ft`, `${fmt(t.p25)}–${fmt(t.p75)} sq ft`, `${fmt(t.perPerson)} sq ft`].map((v) => ({ v, num: true })),
+              }))}
+            />
+          </div>
+          <p className={`${p.sm} ${css.sm}`}>
+            Medians of {fmt(S.rooms)} room sizes published by the housing offices of {S.schools} colleges. Your room can be different: the planner uses your own hall’s published size, and <Link href="/dorm-room-size" className={p.lnk}>dorm room sizes</Link> breaks them down by school.
           </p>
         </div>
       </section>
 
-      <section className={`ds-section ${dsz.numbers}`} aria-labelledby="tools-title">
-        <div className="ds-wrap">
-          <p className="ds-eyebrow" style={{ marginBottom: 18 }} data-reveal="">
-            Free dorm planning tools
-          </p>
-          <Headline id="tools-title" className="ds-h2 ds-h2--inline" lines={[{ text: "Before you" }, { text: "buy anything.", serif: true }]} />
+      <section className={p.sec} aria-labelledby="tools-title">
+        <div className={p.wrap}>
+          <h2 className={`${p.h2} ${css.how}`} id="tools-title" data-headline="">Before you <span className={p.b}>buy anything.</span></h2>
           <ul className={css.tools}>
             {TOOLS.map((t) => (
-              <li key={t.href} data-reveal="">
-                <Link href={t.href}>
-                  <strong>{t.title}</strong>
-                  <span>{t.text}</span>
-                </Link>
-              </li>
+              <li key={t.href}><Link href={t.href}>{TOOL_ART[t.href]}<div><b>{t.title}</b><span>{curly(t.text)}</span></div></Link></li>
             ))}
           </ul>
         </div>
@@ -305,30 +216,34 @@ export default async function DormRoomPlannerPage() {
 
       <Reviews {...reviews} />
 
-      <section className="ds-section" aria-labelledby="faq-title">
-        <div className="ds-wrap">
-          <p className="ds-eyebrow" style={{ marginBottom: 18 }} data-reveal="">
-            Dorm room planner questions
-          </p>
-          <Headline id="faq-title" className="ds-h2 ds-h2--inline" lines={[{ text: "Short answers," }, { text: "straight from the planner.", serif: true }]} />
-          <div className={dsz.answers}>
-            {PLANNER_FAQS.map(({ q, a }) => (
-              <div key={q} data-reveal="">
-                <h3>{q}</h3>
-                <p>{a}</p>
-              </div>
-            ))}
+      <section className={p.sec} data-flush="" aria-labelledby="faq-title">
+        <div className={`${p.wrap} ${p.an}`}>
+          <h2 className={p.h2} id="faq-title" data-headline="">Short answers, <span className={p.b}>straight from the planner.</span></h2>
+          <div>
+            <div className={p.qas}>{PLANNER_FAQS.map(({ q, a }, i) => <QaCard key={q} q={q} a={a} name="planner" open={i === 0} />)}</div>
+            <p className={p.note}>
+              Updated <time dateTime={UPDATED}>{shortDate(UPDATED)}</time> by <FounderLink className={p.lnk} />. Room sizes come from what each school’s housing office publishes.
+            </p>
           </div>
-          <p className={dsz.caption} style={{ marginTop: 32 }}>
-            Updated <time dateTime={UPDATED}>{shortDate(UPDATED)}</time> by <FounderLink />. Room sizes come from what each school&apos;s housing
-            office publishes.
-          </p>
         </div>
       </section>
 
-      <CtaBand lead="Your dorm," tail="planned to the inch." note="Find your hall, see your room drawn to scale, then lay it out for free.">
-        <PlanCta href="/plan" className="ds-btn ds-btn--yellow ds-btn--lg" freeLabel="Plan my room free" paidLabel="Plan my room" icon={<ArrowRight />} />
-      </CtaBand>
+      <section className={`${css.photo} ${p.dark}`} aria-labelledby="go">
+        <div className={css.shot} data-see="">
+          <Image src="/pages/planner-room-from-above.webp" alt="A furnished dorm double seen from straight above, laid out like a floor plan: two beds, two desks, two dressers and a rug on a wood floor." fill sizes="(max-width: 767px) 153vw, 100vw" />
+          <svg viewBox="0 0 2200 1160" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            {PHOTO_PLAN.map(([, d], i) => <path key={d} pathLength="1" style={{ "--i": i } as React.CSSProperties} d={d} />)}
+            {PHOTO_PLAN.map(([name, d, x, y], i) => <text key={d} style={{ "--i": i } as React.CSSProperties} x={x} y={y}>{name}</text>)}
+          </svg>
+        </div>
+        <div className={`${p.wrap} ${css.end}`}>
+          <div>
+            <h2 className={p.h1} id="go" data-headline="">Your dorm, <span className={p.y}>planned to the inch.</span></h2>
+            <p>Find your hall, see your room drawn to scale, then lay it out for free.</p>
+          </div>
+          <PlanCta href="/plan" className={`ds-btn ds-btn--blue ${css.go}`} freeLabel="Plan my room free" paidLabel="Plan my room" />
+        </div>
+      </section>
     </PageShell>
   );
 }

@@ -1,0 +1,48 @@
+/* /compare/dorm-room-planners (design-handoff/secondary-round-2/reference/compare-dorm-room-planners.html) */
+.top { padding: calc(var(--ds-nav-h) + clamp(22px, 2.4vw, 38px)) 0 clamp(48px, 5vw, 76px); background-color: var(--ds-sky); }
+.grid { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 30px clamp(40px, 5vw, 84px); align-items: center; }
+.top .h1 { font-size: clamp(46px, 5.5vw, 80px); }
+.top .h1 span { display: block; }
+.top .lede { margin-top: 24px; max-width: 34em; }
+.top .meta { margin-top: 18px; }
+.top svg.tri { width: 100%; height: auto; overflow: visible; }
+.tri g { fill: none; stroke-width: 0.24; mix-blend-mode: multiply; transform: translate(var(--a), var(--b)); }
+.tri .l1 { stroke: var(--ds-blue); }
+.tri .l2 { stroke: #ff6f5b; }
+.tri .l3 { stroke: #f2b600; }
+.tri .w { stroke-width: 0.4; }
+.tri .tag { mix-blend-mode: normal; stroke: none; }
+.tag rect { stroke: none; }
+.tag text { font: 700 0.62px/1 var(--ds-sans); letter-spacing: -0.02em; text-anchor: middle; }
+@media (prefers-reduced-motion: no-preference) { .tri g { animation: cv 1.7s cubic-bezier(0.7, 0, 0.2, 1) 0.5s both; } }
+@keyframes cv {
+  0% { transform: translate(var(--x), var(--y)) rotate(var(--r)); }
+  100% { transform: translate(var(--a), var(--b)); }
+}
+.table { width: 100%; border-collapse: separate; border-spacing: 0; text-align: left; table-layout: fixed; margin-top: clamp(30px, 3.2vw, 46px); }
+.table thead th { padding: 18px 24px; font-weight: 800; font-size: clamp(20px, 1.9vw, 27px); line-height: 1.1; letter-spacing: -0.04em; background: #fff; }
+.table thead th:first-child { border-radius: 14px 0 0 14px; background: var(--ds-blue); color: #fff; }
+.table thead th:last-child { border-radius: 0 14px 14px 0; }
+.table thead th+th { border-left: 1.5px solid #16161d17; }
+.table tbody th { padding: 34px 24px 12px 0; font-weight: 800; font-size: clamp(26px, 2.5vw, 37px); line-height: 1.08; letter-spacing: -0.045em; }
+.table td { padding: 20px 24px 24px; vertical-align: top; border-top: 1.5px solid #16161d24; background: #fffefb; font-weight: 500; font-size: 16.5px; line-height: 1.52; color: var(--ds-body); text-wrap: pretty; }
+.table td:first-child { border-color: var(--ds-blue); background: var(--ds-blue); color: #fff; }
+.table td+td { border-left: 1.5px solid #16161d17; }
+.table tbody td:first-child { border-radius: 14px 0 0 14px; }
+.table tbody td:last-child { border-radius: 0 14px 14px 0; }
+@media (max-width: 1000px) {
+  .grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 767px) {
+  .top .h1 { font-size: 42px; }
+  .table, .table tbody, .table tr, .table td, .table tbody th { display: block; }
+  .table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .table { margin-top: 8px; }
+  .table tbody th { padding: 30px 0 14px; font-size: 27px; }
+  .table td { padding: 16px 18px 18px; border: 0 !important; border-radius: 0 !important; }
+  .table td::before { content: attr(data-l); display: block; margin-bottom: 6px; font-weight: 800; font-size: 19px; letter-spacing: -0.035em; color: var(--ds-ink); }
+  .table td:first-child::before { color: #fff; }
+  .table td+td { border-top: 1.5px solid #16161d17 !important; }
+  .table td:first-child { border-radius: 16px 16px 0 0 !important; }
+  .table td:last-child { border-radius: 0 0 16px 16px !important; }
+}

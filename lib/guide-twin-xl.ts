@@ -49,6 +49,6 @@ export const TWIN_XL_FAQS = [
   },
   {
     q: "What if my dorm has a Full bed?",
-    a: "A few schools put Full or Full XL beds in some rooms. The school list below shows which ones, and your hall's page on dormscape shows the bed for each room type.",
+    a: "A few schools put Full or Full XL beds in some rooms. The school list above shows which ones, and your hall's page on dormscape shows the bed for each room type.",
   },
 ];

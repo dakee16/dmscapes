@@ -38,9 +38,10 @@ export const META = {
 };
 
 export const HERO = {
-  /** Shown as: eyebrow · checked <date> · by <founder> */
-  eyebrow: "Dorm room planners compared",
-  checked: "checked",
+  /** The last step of the breadcrumb on the page. */
+  crumb: "Three planners",
+  /** Shown as: Checked <date>, by <founder> */
+  checked: "Checked",
   by: "by",
   lines: [
     { text: "Three planners,", riso: true },
@@ -129,7 +130,6 @@ export const SOURCES = {
   read: "Last read",
   report: "Spot something out of date?",
   reportLink: "Tell us",
-  linkLabel: "Source",
   list: [
     { product: "Planner 5D", url: "https://planner5d.com/use/dorm-room-planner", quote: "Start from scratch, add exact dimensions, or upload an existing floor plan for recognition." },
     {
@@ -184,7 +184,4 @@ export const CTA = {
   lead: "Try it on",
   tail: "your real room.",
   note: "Find your hall, see your room drawn to scale, then lay it out for free.",
-  /** Button: signed-out or free visitors see the first, paid ones the second. */
-  freeLabel: "Plan my room free",
-  paidLabel: "Plan my room",
 };

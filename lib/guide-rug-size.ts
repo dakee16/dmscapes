@@ -1,7 +1,8 @@
-import type { RoomPreset } from "@/components/tools/RugCalculator";
+import type { RoomPreset } from "@/components/guides/RugTool";
 import { SCHOOLS } from "@/lib/schools";
 import { dormSizeStats } from "@/lib/dorm-sizes";
 import { fitRoom, ft, type FittedRoom } from "@/lib/room-preview";
+import { ROOM_NAME } from "@/lib/typical-room";
 import { bestRug } from "@/lib/rug-fit";
 
 // The numbers and short answers on /dorm-rug-size, shared with /llms-full.txt.
@@ -10,7 +11,7 @@ import { bestRug } from "@/lib/rug-fit";
 export const S = dormSizeStats(SCHOOLS);
 const NAME: Record<number, string> = { 1: "single", 2: "double", 3: "triple" };
 
-const fitOf = (l: number, w: number, o: number) =>
+export const fitOf = (l: number, w: number, o: number) =>
   fitRoom({ type: NAME[o] ?? "double", label: "", occupants: o, length_ft: l, width_ft: w, sqft: null, bed_size: "twin_xl", closet: null }) as FittedRoom;
 export const rugText = (l: number, w: number, o: number) => {
   const rug = bestRug(fitOf(l, w, o));
@@ -18,7 +19,7 @@ export const rugText = (l: number, w: number, o: number) => {
 };
 
 export const presets: RoomPreset[] = S.byType.map((t) => ({
-  label: `Typical ${NAME[t.occupants]}`,
+  label: ROOM_NAME[t.occupants],
   l: t.lengthFt,
   w: t.widthFt,
   o: t.occupants,

@@ -1,4 +1,4 @@
-import type { ClearanceItem, ClearancePreset } from "@/components/tools/LoftClearance";
+import type { ClearanceItem, ClearancePreset } from "@/components/guides/LoftTool";
 import { BED_MODES } from "@/lib/bed-config";
 import { FURNITURE_LIBRARY } from "@/lib/furniture-library";
 

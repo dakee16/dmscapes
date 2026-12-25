@@ -1,4 +1,4 @@
-import Headline from "@/components/ds/Headline";
+import p from "@/components/pages/styles";
 import type { PublicReview } from "@/lib/reviews";
 import css from "./Reviews.module.css";
 
@@ -6,7 +6,7 @@ const month = (iso: string) => new Date(iso).toLocaleDateString("en-US", { month
 
 function Stars({ n }: { n: number }) {
   return (
-    <span className={css.stars} aria-label={`${n} out of 5 stars`}>
+    <span className={css.stars} role="img" aria-label={`${n} out of 5 stars`}>
       {"★★★★★".slice(0, n)}
       <span className={css.off}>{"★★★★★".slice(n)}</span>
     </span>
@@ -20,15 +20,13 @@ function Stars({ n }: { n: number }) {
 export default function Reviews({ reviews, count, average }: { reviews: PublicReview[]; count: number; average: number }) {
   if (!reviews.length) return null;
   return (
-    <section className="ds-section" aria-labelledby="reviews-title">
-      <div className="ds-wrap">
-        <p className="ds-eyebrow" style={{ marginBottom: 18 }} data-reveal="">
-          Reviews · {average.toFixed(1)} out of 5 from {count} {count === 1 ? "review" : "reviews"}
-        </p>
-        <Headline id="reviews-title" className="ds-h2 ds-h2--inline" lines={[{ text: "In their" }, { text: "own words.", serif: true }]} />
+    <section className={p.sec} data-flush="" aria-labelledby="reviews-title">
+      <div className={p.wrap}>
+        <h2 className={p.h2} id="reviews-title" data-headline="">In their <span className={p.b}>own words.</span></h2>
+        <p className={css.average}>{average.toFixed(1)} out of 5 from {count} {count === 1 ? "review" : "reviews"}</p>
         <ul className={css.list}>
           {reviews.slice(0, 9).map((r, i) => (
-            <li key={i} className={css.card} data-reveal="">
+            <li key={i} className={css.card}>
               <Stars n={r.rating} />
               <p className={css.text}>{r.text}</p>
               <p className={css.who}>

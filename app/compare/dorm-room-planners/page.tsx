@@ -1,19 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageShell from "@/components/ds/PageShell";
-import ScrollTable from "@/components/ds/ScrollTable";
-import PageHero from "@/components/ds/PageHero";
-import Headline from "@/components/ds/Headline";
-import Crumbs from "@/components/ds/Crumbs";
-import CtaBand from "@/components/ds/CtaBand";
-import { ArrowRight } from "@/components/ds/Icons";
-import PlanCta from "@/components/site/PlanCta";
 import JsonLd from "@/components/site/JsonLd";
 import FounderLink from "@/components/site/FounderLink";
+import { BlueClose, curly } from "@/components/pages/Parts";
+import { GuideCrumbs } from "@/components/pages/Guide";
+import Magnetic from "@/components/pages/Magnetic";
+import { Picks, Sources } from "@/components/compare/Parts";
+import { footprint } from "@/components/canvas/geometry";
+import { doubleFit } from "@/lib/guide-planner";
 import { pageMetadata, fitDescription, fitTitle, breadcrumbJsonLd, guidePageJsonLd, SITE_URL } from "@/lib/seo";
 import { CHECKED, COLUMNS, CTA, HERO, META, PICKS, PUBLISHED_ON, SOURCES, TABLE } from "@/content/compare/dorm-room-planners";
-import dsz from "@/components/dorm-size/DormSize.module.css";
-import css from "@/components/compare/Compare.module.css";
+import p from "@/components/pages/styles";
+import css from "@/components/compare/Three.module.css";
 
 // dormscape, Planner 5D and EZDorms on one page. All copy is in content/compare/dorm-room-planners.
 const PATH = "/compare/dorm-room-planners";
@@ -28,9 +27,18 @@ const crumbs = [
   { name: META.name, path: PATH },
 ];
 
+/** The same room, once for each planner: where its drawing slides in from, and where it settles. */
+const SHEETS = [
+  { css: css.l1, move: { "--x": "-1.1px", "--y": "-.9px", "--r": "-4deg", "--a": "-.16px", "--b": "-.1px" }, tag: { x: 0.9, y: -0.75, w: 4.5, fill: "#2449ff", ink: "#fff" } },
+  { css: css.l2, move: { "--x": "1.2px", "--y": ".2px", "--r": "3deg", "--a": ".16px", "--b": "-.02px" }, tag: { x: 9.6, y: -0.75, w: 4.5, fill: "#ff6f5b", ink: "#16161d" } },
+  { css: css.l3, move: { "--x": "-.1px", "--y": "1.3px", "--r": "-1deg", "--a": "0px", "--b": ".18px" }, tag: { x: 1.4, y: 11.4, w: 3.9, fill: "#ffd83d", ink: "#16161d" } },
+];
+const { lengthFt: L, widthFt: W } = doubleFit;
+
 export default function DormRoomPlannersComparePage() {
   return (
-    <PageShell navOverlay>
+    <PageShell navOverlay navBare className={p.page}>
+      <Magnetic />
       <JsonLd
         data={[
           breadcrumbJsonLd(crumbs),
@@ -48,103 +56,62 @@ export default function DormRoomPlannersComparePage() {
           }),
         ]}
       />
-      <PageHero
-        size="md"
-        bg="var(--ds-sky)"
-        crumbs={<Crumbs items={crumbs} />}
-        eyebrow={
-          <>
-            {HERO.eyebrow} · {HERO.checked} <time dateTime={CHECKED}>{checked}</time> · {HERO.by} <FounderLink />
-          </>
-        }
-        lines={HERO.lines}
-        lede={<p>{HERO.lede}</p>}
-      />
-
-      <section className="ds-section" aria-labelledby="table-title">
-        <div className="ds-wrap">
-          <Headline id="table-title" className="ds-h2 ds-h2--inline" lines={TABLE.title} />
-          {/* Scrolls sideways inside its box on a phone; the page itself never does. */}
-          <ScrollTable className={dsz.tableWrap} labelledBy="table-title" data-reveal="">
-            <table className={`ds-table ${css.table}`}>
-              <thead>
-                <tr>
-                  <th scope="col">{TABLE.corner}</th>
-                  {COLUMNS.map((name) => (
-                    <th scope="col" key={name}>
-                      {name}
-                    </th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody>
-                {TABLE.rows.map(([what, ...cells]) => (
-                  <tr key={what}>
-                    <th scope="row">{what}</th>
-                    {cells.map((v, i) => (
-                      <td key={COLUMNS[i]}>{v}</td>
-                    ))}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </ScrollTable>
-          <p className={dsz.caption}>
-            {TABLE.caption}{" "}<time dateTime={CHECKED}>{checked}</time>.
-          </p>
-        </div>
-      </section>
-
-      <section className={`ds-section ${dsz.numbers}`} aria-labelledby="picks-title">
-        <div className="ds-wrap">
-          <Headline id="picks-title" className="ds-h2 ds-h2--inline" lines={PICKS.title} />
-          <div className={`${css.picks} ${css.trio}`}>
-            {PICKS.cards.map((card) => (
-              <div key={card.heading} className={css.pick} data-us={card.us ? "" : undefined} data-reveal="">
-                <h3>{card.heading}</h3>
-                <ul>
-                  {card.items.map((s) => (
-                    <li key={s}>{s}</li>
-                  ))}
-                </ul>
-              </div>
-            ))}
+      <section className={css.top} aria-labelledby="page-title">
+        <div className={`${p.wrap} ${css.grid}`}>
+          <div>
+            <GuideCrumbs items={[...crumbs.slice(0, -1), { name: HERO.crumb, path: PATH }]} />
+            <h1 className={`${p.h1} ${css.h1}`} id="page-title">{HERO.lines[0].text} <span className={p.b}>{HERO.lines[1].text}</span></h1>
+            <p className={`${p.lede} ${css.lede}`}>{curly(HERO.lede)}</p>
+            <p className={`${p.meta} ${css.meta}`}>{HERO.checked} <time dateTime={CHECKED}>{checked}</time>, {HERO.by} <FounderLink className="" /></p>
           </div>
-        </div>
-      </section>
-
-      <section className="ds-section" aria-labelledby="sources-title">
-        <div className="ds-wrap">
-          <Headline id="sources-title" className="ds-h2 ds-h2--inline" lines={SOURCES.title} />
-          <p className={dsz.caption}>
-            {SOURCES.note}{" "}{SOURCES.read}{" "}<time dateTime={CHECKED}>{checked}</time>. {SOURCES.report}{" "}
-            <Link href="/contact" className="ds-link">
-              {SOURCES.reportLink}
-            </Link>
-            .
-          </p>
-          <ol className={css.sources}>
-            {SOURCES.list.map((s, i) => (
-              <li key={i}>
-                {s.product}: <q cite={s.url}>{s.quote}</q>
-                {s.context ? ` ${s.context}` : ""}{" "}
-                <a href={s.url} target="_blank" rel="noopener noreferrer" className="ds-link">
-                  {SOURCES.linkLabel}
-                </a>
-              </li>
+          <svg className={css.tri} viewBox={`-1.6 -1.6 ${L + 3.2} ${W + 3.2}`} role="img" aria-label="One dorm room drawn three times, the drawings sliding together into one">
+            <rect width={L} height={W} fill="#fffefb" />
+            {SHEETS.map((s) => (
+              <g key={s.css} className={s.css} style={s.move as React.CSSProperties}>
+                <rect className={css.w} width={L} height={W} />
+                {doubleFit.furniture.map((f, i) => {
+                  const b = footprint(f);
+                  return <rect key={i} x={b.x} y={b.y} width={b.w} height={b.h} rx=".2" />;
+                })}
+              </g>
             ))}
-          </ol>
-          <p className={dsz.caption} style={{ marginTop: 24 }}>
-            <Link href="/compare" className="ds-link">
-              {SOURCES.more}
-            </Link>
-          </p>
+            {SHEETS.map(({ tag: t, move }, i) => (
+              <g key={COLUMNS[i]} className={css.tag} style={move as React.CSSProperties}>
+                <rect x={t.x} y={t.y} width={t.w} height="1.2" rx=".6" fill={t.fill} />
+                <text x={t.x + t.w / 2} y={t.y + 0.81} fill={t.ink}>{COLUMNS[i]}</text>
+              </g>
+            ))}
+          </svg>
         </div>
       </section>
 
-      <CtaBand lead={CTA.lead} tail={CTA.tail} note={CTA.note}>
-        <PlanCta href="/plan" className="ds-btn ds-btn--yellow ds-btn--lg" freeLabel={CTA.freeLabel} paidLabel={CTA.paidLabel} icon={<ArrowRight />} />
-      </CtaBand>
+      <section className={p.sec} aria-labelledby="table-title">
+        <div className={p.wrap}>
+          <h2 className={p.h2} id="table-title" data-headline="">{TABLE.title[0].text} <span className={p.b}>{TABLE.title[1].text}</span></h2>
+          <table role="table" className={css.table}>
+            <caption className="ds-sr">{TABLE.corner}</caption>
+            <thead role="rowgroup">
+              <tr role="row">{COLUMNS.map((name, i) => <th key={name} role="columnheader" scope="col" style={{ width: i ? "33%" : "34%" }}>{name}</th>)}</tr>
+            </thead>
+            {TABLE.rows.map(([what, ...cells]) => (
+              <tbody key={what} role="rowgroup">
+                <tr role="row"><th role="rowheader" scope="rowgroup" colSpan={COLUMNS.length}>{what}</th></tr>
+                <tr role="row">{cells.map((v, i) => <td key={COLUMNS[i]} role="cell" data-l={COLUMNS[i]}><p>{curly(v)}</p></td>)}</tr>
+              </tbody>
+            ))}
+          </table>
+          <p className={p.sm}>{curly(TABLE.caption)} <time dateTime={CHECKED}>{checked}</time>.</p>
+        </div>
+      </section>
+
+      <Picks cards={PICKS.cards.map((c) => ({ ...c, items: c.items.map(curly) }))} />
+
+      <Sources list={SOURCES.list.map((s) => ({ ...s, quote: curly(s.quote) }))} more={SOURCES.more}>
+        <p>{curly(SOURCES.note)}</p>
+        <p>{SOURCES.read} <time dateTime={CHECKED}>{checked}</time>. {SOURCES.report} <Link className={p.lnk} href="/contact">{SOURCES.reportLink}</Link>.</p>
+      </Sources>
+
+      <BlueClose id="yours" title={<>{CTA.lead} <span className={p.y}>{CTA.tail}</span></>}>{CTA.note}</BlueClose>
     </PageShell>
   );
 }
