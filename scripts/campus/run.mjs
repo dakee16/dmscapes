@@ -3,7 +3,7 @@
 //   node scripts/campus/run.mjs --refresh ohio-state        fetch everything again first
 //   node scripts/campus/run.mjs --report ohio-state unc     report on the data as it is, no rebuild
 // Per school it runs fetch.mjs, build.mjs and check-campus.mjs; then sketch.mjs for the wave (the
-// maps come out slimmed) and svg-slim.mjs --check. A school with no config is skipped with the
+// maps come out slimmed), svg-slim.mjs --check and check-labels.mjs. A school with no config is skipped with the
 // command that starts one (area.mjs --write). Adding a school to data/campus/index.json makes it
 // public once merged (Hall Finder is live), so every ✗ in the report is fixed or explained first.
 // Several runs can go at once (one per person or agent): fetching is parallel, but building,
@@ -138,6 +138,8 @@ for (const [id, list] of failures) say(`\n${id}:\n${list.map((l) => `  ${l}`).jo
 
 const slim = node("scripts/campus/svg-slim.mjs", "--check");
 say(`\n${slim.stdout.trim()}`);
+const labels = node("scripts/campus/check-labels.mjs");
+say(labels.stdout.trim());
 const index = read("data/campus/index.json") ?? [];
 say(`${index.length} schools in data/campus/index.json${ready.some((id) => !index.includes(id)) ? " (not all of this wave yet)" : ""}`);
-process.exit(failures.length || slim.status ? 1 : 0);
+process.exit(failures.length || slim.status || labels.status ? 1 : 0);
