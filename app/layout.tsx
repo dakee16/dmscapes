@@ -16,6 +16,9 @@ import "./experience.css";
 import "./ds.css";
 import "./ds-dialog.css";
 import "./pages.css";
+// The college search's styles too: imported only by the pages, the bundler packs them into one 120 KB file
+// with a dozen pages' own styles, and every page with a search fetches the lot.
+import "@/components/ds/SchoolSearch.module.css";
 // The 404 page's styles ship with the site stylesheet: Next otherwise preloads them on every page as the
 // root not-found boundary's CSS, unused, which the browser flags as a wasted preload.
 import "@/components/not-found/NotFound.module.css";
