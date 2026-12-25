@@ -54,7 +54,7 @@
 .halls > li > div { min-width: 0; flex: 1; }
 .halls h3 { font-weight: 800; font-size: clamp(21px, 1.75vw, 25px); line-height: 1.12; letter-spacing: -0.035em; text-wrap: balance; }
 .halls h3 a:hover { color: var(--ds-blue); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
-.halls p { display: grid; gap: 3px; margin: 9px 0 10px; font-weight: 500; font-size: 15.5px; line-height: 1.38; color: var(--ds-body); }
+.halls p { display: grid; gap: 3px; margin: 9px 0 10px; font-weight: 500; font-size: 15.5px; line-height: 1.38; color: var(--ds-body); text-wrap: wrap; }
 .halls p b { font-size: 14.5px; font-weight: 600; color: var(--ds-ink); white-space: nowrap; word-spacing: -0.32em; }
 .halls .plan { display: inline-flex; align-items: center; min-height: 28px; font-size: 15.5px; }
 .halls .rooms { flex: none; align-self: flex-end; justify-content: flex-end; max-width: 46%; }
