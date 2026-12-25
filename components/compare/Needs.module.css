@@ -64,6 +64,8 @@
   .ask { display: block !important; margin-top: 26px; font-weight: 600; font-size: 16.5px; line-height: 1.4; }
   .table { margin-top: 30px !important; }
   .table thead { position: sticky; top: 62px; z-index: 5; display: block; background: var(--ds-paper); }
+  /* the site's nav slides away on the way down the page, so the names move up into its place */
+  :global(body:has(header[data-hidden="true"]:not(:focus-within))) .table thead { top: 14px; }
   .table thead th { display: flex; flex-direction: column; justify-content: flex-end; height: auto; min-height: 74px; padding: 8px 0 9px 6px; font-size: 13.5px; line-height: 1.12; letter-spacing: -0.05em; }
   .table thead th:first-child { position: absolute; width: 1px; height: 1px; min-height: 0; padding: 0; overflow: hidden; clip-path: inset(50%); }
   .table thead .us { letter-spacing: -0.06em; }
