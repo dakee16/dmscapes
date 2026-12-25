@@ -32,5 +32,5 @@
 <circle cx="527" cy="750" r="21" fill="#16161D"/><text x="527" y="758" font-size="22" fill="#fff" text-anchor="middle">1</text>
 <circle cx="563" cy="250" r="21" fill="#16161D"/><text x="563" y="258" font-size="22" fill="#fff" text-anchor="middle">2</text>
 <rect x="501" y="485" width="96" height="39" rx="19.5" fill="#16161D"/><text x="549" y="512" font-size="22" fill="#FFD83D" text-anchor="middle">13 min</text>
-<rect x="481" y="150" width="84" height="39" rx="19.5" fill="#16161D"/><text x="523" y="177" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
+<rect x="491" y="179" width="84" height="39" rx="19.5" fill="#16161D"/><text x="533" y="206" font-size="22" fill="#FFD83D" text-anchor="middle">5 min</text>
 </svg>

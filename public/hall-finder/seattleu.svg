@@ -17,17 +17,16 @@
 <path d="M370 523l9 0 0 3 0 14 1 17-2 8 6 0 0 9-4 0-2 5-8 0 0-56z" fill="#FFD83D" stroke="#16161D" stroke-width="3"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M375 553l-7 6-4 0-28-3-1-17-4 0-1-113-34 0 0-6" stroke="#fff" stroke-width="13"/><path d="M375 553l-7 6-4 0-28-3-1-17-4 0 0-28-64-1 0-20-9 0" stroke="#fff" stroke-width="13"/><path d="M375 553l-7 6-4 0-28-3-1-17-4 0-1-195-18 0-17-13" stroke="#fff" stroke-width="13"/><path d="M375 553l-7 5-1 32 85 0 1-39-15 18" stroke="#fff" stroke-width="13"/><path d="M375 553l-7 5-1 32 20 0-1 6 258 1 2 6 123 1 1 64-3 0" stroke="#fff" stroke-width="13"/><path d="M375 553l-7 6-4 0-28-3-1-17-4 0-1-113-34 0 0-6" stroke="#2449FF" stroke-width="6"/><path d="M375 553l-7 6-4 0-28-3-1-17-4 0 0-28-64-1 0-20-9 0" stroke="#2449FF" stroke-width="6"/><path d="M375 553l-7 6-4 0-28-3-1-17-4 0-1-195-18 0-17-13" stroke="#2449FF" stroke-width="6"/><path d="M375 553l-7 5-1 32 85 0 1-39-15 18" stroke="#2449FF" stroke-width="6"/><path d="M375 553l-7 5-1 32 20 0-1 6 258 1 2 6 123 1 1 64-3 0" stroke="#2449FF" stroke-width="6"/></g>
 <rect x="370" y="506" width="155" height="26" rx="13" fill="#16161D"/><text x="447" y="525" font-size="15" fill="#FFD83D" text-anchor="middle">1 · Bellarmine Hall</text>
-<rect x="159" y="390" width="121" height="26" rx="5" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="219" y="409" font-size="15" fill="#16161D" text-anchor="middle">Pigott Building</text>
-<rect x="138" y="476" width="94" height="26" rx="5" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="185" y="494" font-size="15" fill="#16161D" text-anchor="middle">Loyola Hall</text>
-<rect x="133" y="318" width="143" height="26" rx="5" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="205" y="337" font-size="15" fill="#16161D" text-anchor="middle">Fine Arts Building</text>
+<rect x="315" y="390" width="121" height="26" rx="5" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="376" y="409" font-size="15" fill="#16161D" text-anchor="middle">Pigott Building</text>
+<rect x="268" y="476" width="94" height="26" rx="5" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="315" y="494" font-size="15" fill="#16161D" text-anchor="middle">Loyola Hall</text>
+<rect x="313" y="318" width="143" height="26" rx="5" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="384" y="337" font-size="15" fill="#16161D" text-anchor="middle">Fine Arts Building</text>
 <rect x="456" y="557" width="119" height="26" rx="5" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="515" y="575" font-size="15" fill="#16161D" text-anchor="middle">O'Brien Center</text>
-<rect x="768" y="656" width="109" height="26" rx="5" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="823" y="674" font-size="15" fill="#16161D" text-anchor="middle">James Tower</text>
+<rect x="623" y="656" width="109" height="26" rx="5" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="677" y="674" font-size="15" fill="#16161D" text-anchor="middle">James Tower</text>
 <circle cx="297" cy="403" r="14" fill="#16161D"/><text x="297" y="409" font-size="15" fill="#fff" text-anchor="middle">1</text>
 <circle cx="250" cy="489" r="14" fill="#16161D"/><text x="250" y="494" font-size="15" fill="#fff" text-anchor="middle">2</text>
 <circle cx="295" cy="331" r="14" fill="#16161D"/><text x="295" y="337" font-size="15" fill="#fff" text-anchor="middle">3</text>
 <circle cx="438" cy="570" r="14" fill="#16161D"/><text x="438" y="575" font-size="15" fill="#fff" text-anchor="middle">4</text>
 <circle cx="750" cy="669" r="14" fill="#16161D"/><text x="750" y="674" font-size="15" fill="#fff" text-anchor="middle">5</text>
-<rect x="276" y="497" width="57" height="26" rx="13" fill="#16161D"/><text x="305" y="516" font-size="15" fill="#FFD83D" text-anchor="middle">4 min</text>
 <rect x="302" y="355" width="57" height="26" rx="13" fill="#16161D"/><text x="330" y="374" font-size="15" fill="#FFD83D" text-anchor="middle">6 min</text>
 <rect x="600" y="584" width="66" height="26" rx="13" fill="#16161D"/><text x="632" y="602" font-size="15" fill="#FFD83D" text-anchor="middle">10 min</text>
 </svg>

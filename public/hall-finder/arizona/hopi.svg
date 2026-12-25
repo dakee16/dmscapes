@@ -21,11 +21,10 @@
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M669 598l-21 55-16-5-3-105-122 0 0-18-9 0-2-23-99 0 0-16-8 2 0-41-28 1 0-8" stroke="#fff" stroke-width="13"/><path d="M669 598l-21 55-16-5-3-105-122 0 0-18 16-2 8-19 19-15 23-7 15-14 5-27-18 0" stroke="#fff" stroke-width="13"/><path d="M669 598l-21 55-16-5-3-105-122 0 0-18 16-2 8-19 53-31 10-21-1-48 15 0" stroke="#fff" stroke-width="13"/><path d="M669 598l-21 55-16-5-3-105-122 0 0-18-9 0-2-23-99 0 0-16-8 2 0-41-28 1 0-8" stroke="#2449FF" stroke-width="6"/><path d="M669 598l-21 55-16-5-3-105-122 0 0-18 16-2 8-19 19-15 23-7 15-14 5-27-18 0" stroke="#2449FF" stroke-width="6"/><path d="M669 598l-21 55-16-5-3-105-122 0 0-18 16-2 8-19 53-31 10-21-1-48 15 0" stroke="#2449FF" stroke-width="6"/></g>
 <rect x="631" y="529" width="78" height="39" rx="19.5" fill="#16161D"/><text x="670" y="556" font-size="22" fill="#FFD83D" text-anchor="middle">Hopi</text>
 <rect x="132" y="403" width="173" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="219" y="430" font-size="22" fill="#16161D" text-anchor="middle">The Commons</text>
-<rect x="306" y="345" width="252" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="432" y="372" font-size="22" fill="#16161D" text-anchor="middle">Science - Eng. Library</text>
-<rect x="662" y="384" width="267" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="795" y="411" font-size="22" fill="#16161D" text-anchor="middle">Bear Down Gymnasium</text>
+<rect x="424" y="432" width="252" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="550" y="459" font-size="22" fill="#16161D" text-anchor="middle">Science - Eng. Library</text>
+<rect x="503" y="340" width="267" height="38" rx="7" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="637" y="367" font-size="22" fill="#16161D" text-anchor="middle">Bear Down Gymnasium</text>
 <circle cx="330" cy="422" r="21" fill="#16161D"/><text x="330" y="430" font-size="22" fill="#fff" text-anchor="middle">1</text>
 <circle cx="550" cy="407" r="21" fill="#16161D"/><text x="550" y="415" font-size="22" fill="#fff" text-anchor="middle">2</text>
 <circle cx="637" cy="403" r="21" fill="#16161D"/><text x="637" y="411" font-size="22" fill="#fff" text-anchor="middle">3</text>
 <rect x="454" y="482" width="84" height="39" rx="19.5" fill="#16161D"/><text x="496" y="510" font-size="22" fill="#FFD83D" text-anchor="middle">4 min</text>
-<rect x="542" y="454" width="84" height="39" rx="19.5" fill="#16161D"/><text x="584" y="481" font-size="22" fill="#FFD83D" text-anchor="middle">4 min</text>
 </svg>

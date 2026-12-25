@@ -20,7 +20,7 @@
 <rect x="247" y="724" width="151" height="26" rx="13" fill="#16161D"/><text x="322" y="743" font-size="15" fill="#FFD83D" text-anchor="middle">1 · Traditions Hall</text>
 <rect x="357" y="404" width="112" height="26" rx="5" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="413" y="422" font-size="15" fill="#16161D" text-anchor="middle">Mendenhall A</text>
 <rect x="509" y="616" width="143" height="26" rx="5" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="580" y="634" font-size="15" fill="#16161D" text-anchor="middle">Wellness Building</text>
-<rect x="706" y="606" width="136" height="26" rx="5" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="774" y="625" font-size="15" fill="#16161D" text-anchor="middle">Student Services</text>
+<rect x="621" y="575" width="136" height="26" rx="5" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="688" y="594" font-size="15" fill="#16161D" text-anchor="middle">Student Services</text>
 <rect x="272" y="554" width="112" height="26" rx="5" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="328" y="573" font-size="15" fill="#16161D" text-anchor="middle">Mendenhall B</text>
 <rect x="330" y="283" width="107" height="26" rx="5" fill="#fff" stroke="#16161D" stroke-width="1.5"/><text x="383" y="301" font-size="15" fill="#16161D" text-anchor="middle">Duxbury Hall</text>
 <circle cx="486" cy="417" r="14" fill="#16161D"/><text x="486" y="422" font-size="15" fill="#fff" text-anchor="middle">1</text>
@@ -32,5 +32,5 @@
 <rect x="363" y="608" width="57" height="26" rx="13" fill="#16161D"/><text x="391" y="627" font-size="15" fill="#FFD83D" text-anchor="middle">3 min</text>
 <rect x="438" y="673" width="57" height="26" rx="13" fill="#16161D"/><text x="467" y="692" font-size="15" fill="#FFD83D" text-anchor="middle">5 min</text>
 <rect x="384" y="521" width="57" height="26" rx="13" fill="#16161D"/><text x="413" y="540" font-size="15" fill="#FFD83D" text-anchor="middle">5 min</text>
-<rect x="188" y="448" width="57" height="26" rx="13" fill="#16161D"/><text x="217" y="467" font-size="15" fill="#FFD83D" text-anchor="middle">5 min</text>
+<rect x="202" y="381" width="57" height="26" rx="13" fill="#16161D"/><text x="231" y="400" font-size="15" fill="#FFD83D" text-anchor="middle">5 min</text>
 </svg>
