@@ -1,387 +1,183 @@
-import type { ReactNode } from "react";
-import { PLUS_PRICE_USD } from "@/lib/plan";
+import type { CSSProperties, ReactNode } from "react";
+import Image from "next/image";
+import { PLUS_INITIAL_CREDITS, PLUS_PRICE_USD } from "@/lib/plan";
+import type { TopicId } from "./topics";
+import { WALKS } from "./walks";
 import css from "./Cover.module.css";
 
-/**
- * The blog's cover system (design-handoff/designs/site/Blog): every post gets
- * art built from plans, tape and swatches instead of stock photos. Each cover
- * is drawn on a 416×220 board and scales to any card. Posts without a drawn
- * cover get one of the generic plan covers, picked from the slug so it never
- * changes between renders.
- */
+const cx = (...names: string[]) => names.map((n) => css[n]).join(" ");
+const em = (n: number) => `${n}em`;
+const v = (vars: Record<string, string | number>) => vars as CSSProperties;
 
-const INK = "#16161D";
-const BLUE = "#2449FF";
-const YELLOW = "#FFD83D";
-const GLOW = "#8FB2FF";
-const MAGENTA = "#C0186F";
-
-type Bg = "night" | "paper" | "blue" | "sky" | "warm" | "yellow" | "ink" | "rose" | "white" | "taped";
-
-interface Cover {
-  bg: Bg;
-  /** grid size for the paper / night backgrounds */
-  grid?: number;
-  tag?: string;
-  art?: ReactNode;
-  /** full-bleed art that ignores the 416×220 board (fabric swatches) */
-  full?: ReactNode;
-}
-
-/** A strip of measuring tape with inch and foot ticks. */
-function Tape({ x, y, w, h }: { x: number; y: number; w: number; h: number }) {
-  const small = Math.floor(w / 9);
-  const big = Math.floor(w / 45);
-  return (
-    <g>
-      <rect x={x} y={y + 4} width={w} height={h} fill="#C99A06" />
-      <rect x={x} y={y} width={w} height={h} fill="#F3C21A" />
-      {Array.from({ length: small }, (_, i) => (
-        <rect key={`s${i}`} x={x + i * 9} y={y} width={1.5} height={h * 0.19} fill="rgba(22,22,29,0.6)" />
-      ))}
-      {Array.from({ length: big }, (_, i) => (
-        <rect key={`b${i}`} x={x + i * 45} y={y} width={2} height={h * 0.34} fill={INK} />
-      ))}
-    </g>
-  );
-}
-
-function Cursor({ x, y, color }: { x: number; y: number; color: string }) {
-  return (
-    <path
-      d={`M${x} ${y}l0 17 4.6-4.2 3.2 7.4 3-1.3-3.2-7.2 6.4-.2z`}
-      fill={color}
-      stroke="#fff"
-      strokeWidth="1.6"
-      strokeLinejoin="round"
-    />
-  );
-}
-
-/** Rounded-top bar standing on the baseline (cost chart). */
-const bar = (x: number, h: number, base = 190, w = 56) =>
-  `M${x} ${base - h + 4}a4 4 0 0 1 4-4h${w - 8}a4 4 0 0 1 4 4V${base}H${x}z`;
-
-function checkRow(y: number, label: string, state: "on" | "done" | "off" | "yellow", x = 60, size = 18) {
-  const box = 22;
-  return (
-    <g key={label}>
-      {state === "off" ? (
-        <rect x={x + 1.25} y={y - box / 2 + 1.25} width={box - 2.5} height={box - 2.5} rx="4" fill="none" stroke="#9C9AA8" strokeWidth="2.5" />
-      ) : (
-        <rect x={x} y={y - box / 2} width={box} height={box} rx="5" fill={state === "yellow" ? YELLOW : state === "done" ? INK : BLUE} />
-      )}
-      {state === "done" && (
-        <path d={`M${x + 6} ${y}l3.6 3.6 6.4-7`} fill="none" stroke="#fff" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
-      )}
-      <text x={x + 34} y={y + 6.5} className={css.label} style={{ fontSize: size }} fill={state === "off" ? "#9C9AA8" : INK}>
-        {label}
-      </text>
-    </g>
-  );
-}
-
-function layoutRoom(x: number, kind: number) {
-  const w = 84.5;
-  const top = 28;
-  const h = 164;
-  const ix = x + 6;
-  return (
-    <g key={kind}>
-      <rect x={x + 1.5} y={top + 1.5} width={w - 3} height={h - 3} fill="#fff" stroke={INK} strokeWidth="3" />
-      {kind === 0 && (
-        <>
-          <rect x={ix} y={34} width={18} height={60} fill={BLUE} />
-          <rect x={x + w - 24} y={34} width={18} height={60} fill={BLUE} />
-        </>
-      )}
-      {kind === 1 && (
-        <>
-          <rect x={ix} y={34} width={18} height={60} fill={BLUE} />
-          <rect x={ix + 22} y={34} width={18} height={60} fill={BLUE} />
-        </>
-      )}
-      {kind === 2 && (
-        <>
-          <rect x={ix} y={34} width={40} height={22} fill={BLUE} />
-          <rect x={ix} y={61} width={40} height={16} fill={YELLOW} />
-        </>
-      )}
-      {kind === 3 && (
-        <>
-          <rect x={ix} y={34} width={18} height={60} fill={BLUE} />
-          <rect x={ix} y={168} width={50} height={18} fill={BLUE} />
-        </>
-      )}
-    </g>
-  );
-}
-
-const plainRoom = (
-  <>
-    <rect x="62.5" y="62.5" width="295" height="125" fill="none" stroke={INK} strokeWidth="5" />
-    <rect x="65.75" y="65.75" width="48.5" height="98.5" fill="#EEF1FD" stroke={BLUE} strokeWidth="1.5" />
-    <rect x="150" y="100" width="120" height="70" fill={YELLOW} />
-  </>
-);
-
-const COVERS: Record<string, Cover> = {
-  "build-a-dorm-room-in-3d": {
-    bg: "night",
-    art: (
-      <>
-        <polygon points="113,66 323,66 333,36 123,36" fill="rgba(91,124,255,0.18)" stroke={GLOW} strokeWidth="2" className={css.glow} />
-        <polygon points="122.5,61 332.5,61 293.5,181 83.5,181" fill="none" stroke="#F4F3EE" strokeWidth="3" />
-        <circle cx="314.5" cy="177.5" r="10.5" fill="rgba(111,146,255,0.45)" />
-        <circle cx="314.5" cy="177.5" r="6.5" fill="#fff" className={css.glow} />
-      </>
-    ),
-  },
-  "plan-an-irregular-dorm-room-in-3d": {
-    bg: "night",
-    art: <path d="M90 50H240V118H320V176H90Z" fill="none" stroke={GLOW} strokeWidth="4" strokeLinejoin="miter" className={css.glow} />,
-  },
-  "introducing-dormscape-3d-room-studio": {
-    bg: "blue",
-    tag: "Live 3D",
-    art: (
-      <>
-        <rect x="60" y="40" width="300" height="150" rx="10" fill="#FFE9C7" />
-        <path d="M60 150H360V180a10 10 0 0 1-10 10H70a10 10 0 0 1-10-10z" fill="#C79A6B" />
-        <rect x="100" y="90" width="70" height="40" rx="4" fill="#EAD7BC" />
-        <rect x="250" y="70" width="12" height="70" fill={INK} />
-        <path d="M236 60a4 4 0 0 1 4-4h32a4 4 0 0 1 4 4v18h-40z" fill={YELLOW} />
-      </>
-    ),
-  },
-  "arrange-a-dorm-room-in-3d": {
-    bg: "sky",
-    art: (
-      <>
-        <g transform="rotate(-8 210 110)">
-          <rect x="112" y="42" width="196" height="136" fill="#fff" stroke={INK} strokeWidth="4" />
-          <rect x="150" y="80" width="80" height="56" fill={BLUE} />
-          <circle cx="262" cy="72" r="20.5" fill="none" stroke={BLUE} strokeWidth="3" strokeDasharray="6 5" />
-        </g>
-        <g transform="translate(262 122) scale(1.35)" fill="none" stroke={INK} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round">
-          <path d="M23 4v6h-6" />
-          <path d="M20.5 15a9 9 0 1 1-2.1-9.4L23 10" />
-        </g>
-      </>
-    ),
-  },
-  "how-to-plan-a-college-dorm-room": {
-    bg: "paper",
-    grid: 20,
-    art: (
-      <>
-        <text x="60" y="41" className={css.mono} fill={BLUE}>
-          01 ROOM · 02 LAYOUT · 03 STYLE · 04 LIST
-        </text>
-        {plainRoom}
-      </>
-    ),
-  },
-  "dorm-room-layout-ideas": {
-    bg: "warm",
-    art: <>{[0, 1, 2, 3].map((k) => layoutRoom(24 + k * 94.5, k))}</>,
-  },
-  "design-your-own-dorm-room": {
-    bg: "paper",
-    grid: 24,
-    art: (
-      <>
-        <rect x="72" y="48" width="200" height="6" fill={INK} />
-        <rect x="266" y="48" width="6" height="90" fill={INK} />
-        <line x1="270.5" y1="136" x2="270.5" y2="196" stroke={BLUE} strokeWidth="5" strokeDasharray="10 6" />
-        <circle cx="269" cy="197" r="9.5" fill={BLUE} stroke="#fff" strokeWidth="3" />
-        <rect x="290" y="150" width="46" height="24" rx="6" fill={BLUE} />
-        <text x="313" y="166.5" textAnchor="middle" className={css.dim} fill="#fff">
-          2′ 6″
-        </text>
-        <rect x="140" y="18" width="46" height="24" rx="6" fill={INK} />
-        <text x="163" y="34.5" textAnchor="middle" className={css.dim} fill="#fff">
-          8′ 4″
-        </text>
-      </>
-    ),
-  },
-  "describe-your-dorm-room-in-words": {
-    bg: "yellow",
-    art: (
-      <text textAnchor="middle" className={css.quote} fill={INK}>
-        <tspan x="208" y="80">“Soft sage and</tspan>
-        <tspan x="208" y="124">cream with</tspan>
-        <tspan x="208" y="168">warm wood”</tspan>
-      </text>
-    ),
-  },
-  "is-dormscape-plus-worth-it": {
-    bg: "ink",
-    art: (
-      <>
-        <text x="208" y="124" textAnchor="middle" className={css.price} fill={YELLOW}>
-          ${PLUS_PRICE_USD.toFixed(2)}
-        </text>
-        <text x="208" y="158" textAnchor="middle" className={css.mono} style={{ fontSize: 12, letterSpacing: "0.12em" }} fill="#C9C6D4">
-          ONCE · WORTH IT?
-        </text>
-      </>
-    ),
-  },
-  "compare-two-dorm-room-designs": {
-    bg: "sky",
-    art: (
-      <>
-        <rect x="50" y="64" width="126" height="92" fill="#fff" stroke={INK} strokeWidth="4" />
-        <rect x="54" y="68" width="24" height="50" fill="#EAD7BC" />
-        <rect x="92" y="96" width="60" height="40" fill="#D2B68C" />
-        <text x="208" y="117" textAnchor="middle" className={css.label} style={{ fontSize: 20, fontWeight: 900 }} fill={INK}>
-          vs
-        </text>
-        <rect x="240" y="64" width="126" height="92" fill="#fff" stroke={INK} strokeWidth="4" />
-        <rect x="244" y="68" width="24" height="50" fill="#16244F" />
-        <rect x="282" y="96" width="60" height="40" fill="#FFB3CE" />
-      </>
-    ),
-  },
-  "how-to-measure-your-dorm-room": {
-    bg: "taped",
-    art: (
-      <>
-        <g transform="rotate(-6 220 112)">
-          <Tape x={-30} y={80} w={500} h={64} />
-          <rect x="296" y="72" width="3" height="80" fill="#D7262E" />
-        </g>
-        <text x="392" y="198" textAnchor="end" className={css.mono} fill="#55555F">
-          WALL TO WALL
-        </text>
-      </>
-    ),
-  },
-  "dorm-packing-list-nobody-gives-you": {
-    bg: "white",
-    art: (
-      <>
-        {checkRow(74, "Surge protector", "on")}
-        {checkRow(110, "Mattress topper", "on")}
-        {checkRow(146, "Drying rack", "off")}
-      </>
-    ),
-  },
-  "how-much-does-a-dorm-room-cost": {
-    bg: "rose",
-    art: (
-      <>
-        {[
-          { x: 98, h: 50, label: "$300", fill: INK },
-          { x: 180, h: 90, label: "$600", fill: INK },
-          { x: 262, h: 140, label: "$1,200", fill: BLUE },
-        ].map((b) => (
-          <g key={b.label}>
-            <path d={bar(b.x, b.h)} fill={b.fill} />
-            <text x={b.x + 28} y={190 - b.h - 8} textAnchor="middle" className={css.label} style={{ fontSize: 14 }} fill={INK}>
-              {b.label}
-            </text>
-          </g>
-        ))}
-      </>
-    ),
-  },
-  "small-dorm-room-ideas-that-work": {
-    bg: "paper",
-    grid: 16,
-    art: (
-      <>
-        <rect x="152" y="62" width="116" height="92" fill="#fff" stroke={INK} strokeWidth="4" />
-        <rect x="154" y="64" width="30" height="60" fill={BLUE} />
-        <rect x="190" y="64" width="22" height="86" fill={YELLOW} />
-        <text x="208" y="186" textAnchor="middle" className={css.mono} fill={INK}>
-          LOFT IT · GO VERTICAL · ONE RUG
-        </text>
-      </>
-    ),
-  },
-  "how-to-pick-a-dorm-room-style": {
-    bg: "white",
-    full: (
-      <span className={css.swatches}>
-        <span style={{ background: "#7B4A2C" }} />
-        <span style={{ background: "#C8834F" }} />
-        <span style={{ background: "#F4E4CC" }} />
-        <span style={{ background: BLUE }} />
-      </span>
-    ),
-  },
-  "plan-a-dorm-room-with-roommates": {
-    bg: "sky",
-    art: (
-      <>
-        <rect x="98" y="42" width="220" height="136" fill="#fff" stroke={INK} strokeWidth="4" />
-        <rect x="104" y="48" width="40" height="76" fill={BLUE} />
-        <rect x="272" y="48" width="40" height="76" fill={MAGENTA} />
-        <rect x="168" y="134" width="80" height="36" fill={YELLOW} />
-        <path d="M168 170l36-36M184 170l36-36M200 170l36-36M216 170l32-32M168 154l20-20M232 170l16-16" stroke="rgba(22,22,29,0.28)" strokeWidth="2" />
-        <rect x="202" y="28" width="12" height="164" fill="rgba(79,143,224,0.85)" transform="rotate(2 208 110)" />
-        <Cursor x={150} y={92} color={BLUE} />
-        <Cursor x={252} y={100} color={MAGENTA} />
-      </>
-    ),
-  },
-  "shared-dorm-shopping-list": {
-    bg: "warm",
-    art: (
-      <>
-        <rect x="88" y="32" width="240" height="156" rx="14" fill="#fff" />
-        {checkRow(72, "To buy", "on", 112, 17)}
-        {checkRow(110, "Already have", "done", 112, 17)}
-        {checkRow(148, "School provides", "yellow", 112, 17)}
-      </>
-    ),
-  },
+/* ---- photographs ---- */
+interface Photo { file: string; w: number; h: number; alt: string }
+const PHOTOS: Record<string, Photo> = {
+  "plan-a-dorm-room-with-roommates": { file: "guide-roommates", w: 1344, h: 756, alt: "Two roommates sit on the floor of an empty dorm double with a laptop between them, one pointing at where a bed could go." },
+  "how-to-plan-a-college-dorm-room": { file: "guide-planning", w: 1248, h: 832, alt: "A hand slides a small card bed along a pencil wall on graph paper, with card desks and dressers already placed." },
+  "how-to-measure-your-dorm-room": { file: "guide-measuring", w: 2400, h: 1350, alt: "Two pairs of hands mark out a rug-sized rectangle in blue painter’s tape on a dorm floor." },
+  "dorm-packing-list-nobody-gives-you": { file: "guide-packing", w: 1248, h: 832, alt: "An old green station wagon outside a brick residence hall, its open back packed to the roof with bins, a lamp, shoes and pillows." },
+  "how-much-does-a-dorm-room-cost": { file: "guide-cost", w: 1248, h: 832, alt: "An absurdly long store receipt curls across an oak dorm desk and over its edge." },
+  "small-dorm-room-ideas-that-work": { file: "guide-small-rooms", w: 1248, h: 832, alt: "A small dorm single with a lofted oak bed and a desk, chair and bookshelf tucked underneath." },
+  "how-to-pick-a-dorm-room-style": { file: "guide-style", w: 1248, h: 832, alt: "Hands choosing between folded fabric in sage, rust, cream, navy and mustard on a striped mattress." },
 };
 
-/** Generic covers for posts that don't have a drawn one yet. */
-const FALLBACKS: Cover[] = [
-  { bg: "paper", grid: 20, art: plainRoom },
-  { bg: "sky", art: plainRoom },
-  { bg: "warm", art: <>{[0, 1, 2, 3].map((k) => layoutRoom(24 + k * 94.5, k))}</> },
-  { bg: "taped", art: <g transform="rotate(-6 220 112)"><Tape x={-30} y={80} w={500} h={64} /></g> },
-];
-
-function pick(slug: string): Cover {
-  if (COVERS[slug]) return COVERS[slug];
-  let h = 0;
-  for (let i = 0; i < slug.length; i++) h = (h * 31 + slug.charCodeAt(i)) >>> 0;
-  return FALLBACKS[h % FALLBACKS.length];
-}
-
-/** Decorative cover art for a post; the card around it carries the title. */
-export default function PostCover({
-  slug,
-  className = "",
-  tag,
-}: {
-  slug: string;
-  className?: string;
-  /** label in the top-left corner; defaults to the cover's own tag */
-  tag?: ReactNode;
-}) {
-  const c = pick(slug);
-  const label = tag ?? c.tag;
+/* ---- drawn covers: every one is finished without its loop ---- */
+const Art = ({ look, children }: { look: string; children: ReactNode }) => (
+  <div className={`${css.cv} ${cx(...look.split(" "))}`} data-live="" aria-hidden="true">{children}</div>
+);
+const Box = ({ x, y, w, h, up, c }: { x: number; y: number; w: number; h: number; up: number; c: string }) => (
+  <div className={css.cb} style={{ left: em(x), top: em(y), width: em(w), height: em(h), ...v({ "--h": em(up), "--c": c }) }}>
+    <i className={css.t} /><i className={css.s} /><i className={css.n} /><i className={css.e} /><i className={css.w} />
+  </div>
+);
+/** A bed in feet: frame, mattress, pillow and blanket, lying along x, or along y when `long`. */
+const Bed = ({ x, y, c, long }: { x: number; y: number; c: string; long?: boolean }) => {
+  const at = (a: number, b: number, w: number, h: number) => (long ? { x: x + b, y: y + a, w: h, h: w } : { x: x + a, y: y + b, w, h });
   return (
-    <span
-      className={`${css.cover} ${className}`}
-      data-bg={c.bg}
-      style={c.grid ? ({ "--grid": `${c.grid}px` } as React.CSSProperties) : undefined}
-      aria-hidden="true"
-    >
-      {c.full ?? (
-        <svg className={css.art} viewBox="0 0 416 220" preserveAspectRatio="xMidYMid meet" focusable="false">
-          {c.art}
-        </svg>
-      )}
-      {label && <span className={css.tag}>{label}</span>}
-    </span>
+    <>
+      <Box {...at(0, 0, 6.7, 3.2)} up={1.35} c="#b98a55" />
+      <div className={css.up} style={v({ "--z": "1.35em" })}>
+        <Box {...at(0, 0, 6.7, 3.2)} up={0.75} c="#e9e4d8" />
+        <div className={css.up} style={v({ "--z": ".76em" })}>
+          <Box {...at(0.35, 0.45, 1.5, 2.3)} up={0.4} c="#fff" />
+          <Box {...at(2.6, -0.06, 4.1, 3.32)} up={0.12} c={c} />
+        </div>
+      </div>
+    </>
+  );
+};
+const Desk = ({ y, chair }: { y: number; chair: number }) => (
+  <>
+    <Box x={11.4} y={y} w={3.5} h={2} up={2.5} c="#c99a62" />
+    <Box x={12.3} y={chair} w={1.5} h={1.5} up={1.5} c="#8f6a3e" />
+  </>
+);
+const Plan = ({ look }: { look: "plM" | "plX" | "plY" }) => (
+  <div className={cx("pl", look)}><i className={css.p1} /><i className={css.p2} /><i className={css.p3} /><i className={css.p4} /></div>
+);
+
+const LIST = [["Mini fridge", "You"], ["Rug, 5 × 7", "Roommate"], ["Microwave", "You"], ["Full-length mirror", "Roommate"], ["Shared storage", "You"]];
+const WORDS = [["Soft sage.", "#a9bd97"], ["Cream linen.", "#f1e6cf"], ["Warm oak.", "#c8924f"]];
+const CORNERS = [[60, 40], [340, 40], [340, 170], [250, 170], [250, 232], [60, 232]];
+
+const list = (
+  <Art look="cvSky">
+    <ul className={css.cl}>
+      {LIST.map(([item, who], i) => (
+        <li key={item} style={v({ "--i": i })}><b />{item}<span className={cx("ch", who === "You" ? "chB" : "chY")}>{who}</span></li>
+      ))}
+    </ul>
+  </Art>
+);
+const walls = (
+  <Art look="cvInk">
+    <div className={cx("v3", "v3B")}><div className={css.fl}>{["wlS", "wlN", "wlE", "wlW"].map((w) => <i key={w} className={cx("wl", w)} />)}</div></div>
+  </Art>
+);
+const lShape = (
+  <Art look="cvBlue">
+    <div className={css.el}>
+      <i className={css.elN} />
+      {[["0", "0"], ["0", "100%"], ["100%", "100%"]].map(([left, top]) => <i key={left + top} className={css.elH} style={{ left, top }} />)}
+    </div>
+  </Art>
+);
+const studio = (
+  <Art look="cvNight">
+    <div className={cx("v3", "v3R")}>
+      <div className={cx("fl", "flIn")}>
+        {["wkN", "wkW", "wkS", "wkE"].map((w) => <i key={w} className={cx("wk", w)} />)}
+        <i className={css.rug3} style={{ left: em(4), top: em(3.6), width: em(7), height: em(4.8) }} />
+        <Bed x={0.1} y={0.1} c="#7f97ff" />
+        <Bed x={0.1} y={8.7} c="#ffd83d" />
+        <Desk y={0.1} chair={2.4} />
+        <Desk y={9.9} chair={8.1} />
+        <Box x={7.3} y={0.1} w={2.6} h={1.6} up={2.6} c="#b98a55" />
+        <Box x={7.3} y={10.3} w={2.6} h={1.6} up={2.6} c="#b98a55" />
+        <Box x={13.3} y={5.2} w={1.6} h={1.6} up={2.8} c="#d9dce6" />
+      </div>
+    </div>
+  </Art>
+);
+const arrange = (
+  <Art look="cvWarm">
+    <div className={cx("v3", "v3A")}>
+      <div className={cx("fl", "flWood")}>
+        <i className={cx("wk", "wkN", "wkL")} /><i className={cx("wk", "wkW", "wkL")} />
+        <i className={cx("rug3", "rug3B")} style={{ left: em(7.2), top: em(4), width: em(7), height: em(5) }} />
+        <Desk y={0.1} chair={2.4} />
+        <Box x={7.6} y={0.1} w={2.6} h={1.6} up={2.6} c="#b98a55" />
+        <div className={css.sl}><Bed x={0.1} y={0} c="#7f97ff" long /><i className={css.slD} /></div>
+      </div>
+    </div>
+  </Art>
+);
+const layouts = <Art look="cvYel"><Plan look="plM" /></Art>;
+const outline = (
+  <Art look="cvCard">
+    <svg className={css.dr} viewBox="0 0 400 270">
+      <path className={css.drL} pathLength="1" d={`M${CORNERS.map((c) => c.join(" ")).join("L")}Z`} />
+      <g className={css.drP}>{CORNERS.map(([x, y]) => <circle key={`${x} ${y}`} cx={x} cy={y} r="7" />)}</g>
+    </svg>
+  </Art>
+);
+const words = (
+  <Art look="cvDk">
+    <p className={css.wd}>{WORDS.map(([w, c]) => <span key={w} style={v({ "--c": c })}>{w}</span>)}</p>
+  </Art>
+);
+const plus = (
+  <Art look="cvBlue cvPlus">
+    <p className={css.pr}><span className={css.price}>${PLUS_PRICE_USD}</span><span className={css.prO}>once</span></p>
+    <p className={css.cr}>
+      {Array.from({ length: PLUS_INITIAL_CREDITS }, (_, i) => <i key={i} style={v({ "--i": i })} />)}
+      <span>{PLUS_INITIAL_CREDITS} plan credits</span>
+    </p>
+  </Art>
+);
+const compare = (
+  <Art look="cvCmp">
+    <div className={cx("ab", "abA")}><Plan look="plX" /></div>
+    <div className={cx("ab", "abB")}><div className={css.abIn}><Plan look="plY" /></div></div>
+    <i className={css.abH} />
+  </Art>
+);
+/** Hall Finder's: the walks from one hall, with one of them lit. */
+const map = (
+  <svg className={css.map} viewBox="200 180 480 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <image href="/pages/penn-state-walks.svg" x="80" y="40" width="690" height="620" />
+    <path d={WALKS[0].d} />
+    <circle cx="422" cy="299" r="8" />
+  </svg>
+);
+
+const DRAWN: Record<string, ReactNode> = {
+  "find-the-dorm-closest-to-your-classes": map,
+  "shared-dorm-shopping-list": list,
+  "build-a-dorm-room-in-3d": walls,
+  "plan-an-irregular-dorm-room-in-3d": lShape,
+  "introducing-dormscape-3d-room-studio": studio,
+  "arrange-a-dorm-room-in-3d": arrange,
+  "dorm-room-layout-ideas": layouts,
+  "design-your-own-dorm-room": outline,
+  "describe-your-dorm-room-in-words": words,
+  "is-dormscape-plus-worth-it": plus,
+  "compare-two-dorm-room-designs": compare,
+};
+/** A post without a cover of its own takes its topic's. */
+const BY_TOPIC: Record<TopicId, ReactNode> = { "3d": walls, planning: layouts, measuring: outline, budget: list, style: words, plus };
+
+/** A guide's cover, the same on the index, under "Keep reading" and in the post's header. It fills its frame. */
+export default function PostCover({ slug, topic, first, sizes = "(max-width: 1023px) 100vw, 760px" }: {
+  slug: string;
+  topic?: TopicId;
+  /** the picture that opens a page */
+  first?: boolean;
+  sizes?: string;
+}) {
+  const photo = PHOTOS[slug];
+  if (!photo) return <>{DRAWN[slug] ?? (topic ? BY_TOPIC[topic] : outline)}</>;
+  return (
+    <Image className={css.photo} src={`/pages/${photo.file}.webp`} alt={photo.alt} width={photo.w} height={photo.h} sizes={sizes} {...(first ? { loading: "eager", fetchPriority: "high" } : {})} />
   );
 }

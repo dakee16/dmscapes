@@ -1,31 +1,31 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Link from "next/link";
-import PlanCta from "@/components/site/PlanCta";
-import ActivePill from "@/components/ds/ActivePill";
-import { ArrowRight } from "@/components/ds/Icons";
 import PostCard from "./PostCard";
-import PostCover from "./PostCover";
-import { shortDate, type PostSummary } from "./topics";
+import type { PostSummary } from "./topics";
+import p from "@/components/pages/Pages.module.css";
 import css from "./Blog.module.css";
 
-/**
- * The /blog index below the hero: topic filters, the newest guide as a wide
- * feature, and the rest as a cover grid. Filtering is client-side over the
- * posts the server passed in; the choice is mirrored in ?topic= so a filtered
- * view can be linked to.
- */
-export default function BlogBrowser({
-  posts,
-  topics,
-}: {
-  posts: PostSummary[];
-  topics: { id: string; label: string }[];
-}) {
-  const [topic, setTopic] = useState("all");
+/** Column widths for n cards: rows of 7 + 5, then three 4s, then 5 + 7. The last rows shift so none is left half empty. */
+export function spans(n: number): number[] {
+  const rows: number[] = [];
+  let left = n;
+  for (let i = 0; left > 0; i++) {
+    const want = i % 2 ? 3 : 2;
+    // Never strand one card, and end on whole rows.
+    const row = left <= 3 ? left : left - want === 1 ? (want === 2 ? 3 : 2) : want;
+    rows.push(row);
+    left -= row;
+  }
+  let pair = 0;
+  return rows.flatMap((r) => (r === 1 ? [12] : r === 2 ? (pair++ % 2 ? [5, 7] : [7, 5]) : [4, 4, 4]));
+}
 
-  // Honor a ?topic= link (from a post's crumb) after hydration.
+/** The guides below the index's opening, filtered in place. The choice is kept in ?topic=, so it can be linked to. */
+export default function BlogBrowser({ posts, topics }: { posts: PostSummary[]; topics: { id: string; label: string }[] }) {
+  const [topic, setTopic] = useState("");
+  const count = (id: string) => (id ? posts.filter((x) => x.topic === id).length : posts.length);
+
   useEffect(() => {
     const wanted = new URLSearchParams(window.location.search).get("topic");
     if (wanted && topics.some((t) => t.id === wanted)) setTopic(wanted);
@@ -34,87 +34,32 @@ export default function BlogBrowser({
   const choose = (id: string) => {
     setTopic(id);
     const url = new URL(window.location.href);
-    if (id === "all") url.searchParams.delete("topic");
-    else url.searchParams.set("topic", id);
+    if (id) url.searchParams.set("topic", id);
+    else url.searchParams.delete("topic");
     window.history.replaceState(window.history.state, "", url);
   };
-
-  const list = topic === "all" ? posts : posts.filter((p) => p.topic === topic);
-  const [featured, ...rest] = list;
-  const label = (id?: string) => topics.find((t) => t.id === id)?.label;
-  const active = label(topic);
+  const label = topics.find((t) => t.id === topic)?.label;
+  const n = count(topic);
+  const widths = spans(posts.length - 1);
 
   return (
-    <>
-      <div className={`ds-wrap ${css.filterRow}`}>
-        <div role="group" aria-label="Filter guides by topic" className={css.filters} data-reveal="load" style={{ "--i": 4 } as React.CSSProperties}>
-          {[{ id: "all", label: "All" }, ...topics].map((t) => (
-            <button
-              key={t.id}
-              type="button"
-              className={css.filter}
-              aria-pressed={topic === t.id}
-              onClick={() => choose(t.id)}
-            >
-              {topic === t.id && <ActivePill id="blog-topic" className="ds-active-pill--over" />}
-              <span className="ds-pill-label">{t.label}</span>
+    <section className={css.list} aria-label="All guides">
+      <div className={p.wrap}>
+        <div className={css.filters} role="group" aria-label="Filter by topic">
+          {[{ id: "", label: "All" }, ...topics].map((t) => (
+            <button key={t.id} type="button" aria-pressed={topic === t.id} onClick={() => choose(t.id)}>
+              {t.label}<span className={p.num}>{count(t.id)}</span>
             </button>
           ))}
         </div>
-        <p className="ds-sr" aria-live="polite">
-          {active ? `${list.length} ${list.length === 1 ? "guide" : "guides"} about ${active}` : `All ${list.length} guides`}
-        </p>
-      </div>
-
-      {featured && (
-        <section className={css.featuredSection} aria-label={active ? `Newest about ${active}` : "Newest"}>
-          <div className="ds-wrap">
-            <Link href={`/blog/${featured.slug}`} className={css.featured} key={featured.slug}>
-              <span className={css.featuredCover}>
-                <PostCover
-                  slug={featured.slug}
-                  tag={["Newest", label(featured.topic)].filter(Boolean).join(" · ")}
-                />
-              </span>
-              <span className={css.featuredBody}>
-                <span className={css.featuredMeta}>
-                  <time dateTime={featured.date}>{shortDate(featured.date)}</time> · {featured.readingTimeMin} min read
-                </span>
-                <h2 className={css.featuredTitle} data-long={featured.title.length > 48 || undefined}>
-                  {featured.title}
-                </h2>
-                <span className={css.featuredExcerpt}>{featured.excerpt}</span>
-                <span className={css.featuredGo}>
-                  Read the guide
-                  <ArrowRight />
-                </span>
-              </span>
-            </Link>
-          </div>
-        </section>
-      )}
-
-      <section className={css.gridSection} aria-label={active ? `More about ${active}` : "All guides"}>
-        <ul className={`ds-wrap ${css.grid}`}>
-          {rest.map((p) => (
-            <li key={p.slug}>
-              <PostCard post={p} />
-            </li>
+        <p className="ds-sr" aria-live="polite">{label ? `${n} ${n === 1 ? "guide" : "guides"} about ${label}` : `All ${n} guides`}</p>
+        <ul className={css.grid} data-equal={topic ? "" : undefined}>
+          {/* The newest guide fills the page's opening, so the full list leaves it out. */}
+          {posts.map((x, i) => (
+            <PostCard key={x.slug} post={x} className={css.cell} span={widths[i - 1]} hidden={topic ? x.topic !== topic : i === 0} />
           ))}
-          <li className={css.ctaCell}>
-            <div className={css.ctaCard}>
-              <span className={css.ctaEyebrow}>Skip the reading</span>
-              <p className={css.ctaTitle}>Your room is waiting.</p>
-              <PlanCta
-                className={css.ctaLink}
-                freeLabel="Plan my room for free"
-                paidLabel="Plan my room"
-                icon={<ArrowRight size={17} />}
-              />
-            </div>
-          </li>
         </ul>
-      </section>
-    </>
+      </div>
+    </section>
   );
 }

@@ -1,13 +1,23 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import PageShell from "@/components/ds/PageShell";
-import Headline from "@/components/ds/Headline";
+import PlanCta from "@/components/site/PlanCta";
 import JsonLd from "@/components/site/JsonLd";
 import BlogBrowser from "@/components/blog/BlogBrowser";
-import { TOPICS, summarize } from "@/components/blog/topics";
+import PostCover from "@/components/blog/PostCover";
+import WalkMap from "@/components/blog/WalkMap";
+import { TOPICS, shortDate, summarize } from "@/components/blog/topics";
+import LiveLoops from "@/components/pages/LiveLoops";
+import Magnetic from "@/components/pages/Magnetic";
+import { curly } from "@/components/pages/Parts";
 import { POSTS } from "@/content/blog";
 import { BLOG_BASE, BLOG_DESCRIPTION as DESCRIPTION, isoDateTime } from "@/lib/blog";
 import { FOUNDER_AUTHOR, RSS_FEED, SITE_URL } from "@/lib/seo";
+import p from "@/components/pages/Pages.module.css";
 import css from "@/components/blog/Blog.module.css";
+
+/** The guide whose cover is the live map of walks. */
+const MAPPED = "find-the-dorm-closest-to-your-classes";
 
 export const metadata: Metadata = {
   title: "Dorm Room Planning Guides",
@@ -66,42 +76,44 @@ export default function BlogIndexPage() {
   // Only topics that actually have guides get a filter.
   const topics = TOPICS.filter((t) => posts.some((p) => p.topic === t.id)).map(({ id, label }) => ({ id, label }));
 
+  const newest = posts[0];
+
   return (
-    <PageShell navOverlay>
+    <PageShell navOverlay navBare navTone="dark" className={`${p.page} ${css.page}`}>
       <JsonLd data={jsonLd} />
-      <header className={css.hero} aria-labelledby="page-title">
-        <div className={`ds-wrap ${css.heroGrid}`}>
-          <div>
-            <p className={`ds-eyebrow ${css.eyebrow}`} data-reveal="load">
-              The dormscape blog · {POSTS.length} guides
-            </p>
-            <Headline
-              as="h1"
-              id="page-title"
-              load
-              delayMs={60}
-              className={`ds-h1 ${css.title}`}
-              lines={[
-                { text: "Dorm planning, ", riso: true },
-                { text: "figured out.", serif: true },
-              ]}
-            />
+      <Magnetic />
+      <LiveLoops />
+      <section className={`${css.hero} ${p.dark}`} aria-labelledby="page-title">
+        <div className={css.pic}>
+          {newest.slug === MAPPED ? <WalkMap /> : <PostCover slug={newest.slug} topic={newest.topic} sizes="(max-width: 767px) 200vw, 66vw" first />}
+        </div>
+        <div className={`${p.wrap} ${css.heroIn}`}>
+          <div className={css.head}>
+            <h1 className={p.h1} id="page-title">Dorm planning, <br /><span className={p.lb}>figured out.</span></h1>
+            <p className={p.lede}>Specific, useful guides to setting up a dorm room the right way: measuring the space, packing what matters, budgeting honestly, and making a small room work.</p>
           </div>
-          <div className={css.heroAside} data-reveal="load" style={{ "--i": 3 } as React.CSSProperties}>
-            <p className="ds-lede">
-              Specific, useful guides to setting up a dorm room the right way:
-              measuring the space, packing what matters, budgeting honestly, and
-              making a small room work.
-            </p>
-            <p className={css.motto}>
-              Measure. Imagine. Make room.{" "}
-              <br />
-              A little room. Infinite possibility.
-            </p>
+          <div className={css.new}>
+            <Link className={css.newest} href={`/blog/${newest.slug}`}>
+              <small>Newest guide, <time dateTime={newest.date}>{shortDate(newest.date)}</time></small>
+              <h2>{curly(newest.title)}</h2>
+              <p>{curly(newest.excerpt)}</p>
+              <span className="ds-btn ds-btn--blue">Read the guide</span>
+            </Link>
           </div>
         </div>
-      </header>
+        {newest.slug === MAPPED && (
+          <p className={css.osm}>Every line is a real walk from one hall. © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a></p>
+        )}
+      </section>
+
       <BlogBrowser posts={posts} topics={topics} />
+
+      <section className={css.skip} aria-labelledby="skip">
+        <div className={`${p.wrap} ${css.skipG}`}>
+          <h2 className={p.h2} id="skip" data-headline="">Skip the reading. <br /><span className={p.b}>Your room is waiting.</span></h2>
+          <PlanCta className="ds-btn ds-btn--blue" freeLabel="Plan my room for free" />
+        </div>
+      </section>
     </PageShell>
   );
 }
