@@ -23,6 +23,8 @@ export type HallRow = {
   drawn: number;
   /** "+ 3 more room types" when some aren't named. */
   countRest?: boolean;
+  /** Said instead, when no room has a size to show. */
+  note?: string;
 };
 
 /** Halls as rows: name, room types with their sizes, and the same rooms drawn at one scale. Rows past `first` start hidden, so every link is in the page. */
@@ -44,6 +46,7 @@ export default function HallRows({ halls, first = Infinity }: { halls: HallRow[]
                     </b>
                   </span>
                 ))}
+                {h.note && <span>{h.note}</span>}
                 {rest > 0 && <span>+ {rest} more room type{rest === 1 ? "" : "s"}</span>}
               </p>
               {h.planHref && (

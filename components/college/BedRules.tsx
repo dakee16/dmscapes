@@ -68,13 +68,13 @@ export default function BedRules({ schoolId, short }: { schoolId: string; short:
 }
 
 /** One line for a hall page: the school's loft and bunk answer, linking to the full rules. */
-export function BedRulesNote({ schoolId, short, className = "" }: { schoolId: string; short: string; className?: string }) {
+export function BedRulesNote({ schoolId, short }: { schoolId: string; short: string }) {
   const r = bedRuleFor(schoolId);
   if (!r) return null;
   return (
-    <p className={`${css.note} ${className}`}>
+    <p className={p.sm}>
       <b>Loft &amp; bunk at {short}:</b> lofting {ALLOWED_LABEL[r.loft].toLowerCase()}, bunking {ALLOWED_LABEL[r.bunk].toLowerCase()}.{" "}
-      <Link href={`/colleges/${schoolId}#bed-rules`} className="ds-link">
+      <Link href={`/colleges/${schoolId}#bed-rules`} className={p.lnk}>
         The rules and exceptions
       </Link>
     </p>

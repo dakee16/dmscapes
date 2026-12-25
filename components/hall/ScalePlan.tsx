@@ -21,6 +21,7 @@ export default function ScalePlan({
   uid,
   draw,
   rug,
+  blankets,
 }: {
   /** unique per page, for the grid pattern id */
   uid: string;
@@ -32,7 +33,10 @@ export default function ScalePlan({
   draw?: "" | "load";
   /** a rug laid on the floor under the furniture (feet; w along the length) */
   rug?: { x: number; y: number; w: number; l: number; label: string };
+  /** The hall page's painted look: a warm floor, wood furniture and a blanket of its own on each bed. */
+  blankets?: string[];
 }) {
+  if (blankets) return <Painted uid={uid} room={room} title={title} className={className} furnitureClassName={furnitureClassName} blankets={blankets} />;
   const { lengthFt: L, widthFt: W, furniture, isCorridor } = room;
   const padT = 34;
   const padR = 34;
@@ -206,6 +210,70 @@ export default function ScalePlan({
           {rug.label.toUpperCase()}
         </text>
       )}
+    </svg>
+  );
+}
+
+const r2 = (n: number) => Math.round(n * 100) / 100;
+const WOOD: Record<string, string> = { desk: "#e3b981", dresser: "#d2a466", desk_chair: "#c39358" };
+const INK = "#16161d";
+const FLOOR = "#f7ecd9";
+const OUTLINE = { fill: "none", stroke: INK, strokeWidth: 0.085 };
+
+/** The painted variant, in feet: the same colours as the 3D room it sits under. Its width comes from the page's CSS. */
+function Painted({ uid, room, title, className, furnitureClassName, blankets }: { uid: string; room: FittedRoom; title: string; className: string; furnitureClassName: string; blankets: string[] }) {
+  const { lengthFt: L, widthFt: W, furniture, isCorridor } = room;
+  const id = `plan-grid-${uid}`;
+  const door = r2(Math.min(3, W * 0.4)), side = r2(L + 0.78);
+  const size = { width: L, height: W };
+  let beds = 0;
+  return (
+    <svg viewBox={`-.35 -1.5 ${r2(L + 1.95)} ${r2(W + 1.85)}`} role="img" aria-label={title} className={className}>
+      <defs>
+        <pattern id={id} width="1" height="1" patternUnits="userSpaceOnUse">
+          <path d="M1 0H0V1" fill="none" stroke="#a97b3f" strokeOpacity=".34" strokeWidth=".035" />
+        </pattern>
+      </defs>
+      <rect {...size} fill={FLOOR} />
+      <rect {...size} fill={`url(#${id})`} />
+      <g className={furnitureClassName}>
+        {furniture.map((f) => {
+          const fp = footprint(f);
+          const at = { x: r2(fp.x), y: r2(fp.y), width: r2(fp.w), height: r2(fp.h) };
+          if (f.type !== "bed") {
+            const rx = f.type === "desk_chair" ? 0.3 : undefined;
+            return <rect key={f.id} {...at} {...OUTLINE} fill={WOOD[f.type] ?? WOOD.dresser} rx={rx} />;
+          }
+          // Lengthwise along x or y; the pillow is at the far end for a quarter or half turn, as in the 3D room.
+          const flat = fp.w >= fp.h, long = flat ? fp.w : fp.h, across = flat ? fp.h : fp.w;
+          const turn = ((f.rotation_deg % 360) + 360) % 360, far = turn === 90 || turn === 180;
+          const part = (from: number, len: number, inset: number) => {
+            const a = r2((flat ? fp.x : fp.y) + from), b = r2((flat ? fp.y : fp.x) + inset), w = r2(len), h = r2(across - 2 * inset);
+            return flat ? { x: a, y: b, width: w, height: h } : { x: b, y: a, width: h, height: w };
+          };
+          const cover = long * 0.66;
+          return (
+            <g key={f.id}>
+              <rect {...at} fill="#fff" />
+              <rect {...part(far ? 0 : long - cover, cover, 0)} fill={blankets[beds++ % blankets.length]} />
+              <rect {...part(far ? long - 1.45 : 0.3, 1.15, 0.45)} fill="#e8e6f5" rx=".2" />
+              <rect {...at} {...OUTLINE} />
+            </g>
+          );
+        })}
+      </g>
+      <rect {...size} fill="none" stroke={INK} strokeWidth=".32" />
+      {/* door: bottom of the left wall, as the templates are authored */}
+      <path d={`M0 ${r2(W - door)}V${W}`} stroke={FLOOR} strokeWidth=".36" />
+      <path d={`M0 ${r2(W - door)}A${door} ${door} 0 0 1 ${door} ${W}`} fill="none" stroke={INK} strokeWidth=".07" strokeDasharray=".22 .2" />
+      <path d={isCorridor ? `M${r2(L * 0.35)} 0H${r2(L * 0.65)}` : `M${L} ${r2(W * 0.3)}V${r2(W * 0.7)}`} stroke="#2449ff" strokeWidth=".34" />
+      <path d={`M0 -.72H${L}M0 -1V-.44M${L} -1V-.44M${side} 0V${W}M${r2(side - 0.28)} 0H${r2(side + 0.28)}M${r2(side - 0.28)} ${W}H${r2(side + 0.28)}`} fill="none" stroke={INK} strokeWidth=".075" />
+      <rect x={r2(L / 2 - 2.4)} y="-1.3" width="4.8" height="1.1" fill="var(--ds-paper)" />
+      <text x={r2(L / 2)} y="-.38">{ft(L)} ft</text>
+      <g transform={`translate(${side} ${r2(W / 2)}) rotate(90)`}>
+        <rect x="-2.4" y="-.55" width="4.8" height="1.1" fill="var(--ds-paper)" />
+        <text y=".34">{ft(W)} ft</text>
+      </g>
     </svg>
   );
 }
