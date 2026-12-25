@@ -199,3 +199,29 @@
   .pg-so { padding: 0 18px 12px; }
 }
 @media (prefers-reduced-motion: reduce) { .pg-flt button, .pg-gt tbody tr { transition: none; } }
+
+/* ---- form fields (design-handoff/secondary-round-3/reference/guide.css) ---- */
+.pg-fm { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 16px; margin-top: clamp(24px, 2.4vw, 36px); }
+.pg-f2 { grid-column: 1 / -1; }
+.pg-fm label { display: block; margin-bottom: 7px; font-weight: 700; font-size: 16px; line-height: 1.35; }
+.pg-fm label span { font-weight: 500; color: var(--ds-caption); }
+.pg-fm input, .pg-fm select, .pg-fm textarea { display: block; width: 100%; height: 56px; padding: 0 16px; border: 2px solid var(--ds-ink); border-radius: 10px; background: #fff; font: 600 17.5px/1.2 var(--ds-sans); letter-spacing: -0.012em; color: var(--ds-ink); }
+/* the site draws every dropdown's arrow (app/ds.css); here it is wider and heavier */
+.pg-fm select { --ds-select-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='10' fill='none' stroke='%2316161d' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 2l6 6 6-6'/%3E%3C/svg%3E"); cursor: pointer; }
+:root .pg-fm select:not([multiple]):not([size]) { padding-right: 44px; background-position: right 16px center; background-size: auto; }
+.pg-fm textarea { height: 132px; padding: 14px 16px; line-height: 1.45; resize: vertical; }
+.pg-fm input:focus, .pg-fm select:focus, .pg-fm textarea:focus { outline: none; border-color: var(--ds-blue); box-shadow: 0 0 0 3px #2449ff40; }
+.pg-fm ::placeholder { color: #6a6a74; opacity: 1; }
+.pg-fm [aria-invalid="true"] { border-color: #c62f1c; }
+.pg-fm input[type="number"] { font-family: var(--q-num); letter-spacing: -0.05em; appearance: textfield; }
+.pg-fm input::-webkit-inner-spin-button { display: none; }
+.pg-fm-e { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin-top: 6px; }
+.pg-er { font-weight: 700; font-size: 16px; line-height: 1.4; color: #b3260f; }
+/* Headings the forms move focus to when they are done: read out, not outlined. */
+.pg main h2[tabindex="-1"]:focus { outline: none; }
+/* A field only bots fill in: off screen, and out of the way of keyboards and screen readers. */
+.pg-trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+@media (max-width: 767px) {
+  .pg-fm { gap: 16px 12px; }
+  .pg main .pg-fm-e .ds-btn { width: 100%; }
+}
