@@ -54,36 +54,51 @@ const GIFT_PERKS = {
   pro: "The 3D Room Builder, the Live 3D Room Studio, your own custom vibe, and a shared room for up to four people. Everything in Plus, too.",
 } as const;
 
+/** The gift email's wording, shared with the live preview on /gift. */
+export function giftCopy({ plan, credits, from }: { plan: "plus" | "pro"; credits: number; from: string | null }) {
+  const name = plan === "pro" ? "Pro" : "Plus";
+  const sender = from ?? "Someone";
+  const credit = `${credits} plan credit${credits === 1 ? "" : "s"}`;
+  return {
+    subject: `${sender} sent you a gift: dormscape ${name}`,
+    title: `You've got ${name}.`,
+    intro: `${sender} sent you dormscape ${name}: ${credit} and every ${name} tool, on your own account.`,
+    signed: from ? `From ${from}` : "From the sender",
+    credit: `${credit}.`,
+    perks: GIFT_PERKS[plan],
+    codeLabel: "Your gift code",
+    codeNote: "No expiry. It works once, whenever you're ready.",
+    action: "Redeem your gift",
+  };
+}
+
 /** The gift email, to the recipient only. Transactional (one email per purchase), so no unsubscribe; the
  * frame carries the contact link. Every value the buyer typed is escaped. */
 export function giftEmail({ plan, credits, from, message, code, url }: {
   plan: "plus" | "pro"; credits: number; from: string | null; message: string | null; code: string; url: string;
 }) {
-  const tier = plan === "pro" ? "dormscape Pro" : "dormscape Plus";
-  const sender = from ?? "Someone";
-  const credit = `${credits} plan credit${credits === 1 ? "" : "s"}`;
-  const intro = `${sender} sent you ${tier}: ${credit} and every ${plan === "pro" ? "Pro" : "Plus"} tool, on your own account.`;
+  const t = giftCopy({ plan, credits, from });
   const note = message
-    ? `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 20px;background:#eef1ff;border-left:3px solid #304bff"><tr><td style="padding:18px 20px;font-size:16px;line-height:1.7;color:#17172b">${escapeEmail(message).replace(/\n/g, "<br>")}<br><span style="color:#62677a;font-size:14px">${escapeEmail(from ? `From ${from}` : "From the sender")}</span></td></tr></table>`
+    ? `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 20px;background:#eef1ff;border-left:3px solid #304bff"><tr><td style="padding:18px 20px;font-size:16px;line-height:1.7;color:#17172b">${escapeEmail(message).replace(/\n/g, "<br>")}<br><span style="color:#62677a;font-size:14px">${escapeEmail(t.signed)}</span></td></tr></table>`
     : "";
   const body = note
-    + `<p style="margin:0 0 8px;font-size:15px;line-height:1.7;color:#17172b"><strong>${escapeEmail(credit)}.</strong> ${escapeEmail(GIFT_PERKS[plan])}</p>`
+    + `<p style="margin:0 0 8px;font-size:15px;line-height:1.7;color:#17172b"><strong>${escapeEmail(t.credit)}</strong> ${escapeEmail(t.perks)}</p>`
     + `<p style="margin:0 0 20px;font-size:14px;line-height:1.7;color:#62677a">One credit makes one room plan. Saving and editing never use one.</p>`
     + `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#ffffff;border:1px dashed #304bff"><tr><td style="padding:18px 20px">`
-    + `<p style="margin:0 0 6px;color:#304bff;font:700 11px/1.6 'Courier New',monospace;letter-spacing:1px;text-transform:uppercase">Your gift code</p>`
+    + `<p style="margin:0 0 6px;color:#304bff;font:700 11px/1.6 'Courier New',monospace;letter-spacing:1px;text-transform:uppercase">${t.codeLabel}</p>`
     + `<p style="margin:0 0 6px;font:700 19px/1.3 'Courier New',monospace;letter-spacing:1px;white-space:nowrap;color:#17172b">${escapeEmail(code)}</p>`
-    + `<p style="margin:0;font-size:13px;line-height:1.6;color:#62677a">No expiry. It works once, whenever you're ready.</p></td></tr></table>`;
+    + `<p style="margin:0;font-size:13px;line-height:1.6;color:#62677a">${t.codeNote}</p></td></tr></table>`;
   return {
-    subject: `${sender} sent you a gift: ${tier}`,
+    subject: t.subject,
     text: [
-      intro,
-      message ? `"${message}"\n${from ? `From ${from}` : "From the sender"}` : null,
-      `${credit}. ${GIFT_PERKS[plan]}`,
-      `Your gift code: ${code}\nNo expiry. It works once, whenever you're ready.`,
-      `Redeem your gift: ${url}\nSign in or create a free dormscape account, and the plan is yours.`,
+      t.intro,
+      message ? `"${message}"\n${t.signed}` : null,
+      `${t.credit} ${t.perks}`,
+      `${t.codeLabel}: ${code}\n${t.codeNote}`,
+      `${t.action}: ${url}\nSign in or create a free dormscape account, and the plan is yours.`,
       "If you weren't expecting this, you can ignore it.\nNeed a hand? https://dormscape.us/contact",
     ].filter(Boolean).join("\n\n"),
-    html: emailFrame({ eyebrow: "A gift for you / No expiry", title: `You've got ${plan === "pro" ? "Pro" : "Plus"}.`, intro, body, action: "Redeem your gift", url,
+    html: emailFrame({ eyebrow: "A gift for you / No expiry", title: t.title, intro: t.intro, body, action: t.action, url,
       footnote: "Redeem it on a free dormscape account; signing up takes a minute. The code works once and has no expiry. If you weren't expecting this gift, you can ignore this email." }),
   };
 }

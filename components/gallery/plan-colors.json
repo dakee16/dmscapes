@@ -1,0 +1,159 @@
+{
+ "note": "Colours for the gallery paintings, by vibe, and the vibe and tilt (degrees) of each example room. Pillows are white at 85%.",
+ "vibes": {
+  "minimalist": {
+   "floor": "#e6e3da",
+   "rug": "#fbfaf6",
+   "bed": "#1b1b1b",
+   "desk": "#b9b6ab",
+   "dresser": "#fbfaf6",
+   "chair": "#1b1b1b"
+  },
+  "cozy": {
+   "floor": "#f4e4cc",
+   "rug": "#fbf5ea",
+   "bed": "#c8834f",
+   "desk": "#7b4a2c",
+   "dresser": "#a4683d",
+   "chair": "#7b4a2c"
+  },
+  "preppy": {
+   "floor": "#ffb3ce",
+   "rug": "#fff3f7",
+   "bed": "#16244f",
+   "desk": "#2e7a57",
+   "dresser": "#fff3f7",
+   "chair": "#16244f"
+  },
+  "academia": {
+   "floor": "#3e4a35",
+   "rug": "#c9a55c",
+   "bed": "#6e1f22",
+   "desk": "#c9a55c",
+   "dresser": "#8c6a3a",
+   "chair": "#e9dcc0"
+  },
+  "y2k": {
+   "floor": "#a6f0ff",
+   "rug": "#fdfbff",
+   "bed": "#7c6cff",
+   "desk": "#ff63d2",
+   "dresser": "#fdfbff",
+   "chair": "#7c6cff"
+  },
+  "gamer": {
+   "floor": "#15152a",
+   "rug": "#2c2c57",
+   "bed": "#ff2e88",
+   "desk": "#27f3ff",
+   "dresser": "#5a4bff",
+   "chair": "#27f3ff"
+  },
+  "team_spirit": {
+   "floor": "#15284b",
+   "rug": "#fdf6df",
+   "bed": "#b5122f",
+   "desk": "#f4c430",
+   "dresser": "#fdf6df",
+   "chair": "#f4c430"
+  },
+  "retro": {
+   "floor": "#f2c14e",
+   "rug": "#fbeac0",
+   "bed": "#d65f1c",
+   "desk": "#4e6b3a",
+   "dresser": "#8a3b12",
+   "chair": "#4e6b3a"
+  },
+  "pastel": {
+   "floor": "#ffb3d1",
+   "rug": "#fff7fb",
+   "bed": "#a994f0",
+   "desk": "#8fe0c0",
+   "dresser": "#fff7fb",
+   "chair": "#a994f0"
+  },
+  "custom": {
+   "floor": "#dce1f5",
+   "rug": "#fffefb",
+   "bed": "#2449ff",
+   "desk": "#16161d",
+   "dresser": "#8fa6ff",
+   "chair": "#ffd83d"
+  }
+ },
+ "examples": [
+  {
+   "school": "penn-state",
+   "hall": "atherton-hall",
+   "vibe": "team_spirit",
+   "tilt": -1.1
+  },
+  {
+   "school": "university-of-michigan",
+   "hall": "alice-lloyd-hall",
+   "vibe": "preppy",
+   "tilt": 0.8
+  },
+  {
+   "school": "ohio-state",
+   "hall": "baker-hall-east",
+   "vibe": "gamer",
+   "tilt": -0.5
+  },
+  {
+   "school": "rutgers",
+   "hall": "brett-hall",
+   "vibe": "retro",
+   "tilt": 1.2
+  },
+  {
+   "school": "ucla",
+   "hall": "dykstra-hall",
+   "vibe": "minimalist",
+   "tilt": 0.9
+  },
+  {
+   "school": "uga",
+   "hall": "boggs-hall",
+   "vibe": "academia",
+   "tilt": -0.8
+  },
+  {
+   "school": "georgia-tech",
+   "hall": "armstrong",
+   "vibe": "pastel",
+   "tilt": 1.1
+  },
+  {
+   "school": "cornell",
+   "hall": "clara-dickson-hall",
+   "vibe": "cozy",
+   "tilt": -0.6
+  },
+  {
+   "school": "unc",
+   "hall": "alderman",
+   "vibe": "y2k",
+   "tilt": -1.2
+  },
+  {
+   "school": "virginia-tech",
+   "hall": "hoge",
+   "vibe": "retro",
+   "tilt": 0.6
+  },
+  {
+   "school": "university-of-alabama",
+   "hall": "burke",
+   "vibe": "team_spirit",
+   "tilt": -0.7
+  },
+  {
+   "school": "northwestern",
+   "hall": "elder-hall",
+   "vibe": "academia",
+   "tilt": 1
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+[
+  [
+    {"school": "purdue", "hall": "meredith", "type": "double", "label": "Double"},
+    {"school": "lsu", "hall": "miller-hall", "type": "triple", "label": "Three-Student Room, Hall Bathrooms"},
+    {"school": "uw-madison", "hall": "dejope", "type": "double", "label": "Double Room"},
+    {"school": "upenn", "hall": "hill-college-house", "type": "double", "label": "Double Room"},
+    {"school": "penn-state", "hall": "mcelwain-hall", "type": "single", "label": "Single Room"},
+    {"school": "yale", "hall": "276-prospect", "type": "double", "label": "Extra Large Room"},
+    {"school": "notre-dame", "hall": "johnson-family-hall", "type": "double", "label": "Double"},
+    {"school": "northwestern", "hall": "elder-hall", "type": "single", "label": "Single Room"},
+    {"school": "ucla", "hall": "hitch-suites", "type": "double", "label": "Suite Double"},
+    {"school": "mit", "hall": "random-hall", "type": "single", "label": "Single Room"},
+    {"school": "rowan", "hall": "chestnut-hall", "type": "triple", "label": "Triple Room"},
+    {"school": "caltech", "hall": "braun-house", "type": "double", "label": "Double Room"},
+    {"school": "uiuc", "hall": "busey-evans", "type": "triple", "label": "Shared Triple"},
+    {"school": "virginia-tech", "hall": "johnson", "type": "double", "label": "Traditional Double"},
+    {"school": "saint-marys-indiana", "hall": "annunciata-hall", "type": "double", "label": "Double"}
+  ],
+  [
+    {"school": "uiuc", "hall": "allen", "type": "single", "label": "Standard Single"},
+    {"school": "virginia-tech", "hall": "eggleston-west", "type": "double", "label": "Traditional Double"},
+    {"school": "saint-marys-indiana", "hall": "le-mans-hall", "type": "double", "label": "Double"},
+    {"school": "harvard", "hall": "historical-yards", "type": "single", "label": "Narrow Single"},
+    {"school": "ohio-state", "hall": "park-stradley-hall", "type": "double", "label": "2 people per room with semi-private bath and air conditioning - connector wing"},
+    {"school": "seattleu", "hall": "campion-hall", "type": "single", "label": "Single Room"},
+    {"school": "boston-college", "hall": "williams", "type": "triple", "label": "Lofted Triple"},
+    {"school": "stephen-f-austin", "hall": "wisely-hall", "type": "double", "label": "Shared one-bedroom unit"},
+    {"school": "clemson", "hall": "gressette-hall", "type": "triple", "label": "Triple"},
+    {"school": "uc-riverside", "hall": "lothian", "type": "double", "label": "Double Room"},
+    {"school": "columbia", "hall": "furnald-hall", "type": "double", "label": "Double Room"},
+    {"school": "saint-anselm", "hall": "joan-of-arc-hall", "type": "single", "label": "Single Room"},
+    {"school": "molloy", "hall": "fitzgerald-hall", "type": "double", "label": "Standard Double Room"},
+    {"school": "michigan-tech", "hall": "wadsworth-hall", "type": "double", "label": "Traditional Double"},
+    {"school": "unc", "hall": "mcclinton", "type": "single", "label": "Corridor-Style Single"}
+  ],
+  [
+    {"school": "molloy", "hall": "bogner-hall", "type": "double", "label": "Standard Double Room"},
+    {"school": "north-georgia", "hall": "lewis-hall", "type": "single", "label": "Single Occupancy Room"},
+    {"school": "unc", "hall": "winston", "type": "triple", "label": "Corridor-Style Triple"},
+    {"school": "ball-state", "hall": "woodworth-complex", "type": "double", "label": "Double Room"},
+    {"school": "umn", "hall": "sanford", "type": "triple", "label": "Triple"},
+    {"school": "umass", "hall": "maple-hall", "type": "double", "label": "Honors Suite Double"},
+    {"school": "texas-tech", "hall": "murdough-hall", "type": "double", "label": "Double room (built-in furniture)"},
+    {"school": "cornell", "hall": "balch-hall", "type": "single", "label": "Single Room"},
+    {"school": "bridgewater-state", "hall": "durgin-hall", "type": "double", "label": "Double Room"},
+    {"school": "university-of-michigan", "hall": "bursley-hall", "type": "double", "label": "Doubles"},
+    {"school": "chapman", "hall": "pralle-sodaro-hall", "type": "single", "label": "Single Room"},
+    {"school": "iu-indianapolis", "hall": "north-hall", "type": "double", "label": "Double"},
+    {"school": "nc-state", "hall": "welch-hall", "type": "single", "label": "Hall-Style Single"},
+    {"school": "uw-madison", "hall": "ogg", "type": "triple", "label": "Triple Room"},
+    {"school": "uc-davis", "hall": "regan-hall", "type": "double", "label": "Double Room"}
+  ]
+]

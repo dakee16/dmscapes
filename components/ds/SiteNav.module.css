@@ -61,6 +61,10 @@
 .header[data-tone="dark"] .plate { box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12), 0 8px 24px -14px rgba(0, 0, 0, 0.5); }
 /* Homepage: no pill at the top of the page; it fades in once the page scrolls. */
 .header[data-bare]:not([data-scrolled="true"]) .plate { background: transparent; box-shadow: none; }
+/* Add your school: what's behind the nav is half paper, half plan sheet, so wide screens get the pill from the start. */
+@media (min-width: 1101px) {
+  :global(.pg-pill) .header[data-bare]:not([data-scrolled="true"]) .plate { background: #ffffffde; box-shadow: 0 0 0 1px #16161d1a, 0 14px 32px -16px #16161d40; }
+}
 
 .bar {
   position: relative;

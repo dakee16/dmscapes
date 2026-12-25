@@ -49,5 +49,10 @@ const pages = {
   sf: "pg-sf",
   so: "pg-so",
   sg: "pg-sg",
+  fm: "pg-fm",
+  f2: "pg-f2",
+  fmE: "pg-fm-e",
+  er: "pg-er",
+  trap: "pg-trap",
 };
 export default pages;

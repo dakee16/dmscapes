@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import { CONTACT_EMAIL, INSTAGRAM_URL, TIKTOK_URL, SITE_URL, absoluteUrl, pageMetadata } from "@/lib/seo";
 import JsonLd from "@/components/site/JsonLd";
+import Image from "next/image";
 import Link from "next/link";
 import PageShell from "@/components/ds/PageShell";
-import PageHero from "@/components/ds/PageHero";
-import Headline from "@/components/ds/Headline";
 import { ArrowRight } from "@/components/ds/Icons";
+import { GuideCrumbs } from "@/components/pages/Guide";
+import Magnetic from "@/components/pages/Magnetic";
 import PostcardForm from "@/components/contact/PostcardForm";
+import p from "@/components/pages/styles";
 import css from "@/components/contact/Contact.module.css";
 
 export const metadata: Metadata = pageMetadata({
@@ -21,7 +23,7 @@ export const metadata: Metadata = pageMetadata({
 const WAYS = [
   {
     title: "Email us",
-    text: `Questions, feedback or anything the form doesn't cover. Write to ${CONTACT_EMAIL} and we'll get back to you at that address.`,
+    text: `Questions, feedback or anything the form doesn’t cover. Write to ${CONTACT_EMAIL} and we’ll get back to you at that address.`,
     cta: CONTACT_EMAIL,
     href: `mailto:${CONTACT_EMAIL}`,
   },
@@ -39,7 +41,7 @@ const WAYS = [
   },
   {
     title: "Add your school",
-    text: "Just the college name and your email are required. Know your room's size? Even better: measurements help us support your dorm faster.",
+    text: "Just the college name and your email are required. Know your room’s size? Even better: measurements help us support your dorm faster.",
     cta: "Add your school",
     href: "/add-school",
   },
@@ -57,15 +59,15 @@ const WAYS = [
   },
 ];
 
-const QUICK = [
-  { label: "Report a correction", href: "/methodology#corrections" },
-  { label: "Add your school", href: "/add-school" },
-  { label: "Read the FAQ first", href: "/faq" },
+const crumbs = [
+  { name: "Home", path: "/" },
+  { name: "Contact", path: "/contact" },
 ];
 
 export default function ContactPage() {
   return (
-    <PageShell navOverlay>
+    <PageShell navOverlay navBare navTone="dark" className={p.page}>
+      <Magnetic />
       <JsonLd
         data={[
           {
@@ -81,77 +83,42 @@ export default function ContactPage() {
           },
         ]}
       />
-      <PageHero
-        bg="var(--ds-warm)"
-        size="md"
-        className={css.hero}
-        eyebrow="Get in touch"
-        lines={[
-          { text: "Contact", riso: true },
-          { text: "us.", serif: true },
-        ]}
-        lede={
-          <p>
-            Questions, feedback, a school we should add, or something not working right. Send it over and we&apos;ll get
-            back to you at the email you leave.
-          </p>
-        }
-        visual={<PostcardForm />}
-      >
-        <div className={css.aside}>
-          <ul className={css.quick}>
-            {QUICK.map((q) => (
-              <li key={q.href}>
-                <Link href={q.href}>
-                  {q.label}
-                  <ArrowRight />
-                </Link>
-              </li>
-            ))}
-          </ul>
-          <p className={css.reach}>
-            <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> ·{" "}
-            <a href={TIKTOK_URL} target="_blank" rel="noopener noreferrer">
-              TikTok<span className="ds-sr"> (opens in a new tab)</span>
-            </a>{" "}
-            ·{" "}
-            <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer">
-              Instagram<span className="ds-sr"> (opens in a new tab)</span>
-            </a>
-          </p>
+      <section className={`${css.hero} ${p.dark}`} aria-labelledby="page-title">
+        <Image className={css.photo} src="/pages/mailroom.webp" alt="A wall of brass residence hall mailboxes, one door open with letters inside" width={2000} height={1333} sizes="(max-width: 767px) 100vw, (max-width: 1100px) 140vw, 100vw" quality={70} loading="eager" fetchPriority="high" />
+        <div className={`${p.wrap} ${css.grid}`}>
+          <div>
+            <GuideCrumbs items={crumbs} />
+            <h1 className={p.h1} id="page-title">Contact <span className={p.y}>us.</span></h1>
+            <p className={p.lede}>
+              Questions, feedback, a school we should add, or something not working right. Send it over and we’ll get back to you at the email you leave.
+            </p>
+            <div className={css.direct}>
+              <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+              <a href={TIKTOK_URL} target="_blank" rel="noopener noreferrer">TikTok<span className="ds-sr"> (opens in a new tab)</span></a>
+              <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer">Instagram<span className="ds-sr"> (opens in a new tab)</span></a>
+            </div>
+          </div>
+          <PostcardForm />
         </div>
-      </PageHero>
-      <section className={`ds-section ${css.ways}`} aria-labelledby="ways-title">
-        <div className="ds-wrap">
-          <p className="ds-eyebrow" data-reveal="">
-            Before you write
-          </p>
-          <Headline
-            id="ways-title"
-            className={`ds-h2 ${css.waysTitle}`}
-            lines={[
-              { text: "Other ways", riso: true },
-              { text: "to reach us.", serif: true },
-            ]}
-          />
-          <ul className={css.wayGrid}>
-            {WAYS.map((way, i) => (
-              <li key={way.title} className={css.way} data-reveal="" style={{ "--i": i % 3 } as React.CSSProperties}>
-                <h3>{way.title}</h3>
-                <p>{way.text}</p>
-                {way.href.startsWith("/") ? (
-                  <Link href={way.href} className={css.wayLink}>
-                    {way.cta}
-                    <ArrowRight />
-                  </Link>
-                ) : (
-                  <a href={way.href} className={css.wayLink}>
-                    {way.cta}
-                    <ArrowRight />
-                  </a>
-                )}
-              </li>
-            ))}
+      </section>
+
+      <section className={p.sec} aria-labelledby="ways-title">
+        <div className={p.wrap}>
+          <h2 className={p.h2} id="ways-title" data-headline="">Other ways <span className={p.b}>to reach us.</span></h2>
+          <ul className={css.doors}>
+            {WAYS.map((way) => {
+              const door = (
+                <div className={css.door}>
+                  <div className={css.doorTop}>
+                    <h3>{way.title}</h3>
+                    <span className={css.knob} aria-hidden="true"><ArrowRight size={19} /></span>
+                  </div>
+                  <p>{way.text}</p>
+                  <b>{way.cta}</b>
+                </div>
+              );
+              return <li key={way.title}>{way.href.startsWith("/") ? <Link href={way.href}>{door}</Link> : <a href={way.href}>{door}</a>}</li>;
+            })}
           </ul>
         </div>
       </section>
