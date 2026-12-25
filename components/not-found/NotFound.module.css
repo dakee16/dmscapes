@@ -1,214 +1,61 @@
-/* 404 (design-handoff/designs/site/NotFound.dc.html): a room that isn't on the plan */
+/* The door openings (404 and Thank you) and room 404's door (design-handoff/secondary-round-4/reference).
+   app/layout.tsx loads this file on every page, so keep it small. */
+.door { position: relative; isolation: isolate; --h: clamp(640px, 56.25vw, 1300px); height: var(--h); background: #0b3057; color: #fff; overflow: clip; }
+.scene { position: absolute; z-index: -2; right: 0; bottom: 0; width: max(100vw, calc(var(--h) * 1.7778)); aspect-ratio: 16/9; }
+.scene > img { width: 100%; height: 100%; max-width: none; object-fit: cover; }
+.door::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(#041a3080, #041a3000 130px), linear-gradient(90deg, #041a3059, #041a3000 56%); pointer-events: none; }
+.text { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; width: min(54%, 700px); height: calc(var(--h) - 6vw); padding-top: var(--ds-nav-h); }
+/* the text column lies over the photo: let the pointer through to the door */
+.door > :global(.pg-wrap) { pointer-events: none; }
+.text > * { pointer-events: auto; }
+.door :global(.pg-h1) { font-size: clamp(46px, 6.1vw, 108px); line-height: 0.95; }
+.door :global(.pg-lede) { max-width: 25em; margin-top: 24px; color: #fffffff0; }
+.actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 32px; }
+.actions :global(.ds-btn) { --sh: #04142a; }
+.actions .ghost:global(.ds-btn) { background: #04142a59; color: #fff; box-shadow: inset 0 0 0 2px #fffffff2; transform: none; }
+.actions .ghost:global(.ds-btn):hover { background: #fff; color: var(--ds-ink); }
+.more { display: flex; flex-wrap: wrap; gap: 2px 26px; margin-top: 24px; }
+.more a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; font-size: 16.5px; text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1.5px; text-decoration-color: #ffffff8c; }
+.more a:hover { text-decoration-color: #fff; }
 
-.stage {
-  position: relative;
-  overflow: clip;
-  padding: 62px 0 132px;
-}
-.grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-  align-items: center;
-  gap: 48px 56px;
-}
-.copy { min-width: 0; max-width: 660px; }
-.eyebrow { margin-bottom: 18px; color: var(--ds-magenta); }
-.title:global(.ds-h) { font-size: clamp(50px, 6.95vw, 100px); line-height: 0.95; }
-.title :global(.ds-display) { font-stretch: 86%; letter-spacing: -0.045em; }
-.title :global(.ds-serif) {
-  font-size: clamp(42px, 5.6vw, 80px);
-  line-height: 1.1;
-}
-.lede { margin-top: 24px; max-width: 520px; }
-.actions {
-  margin-top: 34px;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-.actions :global(.ds-btn) { min-height: 56px; font-weight: 850; }
-.more {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  margin: 26px 0 0;
-  font-size: 16px;
-  font-weight: 700;
-  line-height: 1.9;
-}
-.more a { white-space: nowrap; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
-.more a:hover { color: var(--ds-blue); }
-.sep { margin: 0 0.4em; color: #9c9aa8; }
+/* the door itself, cut from the photo so it can rattle in its frame */
+.locked { position: absolute; inset: 0; }
+.leaf, .gap, .floor { position: absolute; overflow: hidden; }
+.leaf { left: 61.75%; top: 10.45%; width: 19.2%; height: 80.6%; cursor: pointer; }
+.leaf img { position: absolute; left: -321.61%; top: -12.97%; width: 520.83%; height: 124.07%; max-width: none; }
+.locked[data-try] .leaf { animation: rattle 0.5s linear; }
+@keyframes rattle { 0%, 100% { transform: none; } 12% { transform: translateX(-0.55%); } 26% { transform: translateX(0.5%); } 40% { transform: translateX(-0.45%); } 54% { transform: translateX(0.35%); } 70% { transform: translateX(-0.2%); } }
+.gap { left: 61.8%; top: 90.85%; width: 19.1%; height: 1%; }
+.floor { left: 60%; top: 91.8%; width: 23%; height: 7%; mix-blend-mode: multiply; }
+.gap i, .floor i { position: absolute; top: 0; bottom: 0; width: 15%; background: #1a0f05; filter: blur(3px); opacity: 0; }
+.floor i { width: 16%; background: #3b2410; filter: blur(9px); }
+.gap i + i, .floor i + i { margin-left: 19%; }
+[data-live="run"] :is(.gap, .floor) i, [data-live="idle"] :is(.gap, .floor) i { --o: 0.95; animation: feet 13s linear 2.4s infinite; }
+[data-live] .floor.floor i { --o: 0.6; }
+[data-live="idle"] :is(.gap, .floor) i { animation-play-state: paused; }
+@keyframes feet { 0% { left: -22%; opacity: 0; } 3% { opacity: var(--o); } 10% { left: 24%; } 13% { left: 25%; } 34% { left: 25%; opacity: var(--o); } 46% { left: 108%; opacity: var(--o); } 47%, 100% { left: 108%; opacity: 0; } }
+.note { position: absolute; left: 71.35%; top: 37.5%; display: grid; place-items: center; width: 11.2%; aspect-ratio: 1.62; translate: -50% 0; background: #fffdf4; color: #16161d; box-shadow: 0 1px 2px #0006, 0 9px 14px -5px #0009; font-weight: 800; font-size: clamp(17px, 1.75vw, 33px); line-height: 1.04; letter-spacing: -0.04em; text-align: center; rotate: -2.5deg; transform-origin: 50% 0; pointer-events: none; }
+.note::before { content: ""; position: absolute; left: 50%; top: 7%; width: 7%; aspect-ratio: 1; translate: -50% 0; border-radius: 50%; background: var(--ds-blue); box-shadow: 0 2px 3px #0007; }
+.note > * { padding-top: 10%; }
+.note a { color: inherit; pointer-events: auto; }
+.locked[data-try] .note { animation: swing 0.9s ease-out; }
+@keyframes swing { 0% { transform: none; } 20% { transform: rotate(3.5deg); } 45% { transform: rotate(-2.4deg); } 70% { transform: rotate(1.2deg); } 100% { transform: none; } }
 
-/* ---------- The corridor plan (608 × 600 design units) ---------- */
-.plan {
-  position: relative;
-  justify-self: end;
-  max-width: 608px;
-  container-type: inline-size;
-  width: 100%;
-  aspect-ratio: 608 / 600;
-  border-radius: 26px;
-  background-color: #fff;
-  background-image:
-    linear-gradient(rgba(36, 73, 255, 0.08) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(36, 73, 255, 0.08) 1px, transparent 1px);
-  background-size: 24px 24px;
-  overflow: hidden;
-  font-family: var(--ds-sans);
+@media (max-width: 1000px) {
+  .door { height: auto; }
+  .door::before { background: linear-gradient(#041a3080, #041a3000 170px); }
+  .text { width: auto; height: auto; padding: calc(var(--ds-nav-h) + 40px) 0 0; }
+  .door :global(.pg-h1) { font-size: clamp(46px, 8vw, 74px); }
+  .scene { --p: 560px; position: relative; width: calc(var(--p) * 1.7778); height: var(--p); margin: -10px 0 0 calc(50vw - 0.7175 * var(--p) * 1.7778); }
+  .scene::before { content: ""; position: absolute; inset: -1px 0 auto; z-index: 1; height: 120px; background: linear-gradient(#0b3057, #0b305700); pointer-events: none; }
+  .note { font-size: 19px; }
 }
-.plan > span { position: absolute; }
-.planLabel {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-family: var(--ds-mono);
-  font-size: max(9px, 1.81cqw);
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  color: var(--ds-caption);
-}
-.north { color: var(--ds-blue); }
-.wallBox {
-  box-sizing: border-box;
-  border: 0.99cqw solid var(--ds-ink);
-}
-.wallBoxOpen { border-top-color: transparent; }
-.wall { background: var(--ds-ink); }
-.door { background: #fff; }
-.roomNo {
-  font-size: 4.93cqw;
-  line-height: 1.2;
-  font-weight: 900;
-  color: #c9c6d4;
-}
-.corridor {
-  background: repeating-linear-gradient(90deg, rgba(22, 22, 29, 0.05) 0 2px, transparent 2px 24px);
-}
-.corridorLabel {
-  font-family: var(--ds-mono);
-  font-size: max(8px, 1.81cqw);
-  font-weight: 700;
-  letter-spacing: 0.3em;
-  color: #9c9aa8;
-}
-.missing {
-  box-sizing: border-box;
-  border: 0.66cqw dashed var(--ds-pink);
-  border-radius: 4px;
-  background: rgba(255, 79, 168, 0.06);
-}
-.missingNo {
-  text-align: center;
-  font-size: 15.1cqw;
-  line-height: 1;
-  font-weight: 900;
-  letter-spacing: -0.04em;
-  color: var(--ds-ink);
-  text-shadow: -0.66cqw -0.5cqw 0 rgba(36, 73, 255, 0.4);
-}
-/* Seasons: the number moves over for the season's mark */
-:global(:root[data-season="halloween"]) .missing { border-color: var(--ds-pumpkin); background: rgba(255, 122, 26, 0.07); }
-:global(:root[data-season="halloween"]) .missingNo { font-size: 11.84cqw; transform: translateX(-3.95cqw); }
-.ghost {
-  position: absolute;
-  left: calc(354 / 608 * 100%);
-  top: calc(394 / 600 * 100%);
-  width: calc(44 / 608 * 100%);
-  height: auto;
-}
-:global(:root:not([data-season="halloween"])) .ghost { display: none; }
-.haunted {
-  position: absolute;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 999px;
-  background: var(--ds-pumpkin);
-  color: var(--ds-ink);
-  font-size: 2.8cqw;
-  font-weight: 800;
-  text-decoration: none;
-  white-space: nowrap;
-}
-.haunted:hover { color: var(--ds-ink); text-decoration: none; }
-.missingNote {
-  text-align: center;
-  font-family: var(--ds-serif);
-  font-style: italic;
-  font-size: 3.95cqw;
-  line-height: 1.2;
-  color: var(--ds-magenta);
-}
-.here {
-  border-radius: 50%;
-  background: var(--ds-blue);
-  box-shadow: 0 0 0 1.32cqw rgba(36, 73, 255, 0.2), 0 0 0 2.96cqw rgba(36, 73, 255, 0.08);
-}
-.hereTag {
-  display: flex;
-  align-items: center;
-  height: 5.59cqw;
-  min-height: 22px;
-  padding: 0 1.97cqw;
-  border-radius: 8px;
-  background: var(--ds-blue);
-  color: #fff;
-  font-family: var(--ds-mono);
-  font-size: max(8px, 1.81cqw);
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  white-space: nowrap;
-}
-.planFoot {
-  left: 4.6%;
-  bottom: 3.7%;
-  font-family: var(--ds-mono);
-  font-size: max(8px, 1.81cqw);
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  color: var(--ds-caption);
-}
-
-/* ---------- Tape ---------- */
-.tape {
-  position: absolute;
-  left: -20px;
-  right: -20px;
-  bottom: 36px;
-  height: 52px;
-  box-sizing: border-box;
-  padding-top: 12px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background-color: var(--ds-tape);
-  background-image:
-    repeating-linear-gradient(90deg, rgba(22, 22, 29, 0.55) 0 1.5px, transparent 1.5px 12px),
-    repeating-linear-gradient(90deg, var(--ds-ink) 0 2.5px, transparent 2.5px 120px);
-  background-size: 100% 12px, 100% 22px;
-  background-repeat: no-repeat;
-  box-shadow: 0 4px 0 var(--ds-tape-shadow);
-  transform: rotate(-1deg);
-  font-family: var(--ds-mono);
-  font-size: 14px;
-  font-weight: 800;
-  letter-spacing: 0.3em;
-  white-space: nowrap;
-  color: var(--ds-ink);
-}
-
-@media (max-width: 860px) {
-  .grid { grid-template-columns: minmax(0, 1fr); }
-  .plan { justify-self: start; max-width: 560px; }
-}
-
 @media (max-width: 767px) {
-  .stage { padding: 36px 0 112px; }
-  .lede { margin-top: 18px; }
-  .actions { margin-top: 26px; }
-  .actions :global(.ds-btn) { flex: 1 1 auto; }
-  .more { font-size: 15px; }
-  .plan { border-radius: 18px; }
-  .tape { height: 44px; bottom: 32px; font-size: 11px; letter-spacing: 0.24em; padding-top: 10px; }
+  .text { padding-top: calc(var(--ds-nav-h) + 26px); }
+  .door :global(.pg-h1) { font-size: clamp(43px, 12.6vw, 52px); }
+  .door :global(.pg-lede) { margin-top: 16px; }
+  .actions { gap: 12px; margin-top: 24px; }
+  .actions :global(.ds-btn) { flex: 1 1 100%; }
+  .scene { --p: 470px; }
+  .note { font-size: 16.5px; }
 }

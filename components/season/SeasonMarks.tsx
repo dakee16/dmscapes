@@ -89,15 +89,3 @@ export function SeasonLights({ drape, colors = BULB_COLORS, className }: { drape
     </svg>
   );
 }
-
-/** The 404's ghost: a sheet with a scalloped hem. */
-export function GhostMark({ className }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 44 48" aria-hidden="true" className={className}>
-      <path d="M6 46V20a16 16 0 0 1 32 0v26l-5.3-5-5.4 5-5.3-5-5.4 5-5.3-5z" fill="#fff" stroke="var(--ds-ink)" strokeWidth="2.4" strokeLinejoin="round" />
-      <ellipse cx="17" cy="20" rx="2.6" ry="3.6" fill="var(--ds-ink)" />
-      <ellipse cx="27" cy="20" rx="2.6" ry="3.6" fill="var(--ds-ink)" />
-      <ellipse cx="22" cy="30" rx="3" ry="2.2" fill="var(--ds-ink)" />
-    </svg>
-  );
-}
