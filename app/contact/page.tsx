@@ -84,7 +84,7 @@ export default function ContactPage() {
         ]}
       />
       <section className={`${css.hero} ${p.dark}`} aria-labelledby="page-title">
-        <Image className={css.photo} src="/pages/mailroom.webp" alt="A wall of brass residence hall mailboxes, one door open with letters inside" width={2000} height={1333} sizes="(max-width: 767px) 160vw, (max-width: 1100px) 140vw, 100vw" quality={70} loading="eager" fetchPriority="high" />
+        <Image className={css.photo} src="/pages/mailroom.webp" alt="A wall of brass residence hall mailboxes, one door open with letters inside" width={2000} height={1333} sizes="(max-width: 767px) 100vw, (max-width: 1100px) 140vw, 100vw" quality={70} loading="eager" fetchPriority="high" />
         <div className={`${p.wrap} ${css.grid}`}>
           <div>
             <GuideCrumbs items={crumbs} />

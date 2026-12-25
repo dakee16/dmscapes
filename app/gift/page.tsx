@@ -61,7 +61,7 @@ export default function GiftPage() {
       <LiveLoops />
       <section className={css.hero} aria-labelledby="page-title">
         <div className={css.scene}>
-          <Image src="/pages/giftcard.webp" alt="A blank cream card on a blue quilt beside a kraft envelope, a yellow ribbon and a brass room key" width={2000} height={1333} sizes="(max-width: 767px) 120vw, max(100vw, 1120px)" quality={70} loading="eager" fetchPriority="high" />
+          <Image src="/pages/giftcard.webp" alt="A blank cream card on a blue quilt beside a kraft envelope, a yellow ribbon and a brass room key" width={2000} height={1333} sizes="(max-width: 767px) 100vw, max(100vw, 1120px)" quality={70} loading="eager" fetchPriority="high" />
           <div className={css.card}>
             <GuideCrumbs items={crumbs} />
             <h1 className={p.h1} id="page-title">Give a room <span className={p.b}>a head start.</span></h1>
