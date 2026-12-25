@@ -117,7 +117,7 @@ export default async function BlogPostPage(props: {
   );
 
   return (
-    <PageShell navOverlay navBare={!measuring} className={p.page}>
+    <PageShell navOverlay navBare className={p.page}>
       <JsonLd data={[articleJsonLd(post), breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Blog", path: "/blog" }, { name: post.title, path: `/blog/${post.slug}` }])]} />
       <ReadingBar targetId="post-body" />
       <Magnetic />
