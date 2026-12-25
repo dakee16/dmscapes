@@ -53,7 +53,7 @@
 /* ---- the board ---- */
 .diff { padding: 0 0 clamp(80px, 9vw, 136px); }
 .diff .top { margin-bottom: 48px; }
-.board { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); border: 1.5px solid var(--ds-ink); border-radius: 26px; background: #fff; box-shadow: var(--q-cast); overflow: hidden; }
+.board { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); border: 1.5px solid var(--ds-ink); border-radius: 26px; background: #fff; box-shadow: 23px 36px 17px #16161d3b; overflow: hidden; }
 .plan { position: relative; display: flex; flex-direction: column; gap: 10px; padding: 26px 28px 24px; background: #f7f8ff; }
 .planH { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; }
 .planH b { font-weight: 800; font-size: 20px; letter-spacing: -0.02em; }

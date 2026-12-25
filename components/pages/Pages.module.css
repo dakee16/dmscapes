@@ -6,10 +6,13 @@
 .page main :global(.ds-btn):focus-visible { outline-color: var(--ds-blue); border-radius: 999px; }
 .page .dark :focus-visible, .page main .dark :global(.ds-btn):focus-visible { outline-color: #8fa6ff; }
 .page main :global(.ds-btn--blue):hover { background: var(--ds-blue-deep); }
-.page :where(h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote) { margin: 0; }
-.page :where(ul, ol) { padding: 0; list-style: none; }
-.page :where(b, strong) { font-weight: 700; }
+/* No weight of its own, so any class wins whatever order the stylesheets load in; and it stops at <main>, clear of the footer. */
+:where(.page main) :where(h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote) { margin: 0; }
+:where(.page main) :where(ul, ol) { padding: 0; list-style: none; }
+:where(.page main) :where(b, strong) { font-weight: 700; }
 .page main [id] { scroll-margin-top: calc(var(--ds-nav-h) + 16px); }
+/* A heading slides up into place as it appears, so a jump to one aims lower. */
+.page main [data-headline][id] { scroll-margin-top: calc(var(--ds-nav-h) + 44px); }
 
 .wrap { position: relative; box-sizing: border-box; width: min(100% - 2 * var(--ds-gutter), var(--ds-max)); margin-inline: auto; }
 .num { font-family: var(--q-num); font-weight: 600; letter-spacing: -0.02em; }
@@ -62,8 +65,10 @@
 .find form > div svg { left: 20px !important; width: 24px !important; height: 24px !important; stroke-width: 2.4; }
 .page main .find form > button:global(.ds-btn) { width: auto; min-height: calc(100% - 18px); padding: 0 28px; background: var(--ds-ink); color: #fff; }
 .find form > button svg { display: none; }
-.closeBtn { margin-top: 36px; }
-.page main .closeBtn :global(.ds-btn) { background: #fff; color: var(--ds-ink); --sh: var(--ds-ink); }
+.close[data-tight] { padding: clamp(64px, 6vw, 88px) 0; }
+.closeBtn { margin-top: 34px; }
+.page main .closeBtn :global(.ds-btn) { color: #fff; }
+.page main .closeBtn :global(.ds-btn):hover { background: #000; }
 
 @media (max-width: 767px) {
   .endPh { object-position: 72% 50%; }
