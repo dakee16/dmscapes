@@ -41,7 +41,6 @@ export default function Page() {
 | `PageHero` | hero: `bg`, `tone`, `crumbs`, `eyebrow`, `lines`, `lede`, children = actions, `art` (full-bleed render right) or `visual` (any node in a right column), `size="md"` for short heroes |
 | `Headline` | two-voice heading. `lines: {text, serif?, riso?, className?}[]`. Add `className="ds-h2"` (or `ds-h1`, `ds-h3`, `ds-h2 ds-h2--inline` to run lines together). It animates in on scroll by itself |
 | `Crumbs` | breadcrumbs; pass the same items as `breadcrumbJsonLd` |
-| `TapeStats` | measuring-tape strip with 3–5 facts (counts from data only) |
 | `CtaBand` | closing band: `lead`, `tail` (serif, yellow), `note`, children = button. `tone="ink" | "blue" | "amber"` |
 | `SchoolSearch` | white pill school search; `to="plan" | "college"` |
 | `Icons` | `ArrowRight`, `ArrowUpRight`, `Check`, `SearchIcon`, `MenuIcon`, `CloseIcon`, `ChevronDown` (fonts have no arrows; always use these) |

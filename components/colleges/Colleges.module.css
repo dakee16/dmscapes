@@ -1,10 +1,5 @@
 /* Colleges index (design-handoff/designs/site/Main.dc.html) */
 
-.hero :global(.ds-h1 .ds-serif) { font-size: clamp(64px, 8vw, 116px); line-height: 1; }
-.heroSearch { width: min(560px, 100%); }
-.heroNote { margin: 14px 0 0 4px; font-size: 14px; }
-.heroNote :global(.ds-mono) { font-size: 11px; color: var(--ds-caption); }
-
 /* ---------- Directory ---------- */
 .directory { margin-top: 36px; }
 .dirTools {
@@ -198,11 +193,7 @@
   font: 600 13px/1.35 var(--ds-sans);
   color: var(--ds-body);
 }
-.cardOpen { color: var(--ds-blue); font-weight: 800; opacity: 0; transform: translateX(-6px); transition: opacity 0.25s, transform 0.25s var(--ds-ease); }
-.indexCard:hover .cardOpen,
-.indexCard:focus-visible .cardOpen { opacity: 1; transform: none; }
 /* Touch screens never hover, so the hidden "Open" label only crowds the counts onto two lines. */
-@media (hover: none) { .cardOpen { display: none; } }
 /* On /hall-finder every card is the way in, so its call to action is always showing. */
 .cardGo { color: var(--ds-blue); font-weight: 800; white-space: nowrap; }
 
@@ -252,89 +243,10 @@
 }
 .next:hover { color: var(--ds-blue); }
 
-/* ---------- Big campuses ---------- */
-.bigSection { background: var(--ds-sky); }
-.bigGrid {
-  margin: 36px 0 0;
-  padding: 0;
-  list-style: none;
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 18px;
-}
-.bigCard {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  min-height: 148px;
-  box-sizing: border-box;
-  padding: 18px 20px;
-  border-radius: 16px;
-  background: #fff;
-  text-decoration: none;
-  transition: transform 0.3s var(--ds-ease), box-shadow 0.3s var(--ds-ease);
-}
-.bigCard:hover { transform: translateY(-4px); box-shadow: 0 0 0 2px var(--ds-blue), 0 14px 28px rgba(36, 73, 255, 0.15); text-decoration: none; }
-.bigCard[data-first] { background: var(--ds-ink); color: #fff; box-shadow: 5px 5px 0 var(--ds-blue); }
-.bigTop { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
-.bigName { font-size: 19px; font-weight: 800; }
-.bigPlace { font-size: 12.5px; color: var(--ds-muted); text-align: right; }
-.bigCard[data-first] .bigPlace { color: #c9c6d4; }
-.bigRow { display: flex; align-items: baseline; gap: 10px; }
-.bigNum { font-size: 46px; line-height: 1; font-weight: 900; letter-spacing: -0.03em; }
-.bigCard[data-first] .bigNum { color: var(--ds-yellow); }
-.bigMeta { font-size: 14px; color: var(--ds-muted); }
-.bigCard[data-first] .bigMeta { color: #e4e1ee; }
-.bigBar { display: block; height: 8px; border-radius: 4px; background: #eceef7; overflow: hidden; margin-top: auto; }
-.bigBar > span { display: block; height: 100%; border-radius: 4px; background: var(--ds-blue); }
-.bigCard[data-first] .bigBar { background: rgba(255, 255, 255, 0.14); }
-.bigCard[data-first] .bigBar > span { background: var(--ds-yellow); }
-
 /* ---------- Eventually ---------- */
-.eventually {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 460px);
-  align-items: center;
-  gap: 48px;
-}
-.eventuallyCtas { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; }
-.yourSchool {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  min-height: 220px;
-  border: 2px dashed var(--ds-ink);
-  border-radius: 14px;
-  transform: rotate(-2deg);
-  text-decoration: none;
-  transition: transform 0.35s var(--ds-ease-back), background-color 0.2s;
-}
-.yourSchool:hover { transform: rotate(0deg) scale(1.02); background: #fff; text-decoration: none; }
-.plus {
-  width: 56px;
-  height: 56px;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  background: var(--ds-yellow);
-  font-size: 30px;
-  font-weight: 800;
-  line-height: 1;
-}
-.yourSchoolText {
-  font-family: var(--ds-serif);
-  font-style: italic;
-  font-variation-settings: "opsz" 144, "SOFT" 30, "WONK" 1;
-  font-size: 28px;
-  color: var(--ds-blue);
-}
 
 @media (max-width: 1100px) {
   .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .bigGrid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width: 860px) {
   .tabs {
@@ -346,9 +258,6 @@
   }
   .tabs::-webkit-scrollbar { display: none; }
   .tab { flex: none; min-width: 72px; }
-  .bigGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-  .eventually { grid-template-columns: minmax(0, 1fr); }
-  .yourSchool { min-height: 160px; }
 }
 @media (max-width: 600px) {
   .dirTools { flex-direction: column; align-items: stretch; }
@@ -358,10 +267,6 @@
   .listRow { grid-template-columns: minmax(0, 1fr) auto; padding: 12px 16px; }
   .listPlace { display: none; }
   .listRow svg { display: none; }
-  .bigNum { font-size: 38px; }
-  .bigCard { min-height: 0; padding: 14px 16px; }
-  .bigTop { flex-direction: column; gap: 2px; }
-  .bigPlace { text-align: left; }
 }
 @media (prefers-reduced-motion: reduce) {
   .cardItem { animation: none; }
@@ -369,6 +274,3 @@
 
 /* Hall Finder (design-handoff/hall-finder Mentions): pilot tag and filter chip. */
 /* The pilot-school tag takes Open →'s place on the counts row (17-Mentions). */
-.hfTag { flex: none; display: inline-flex; align-items: center; height: 22px; padding: 0 9px; border-radius: 999px; background: var(--ds-ink); color: var(--ds-yellow); font: 700 9.5px var(--ds-mono); letter-spacing: 0.1em; text-transform: uppercase; }
-.hfChip { flex: none; min-height: 40px; padding: 0 16px; border-radius: 999px; border: 1.5px solid rgba(22, 22, 29, 0.2); background: #fff; font: 700 14px var(--ds-sans); color: var(--ds-ink); cursor: pointer; }
-.hfChip[aria-pressed="true"] { background: var(--ds-ink); border-color: var(--ds-ink); color: var(--ds-yellow); }
