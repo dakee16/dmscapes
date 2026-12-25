@@ -33,8 +33,9 @@ export type Plan = {
 };
 
 const money = (n: number) => `$${n.toLocaleString("en-US")}`;
+/** Starts with the words printed under the frame, in the same order, so voice control finds it. */
 const label = (r: Plan) => r.shared
-  ? `${r.hall}, ${r.school}: ${[r.roomType, r.size, r.vibe].filter(Boolean).join(", ")}, about ${money(r.shared.budget)}. Open the plan`
+  ? `${r.hall}, ${r.school}: ${r.size}, ${r.vibe}, about ${money(r.shared.budget)}. Shared ${r.shared.month}. Open the plan`
   : `${r.hall}, ${r.school}: ${r.size}, drawn in ${r.vibe} colors. Open the plan`;
 
 /** The plan window, and the click that opens it. Modal keeps the focus in and hands it back to the button. */
@@ -99,7 +100,7 @@ export function Newest({ plan, creatorTip }: { plan: Plan; creatorTip: string })
   const s = plan.shared!;
   return (
     <div className={css.hang} style={{ "--k": Math.min(1, 15 / plan.lengthFt, 14 / plan.widthFt) } as CSSProperties}>
-      <button type="button" aria-haspopup="dialog" aria-label={label(plan)} onClick={show(plan)}>
+      <button type="button" aria-haspopup="dialog" aria-label={`${plan.hall}, ${plan.school}: ${[plan.roomType, plan.size, plan.vibe].filter(Boolean).join(", ")}, about ${money(s.budget)}. Open the plan`} onClick={show(plan)}>
         <span className={css.frame} style={tilt(plan)}>{plan.painting}</span>
       </button>
       <div className={css.label}>
@@ -181,10 +182,10 @@ export function PlanWall({ plans, name, creatorTip = "", filters }: {
               <button type="button" className={css.example} aria-haspopup="dialog" aria-label={label(r)} onClick={show(r)}>
                 <span className={css.frame} style={tilt(r)}>{r.painting}</span>
                 <span className={css.plate}>
-                  <b>{r.hall}</b>
-                  <span>{r.school}</span>
-                  <span className={p.num}>{r.size}</span>
-                  {r.shared && <span>{r.vibe}, about {money(r.shared.budget)}</span>}
+                  <b>{r.hall}</b>{" "}
+                  <span>{r.school}</span>{" "}
+                  <span className={p.num}>{r.size}</span>{" "}
+                  {r.shared && <span>{r.vibe}, about {money(r.shared.budget)}</span>}{" "}
                   {r.shared && <span>Shared {r.shared.month}</span>}
                 </span>
               </button>

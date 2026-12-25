@@ -194,14 +194,14 @@ export default function GiftForm() {
         <p className={css.label} id="gift-mail">The email they get</p>
         <div className={css.mail} role="group" aria-labelledby="gift-mail">
           <div className={css.mailHead}>
-            <h3>{curly(mail.subject)}</h3>
+            <h2>{curly(mail.subject)}</h2>
             <p>To: {draft.to.trim() || "friend@example.com"}</p>
           </div>
           <div className={css.mailBody}>
             <div className={css.mailPaper}>
               <div className={css.mailBrand}>dormscape<i>.</i></div>
               <div className={css.mailIn}>
-                <h4>{curly(mail.title)}</h4>
+                <h3>{curly(mail.title)}</h3>
                 <p>{curly(mail.intro)}</p>
                 <div className={css.mailNote}>
                   <p>{typed.message ?? "Can’t wait to see your room."}</p>
