@@ -4,8 +4,6 @@ import { useId, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import ActivePill from "@/components/ds/ActivePill";
 import { ArrowRight } from "@/components/ds/Icons";
-import { useHallFinderOn } from "@/components/hall-finder/useHallFinderOn";
-import { hasHallFinder } from "@/lib/hall-finder";
 import css from "./Colleges.module.css";
 
 export type Campus = {
@@ -15,7 +13,6 @@ export type Campus = {
   city: string | null;
   state: string | null;
   buildings: number;
-  rooms: number;
 };
 
 const DRAWERS: { label: string; from: string; to: string }[] = [
@@ -32,59 +29,42 @@ const DRAWERS: { label: string; from: string; to: string }[] = [
 
 const TAB_TONES = ["blue", "yellow", "white"] as const;
 
-/** The /hall-finder hub's mode: each card opens that school's finder and says how many halls it ranks. */
-export type FinderMode = { ranked: Record<string, number> };
-const hrefOf = (c: Campus, finder?: FinderMode) => (finder ? `/colleges/${c.id}/hall-finder` : `/colleges/${c.id}`);
+/** How many halls each school's finder ranks. */
+type FinderMode = { ranked: Record<string, number> };
+const hrefOf = (c: Campus) => `/colleges/${c.id}/hall-finder`;
 
 function place(c: Campus) {
   return [c.city, c.state].filter(Boolean).join(", ");
 }
 
-function IndexCard({ c, i, hf, finder }: { c: Campus; i: number; hf: boolean; finder?: FinderMode }) {
+function IndexCard({ c, i, finder }: { c: Campus; i: number; finder: FinderMode }) {
   return (
     <li className={css.cardItem}>
-      <Link href={hrefOf(c, finder)} className={css.indexCard}>
+      <Link href={hrefOf(c)} className={css.indexCard}>
         <span className={css.cardTab} data-tone={TAB_TONES[i % 3]} aria-hidden="true">
           {c.sort[0].toUpperCase()}
         </span>
         <span className={css.cardName}>{c.name}</span>
         <span className={css.cardPlace}>{place(c)}</span>
         <span className={css.cardMeta}>
-          {finder ? (
-            <>
-              <span>{finder.ranked[c.id] ?? c.buildings} halls ranked</span>
-              <span className={css.cardGo} aria-hidden="true">
-                Rank halls →
-              </span>
-            </>
-          ) : (
-          <>
-          <span>
-            {c.buildings} building{c.buildings === 1 ? "" : "s"} · {c.rooms} room type{c.rooms === 1 ? "" : "s"}
+          <span>{finder.ranked[c.id] ?? c.buildings} halls ranked</span>
+          <span className={css.cardGo} aria-hidden="true">
+            Rank halls →
           </span>
-          {hf && hasHallFinder(c.id) ? (
-            <span className={css.hfTag}>Hall Finder</span>
-          ) : (
-            <span className={css.cardOpen} aria-hidden="true">
-              Open →
-            </span>
-          )}
-          </>
-          )}
         </span>
       </Link>
     </li>
   );
 }
 
-function ListRow({ c, finder }: { c: Campus; finder?: FinderMode }) {
+function ListRow({ c, finder }: { c: Campus; finder: FinderMode }) {
   return (
     <li>
-      <Link href={hrefOf(c, finder)} className={css.listRow}>
+      <Link href={hrefOf(c)} className={css.listRow}>
         <span className={css.listName}>{c.name}</span>
         <span className={css.listPlace}>{place(c)}</span>
         <span className={css.listMeta}>
-          {finder ? `${finder.ranked[c.id] ?? c.buildings} halls ranked` : `${c.buildings} bldg · ${c.rooms} rooms`}
+          {finder.ranked[c.id] ?? c.buildings} halls ranked
         </span>
         <ArrowRight size={16} />
       </Link>
@@ -93,12 +73,12 @@ function ListRow({ c, finder }: { c: Campus; finder?: FinderMode }) {
 }
 
 /**
- * The directory as a card catalog: nine drawers A to Z, each holding index
- * cards. Every school is in the HTML (inactive drawers are `hidden`), so all
- * 103 links stay crawlable. Typing in the filter searches across drawers.
- * With `finder`, the same catalog lists the /hall-finder hub's schools.
+ * The /hall-finder hub's schools as a card catalog: nine drawers A to Z, each
+ * holding index cards that open a school's finder. Every school is in the HTML
+ * (inactive drawers are `hidden`), so all the links stay crawlable. Typing in
+ * the filter searches across drawers.
  */
-export default function CollegeDrawers({ schools, finder }: { schools: Campus[]; finder?: FinderMode }) {
+export default function CollegeDrawers({ schools, finder }: { schools: Campus[]; finder: FinderMode }) {
   const [drawer, setDrawer] = useState(0);
   const [view, setView] = useState<"cards" | "list">("cards");
   const [query, setQuery] = useState("");
@@ -117,14 +97,9 @@ export default function CollegeDrawers({ schools, finder }: { schools: Campus[];
     [schools]
   );
 
-  // Hall Finder (when live or previewed): a tag on pilot cards and a "Has Hall Finder" filter.
-  const hfOn = useHallFinderOn();
-  // On the hub every school has Hall Finder, so the tag and the filter chip would say nothing.
-  const hf = hfOn && !finder;
-  const [onlyHf, setOnlyHf] = useState(false);
   const terms = query.toLowerCase().trim().split(/\s+/).filter(Boolean);
-  const results = terms.length || (hf && onlyHf)
-    ? schools.filter((s) => (!(hf && onlyHf) || hasHallFinder(s.id)) && terms.every((t) => `${s.name} ${s.city ?? ""} ${s.state ?? ""}`.toLowerCase().includes(t)))
+  const results = terms.length
+    ? schools.filter((s) => terms.every((t) => `${s.name} ${s.city ?? ""} ${s.state ?? ""}`.toLowerCase().includes(t)))
     : null;
 
   function onTabKey(e: React.KeyboardEvent, i: number) {
@@ -143,7 +118,7 @@ export default function CollegeDrawers({ schools, finder }: { schools: Campus[];
     view === "cards" ? (
       <ul className={css.cards}>
         {list.map((c, i) => (
-          <IndexCard key={c.id} c={c} i={i} hf={hf} finder={finder} />
+          <IndexCard key={c.id} c={c} i={i} finder={finder} />
         ))}
       </ul>
     ) : (
@@ -186,11 +161,6 @@ export default function CollegeDrawers({ schools, finder }: { schools: Campus[];
             </button>
           )}
         </div>
-        {hf && (
-          <button type="button" className={css.hfChip} aria-pressed={onlyHf} onClick={() => setOnlyHf((v) => !v)}>
-            Has Hall Finder
-          </button>
-        )}
         <div className={css.toggle} role="group" aria-label="View">
           <button type="button" aria-pressed={view === "cards"} onClick={() => setView("cards")}>
             {view === "cards" && <ActivePill id="colleges-view" />}
@@ -206,7 +176,7 @@ export default function CollegeDrawers({ schools, finder }: { schools: Campus[];
       {results ? (
         <div className={css.tray} data-mode="results">
           <p className={css.trayNote} role="status">
-            {results.length} of {schools.length} schools{onlyHf && hf ? " have Hall Finder" : ""}{terms.length ? ` match “${query.trim()}”` : ""}
+            {results.length} of {schools.length} schools match “{query.trim()}”
           </p>
           {results.length ? (
             render(results)

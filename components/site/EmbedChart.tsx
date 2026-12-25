@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import Image from "next/image";
 import CopyButton from "@/components/growth/CopyButton";
 
@@ -8,16 +8,21 @@ import CopyButton from "@/components/growth/CopyButton";
  * "Embed this chart": copies the chart's HTML (an image that links back, and a
  * "Source: dormscape" line), then shows that code, selected when the clipboard
  * refused, so it can always be copied by hand. `preview` shows the chart first
- * where the page doesn't draw it.
+ * where the page doesn't draw it. With `row` it takes the page's full width, with
+ * `note` on the left and a full-size button on the right (college pages).
  */
 export default function EmbedChart({
   snippet,
   label = "Embed this chart",
   preview,
+  row,
+  note,
 }: {
   snippet: string;
   label?: string;
   preview?: { src: string; alt: string; width: number; height: number };
+  row?: boolean;
+  note?: ReactNode;
 }) {
   const [state, setState] = useState<"idle" | "copied" | "failed">("idle");
   const code = useRef<HTMLTextAreaElement>(null);
@@ -26,12 +31,13 @@ export default function EmbedChart({
   }, [state]);
 
   return (
-    <div style={{ marginTop: 28, maxWidth: 640 }}>
+    <div className={row ? "pg-embed" : undefined} style={row ? undefined : { marginTop: 28, maxWidth: 640 }}>
       <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "10px 16px" }}>
+        {note}
         <CopyButton
           text={snippet}
           label={label}
-          className="ds-btn ds-btn--ghost-ink ds-btn--sm"
+          className={`ds-btn ds-btn--ghost-ink ${row ? "" : "ds-btn--sm"}`}
           onCopied={() => setState("copied")}
           onFailed={() => setState("failed")}
         />

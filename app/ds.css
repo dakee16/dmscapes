@@ -706,38 +706,6 @@ a.ds-card:hover { transform: translateY(-3px); box-shadow: 0 0 0 2px var(--ds-bl
 .ds-crumbs a { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
 .ds-crumbs a:hover { color: var(--ds-blue); }
 
-/* Tape band with static items (components/ds/TapeStats) */
-.ds-tapestats {
-  position: relative;
-  display: flex;
-  align-items: flex-end;
-  height: 64px;
-  overflow: hidden;
-}
-.ds-tapestats ul {
-  width: min(100% - 2 * var(--ds-gutter), var(--ds-max));
-  margin: 0 auto 12px;
-  padding: 0;
-  list-style: none;
-  display: flex;
-  justify-content: space-between;
-  gap: 16px 40px;
-  font-family: var(--ds-mono);
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  white-space: nowrap;
-}
-.ds-tapestats li { display: flex; align-items: center; gap: 40px; }
-.ds-tapestats li + li::before { content: "·"; font-weight: 800; }
-@media (max-width: 900px) {
-  .ds-tapestats { height: auto; min-height: 56px; padding: 26px 0 0; }
-  .ds-tapestats ul { flex-wrap: wrap; justify-content: flex-start; gap: 6px 18px; font-size: 11px; margin-bottom: 10px; }
-  .ds-tapestats li { gap: 18px; }
-  .ds-tapestats li + li::before { display: none; }
-}
-
 /* Table: hairline rows, mono head */
 .ds-table { width: 100%; border-collapse: collapse; font-size: 15px; }
 .ds-table th, .ds-table td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--ds-line); vertical-align: top; }

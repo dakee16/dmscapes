@@ -1,13 +1,12 @@
 import { shortDate } from "@/components/blog/topics";
 import type { Source } from "@/lib/school-facts";
-import css from "./College.module.css";
 
 /** "Published room sizes from housing.ucla.edu, collected Jul 14, 2026." Links the school's own page. */
-export default function SourceLine({ source, what }: { source: Source; what: string }) {
+export default function SourceLine({ source, what, className }: { source: Source; what: string; className?: string }) {
   return (
-    <p className={css.source}>
+    <p className={className}>
       {what} from{" "}
-      <a href={source.url} className="ds-link" target="_blank" rel="noopener">
+      <a href={source.url} target="_blank" rel="noopener">
         {source.host}
       </a>
       {source.collected && (

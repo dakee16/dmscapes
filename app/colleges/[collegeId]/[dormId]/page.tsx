@@ -1,40 +1,49 @@
+import { Fragment } from "react";
 import type { Metadata } from "next";
 import fs from "node:fs/promises";
 import path from "node:path";
+import type { CSSProperties } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import PageShell from "@/components/ds/PageShell";
-import PageHero from "@/components/ds/PageHero";
-import Headline from "@/components/ds/Headline";
-import Crumbs from "@/components/ds/Crumbs";
-import CtaBand from "@/components/ds/CtaBand";
-import PlanCta from "@/components/site/PlanCta";
-import JsonLd from "@/components/site/JsonLd";
-import EstimatedDimsNote from "@/components/room/EstimatedDimsNote";
 import { ArrowRight } from "@/components/ds/Icons";
-import ScalePlan from "@/components/hall/ScalePlan";
 import { BedRulesNote } from "@/components/college/BedRules";
-import SectionRail from "@/components/ds/SectionRail";
-import { allDormPaths, getDorm, formatDims, hallIsIndexable } from "@/lib/schools";
-import { shortName } from "@/lib/school-names";
-import { formatRoomType } from "@/lib/format";
-import { beddingAdvisory } from "@/lib/bedding";
-import { bedName, fitRoom, furnitureSqFt, ft, hasDims, isPublished, roomName, sqFtOf, type FittedRoom } from "@/lib/room-preview";
-import { pageMetadata, fitDescription, fitTitle, breadcrumbJsonLd, postalAddressJsonLd, dataPageJsonLd } from "@/lib/seo";
-import { hallSource, officialHallUrl, roomRows } from "@/lib/school-facts";
+import HallRows from "@/components/college/HallRows";
+import Pennant, { feltFor } from "@/components/college/Pennant";
 import SourceLine from "@/components/college/SourceLine";
-import type { RoomSummary } from "@/lib/types";
-import { HallHeroLink, HallWalks, type NearPlace } from "@/components/hall-finder/Entry";
-import { hasHallFinder, type Campus } from "@/lib/hall-finder";
-import { hallFacts, readSchoolDorms } from "@/lib/hall-finder-server";
-import { exampleFor } from "@/lib/hall-finder-example";
-import css from "@/components/hall/Hall.module.css";
+import Furniture, { type FurniturePiece } from "@/components/hall/Furniture";
 import HallGallery from "@/components/hall/HallGallery";
+import { HallHeroLink, HallWalks, type NearPlace } from "@/components/hall/HallWalks";
+import RoomStage, { type StageRoom } from "@/components/hall/RoomStage";
+import ScalePlan from "@/components/hall/ScalePlan";
+import { GuideCrumbs, GuideTable } from "@/components/pages/Guide";
+import Magnetic from "@/components/pages/Magnetic";
+import { BlueClose } from "@/components/pages/Parts";
+import p from "@/components/pages/styles";
+import JsonLd from "@/components/site/JsonLd";
+import PlanCta from "@/components/site/PlanCta";
+import { formatRoomType } from "@/lib/format";
 import { hallGallery } from "@/lib/gallery";
+import { hasHallFinder, type Campus } from "@/lib/hall-finder";
+import { exampleFor } from "@/lib/hall-finder-example";
+import { hallFacts, readSchoolDorms } from "@/lib/hall-finder-server";
+import { feltOf } from "@/lib/pennant";
+import { room3d } from "@/lib/room3d";
+import { bedName, fitRoom, furnitureSqFt, ft, hasDims, isPublished, roomFamily, roomName, sqFtOf, tidyName, type FittedRoom } from "@/lib/room-preview";
+import { hallSource, officialHallUrl, roomRows } from "@/lib/school-facts";
+import { shortName } from "@/lib/school-names";
+import { allDormPaths, getDorm, formatDims, hallIsIndexable } from "@/lib/schools";
+import { pageMetadata, fitDescription, fitTitle, breadcrumbJsonLd, postalAddressJsonLd, dataPageJsonLd } from "@/lib/seo";
+import type { RoomSummary } from "@/lib/types";
+import campus from "@/components/college/Campus.module.css";
+import css from "@/components/hall/HallPage.module.css";
 
 // One page per residence hall. Every page carries data that is genuinely
 // specific to the building: the room types it has, their measured dimensions,
 // bed size, closet footprint, and each room drawn from its actual dimensions.
+
+/** Beds a Twin XL sheet set won't fit. The planner's own notes (lib/bedding.ts) talk about its shopping list. */
+const BIG_BEDS: Record<string, string | undefined> = { full: "full size", full_xl: "full XL", queen: "queen size" };
 
 export function generateStaticParams() {
   return allDormPaths();
@@ -97,7 +106,15 @@ export async function generateMetadata(props: {
 const WORDS = ["No", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten"];
 const word = (n: number) => WORDS[n] ?? String(n);
 const PIECE_NAMES: Record<string, string> = { bed: "Bed", desk: "Desk", desk_chair: "Desk chair", dresser: "Dresser" };
-const FOOT_PX = 20;
+/** The 3D room listens to this checkbox; the flat plans follow it in CSS. */
+const SWITCH = "show-furniture";
+
+/** One square per square foot, 34 to a row, as a single path. */
+function squares(from: number, to: number) {
+  let d = "";
+  for (let i = from; i < to; i++) d += `M${(i % 34) + 0.08} ${Math.floor(i / 34) + 0.08}h.84v.84h-.84z`;
+  return d;
+}
 
 export default async function DormPage(props: {
   params: Promise<{ collegeId: string; dormId: string }>;
@@ -133,27 +150,28 @@ export default async function DormPage(props: {
 
   const rooms = dorm.rooms.map((r) => ({ r, fit: fitRoom(r) }));
   const fitted = rooms.filter((x): x is { r: RoomSummary; fit: FittedRoom } => x.fit !== null);
-  const maxL = Math.max(0, ...fitted.map((x) => x.fit.lengthFt));
-  // one scale for every plan on the page, sized so the longest room fits a card
-  const ppf = maxL ? Math.min(26, 500 / (maxL + 3)) : 20;
-
   // Built-in footprints from the biggest measured room's starting layout.
   const primary = [...fitted].sort((a, b) => areaOf(b.r) - areaOf(a.r))[0];
-  const pieces = (() => {
+  const pieces = ((): FurniturePiece[] => {
     if (!primary) return [];
     const seen = new Set<string>();
     return primary.fit.furniture
       .filter((f) => !seen.has(f.type) && seen.add(f.type))
-      .map((f) => ({ type: f.type, w: f.width_ft, l: f.length_ft }));
+      .map((f): FurniturePiece => ({
+        type: f.type,
+        name: `${PIECE_NAMES[f.type] ?? f.type}${f.type === "bed" ? `, ${bedName(primary.r.bed_size)}` : ""}`,
+        w: f.width_ft,
+        l: f.length_ft,
+      }));
   })();
   const closet = dorm.rooms.find((r) => r.closet)?.closet ?? null;
+  if (closet && pieces.length > 0) pieces.push({ type: "closet", name: "Closet", w: closet.width_ft, l: closet.depth_ft, note: "as published for this building" });
 
   const openFloor = fitted.map(({ r, fit }) => {
     const area = sqFtOf(r) ?? Math.round(fit.lengthFt * fit.widthFt);
     const furn = furnitureSqFt(fit);
-    return { name: roomName(r), area, furn: Math.min(furn, area), estimated: Boolean(r.dims_estimated) };
+    return { name: tidyName(roomName(r)), area, furn: Math.min(furn, area), estimated: Boolean(r.dims_estimated) };
   });
-  const maxArea = Math.max(1, ...openFloor.map((o) => o.area));
 
   const crumbs = [
     { name: "Home", path: "/" },
@@ -162,17 +180,44 @@ export default async function DormPage(props: {
     { name: dorm.name, path: `/colleges/${school.id}/${dorm.id}` },
   ];
 
-  const chips: string[] = [
-    ...dorm.rooms
-      .filter(hasDims)
-      .slice(0, 3)
-      .map((r) => `${roomName(r)} · ${ft(Math.max(r.length_ft!, r.width_ft!))} × ${ft(Math.min(r.length_ft!, r.width_ft!))} ft${r.dims_estimated ? " (est.)" : ""}`),
-    ...[...new Set(dorm.rooms.map((r) => `${bedName(r.bed_size)} beds`))],
-    ...(closet ? ["Closet as published"] : []),
-  ];
+  const felt = feltFor(school.id);
+  const placed = "with a bed, desk and dresser placed where a typical layout puts them";
+  const stage = fitted.map(({ r, fit }): StageRoom => {
+    const area = sqFtOf(r), name = tidyName(roomName(r));
+    return {
+      name,
+      facts: [
+        `${ft(fit.lengthFt)} × ${ft(fit.widthFt)} ft`,
+        ...(area ? [`${area} sq ft`] : []),
+        `${bedName(r.bed_size)} bed${r.occupants === 1 ? "" : "s"}`,
+        ...(r.occupants ? [`sleeps ${r.occupants}`] : []),
+        ...(r.dims_estimated ? ["estimated size"] : []),
+      ],
+      title: `${name} at ${dorm.name}, ${ft(fit.lengthFt)} by ${ft(fit.widthFt)} feet, standing up, ${placed}`,
+      lengthLabel: `${ft(fit.lengthFt)} ft`,
+      widthLabel: `${ft(fit.widthFt)} ft`,
+      room: room3d(fit),
+    };
+  });
+  const estimated = fitted.filter((x) => x.r.dims_estimated).length;
+  // Each bed-size note once, with the rooms it's about.
+  const bedNotes = new Map<string, string[]>();
+  for (const { r } of rooms) {
+    const size = BIG_BEDS[r.bed_size];
+    if (size) bedNotes.set(size, [...new Set([...(bedNotes.get(size) ?? []), tidyName(roomName(r))])]);
+  }
+  const nameLength = dorm.name.length;
+  // The headline keeps the whole name; the breadcrumb and the closing line drop a very long one's bracketed part.
+  const shownName = nameLength > 50 ? buttonHall : dorm.name;
+  // "Chandler/Lancaster" is wider than a phone, so a line may break after a slash.
+  const breakable = (name: string) => name.split("/").map((part, i) => (i ? <Fragment key={i}>/<wbr />{part}</Fragment> : part));
+  const planCta = (className: string) => (
+    <PlanCta href={planHref} className={className} freeLabel={planLabel} paidLabel={paidPlanLabel} icon={<ArrowRight size={19} />} />
+  );
 
   return (
-    <PageShell navOverlay>
+    <PageShell navOverlay navBare navTone={felt.text === "#ffffff" ? "dark" : "light"} className={p.page}>
+      <Magnetic />
       <JsonLd
         data={[
           breadcrumbJsonLd(crumbs),
@@ -204,217 +249,140 @@ export default async function DormPage(props: {
           }),
         ]}
       />
-      <PageHero
-        bg="#E5E7F7"
-        className={css.hero}
-        crumbs={
-          <Crumbs
-            items={[
-              { name: "Colleges", path: "/colleges" },
-              { name: short, path: `/colleges/${school.id}` },
-              { name: dorm.name, path: `/colleges/${school.id}/${dorm.id}` },
-            ]}
-          />
-        }
-        eyebrow={
-          <>
-            {short} · Residence hall · {n} room type{n === 1 ? "" : "s"}
-          </>
-        }
-        lines={[
-          { text: dorm.name, riso: true },
-          { text: "room dimensions.", serif: true },
-        ]}
-        lede={
-          <>
-            <p>
-              {n} room type{n === 1 ? "" : "s"} at{" "}
-              <Link href={`/colleges/${school.id}`} className="ds-link">
-                {school.name}
-              </Link>
-              {place ? ` in ${place}` : ""}
-              {published.length > 0 ? `, ${published.length} with dimensions published by the university.` : "."} Use
-              them to plan the room to scale before move-in.
-            </p>
-            <ul className={css.chips}>
-              {chips.map((c) => (
-                <li key={c} className="ds-chip">
-                  {c}
-                </li>
-              ))}
-            </ul>
-            {source && <SourceLine source={source} what={published.length > 0 ? "Room sizes" : "Room types"} />}
-          </>
-        }
-        art={{
-          src: "/redesign/site-hall-clay-room.jpg",
-          alt: "A white clay model of a furnished dorm room with two beds, two desks and dressers, its walls edged in blue.",
-          ratio: 1440 / 1280,
-          fit: "contain",
-          position: "50% 60%",
-        }}
-      >
-        <PlanCta
-          href={planHref}
-          className="ds-btn ds-btn--ink-yellow ds-btn--lg"
-          freeLabel={planLabel}
-          paidLabel={paidPlanLabel}
-          icon={<ArrowRight size={20} />}
-        />
-        <a href="#rooms" className="ds-btn ds-btn--ghost">
-          {n === 1 ? "See the room" : n === 2 ? "See both rooms" : `See all ${n} rooms`}
-        </a>
-        {finder?.ranked && <HallHeroLink collegeId={school.id} dormId={dorm.id} />}
-      </PageHero>
-
-      <SectionRail
-        sections={[
-          { id: "rooms", label: n === 1 ? "The room" : "Room types" },
-          ...(finder && finder.near.length > 0 ? [{ id: "hf-walk-title", label: "Walk times" }] : []),
-          ...(pieces.length > 0 ? [{ id: "pieces-title", label: "Furniture" }] : []),
-          ...(openFloor.length > 0 ? [{ id: "open-title", label: "Open floor" }] : []),
-          ...(siblings.length > 0 ? [{ id: "more-title", label: "More halls" }] : []),
-        ]}
-      />
-
-      {/* Room types: the substance of the page. */}
       <section
-        id="rooms"
-        className={`ds-section ${css.rooms}`}
-        aria-labelledby="rooms-title"
-        style={{ "--ppf-base": ppf.toFixed(2) } as React.CSSProperties}
+        className={`${campus.ground} ${css.hero} ${felt.text === "#ffffff" ? p.dark : ""}`}
+        data-k={feltOf(school.id)}
+        style={{ "--g": felt.ground, "--t": felt.text, "--p": felt.cloth } as CSSProperties}
+        aria-labelledby="page-title"
       >
-        <div className="ds-wrap">
-          <div className={css.roomsHead}>
-            <div>
-              <p className="ds-eyebrow" style={{ marginBottom: 18 }} data-reveal="">
-                Floor plans · {n === 1 ? "drawn to scale" : n === 2 ? "both rooms at the same scale" : `all ${n} rooms at the same scale`}
-              </p>
-              <Headline
-                id="rooms-title"
-                className="ds-h2 ds-h2--inline"
-                lines={[
-                  { text: n === 1 ? "One room type," : `${word(n)} room types,` },
-                  { text: "drawn to scale.", serif: true },
+        <div className={`${p.wrap} ${css.cols}`}>
+          <div className={css.copy}>
+            <div className={css.head}>
+              <GuideCrumbs
+                items={[
+                  { name: "Colleges", path: "/colleges" },
+                  { name: short, path: `/colleges/${school.id}` },
+                  { name: shownName, path: `/colleges/${school.id}/${dorm.id}` },
                 ]}
               />
+              <Link className={css.flag} href={`/colleges/${school.id}`} aria-label={`${short}, all halls`}>
+                <Pennant name={short} felt={felt} />
+              </Link>
+              <h1 className={p.h1} id="page-title" data-n={nameLength <= 16 ? 1 : nameLength <= 30 ? 2 : nameLength <= 50 ? 3 : 4}>
+                {breakable(dorm.name)} <span>room dimensions.</span>
+              </h1>
             </div>
+            <div className={css.about}>
+              <p className={css.lede}>
+                {n} room type{n === 1 ? "" : "s"} at{" "}
+                <Link href={`/colleges/${school.id}`}>{school.name}</Link>
+                {place ? ` in ${place}` : ""}
+                {published.length > 0 ? `, ${published.length} with dimensions published by the university.` : "."} Use
+                them to plan the room to scale before move-in.
+              </p>
+              <div className={css.btns}>
+                {planCta(`ds-btn ${campus.solid} ${planLabel.length > 28 ? css.long : ""}`)}
+                <a href="#rooms" className={`ds-btn ${campus.outline}`}>
+                  {n === 1 ? "See the room" : n === 2 ? "See both rooms" : `See all ${n} rooms`}
+                </a>
+              </div>
+              {finder?.ranked && <HallHeroLink collegeId={school.id} dormId={dorm.id} />}
+              {source && <SourceLine className={css.small} source={source} what={published.length > 0 ? "Room sizes" : "Room types"} />}
+            </div>
+          </div>
+          {stage.length > 0 && <RoomStage rooms={stage} blankets={felt.blankets} cap={felt.cloth} switchId={SWITCH} />}
+        </div>
+      </section>
+
+      {/* Room types: the substance of the page. */}
+      <section id="rooms" className={`${p.sec} ${css.rooms}`} aria-labelledby="rooms-title">
+        <div className={p.wrap}>
+          <div className={css.head2}>
+            <h2 className={p.h2} id="rooms-title" data-headline="">
+              {n === 1 ? "One room type," : `${word(n)} room types,`} <span className={p.b}>drawn to scale.</span>
+            </h2>
             {fitted.length > 0 && (
-              <label className={css.toggle}>
-                <input type="checkbox" defaultChecked className={css.toggleInput} />
-                <span>Show standard furniture</span>
+              <label className={css.switch}>
+                <input type="checkbox" id={SWITCH} defaultChecked />
+                <i aria-hidden="true" />
+                Show standard furniture
               </label>
             )}
           </div>
-
-          <ul className={css.roomGrid}>
+          <ul className={css.plans} data-many={n > 4 ? "" : undefined}>
             {rooms.map(({ r, fit }, i) => {
-              const area = sqFtOf(r);
-              const bed = beddingAdvisory(r.bed_size);
-              const featured = primary && r === primary.r && n > 1;
+              const area = sqFtOf(r), name = tidyName(roomName(r));
               return (
-                <li key={`${r.type}-${i}`} className={css.roomCard} data-featured={featured || undefined} data-reveal="">
-                  <div className={css.roomTop}>
-                    <div>
-                      <p className={css.roomKicker}>
-                        {roomName(r)}
-                        {r.occupants ? ` · Sleeps ${r.occupants}` : ""}
-                      </p>
-                      <h3 className={css.roomDims}>
-                        {fit ? (
-                          <>
-                            {ft(fit.lengthFt)} × {ft(fit.widthFt)} ft
-                          </>
-                        ) : (
-                          "Size not published"
-                        )}
-                      </h3>
-                      <p className={css.roomMeta}>
-                        {area ? `${area} sq ft · ` : ""}
-                        {bedName(r.bed_size)}
-                        {r.dims_estimated && <span className={css.estTag}>Estimated</span>}
-                      </p>
-                    </div>
-                    <PlanCta
-                      href={planHref}
-                      className={`ds-btn ds-btn--sm ${featured ? "ds-btn--ink-yellow" : "ds-btn--ghost-ink"}`}
-                      freeLabel="Plan this room"
-                      paidLabel="Plan this room"
+                <li key={i} style={{ "--L": fit ? Math.round((fit.lengthFt + 1.95) * 100) / 100 : 0 } as CSSProperties}>
+                  <h3>{name}</h3>
+                  <p className={css.facts}>
+                    {[area ? `${area} sq ft` : null, bedName(r.bed_size), r.occupants ? `sleeps ${r.occupants}` : null].filter(Boolean).join(", ")}
+                    {r.dims_estimated && <span className={css.est}>Estimated</span>}
+                  </p>
+                  {fit ? (
+                    <ScalePlan
+                      uid={`${i}`}
+                      room={fit}
+                      title={`${name} at ${dorm.name}, ${ft(fit.lengthFt)} by ${ft(fit.widthFt)} feet, ${placed}`}
+                      className={css.plan}
+                      furnitureClassName={css.furniture}
+                      blankets={felt.blankets}
                     />
-                  </div>
-                  {r.dims_estimated && (
-                    <div className={css.note}>
-                      <EstimatedDimsNote />
+                  ) : (
+                    <div className={css.unsized}>
+                      <p>The school doesn&apos;t publish this room&apos;s size.</p>
+                      <Link href="/plan/draw" className={p.lnk}>Measure it and draw it in 2D</Link>
                     </div>
                   )}
-                  {bed?.level === "warning" && <p className={css.note}>{bed.message}</p>}
-                  <div className={css.planWrap}>
-                    {fit ? (
-                      <ScalePlan
-                        uid={`${i}`}
-                        room={fit}
-                        title={`${roomName(r)} at ${dorm.name}, ${ft(fit.lengthFt)} by ${ft(fit.widthFt)} feet, with a bed, desk and dresser placed where a typical layout puts them`}
-                        furnitureClassName={css.furn}
-                        className={css.plan}
-                        draw=""
-                      />
-                    ) : (
-                      <div className={css.noPlan}>
-                        <p>The school doesn&apos;t publish this room&apos;s size.</p>
-                        <Link href="/plan/draw" className="ds-link">
-                          Measure it and draw it in 2D
-                        </Link>
-                      </div>
+                  <p className={css.links}>
+                    <PlanCta href={planHref} className={p.lnk} freeLabel="Plan this room" paidLabel="Plan this room" />
+                    {fit && (
+                      <Link
+                        href={`/dorm-rug-size?l=${fit.lengthFt}&w=${fit.widthFt}&o=${r.occupants ?? 2}&room=${encodeURIComponent(`${roomName(r)}, ${dorm.name}`)}`}
+                        className={p.lnk}
+                      >
+                        What rug fits?
+                      </Link>
                     )}
-                  </div>
-                  {fit && (
-                    <div className={css.roomFoot}>
-                      <span>
-                        Pieces placed where a typical layout puts them ·{" "}
-                        <Link
-                          href={`/dorm-rug-size?l=${fit.lengthFt}&w=${fit.widthFt}&o=${r.occupants ?? 2}&room=${encodeURIComponent(`${roomName(r)}, ${dorm.name}`)}`}
-                          className="ds-link"
-                        >
-                          What rug fits?
-                        </Link>
-                      </span>
-                      <span className="ds-mono">1 square = 1 ft</span>
-                    </div>
-                  )}
+                  </p>
                 </li>
               );
             })}
           </ul>
-          <div className={css.sizeTable}>
-            <table className="ds-table">
-              <caption className="ds-eyebrow">Every room type at {dorm.name}</caption>
-              <thead>
-                <tr>
-                  <th scope="col">Room type</th>
-                  <th scope="col">Size</th>
-                  <th scope="col">Floor area</th>
-                  <th scope="col">Beds</th>
-                  <th scope="col">Size is</th>
-                </tr>
-              </thead>
-              <tbody>
-                {rows.map((row, i) => (
-                  <tr key={i}>
-                    <th scope="row">
-                      {row.name}
-                      {row.occupants ? ` · sleeps ${row.occupants}` : ""}
-                    </th>
-                    <td>{row.dims ?? "Not published"}</td>
-                    <td>{row.sqft ? `${row.sqft} sq ft` : "Not published"}</td>
-                    <td>{row.bed}</td>
-                    <td>{row.status === "Published" ? "Published by the school" : row.status === "Estimated" ? "Our estimate" : "Not published"}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+          {fitted.length > 0 && (
+            <p className={p.sm}>
+              Pieces placed where a typical layout puts them. 1 square is 1 ft.
+              {estimated > 0 && (
+                <>
+                  {" "}
+                  {estimated === fitted.length ? "These sizes" : "Sizes marked Estimated"}{" "}
+                  are estimated from similar rooms, because the school doesn&apos;t publish them. Measure before you buy anything tight.{" "}
+                  <Link href="/methodology" className={p.lnk}>How we measure</Link>
+                </>
+              )}
+            </p>
+          )}
+          {[...bedNotes].map(([size, names]) => (
+            <p key={size} className={`${p.sm} ${css.bedNote}`}><strong>{names.join(", ")}:</strong> Some beds here are {size}, so check yours before you buy sheets.</p>
+          ))}
+          <GuideTable
+            titled
+            className={css.table}
+            caption={`Every room type at ${dorm.name}`}
+            cols={["Room type", "Size", "Floor area", "Beds", "Size is"].map((label) => ({ label }))}
+            rows={rows.map((row, i) => ({
+              key: `${i}`,
+              head: `${tidyName(row.name)}${row.occupants ? `, sleeps ${row.occupants}` : ""}`,
+              cells: [
+                { v: row.dims ?? "Not published", num: Boolean(row.dims) },
+                { v: row.sqft ? `${row.sqft} sq ft` : "Not published", num: Boolean(row.sqft) },
+                { v: row.bed },
+                { v: row.status === "Published" ? "Published by the school" : row.status === "Estimated" ? "Our estimate" : "Not published" },
+              ],
+            }))}
+          />
           {closet && (
-            <p className={css.closetLine}>
+            <p className={p.sm}>
               Closet: {closet.width_ft}′ wide × {closet.depth_ft}′ deep, as published for this building.
             </p>
           )}
@@ -422,97 +390,45 @@ export default async function DormPage(props: {
       </section>
 
       {finder && finder.near.length > 0 && (
-        <HallWalks collegeId={school.id} dormId={dorm.id} hall={dorm.name} short={short} {...finder} allHalls={finder.halls === school.dorms.length} />
+        <HallWalks collegeId={school.id} dormId={dorm.id} name={dorm.name} hall={buttonHall} short={short} {...finder} allHalls={finder.halls === school.dorms.length} />
       )}
 
       {pieces.length > 0 && (
-        <section className={`ds-section ${css.pieces}`} aria-labelledby="pieces-title">
-          <div className="ds-wrap">
-            <p className="ds-eyebrow" style={{ marginBottom: 18 }} data-reveal="">
-              Standard furniture footprints
-            </p>
-            <Headline
-              id="pieces-title"
-              className="ds-h2 ds-h2--inline"
-              lines={[{ text: "What's already" }, { text: "in the room.", serif: true }]}
-            />
-            <ul className={css.pieceGrid} data-stagger="">
-              {pieces.map((p) => (
-                <li key={p.type} className={css.piece} data-reveal="">
-                  <span className={css.pieceDraw} aria-hidden="true">
-                    <span
-                      className={css.pieceRect}
-                      data-type={p.type}
-                      style={{ width: p.w * FOOT_PX, height: p.l * FOOT_PX }}
-                    />
-                  </span>
-                  <b>
-                    {PIECE_NAMES[p.type] ?? p.type}
-                    {p.type === "bed" ? ` · ${bedName(primary!.r.bed_size)}` : ""}
-                  </b>
-                  <span>
-                    {p.w}′ × {p.l}′
-                  </span>
-                </li>
-              ))}
-              {closet && (
-                <li className={css.piece} data-dark="" data-reveal="">
-                  <span className={css.pieceDraw} aria-hidden="true">
-                    <span
-                      className={css.pieceRect}
-                      data-type="closet"
-                      style={{ width: closet.width_ft * FOOT_PX, height: closet.depth_ft * FOOT_PX }}
-                    />
-                  </span>
-                  <b>Closet</b>
-                  <span>
-                    {closet.width_ft}′ × {closet.depth_ft}′ · as published for this building
-                  </span>
-                </li>
-              )}
-            </ul>
-            <p className={css.pieceNote}>
-              The built-in pieces the layouts plan around, at the sizes we use for fit checks. All drawn at the same
-              scale · {FOOT_PX} px per ft
-            </p>
-            <BedRulesNote schoolId={school.id} short={short} />
-          </div>
-        </section>
-      )}
-
-      {openFloor.length > 0 && (
-        <section className="ds-section" aria-labelledby="open-title">
-          <div className={`ds-wrap ${css.open}`}>
-            <div>
-              <Headline
-                id="open-title"
-                className="ds-h2"
-                lines={[{ text: "Open floor," }, { text: "once it's all in.", serif: true }]}
-              />
-              <p className={css.openLede} data-reveal="">
-                Our estimate from the footprints above, one of each piece per person. For most furnished singles and
-                doubles, a 5 × 7 rug fits the open floor better than a larger size.
+        <section className={p.sec} aria-labelledby="pieces-title">
+          <div className={p.wrap}>
+            <div className={p.hd}>
+              <h2 className={p.h2} id="pieces-title" data-headline="">What&apos;s already <span className={p.b}>in the room.</span></h2>
+              <p className={p.lede}>
+                The built-in pieces the layouts plan around, at the sizes we use for fit checks. All drawn at the same
+                scale.
               </p>
             </div>
-            <div>
-              <ul className={css.legend} aria-hidden="true">
-                <li data-k="furn">Standard furniture</li>
-                <li data-k="open">Open floor</li>
-              </ul>
-              <ul className={css.openBars}>
+            <Furniture pieces={pieces} blankets={felt.blankets} />
+            <BedRulesNote schoolId={school.id} short={short} />
+
+            <div className={css.open} data-n={openFloor.length > 1 ? 2 : 1}>
+              <div className={css.openHead}>
+                <h2 className={p.h2} id="open-title" data-headline="">Open floor, <span className={p.b}>once it&apos;s all in.</span></h2>
+                <p className={p.lede}>
+                  Our estimate from the footprints above, one of each piece per person. For most furnished singles and
+                  doubles, a 5 × 7 rug fits the open floor better than a larger size.
+                </p>
+                <ul className={css.key} aria-hidden="true">
+                  <li>Standard furniture</li>
+                  <li>Open floor</li>
+                </ul>
+              </div>
+              <ul className={css.floors}>
                 {openFloor.map((o, i) => (
-                  <li key={i}>
-                    <b>
-                      {o.name} · {o.area} sq ft{o.estimated ? " (estimated size)" : ""}
-                    </b>
-                    <span className={css.openTrack} style={{ width: `${(o.area / maxArea) * 100}%` }}>
-                      <span className={css.openFurn} style={{ flexBasis: `${(o.furn / o.area) * 100}%` }}>
-                        {o.furn} sq ft<span className="ds-sr"> of standard furniture</span>
-                      </span>
-                      <span className={css.openFree} data-bar="">
-                        about {o.area - o.furn} sq ft open
-                      </span>
-                    </span>
+                  <li key={i} data-see="">
+                    <h3>{o.name}, {o.area} sq ft{o.estimated ? " (estimated size)" : ""}</h3>
+                    <svg viewBox={`0 0 34 ${Math.ceil(o.area / 34)}`} aria-hidden="true">
+                      <path d={squares(0, o.furn)} fill="#16161d" />
+                      <path className={css.free} d={squares(o.furn, o.area)} fill="#2449ff" />
+                    </svg>
+                    <p>
+                      <span>{o.furn} sq ft of standard furniture</span> <b>about {o.area - o.furn} sq ft open</b>
+                    </p>
                   </li>
                 ))}
               </ul>
@@ -521,87 +437,52 @@ export default async function DormPage(props: {
         </section>
       )}
 
-      <HallGallery
-        hall={buttonHall}
-        rooms={gallery}
-        cta={
-          <PlanCta
-            href={planHref}
-            className="ds-btn ds-btn--ink-yellow"
-            freeLabel={planLabel}
-            paidLabel={paidPlanLabel}
-            icon={<ArrowRight size={18} />}
-          />
-        }
-      />
+      <HallGallery hall={buttonHall} rooms={gallery} cta={planCta("ds-btn ds-btn--blue")} />
 
       {/* Internal linking: sibling buildings keep crawl depth shallow. */}
       {siblings.length > 0 && (
-        <section className={`ds-section ${css.more}`} aria-labelledby="more-title">
-          <div className="ds-wrap">
-            <div className={css.moreHead}>
-              <h2 id="more-title" className={css.moreTitle} data-reveal="">
-                More halls at {short}
-              </h2>
-              <Link href={`/colleges/${school.id}`} className={css.allLink}>
-                All {school.dorms.length} {short} buildings <ArrowRight size={16} />
-              </Link>
+        <section className={`${p.sec} ${css.more}`} aria-labelledby="more-title">
+          <div className={p.wrap}>
+            <div className={css.head2}>
+              <h2 className={p.h2} id="more-title" data-headline="">More halls <span className={p.b}>at {short}.</span></h2>
+              <Link href={`/colleges/${school.id}`} className={p.lnk}>All {school.dorms.length} {short} buildings</Link>
             </div>
-            <ul className={css.sibGrid}>
-              {siblings.map((d, i) => {
-                const withDims = d.rooms.filter(hasDims);
-                const summary = withDims
-                  .slice(0, 2)
-                  .map((r) => `${formatRoomType(r.type)} ${formatDims(r.length_ft, r.width_ft)}`)
-                  .join(" · ");
-                return (
-                  <li key={d.id} data-reveal="" style={{ "--i": i % 4 } as React.CSSProperties}>
-                    <Link href={`/colleges/${school.id}/${d.id}`} className={`ds-card ${css.sib}`}>
-                      <b>{d.name}</b>
-                      <span className={css.sibThumbs} aria-hidden="true">
-                        {withDims.slice(0, 3).map((r, k) => (
-                          <span
-                            key={k}
-                            data-est={r.dims_estimated || undefined}
-                            style={{
-                              width: Math.min(60, Math.max(r.length_ft!, r.width_ft!) * 2.6),
-                              height: Math.min(40, Math.min(r.length_ft!, r.width_ft!) * 2.6),
-                            }}
-                          />
-                        ))}
-                      </span>
-                      <span className={css.sibMeta}>
-                        {summary || `${d.rooms.length} room type${d.rooms.length === 1 ? "" : "s"}`}
-                      </span>
-                    </Link>
-                  </li>
-                );
+            <HallRows
+              halls={siblings.map((d) => {
+                const sized = d.rooms.filter(hasDims);
+                return {
+                  id: d.id,
+                  name: d.name,
+                  href: `/colleges/${school.id}/${d.id}`,
+                  rooms: sized.map((r) => ({
+                    label: formatRoomType(r.type),
+                    dims: formatDims(r.length_ft, r.width_ft),
+                    estimated: Boolean(r.dims_estimated),
+                    l: Math.max(r.length_ft!, r.width_ft!),
+                    w: Math.min(r.length_ft!, r.width_ft!),
+                    family: roomFamily(r.type),
+                  })),
+                  named: 2,
+                  drawn: 3,
+                  note: sized.length ? undefined : `${d.rooms.length} room type${d.rooms.length === 1 ? "" : "s"}`,
+                };
               })}
-            </ul>
+            />
           </div>
         </section>
       )}
 
-      <CtaBand
-        lead={`${dorm.name},`}
-        tail="furnished."
-        note={
-          <>
-            {published.length > 0
-              ? "Measurements as published for this building."
-              : "Sizes here are estimated from similar rooms."}{" "}
-            <Link href="/methodology">How we measure</Link>
-          </>
-        }
+      <BlueClose
+        id="end-title"
+        long={nameLength > 50}
+        title={<>{breakable(shownName)}, <span className={p.y}>furnished.</span></>}
+        action={planCta("ds-btn ds-btn--ink")}
       >
-        <PlanCta
-          href={planHref}
-          className="ds-btn ds-btn--yellow ds-btn--lg"
-          freeLabel={planLabel}
-          paidLabel={paidPlanLabel}
-          icon={<ArrowRight size={20} />}
-        />
-      </CtaBand>
+        {published.length > 0
+          ? "Measurements as published for this building."
+          : "Sizes here are estimated from similar rooms."}{" "}
+        <Link href="/methodology">How we measure</Link>
+      </BlueClose>
     </PageShell>
   );
 }

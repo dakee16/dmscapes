@@ -55,6 +55,7 @@
 /* ---- blue closing block, with a college search or a button ---- */
 .pg-close { position: relative; padding: clamp(72px, 8vw, 120px) 0; background: var(--ds-blue); color: #fff; }
 .pg-close-h { font-size: clamp(40px, 5.6vw, 82px); letter-spacing: -0.05em; line-height: 0.98; }
+.pg-close[data-long] .pg-close-h { font-size: clamp(34px, 4.4vw, 64px); }
 .pg-close-p { margin-top: 22px; max-width: 38em; font-weight: 500; font-size: 17px; line-height: 1.55; color: #ffffffeb; }
 .pg-close-p a { color: #fff; font-weight: 700; text-underline-offset: 4px; text-decoration: underline; }
 .pg-find { max-width: 820px; margin-top: 36px; }
@@ -67,6 +68,13 @@
 .pg-find form > button svg { display: none; }
 .pg-close[data-tight] { padding: clamp(64px, 6vw, 88px) 0; }
 .pg-close-btn { margin-top: 34px; }
+/* The embed button as a row of its own (components/site/EmbedChart). */
+.pg-embed { margin-top: 34px; }
+.pg-embed > div > p { font-weight: 500; font-size: 16px; line-height: 1.55; color: var(--ds-body); }
+.pg-embed > div > p:first-child { max-width: 36em; margin-right: auto; }
+.pg-embed > div > p:empty { margin-left: -16px; }
+.pg-embed button svg { display: none; }
+.pg-embed :is(img, textarea) { max-width: 640px; }
 .pg main .pg-close-btn .ds-btn { color: #fff; }
 .pg main .pg-close-btn .ds-btn:hover { background: #000; }
 

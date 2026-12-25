@@ -1,18 +1,19 @@
+import type { CSSProperties } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
-import PageShell from "@/components/ds/PageShell";
-import PageHero from "@/components/ds/PageHero";
-import Headline from "@/components/ds/Headline";
-import TapeStats from "@/components/ds/TapeStats";
-import SchoolSearch from "@/components/ds/SchoolSearch";
-import CollegeDrawers, { type Campus } from "@/components/colleges/CollegeDrawers";
+import CampusWall, { HungPennant } from "@/components/colleges/CampusWall";
+import CollegeIndex from "@/components/colleges/CollegeIndex";
+import Pennant from "@/components/college/Pennant";
 import { ArrowRight } from "@/components/ds/Icons";
+import PageShell from "@/components/ds/PageShell";
+import Magnetic from "@/components/pages/Magnetic";
+import p from "@/components/pages/styles";
 import JsonLd from "@/components/site/JsonLd";
-import { SCHOOLS, publishedDimsCount } from "@/lib/schools";
+import { SCHOOLS, getSchool, publishedDimsCount } from "@/lib/schools";
 import { shortName, sortKey } from "@/lib/school-names";
 import { pageMetadata, breadcrumbJsonLd, dataPageJsonLd, itemListJsonLd } from "@/lib/seo";
 import { NEWEST_DATA } from "@/lib/sitemaps";
-import css from "@/components/colleges/Colleges.module.css";
+import css from "@/components/colleges/CollegeIndex.module.css";
 
 const DORM_COUNT = SCHOOLS.reduce((n, s) => n + s.dorms.length, 0);
 const ROOM_TYPES = SCHOOLS.reduce((n, s) => n + s.dorms.reduce((m, d) => m + d.rooms.length, 0), 0);
@@ -33,22 +34,31 @@ const crumbs = [
 
 const fmt = (n: number) => n.toLocaleString("en-US");
 
-export default function CollegesPage() {
-  const campuses: Campus[] = SCHOOLS.map((s) => ({
-    id: s.id,
-    name: s.name,
-    sort: sortKey(s.name),
-    city: s.city,
-    state: s.state,
-    buildings: s.dorms.length,
-    rooms: s.dorms.reduce((n, d) => n + d.rooms.length, 0),
-  })).sort((a, b) => a.sort.localeCompare(b.sort));
+/** The pennants that hang still around the front one: school, then left and top in percent, width in vw and tilt in degrees. */
+const HUNG: [string, number, number, number, number][] = [
+  ["ut-austin", 46.5, 9.5, 25, 7],
+  ["ucla", 74, 7.5, 28, -7],
+  ["harvard", 92, 24, 22, 10],
+  ["duke", 37.5, 73, 25, -9],
+  ["mit", 90.5, 57, 24, -9],
+  ["ohio-state", 64.5, 73, 29, 6],
+  ["clemson", 20, 89, 24, 5],
+  ["emory", -6, 90, 25, -7],
+  ["boston-college", 46.5, 95, 23, 3],
+  ["uw", 86, 88, 25, -6],
+];
 
-  const big = [...campuses].sort((a, b) => b.buildings - a.buildings || a.sort.localeCompare(b.sort)).slice(0, 12);
-  const maxB = big[0]?.buildings ?? 1;
+/** The pennant with no school on it yet: cream felt, blue letters, yellow band. */
+const BLANK = { cloth: "#fffdf4", letters: "#2449ff", band: "#ffd83d" };
+
+export default function CollegesPage() {
+  const big = [...SCHOOLS]
+    .sort((a, b) => b.dorms.length - a.dorms.length || sortKey(a.name).localeCompare(sortKey(b.name)))
+    .slice(0, 12);
 
   return (
-    <PageShell navOverlay>
+    <PageShell navOverlay className={p.page}>
+      <Magnetic />
       <JsonLd
         data={[
           // The index of every school page, dated by the newest room data (as in the sitemap); name is the H1.
@@ -69,144 +79,88 @@ export default function CollegesPage() {
           ),
         ]}
       />
-      <PageHero
-        bg="var(--ds-warm)"
-        eyebrow={
+      <CampusWall
+        count={SCHOOLS.length}
+        intro={
           <>
-            {SCHOOLS.length} schools · {fmt(DORM_COUNT)} residence halls
+            <h1 className={`${p.h1} ${css.title}`} id="page-title">Find your <span className={p.b}>campus.</span></h1>
+            <p className={`${p.lede} ${css.lede}`}>
+              Start with your campus. Explore residence halls, room types, published dimensions, and example layouts
+              drawn to scale. A little planning now makes move-in feel a lot more familiar.
+            </p>
           </>
         }
-        lines={[
-          { text: "Find your", riso: true },
-          { text: "campus.", serif: true },
-        ]}
-        className={css.hero}
-        lede={
-          <p>
-            Start with your campus. Explore residence halls, room types, published dimensions, and example layouts
-            drawn to scale. A little planning now makes move-in feel a lot more familiar.
+        note={
+          <p className={css.note}>
+            <span>
+              Not listed? <Link className={p.lnk} href="/add-school">Add your school</Link> or{" "}
+              <Link className={p.lnk} href="/plan/draw">draw your room in 2D</Link>
+            </span>
+            <span>How big is a dorm room? <Link className={p.lnk} href="/dorm-room-size">See typical sizes</Link></span>
           </p>
         }
-        art={{
-          src: "/redesign/site-colleges-card-catalog.jpg",
-          alt: "A wooden card catalog with its P–R drawer pulled out and one index card raised.",
-          ratio: 1400 / 1440,
-          position: "40% 50%",
-        }}
-      >
-        <div className={css.heroSearch}>
-          <SchoolSearch
-            to="college"
-            tone="ink"
-            button="Find your school"
-            placeholder={`Search ${SCHOOLS.length} schools`}
-          />
-          <p className={css.heroNote}>
-            <span className="ds-mono">Not listed?</span>{" "}
-            <Link href="/add-school" className="ds-link">
-              Add your school
-            </Link>{" "}
-            or{" "}
-            <Link href="/plan/draw" className="ds-link">
-              draw your room in 2D
-            </Link>
-          </p>
-          <p className={css.heroNote}>
-            <span className="ds-mono">How big is a dorm room?</span>{" "}
-            <Link href="/dorm-room-size" className="ds-link">
-              See typical sizes
-            </Link>
-          </p>
-        </div>
-      </PageHero>
-
-      <TapeStats
-        label="Directory totals"
-        items={[
-          <>{SCHOOLS.length} schools</>,
-          <>{fmt(DORM_COUNT)} residence halls</>,
-          <>{fmt(ROOM_TYPES)} room types</>,
-          <>{fmt(PUBLISHED)} published sizes</>,
-        ]}
+        wall={HUNG.map(([id, x, y, w, r], i) => {
+          const s = getSchool(id);
+          return s && <HungPennant key={id} school={{ id, name: s.name }} i={i} x={x} y={y} w={w} r={r} />;
+        })}
       />
 
-      <section className="ds-section" aria-labelledby="directory-title" id="directory">
-        <div className="ds-wrap">
-          <p className="ds-eyebrow" style={{ marginBottom: 18 }} data-reveal="">
-            The directory · {campuses.length} of {SCHOOLS.length} schools
-          </p>
-          <Headline
-            id="directory-title"
-            className="ds-h2 ds-h2--inline"
-            lines={[
-              { text: "Every school," },
-              { text: "filed A to Z.", serif: true },
-            ]}
+      <section className={p.sec} id="directory" aria-labelledby="directory-title">
+        <div className={p.wrap}>
+          <ul className={css.totals}>
+            <li><b>{SCHOOLS.length}</b>schools</li>
+            <li><b>{fmt(DORM_COUNT)}</b>residence halls</li>
+            <li><b>{fmt(ROOM_TYPES)}</b>room types</li>
+            <li><b>{fmt(PUBLISHED)}</b>published sizes</li>
+          </ul>
+          <CollegeIndex
+            schools={SCHOOLS}
+            title={<h2 className={p.h2} id="directory-title" data-headline="">Every school, <span className={p.b}>filed A to Z.</span></h2>}
           />
-          <CollegeDrawers schools={campuses} />
+          <p className={p.sm}>
+            We&apos;re not affiliated with any college. Dorm data comes from public sources, and the pennants are our own.
+          </p>
         </div>
       </section>
 
-      <section className={`ds-section ${css.bigSection}`} aria-labelledby="big-title">
-        <div className="ds-wrap">
-          <p className="ds-eyebrow" style={{ marginBottom: 18 }} data-reveal="">
-            Sorted by number of buildings
-          </p>
-          <Headline
-            id="big-title"
-            className="ds-h2 ds-h2--inline"
-            lines={[{ text: "The big" }, { text: "campuses.", serif: true }]}
-          />
-          <ul className={css.bigGrid}>
-            {big.map((c, i) => (
-              <li key={c.id} data-reveal="" style={{ "--i": i % 4 } as React.CSSProperties}>
-                <Link href={`/colleges/${c.id}`} className={css.bigCard} data-first={i === 0 || undefined}>
-                  <span className={css.bigTop}>
-                    <span className={css.bigName}>{shortName(c)}</span>
-                    <span className={css.bigPlace}>{[c.city, c.state].filter(Boolean).join(", ")}</span>
+      <section className={`${css.sky} ${p.dark}`} aria-labelledby="big-title">
+        <div className={p.wrap}>
+          <div className={`${p.hd} ${css.skyHead}`}>
+            <h2 className={p.h2} id="big-title" data-headline="">The big <span className={p.y}>campuses.</span></h2>
+            <p className={p.lede}>Sorted by number of buildings. One lit window is one residence hall.</p>
+          </div>
+          <ol data-see="">
+            {big.map((s, i) => (
+              <li key={s.id}>
+                <Link href={`/colleges/${s.id}`} prefetch={false} style={{ "--i": i } as CSSProperties}>
+                  <span className={css.tower} data-r={i % 4} aria-hidden="true">
+                    <span>{s.dorms.map((d) => <i key={d.id} />)}</span>
                   </span>
-                  <span className={css.bigRow}>
-                    <span className={`ds-num ${css.bigNum}`} data-count={c.buildings}>
-                      {c.buildings}
-                    </span>
-                    <span className={css.bigMeta}>buildings · {c.rooms} room types</span>
-                  </span>
-                  <span className={css.bigBar} aria-hidden="true">
-                    <span data-bar="" style={{ width: `${(c.buildings / maxB) * 100}%` }} />
-                  </span>
+                  <b className={p.num}>{s.dorms.length}</b>{" "}
+                  <strong>{shortName(s)}</strong>{" "}
+                  <small>{[s.city, s.state].filter(Boolean).join(", ")}</small>
                 </Link>
               </li>
             ))}
-          </ul>
+          </ol>
         </div>
       </section>
 
-      <section className="ds-section" aria-labelledby="eventually-title">
-        <div className={`ds-wrap ${css.eventually}`}>
+      <section className={`${p.close} ${p.dark} ${css.last}`} aria-labelledby="eventually-title">
+        <div className={`${p.wrap} ${css.soon}`}>
           <div>
-            <Headline
-              id="eventually-title"
-              className="ds-h2"
-              lines={[{ text: "Every" }, { text: <>campus, <em className="ds-serif ds-serif--blue" style={{ fontStyle: "italic" }}>eventually.</em></> }]}
-            />
-            <p className="ds-lede" style={{ marginTop: 18, maxWidth: 520 }} data-reveal="">
+            <h2 className={`${p.h2} ${p.closeH}`} id="eventually-title" data-headline="">Every campus, <span className={p.y}>eventually.</span></h2>
+            <p className={`${p.lede} ${css.soonLede}`}>
               Know your room&apos;s size? Even better. Measurements help us support your dorm faster.
             </p>
-            <div className={css.eventuallyCtas} data-reveal="">
-              <Link href="/add-school" className="ds-btn ds-btn--ink-yellow">
-                Add your school
-                <ArrowRight />
-              </Link>
-              <Link href="/plan/draw" className="ds-btn ds-btn--ghost-ink">
-                Draw your room in 2D
-              </Link>
+            <div className={css.soonBtns}>
+              <Link href="/add-school" className="ds-btn ds-btn--yellow">Add your school <ArrowRight size={19} /></Link>
+              <Link href="/plan/draw" className={`ds-btn ${css.hollow}`}>Draw your room in 2D</Link>
             </div>
           </div>
-          <Link href="/add-school" className={css.yourSchool} data-reveal="">
-            <span className={css.plus} aria-hidden="true">
-              +
-            </span>
-            <span className={css.yourSchoolText}>Your school here</span>
+          <Link className={css.yours} href="/add-school">
+            <span className="ds-sr">Your school here</span>
+            <Pennant name="Your school here" felt={BLANK} />
           </Link>
         </div>
       </section>

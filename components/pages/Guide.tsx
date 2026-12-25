@@ -8,7 +8,7 @@ export function GuideCrumbs({ items, className = "" }: { items: { name: string; 
   return <Crumbs items={items} showHome className={`${p.cr} ${className}`} />;
 }
 
-export interface Col { label: string; width: string }
+export interface Col { label: string; width?: string }
 export interface Row {
   key: string;
   head: ReactNode;
@@ -21,10 +21,10 @@ export interface Row {
 }
 
 /** A plain table with hairlines. On phones each row is a block, with the column names beside its values. */
-export function GuideTable({ caption, cols, rows, className = "" }: { caption: string; cols: Col[]; rows: Row[]; className?: string }) {
+export function GuideTable({ caption, cols, rows, className = "", titled }: { caption: string; cols: Col[]; rows: Row[]; className?: string; /** Shows the caption as the table's heading. */ titled?: boolean }) {
   return (
     <table role="table" className={`${p.gt} ${p.st} ${className}`}>
-      <caption className="ds-sr">{caption}</caption>
+      <caption className={titled ? undefined : "ds-sr"}>{caption}</caption>
       <thead role="rowgroup">
         <tr role="row">
           {cols.map((c) => <th key={c.label} scope="col" role="columnheader" style={{ width: c.width }}>{c.label}</th>)}
