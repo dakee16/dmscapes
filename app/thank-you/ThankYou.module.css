@@ -1,0 +1,26 @@
+/* /thank-you (design-handoff/secondary-round-4/reference/thank-you.html) */
+/* the light in the room flickers on, once */
+.dark { position: absolute; left: 61.6%; top: 10.2%; width: 18%; height: 81%; background: #070d16; opacity: 0; pointer-events: none; }
+.glow { position: absolute; left: 52%; top: 55%; width: 42%; height: 45%; background: radial-gradient(ellipse 50% 60% at 46% 82%, #ffdf9a55, #ffdf9a00); pointer-events: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .dark { animation: on 1.7s 0.5s ease both; }
+  .glow { animation: glow 1.7s 0.5s ease both; }
+}
+@keyframes on { 0%, 18% { opacity: 0.86; } 24% { opacity: 0.3; } 30% { opacity: 0.8; } 46% { opacity: 0.7; } 100% { opacity: 0; } }
+@keyframes glow { 0%, 40% { opacity: 0; } 100% { opacity: 1; } }
+
+.cards { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 24px; align-items: stretch; }
+.feedback, .share { padding: clamp(24px, 3vw, 46px); border-radius: 26px; }
+.feedback { background: #fffefb; box-shadow: inset 0 0 0 1.5px #16161d1f, 14px 20px 22px -8px #16161d30, 3px 5px 8px -3px #16161d1f; }
+.share { display: flex; flex-direction: column; background: var(--ds-yellow); container-type: inline-size; }
+.share h2 { font-weight: 800; font-size: clamp(32px, 3.6vw, 54px); line-height: 1; letter-spacing: -0.045em; }
+.share p { margin-top: 16px; max-width: 24em; font-weight: 600; font-size: 18px; line-height: 1.5; text-wrap: pretty; }
+.url { width: 100%; margin-top: auto; padding: 34px 0 14px; border: 0; border-bottom: 3px solid var(--ds-ink); border-radius: 0; background: none; font: 800 min(14.2cqw, 68px)/1.1 var(--ds-sans); letter-spacing: -0.055em; color: var(--ds-ink); }
+.share .url:focus { outline: none; border-color: var(--ds-blue); }
+.buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+.buttons :global(.ds-btn) { flex: 1 1 140px; }
+@media (max-width: 1000px) {
+  .cards { grid-template-columns: minmax(0, 1fr); }
+  .url { margin-top: 26px; padding-top: 10px; }
+}
+@media (max-width: 767px) { .feedback, .share { padding: 24px 20px 26px; border-radius: 20px; } }

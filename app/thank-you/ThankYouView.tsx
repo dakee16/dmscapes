@@ -1,20 +1,15 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import Link from "next/link";
 import FeedbackForm from "@/components/products/FeedbackForm";
-import { ArrowRight } from "@/components/ds/Icons";
+import p from "@/components/pages/styles";
 import { track } from "@/lib/analytics";
-import css from "@/components/report/ThankYou.module.css";
+import css from "./ThankYou.module.css";
 
 const SHARE_URL = "https://dormscape.us";
 const SHARE_LABEL = "dormscape.us";
 
-/**
- * The cards under the /thank-you hero: share dormscape with a roommate, rate
- * the experience, and head back to the design. The page's headline lives in
- * the server-rendered hero (app/thank-you/page.tsx).
- */
+/** Under the /thank-you opening: rate dormscape, and share it with a roommate. */
 export default function ThankYouView() {
   const [canShare, setCanShare] = useState(false);
   const [copied, setCopied] = useState(false);
@@ -54,58 +49,33 @@ export default function ThankYouView() {
   }
 
   return (
-    <div className={css.view}>
-      <div className={css.cards}>
-        {/* Share panel */}
-        <div className={css.share} data-reveal="">
-          <p className={css.shareLabel}>Share dormscape</p>
-          <p className={css.shareText}>
-            If this made your move-in easier, send it to a roommate. It&apos;s free for
-            them too.
-          </p>
+    <div className={`${p.wrap} ${css.cards}`}>
+      <div className={css.feedback}>
+        <FeedbackForm source="thank_you" />
+      </div>
+      <div className={css.share}>
+        <h2>Share dormscape</h2>
+        <p>If this made your move-in easier, send it to a roommate. It’s free for them too.</p>
+        <input
+          type="text"
+          readOnly
+          value={SHARE_LABEL}
+          aria-label="dormscape link"
+          onFocus={(e) => e.currentTarget.select()}
+          className={css.url}
+        />
+        <div className={css.buttons}>
+          <button type="button" onClick={handleCopy} className="ds-btn ds-btn--ink">
+            {copied ? "Copied!" : "Copy"}
+          </button>
           {canShare && (
-            <button type="button" onClick={handleShare} className={css.shareBtn}>
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
-                <circle cx="18" cy="5" r="3" />
-                <circle cx="6" cy="12" r="3" />
-                <circle cx="18" cy="19" r="3" />
-                <path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4" strokeLinecap="round" />
-              </svg>
+            <button type="button" onClick={handleShare} className="ds-btn ds-btn--ghost-ink">
               Share
             </button>
           )}
-          <div className={css.copyRow}>
-            <input
-              type="text"
-              readOnly
-              value={SHARE_LABEL}
-              aria-label="dormscape link"
-              onFocus={(e) => e.currentTarget.select()}
-              className={css.copyInput}
-            />
-            <button
-              type="button"
-              onClick={handleCopy}
-              className={css.copyBtn}
-              data-copied={copied || undefined}
-            >
-              {copied ? "Copied!" : "Copy"}
-            </button>
-          </div>
         </div>
-
-        {/* Feedback */}
-        <div className={`ds-card ${css.feedback}`} data-reveal="" style={{ "--i": 1 } as React.CSSProperties}>
-          <FeedbackForm source="thank_you" />
-        </div>
+        <span className="ds-sr" role="status">{copied ? "Link copied" : ""}</span>
       </div>
-
-      <p className={css.back} data-reveal="" style={{ "--i": 2 } as React.CSSProperties}>
-        <Link href="/plan/result" className={css.backLink}>
-          <ArrowRight className={css.backArrow} />
-          Back to my design
-        </Link>
-      </p>
     </div>
   );
 }
