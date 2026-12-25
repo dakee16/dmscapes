@@ -33,3 +33,11 @@ export function roomTypeLabel(room: Pick<SelectedRoom, "type"> & { source?: Sele
   const label = formatRoomType(room.type);
   return room.source === "typical" ? `Typical ${label}` : label;
 }
+
+/** 14.92 -> "14 ft 11 in", 23 -> "23 ft", 0.5 -> "6 in" */
+export function feetAndInches(feet: number): string {
+  const inches = Math.round(feet * 12);
+  const f = Math.floor(inches / 12);
+  const i = inches % 12;
+  return [f || !i ? `${f} ft` : "", i ? `${i} in` : ""].filter(Boolean).join(" ");
+}
