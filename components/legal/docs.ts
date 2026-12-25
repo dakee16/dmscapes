@@ -1,6 +1,6 @@
 /**
- * The three legal documents that share the tabbed Legal template
- * (design-handoff/designs/site/Legal.dc.html). Section ids and headings live
+ * The three legal documents that share the Legal template
+ * (design-handoff/secondary-round-4/reference/privacy.html). Section ids and headings live
  * here so the tabs can show each document's section count and the contents
  * list always matches the headings. The section bodies stay in each route's
  * page.tsx, word for word.
@@ -67,3 +67,10 @@ export const LEGAL_ORDER: LegalKey[] = ["terms", "privacy", "cookies"];
 
 /** "01", "02", … the design's section numbers. */
 export const sectionNumber = (i: number) => String(i + 1).padStart(2, "0");
+
+/** The full section each line of the short version links to, in the order of SUMMARY in the page file. */
+export const SHORT_VERSION_LINKS: { [K in LegalKey]: readonly LegalSectionId<K>[] } = {
+  terms: ["paid-plans", "no-warranty", "affiliate", "defective-products", "paid-plans", "college-data", "accounts", "saving-your-design"],
+  privacy: ["information-we-collect", "dont-sell", "private-workspaces", "room-voice", "who-else-sees-it", "information-we-collect", "your-rights"],
+  cookies: [],
+};

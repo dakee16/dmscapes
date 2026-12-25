@@ -1,3 +1,4 @@
+import p from "@/components/pages/styles";
 import { LEGAL_DOCS, sectionNumber, type LegalKey, type LegalSectionId } from "./docs";
 import css from "./Legal.module.css";
 
@@ -22,10 +23,8 @@ export default function LegalSection<K extends LegalKey>({
 
   return (
     <section id={id} className={css.section} aria-labelledby={`${id}-title`}>
-      <span className={`ds-num ${css.num}`} aria-hidden="true">
-        {sectionNumber(index)}
-      </span>
-      <div className={`ds-prose ${css.body}`}>
+      <span className={`${p.num} ${css.num}`} aria-hidden="true">{sectionNumber(index)}</span>
+      <div>
         <h2 id={`${id}-title`}>{title}</h2>
         {children}
       </div>

@@ -1,6 +1,6 @@
 "use client";
 
-/** "Print this page" in the legal side column. */
+/** "Print this page", beside the date. */
 export default function PrintButton({ className = "" }: { className?: string }) {
   return (
     <button type="button" className={className} onClick={() => window.print()}>
