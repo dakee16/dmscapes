@@ -1,0 +1,72 @@
+/* /gift/redeem (design-handoff/secondary-round-4/reference/gift-redeem.html) */
+/* --from-right: how far the ribbons' crossing sits from the right edge. The card is 500px wide at the right of the page's
+   column, so its middle is 250px in from there; the percentage is the section's own width. */
+.parcel { --card: 500px; --from-right: calc(max(var(--ds-gutter), (100% - var(--ds-max)) / 2) + var(--card) / 2); --y: 61%; --rb: clamp(58px, 5.6vw, 84px); position: relative; height: clamp(800px, 60vw, 940px); background: var(--ds-yellow); overflow: clip; }
+.paper, .ribbon { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.paper i { position: absolute; top: 0; bottom: 0; width: 50.05%; background: radial-gradient(#ffffff59 2.2px, #0000 2.8px) 0 0/34px 34px, var(--ds-blue); transition: transform 1.15s cubic-bezier(0.7, 0, 0.2, 1); }
+.paper i:first-child { left: 0; background-position: right top; box-shadow: inset -26px 0 34px -26px #0a1a8080; }
+.paper i + i { right: 0; background-position: left top; box-shadow: inset 26px 0 34px -26px #ffffff59; }
+.parcel[data-step="2"] .paper i:first-child { transform: translateX(-102%); }
+.parcel[data-step="2"] .paper i + i { transform: translateX(102%); }
+.ribbon i { position: absolute; transition: transform 1s cubic-bezier(0.6, 0, 0.2, 1); filter: drop-shadow(0 5px 6px #0a165a66); }
+.up, .down { right: calc(var(--from-right) - var(--rb) / 2); width: var(--rb); background: linear-gradient(90deg, #f2c21c, #ffe169 16%, #ffd83d 42%, #f5c826 60%, #ffe883 82%, #efbd14); }
+.left, .right { top: calc(var(--y) - var(--rb) / 2); height: var(--rb); background: linear-gradient(#ffe883, #ffd83d 28%, #f3c41f 58%, #ffdf5f 80%, #eebb12); }
+.up { top: 0; height: var(--y); }
+.down { top: var(--y); bottom: 0; }
+.left { left: 0; right: var(--from-right); }
+.right { right: 0; width: var(--from-right); }
+.parcel:not([data-step="0"]) .up { transform: translateY(-101%); }
+.parcel:not([data-step="0"]) .down { transform: translateY(101%); }
+.parcel:not([data-step="0"]) .left { transform: translateX(-101%); }
+.parcel:not([data-step="0"]) .right { transform: translateX(101%); }
+
+.wrap { height: 100%; }
+.intro { position: absolute; left: 0; bottom: calc(100% - var(--y) + var(--rb) / 2 + 34px); width: 46%; color: #fff; transition: opacity 0.4s; }
+.intro :global(.pg-h1) { font-size: clamp(54px, 7.3vw, 112px); }
+.intro :global(.pg-lede) { max-width: 27em; margin-top: 22px; color: #fffffff2; }
+.aside { position: absolute; left: 0; top: calc(var(--y) + var(--rb) / 2 + 30px); max-width: 46%; font-weight: 600; font-size: 17.5px; line-height: 1.5; color: #fff; transition: opacity 0.4s; }
+.aside :global(.pg-lnk) { color: #fff; }
+.parcel[data-step="2"] :is(.intro, .aside) { opacity: 0; visibility: hidden; }
+.room { position: absolute; left: 0; top: calc(50% + var(--ds-nav-h) / 2); translate: 0 -50%; box-sizing: border-box; width: 47%; padding: 12px; background: #fffefb; border: 7px solid var(--ds-ink); box-shadow: 0 26px 34px -14px #16161d73; rotate: -1.2deg; opacity: 0; scale: 0.94; transition: opacity 0.5s 0.5s, scale 0.9s var(--ds-ease-back) 0.5s; }
+.room svg { display: block; width: 100%; height: auto; }
+.parcel[data-step="2"] .room { opacity: 1; scale: 1; }
+
+.card { box-sizing: border-box; position: absolute; right: 0; top: var(--y); translate: 0 -50%; width: min(var(--card), 100%); padding: clamp(24px, 2.4vw, 34px); border-radius: 18px; background: #fffefb; color: var(--ds-ink); box-shadow: 0 0 0 2px var(--ds-ink), 0 30px 44px -18px #050d3fb3; }
+.card label { display: block; margin-bottom: 8px; font-weight: 700; font-size: 17px; }
+.card input { box-sizing: border-box; display: block; width: 100%; height: 66px; padding: 0 16px; border: 2px solid var(--ds-ink); border-radius: 12px; background: #fff; font: 700 clamp(17px, 1.72vw, 23px)/1 var(--q-num); letter-spacing: -0.02em; text-transform: uppercase; color: var(--ds-ink); }
+.card input:focus { outline: none; border-color: var(--ds-blue); box-shadow: 0 0 0 3px #2449ff40; }
+.card input::placeholder { color: #6a6a74; opacity: 1; }
+.card input[aria-invalid="true"] { border-color: #c62f1c; }
+.ticks { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 12px; }
+.ticks span { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
+.ticks i { height: 7px; border-radius: 9px; background: #16161d24; transition: background-color 0.2s; }
+.ticks i[data-on="true"] { background: var(--ds-blue); }
+.error { margin-top: 14px; }
+.error:empty { display: none; }
+.card :global(.ds-btn) { width: 100%; }
+.card form :global(.ds-btn) { margin-top: 20px; }
+.card .fine { margin-top: 16px; font-weight: 500; font-size: 15.5px; line-height: 1.5; color: var(--ds-caption); }
+.done h2 { font-size: clamp(44px, 4.6vw, 66px); }
+.done p { margin-top: 16px; font-weight: 500; font-size: 18px; line-height: 1.5; color: var(--ds-body); }
+.done div { display: grid; gap: 12px; margin-top: 24px; }
+
+@media (max-width: 1000px) {
+  .parcel { --from-right: 44px; --rb: 46px; --y: 560px; height: auto; }
+  .wrap { padding-bottom: 56px; }
+  .intro { position: relative; bottom: auto; width: auto; max-width: 560px; padding: calc(var(--ds-nav-h) + 30px) 60px 0 0; }
+  .card { position: relative; top: auto; translate: none; width: min(560px, 100%); margin-top: 40px; }
+  .aside { position: relative; top: auto; max-width: calc(100% - 70px); margin-top: 30px; }
+  .room { left: 50%; top: calc(var(--ds-nav-h) + 24px); translate: -50% 0; width: min(520px, 84%); }
+}
+@media (max-width: 767px) {
+  .parcel { --y: 600px; }
+  .paper i { background: radial-gradient(#ffffff38 1.8px, #0000 2.4px) 0 0/40px 40px, var(--ds-blue); }
+  .intro :global(.pg-h1) { font-size: clamp(43px, 13.2vw, 54px); }
+  .intro :global(.pg-lede) { margin-top: 16px; font-size: 16.5px; }
+  .card { padding: 22px 18px 24px; }
+  .card input { height: 60px; padding: 0 12px; font-size: clamp(16px, 4.5vw, 18px); letter-spacing: -0.05em; }
+  .ticks { gap: 9px; }
+  .ticks span { gap: 3px; }
+  .room { top: calc(var(--ds-nav-h) + 40px); }
+}
+@media (prefers-reduced-motion: reduce) { .paper i, .ribbon i, .intro, .aside, .room, .ticks i { transition: none; } }
