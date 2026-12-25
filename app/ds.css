@@ -305,6 +305,11 @@ main .ds-btn svg { transition: transform 0.25s var(--ds-ease); }
 main .ds-btn:hover svg { transform: translateX(3px); }
 main form[role="search"] .ds-btn { box-shadow: none; }
 main form[role="search"] .ds-btn:hover, main form[role="search"] .ds-btn:active { transform: none; box-shadow: none; }
+/* Outline buttons keep their ring in a page: no hard shadow, and a darker ring on hover. */
+main .ds-btn--ghost { box-shadow: inset 0 0 0 1.5px color-mix(in srgb, currentColor 65%, transparent); }
+main .ds-btn--ghost-ink { box-shadow: inset 0 0 0 1.5px rgba(22, 22, 29, 0.2); }
+main .ds-btn--ghost:hover, main .ds-btn--ghost:active { transform: none; box-shadow: inset 0 0 0 1.5px currentColor; }
+main .ds-btn--ghost-ink:hover, main .ds-btn--ghost-ink:active { transform: none; box-shadow: inset 0 0 0 1.5px var(--ds-ink); }
 @media (prefers-reduced-motion: reduce) {
   main .ds-btn, main .ds-btn svg { transition: none; }
 }
