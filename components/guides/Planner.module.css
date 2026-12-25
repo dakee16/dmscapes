@@ -134,7 +134,6 @@
 .beds svg { width: 100%; height: auto; overflow: visible; border-bottom: 3px solid var(--ds-ink); }
 .beds svg .p { fill: #b98a55; }
 .beds svg .mt { fill: #fff; stroke: var(--ds-ink); stroke-width: 2; }
-.beds svg .bl { fill: var(--ds-blue); }
 .beds svg .pi { fill: #fff; stroke: var(--ds-ink); stroke-width: 2; }
 .beds svg .it { fill: #f3e8d6; stroke: var(--ds-ink); stroke-width: 2; }
 .beds svg .dm { stroke: var(--ds-blue); stroke-width: 3; fill: none; }
