@@ -89,7 +89,7 @@ export default function TwinXlSheetsPage() {
         ]}
       />
       <section className={css.hero} aria-labelledby="page-title">
-        <Image className={css.photo} src="/pages/twin-xl-sheet.webp" alt="A white fitted sheet that has popped off the corner of a striped dorm mattress" width={1600} height={1066} sizes="(max-width: 767px) 193vw, 100vw" quality={70} loading="eager" fetchPriority="high" />
+        <Image className={css.photo} src="/pages/twin-xl-sheet.webp" alt="A white fitted sheet that has popped off the corner of a striped dorm mattress" width={1600} height={1066} sizes="(max-width: 767px) 120vw, 100vw" quality={70} loading="eager" fetchPriority="high" />
         <div className={`${p.wrap} ${css.heroIn}`}>
           <div>
             <GuideCrumbs items={crumbs} />
