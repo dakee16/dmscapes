@@ -285,7 +285,7 @@ export default function DormRoomSizePage() {
             </table>
           </div>
           <p className={css.caption}>
-            {`Typical size is the size the most colleges publish, to the nearest foot, among sizes within 3% of the median floor area. "Most rooms" is the middle half: a quarter of rooms are smaller, a quarter larger.`}
+            {`Typical size is the size the most colleges publish, to the nearest foot, among sizes within 3% (6 sq ft at least) of the median floor area. "Most rooms" is the middle half: a quarter of rooms are smaller, a quarter larger.`}
           </p>
           <ul className={css.common} aria-label="The most common published dorm room sizes">
             {S.commonSizes.map((c) => (

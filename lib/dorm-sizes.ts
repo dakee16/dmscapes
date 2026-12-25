@@ -29,7 +29,7 @@ export interface TypeStats {
   schools: number;
   /**
    * The typical size: the published size, to the nearest foot, that the most
-   * schools use among sizes within 3% of the median area (two schools at
+   * schools use among sizes within 3% of the median area, or 6 sq ft for small rooms (two schools at
    * least; closest to the median breaks a tie). Falls back to the median
    * length and width.
    */
@@ -75,6 +75,9 @@ export function isDormRoom(r: RoomSummary, hallName: string): boolean {
 
 const sortNum = (v: number[]) => [...v].sort((a, b) => a - b);
 
+/** How far from the median area a typical size may be: 3%, or 6 sq ft for small rooms. */
+export const nearMedian = (median: number) => Math.max(median * 0.03, 6);
+
 export function dormSizeStats(schools: SchoolSummary[]) {
   const rows: SizeRow[] = schools.flatMap((s) =>
     s.dorms.flatMap((d) =>
@@ -105,7 +108,9 @@ export function dormSizeStats(schools: SchoolSummary[]) {
         // To the nearest foot, so 11.5 x 10 and 12 x 9.5 count as the 12 x 10 they are.
         const l = Math.round(r.lengthFt);
         const w = Math.round(r.widthFt);
-        if (Math.abs(l * w - median) > median * 0.03) continue;
+        // 6 sq ft at least: 3% of a ~115 sq ft single is under one whole-foot step, so a few new rooms
+        // nudging the median could drop the size most schools publish out of the window.
+        if (Math.abs(l * w - median) > nearMedian(median)) continue;
         const key = `${l}x${w}`;
         const c = near.get(key) ?? { lengthFt: l, widthFt: w, rooms: 0, schools: new Set<string>() };
         c.rooms++;
