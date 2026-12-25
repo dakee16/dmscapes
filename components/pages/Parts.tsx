@@ -6,12 +6,12 @@ import css from "./Pages.module.css";
 export { QaCard, curly } from "./QaCard";
 
 /** The photo that ends a page, with a heading and its buttons over the quiet side. */
-export function PhotoEnd({ id, src, alt, width, height, imgClassName = "", children }: {
-  id: string; src: string; alt: string; width: number; height: number; imgClassName?: string; children: ReactNode;
+export function PhotoEnd({ id, src, alt, children }: {
+  id: string; src: string; alt: string; children: ReactNode;
 }) {
   return (
     <section className={`${css.end} ${css.dark}`} aria-labelledby={id}>
-      <Image className={`${css.endPh} ${imgClassName}`} src={src} alt={alt} width={width} height={height} sizes="100vw" />
+      <Image className={css.endPh} src={src} alt={alt} fill sizes="(max-width: 767px) 260vw, 100vw" />
       <div className={`${css.wrap} ${css.endIn}`}>{children}</div>
     </section>
   );
