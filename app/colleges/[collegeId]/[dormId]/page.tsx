@@ -22,7 +22,6 @@ import { BlueClose } from "@/components/pages/Parts";
 import p from "@/components/pages/styles";
 import JsonLd from "@/components/site/JsonLd";
 import PlanCta from "@/components/site/PlanCta";
-import { beddingAdvisory } from "@/lib/bedding";
 import { formatRoomType } from "@/lib/format";
 import { hallGallery } from "@/lib/gallery";
 import { hasHallFinder, type Campus } from "@/lib/hall-finder";
@@ -42,6 +41,9 @@ import css from "@/components/hall/HallPage.module.css";
 // One page per residence hall. Every page carries data that is genuinely
 // specific to the building: the room types it has, their measured dimensions,
 // bed size, closet footprint, and each room drawn from its actual dimensions.
+
+/** Beds a Twin XL sheet set won't fit. The planner's own notes (lib/bedding.ts) talk about its shopping list. */
+const BIG_BEDS: Record<string, string | undefined> = { full: "full size", full_xl: "full XL", queen: "queen size" };
 
 export function generateStaticParams() {
   return allDormPaths();
@@ -201,8 +203,8 @@ export default async function DormPage(props: {
   // Each bed-size note once, with the rooms it's about.
   const bedNotes = new Map<string, string[]>();
   for (const { r } of rooms) {
-    const bed = beddingAdvisory(r.bed_size);
-    if (bed?.level === "warning") bedNotes.set(bed.message, [...new Set([...(bedNotes.get(bed.message) ?? []), tidyName(roomName(r))])]);
+    const size = BIG_BEDS[r.bed_size];
+    if (size) bedNotes.set(size, [...new Set([...(bedNotes.get(size) ?? []), tidyName(roomName(r))])]);
   }
   const nameLength = dorm.name.length;
   // The headline keeps the whole name; the breadcrumb and the closing line drop a very long one's bracketed part.
@@ -360,8 +362,8 @@ export default async function DormPage(props: {
               )}
             </p>
           )}
-          {[...bedNotes].map(([message, names]) => (
-            <p key={message} className={`${p.sm} ${css.bedNote}`}><strong>{names.join(", ")}:</strong> {message}</p>
+          {[...bedNotes].map(([size, names]) => (
+            <p key={size} className={`${p.sm} ${css.bedNote}`}><strong>{names.join(", ")}:</strong> Some beds here are {size}, so check yours before you buy sheets.</p>
           ))}
           <GuideTable
             titled
